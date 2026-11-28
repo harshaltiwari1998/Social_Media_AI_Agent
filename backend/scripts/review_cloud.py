@@ -201,19 +201,40 @@ def _fetch(rel_parts: list[str], out: Path) -> None:
 # owner 2026-11-28: "pokemon ke abhi 1 hi dalna ek din me youtube HarryBeast Gaming channel pe" (7 went up at once)
 POKE = ("custom:motion-poke-", "custom:fusion-", "custom:stone-")
 POKE_YT_PER_DAY = 1
+# owner 2026-11-29: "In all the channels like Instagram and Facebook - HarryBeast Gaming same as per youtube, AI Trend
+# Poster 5 per day, CineAI youtube 5 per day". Max posts a day (IST) PER PLATFORM; an approved video over the cap stays
+# open there and goes up on a later 6-hourly run (first approved = first posted). The rashifal is not counted.
+MOVIE = ("custom:movie-",)
+DAILY_CAPS = [
+    (POKE, ("youtube", "instagram_gaming", "facebook_gaming"), POKE_YT_PER_DAY),  # HarryBeast Gaming
+    (MOVIE, ("youtube_movies",), 5),  # CineAI YouTube
+    (MOVIE, ("instagram", "facebook"), 5),  # AI Trend Poster Instagram + Facebook
+]
 
 
-def _yt_poke_today(store) -> int:
-    """Pokemon shorts already on (or scheduled for) the gaming YouTube channel today, IST."""
+def _posted_today(store, platform: str, prefixes: tuple[str, ...]) -> int:
+    """Real posts of these trend-id prefixes on this platform today, IST (YouTube counts released private ones too)."""
     from datetime import datetime, timedelta, timezone
     ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
     start = (ist.replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(hours=5, minutes=30)).isoformat()
+    plats = (platform, "youtube_release") if platform == "youtube" else (platform,)
     c = store._get_conn()
-    n = c.execute("select count(*) from posted_trends where platform in ('youtube', 'youtube_release') and posted_at >= ? and dry_run=0 and "
-                  "post_id is not null and post_id != '' and post_id not like 'skip:%' and post_id not like 'hold:%' and ("
-                  + " or ".join("trend_id like ?" for _ in POKE) + ")", (start, *[p + "%" for p in POKE])).fetchone()[0]
+    n = c.execute("select count(*) from posted_trends where platform in (" + ",".join("?" for _ in plats) + ") and "
+                  "posted_at >= ? and dry_run=0 and post_id is not null and post_id != '' and post_id not like 'skip:%' "
+                  "and post_id not like 'hold:%' and (" + " or ".join("trend_id like ?" for _ in prefixes) + ")",
+                  (*plats, start, *[p + "%" for p in prefixes])).fetchone()[0]
     c.close()
     return n
+
+
+def _yt_poke_today(store) -> int:
+    """Pokemon shorts already on the gaming YouTube channel today, IST."""
+    return _posted_today(store, "youtube", POKE)
+
+
+def _capped(store, tid: str, platform: str) -> bool:
+    return any(tid.startswith(pre) and platform in plats and _posted_today(store, platform, pre) >= cap
+               for pre, plats, cap in DAILY_CAPS)
 
 
 PRIVATE_POKE = REPO / "review" / "yt_poke_private.json"  # [[trend_id, video_id], ...] set private, released 1 a day
@@ -277,9 +298,10 @@ def post() -> None:
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long" else poster.targets(cat, q.get("platforms")))
         dj.store.clear_hold(tid)  # hold:review markers (strike-time YouTube holds too) - the owner said yes now
         open_ = [t for t in targets if not dj.store.already_posted(tid, t)]
-        if "youtube" in open_ and tid.startswith(POKE) and _yt_poke_today(dj.store) >= POKE_YT_PER_DAY:
-            open_.remove("youtube")  # stays open: a later run (every 6 h) posts it on another day
-            print(f"#{q['n']} {tid}: today's Pokemon short is already on YouTube - YouTube waits", flush=True)
+        full = [t for t in open_ if _capped(dj.store, tid, t)]
+        if full:  # stays open there: a later run (every 6 h) posts it on another day
+            open_ = [t for t in open_ if t not in full]
+            print(f"#{q['n']} {tid}: today's limit reached on {', '.join(full)} - waits for another day", flush=True)
         if not open_:
             continue
         targets = open_

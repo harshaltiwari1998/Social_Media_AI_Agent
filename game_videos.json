@@ -13149,5 +13149,72 @@
       },
       "forms": true
     }
+  },
+  "poke-scyther": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "scyther",
+      "stages": [
+        "scyther",
+        "scizor"
+      ],
+      "type": "bug",
+      "megas": [
+        "scizor-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_scizor.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-snivy": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "snivy",
+      "stages": [
+        "snivy",
+        "servine",
+        "serperior"
+      ],
+      "type": "grass",
+      "megas": [],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v4_serperior.png",
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_serperior.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-tepig": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "tepig",
+      "stages": [
+        "tepig",
+        "pignite",
+        "emboar"
+      ],
+      "type": "fire",
+      "megas": [
+        "emboar-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_emboar.png"
+      },
+      "forms": true
+    }
   }
 }

@@ -553,6 +553,11 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   `post_reviewed.py approve`, rejected ones get `skip:rejected`, evolution shorts also get their `game_videos.json`
   record; every 6 h it retries failed uploads). On the laptop, `review_cloud.py sync` drops what CI handled from the
   local review queues before anything is approved there. The branch is public: push only finished, checked videos.
+  **1 Pokemon short a day on YouTube** (owner 2026-11-28: "pokemon ke abhi 1 hi dalna ek din me youtube HarryBeast Gaming
+  channel pe" - 7 went up in one approval run): `review_cloud.POKE_YT_PER_DAY` = 1 (IST day; evolution / fusion / stone ids).
+  A later approved one keeps YouTube open and goes up on a later 6-hourly run; Instagram / Facebook are not capped. The 6
+  extra of 28 Nov were set PRIVATE (YouTube cannot schedule an already published video) and are listed in
+  `review/yt_poke_private.json`; `release_private` makes the next one public first (row `youtube_release`), 1 a day.
   `store.FB_MAIN_ALLOWED` = the rashifal prefix (the one thing still posted to the paused main Page).
   Evolution text on the queue comes from `pokemon_daily.built_forms` (forms read from the line's storyboard, nothing
   drawn). Before 2026-11-28 the push used the bare queue entry: #1-9 of 26 Nov (Fuecoco ... Turtwig) went up titled
@@ -696,6 +701,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-11-28 - Max 1 Pokemon short a day on YouTube (`review_cloud.POKE_YT_PER_DAY`); 6 extras private, released 1 a day (`release_private`).
 - 2026-11-28 - Daily laptop task "CineAI + Rashifal Daily" (05:00): 5 Hindi movie shorts + today's rashifal to the phone review page; GTA 6 day-3b "Mandy" clips renamed Shirley (`.cache/gta6_retitle.py`).
 - 2026-11-28 - GTA 6 shorts carry the official GTA VI logo (`gta6_logo_official`, `swap_gta6_logo`, `.cache/gta6_logo_swap.py`; CI swaps queued YouTube shorts before upload); gaming Facebook Page posting started (launch short 10 + Chapter 1 Mission 2 first).
 - 2026-11-28 - Gaming Facebook Page wipe finished (1,173 deleted); `FB_GAMING_PAUSED = False` - approved Pokemon + 5 GTA 6 shorts and 1 long a day go there again.

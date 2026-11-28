@@ -198,6 +198,48 @@ def _fetch(rel_parts: list[str], out: Path) -> None:
                     f.write(chunk)
 
 
+# owner 2026-11-28: "pokemon ke abhi 1 hi dalna ek din me youtube HarryBeast Gaming channel pe" (7 went up at once)
+POKE = ("custom:motion-poke-", "custom:fusion-", "custom:stone-")
+POKE_YT_PER_DAY = 1
+
+
+def _yt_poke_today(store) -> int:
+    """Pokemon shorts already on (or scheduled for) the gaming YouTube channel today, IST."""
+    from datetime import datetime, timedelta, timezone
+    ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+    start = (ist.replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(hours=5, minutes=30)).isoformat()
+    c = store._get_conn()
+    n = c.execute("select count(*) from posted_trends where platform in ('youtube', 'youtube_release') and posted_at >= ? and dry_run=0 and "
+                  "post_id is not null and post_id != '' and post_id not like 'skip:%' and post_id not like 'hold:%' and ("
+                  + " or ".join("trend_id like ?" for _ in POKE) + ")", (start, *[p + "%" for p in POKE])).fetchone()[0]
+    c.close()
+    return n
+
+
+PRIVATE_POKE = REPO / "review" / "yt_poke_private.json"  # [[trend_id, video_id], ...] set private, released 1 a day
+
+
+def release_private(store) -> None:
+    """The 6 Pokemon shorts that went up together on 2026-11-28 were set private (YouTube cannot schedule an already
+    published video); each run makes the next one public when no Pokemon short is on the channel yet today."""
+    if not PRIVATE_POKE.exists() or _yt_poke_today(store) >= POKE_YT_PER_DAY:
+        return
+    from app.social.youtube import YouTubePoster
+    from googleapiclient.discovery import build
+    yt = build("youtube", "v3", credentials=YouTubePoster("youtube")._get_credentials())
+    for tid, vid in json.loads(PRIVATE_POKE.read_text(encoding="utf-8")):
+        items = yt.videos().list(part="status", id=vid).execute().get("items", [])
+        if not items or items[0]["status"]["privacyStatus"] != "private":
+            continue
+        st = items[0]["status"]
+        yt.videos().update(part="status", body={"id": vid, "status": {
+            "privacyStatus": "public", "selfDeclaredMadeForKids": st.get("madeForKids", False),
+            "embeddable": st.get("embeddable", True)}}).execute()
+        store.record_post(tid, "youtube_release", vid, False)
+        print(f"{tid}: made public on YouTube ({vid})", flush=True)
+        return
+
+
 def post() -> None:
     import httpx
 
@@ -217,6 +259,10 @@ def post() -> None:
         return [by_n.get(int(x)) if str(x).isdigit() else by_tid.get(x) for x in xs]
 
     poster = dj.Poster()
+    try:
+        release_private(dj.store)
+    except Exception as exc:  # noqa: BLE001 - never block the approved posts
+        print("::warning::private Pokemon release failed:", str(exc)[:200], flush=True)
     games_file = Path(os.environ.get("MEDIA_OUTPUT_DIR", "media_output")) / "game_videos.json"
     for q in [q for q in pick(ok.get("reject", [])) if q]:
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long"
@@ -231,8 +277,12 @@ def post() -> None:
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long" else poster.targets(cat, q.get("platforms")))
         dj.store.clear_hold(tid)  # hold:review markers (strike-time YouTube holds too) - the owner said yes now
         open_ = [t for t in targets if not dj.store.already_posted(tid, t)]
+        if "youtube" in open_ and tid.startswith(POKE) and _yt_poke_today(dj.store) >= POKE_YT_PER_DAY:
+            open_.remove("youtube")  # stays open: a later run (every 6 h) posts it on another day
+            print(f"#{q['n']} {tid}: today's Pokemon short is already on YouTube - YouTube waits", flush=True)
         if not open_:
             continue
+        targets = open_
         print(f"#{q['n']} {tid} -> {', '.join(open_)}", flush=True)
         with tempfile.TemporaryDirectory() as tmp:
             video = Path(tmp) / f"{q['n']}.mp4"

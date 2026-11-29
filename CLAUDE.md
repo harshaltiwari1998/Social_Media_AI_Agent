@@ -516,7 +516,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
 | 16:00 | `daily-deals.yml` - up to 10 free-game / deal shorts + 2 long deal roundups (Epic + Steam, live; no adult games) |
 | 18:00 | `daily-long.yml` - 2 long gaming + 1 long movie |
 | 19:00 | `daily-gameplay.yml` - 1 long + 8 shorts of own-stream clips from `clips/*` branches (laptop renders + pushes) |
-| 20:15 | Laptop task **Pokemon Evolution Daily** (`scripts/evolution_job.cmd` -> `laptop_batch.py evo --evolution --max-shorts 3 --review`) - builds up to 3 evolution shorts right after the ZeroGPU quota reset, posts NOTHING, opens them in VLC (`evolution_review.py`); log `backend/logs/evolution_laptop.log` |
+| 20:15 | Laptop task **Pokemon Evolution Daily** (`scripts/evolution_job.cmd` -> `laptop_batch.py evo --evolution --max-shorts 3 --review`) - builds up to 3 evolution shorts right after the ZeroGPU quota reset, posts NOTHING, opens them in VLC (`evolution_review.py`; `review_cloud.py sync` runs first, so lines already posted from the phone page are not shown again); log `backend/logs/evolution_laptop.log` |
 | 20:00 | `daily-rashifal.yml` - next day's 12 Hindi rashifal shorts, scheduled 06:00-06:55 IST on the AI Trend Poster FB Page |
 | 21:00 | `daily-anipal.yml` 2nd half - 5 Aniimo + 3 Palworld guide + 2 breeding + 1 long (aniimo) |
 | 18:00 | Laptop task **Car Museum Daily (approved shorts)** - `.cache/carmuseum_post.py 3`: 3 of the 25 owner-approved Payana Museum shorts a day to Instagram + gaming Facebook (light ~5 Mbps copies in `carmuseum_out/light`; 12 Mbps originals timed out in Instagram processing); does nothing once all are posted |
@@ -716,6 +716,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-11-29 - Evolution task runs `review_cloud.py sync` before building and before VLC (it showed Scyther / Snivy / Tepig / Zubat, already posted from the phone page).
 - 2026-11-29 - Deal shorts again, 2 a day for review: stricter store_deals filter (no gore / mature ratings, Epic games checked on Steam, NudeNet on every picture).
 - 2026-11-29 - Instagram GTA 6 at YouTube's pace (1 short / 2 h, 1 long / 5 h, YouTube's order; hourly task, `gta6_hourly.py --youtube-pace`); Yu-Gi-Oh 2 a day to Instagram + 2 a day to YouTube (`.cache/ygo_daily.py`).
 - 2026-11-29 - Daily caps per platform after review (`review_cloud.DAILY_CAPS`): Pokemon 1 a day on gaming YouTube / Instagram / Facebook, Hindi movie shorts 5 a day on CineAI YouTube and on AI Trend Poster Instagram + Facebook; CineAI daily task builds 3 new + 2 review (no reel).

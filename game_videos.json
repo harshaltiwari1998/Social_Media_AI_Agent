@@ -13216,5 +13216,17 @@
       },
       "forms": true
     }
+  },
+  "golmaal-5-8-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_45_golmaal-5-8-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261129\\videos\\short-4be8d214.mp4"
+  },
+  "mookuthi-amman-2-opening": {
+    "spec": "scripts/specs/movies/movie_review_41_mookuthi-amman-2-opening.json",
+    "video": "F:\\AI AGENT\\run_cine_20261129\\videos\\short-0b4fbd34.mp4"
+  },
+  "scene-opening-weekend": {
+    "spec": "scripts/specs/movies/movie_review_39_scene-opening-weekend.json",
+    "video": "F:\\AI AGENT\\run_cine_20261129\\videos\\short-a9e74e2e.mp4"
   }
 }

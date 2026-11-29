@@ -564,7 +564,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   5 a day on `youtube_movies` (CineAI) and 5 a day each on `instagram` + `facebook` (AI Trend Poster); the rashifal is not
   counted. An approved video over a cap stays open there and goes up on a later 6-hourly run (approval order). GTA 6 posting
   (`gta6_hourly.py`, `gta6-youtube.yml`) is not touched by these caps.
- (the one thing still posted to the paused main Page).
+  `store.FB_MAIN_ALLOWED` = the rashifal + `custom:movie-` prefixes (the only things posted to the paused main Page).
   Evolution text on the queue comes from `pokemon_daily.built_forms` (forms read from the line's storyboard, nothing
   drawn). Before 2026-11-28 the push used the bare queue entry: #1-9 of 26 Nov (Fuecoco ... Turtwig) went up titled
   "Pokemon Evolution Animation" with no Mega / Gigantamax and no fan-made note.

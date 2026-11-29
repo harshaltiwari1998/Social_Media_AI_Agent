@@ -13228,5 +13228,111 @@
   "scene-opening-weekend": {
     "spec": "scripts/specs/movies/movie_review_39_scene-opening-weekend.json",
     "video": "F:\\AI AGENT\\run_cine_20261129\\videos\\short-a9e74e2e.mp4"
+  },
+  "deal-epic-free-firestone-idle-clicker-online-rpg-20261126": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-firestone-idle-clicker-online-rpg-20261126.json",
+    "video": "F:\\AI AGENT\\run_deals_20261129\\videos\\short-8829fc75.mp4",
+    "data": {
+      "id": "deal-epic-free-firestone-idle-clicker-online-rpg-20261126",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Firestone – Idle Clicker Online RPG is FREE on Epic Games | Claim Before Dec 3 | Free Game",
+      "video_script": "Firestone – Idle Clicker Online RPG is free to keep on the Epic Games Store until December 3, 9:30 PM India time. Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
+          "label": "Firestone – Idle Clicker Online RPG"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-14n7c.png",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 3"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1u3la.jpg",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Firestone – Idle Clicker Online RPG is free to keep on the Epic Games Store until December 3, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b\n\nChecked on the Epic Games Store and Steam India (INR) on Nov 29 2026, 12:35 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Firestone – Idle Clicker Online RPG",
+        "Firestone – Idle Clicker Online RPG free",
+        "Firestone – Idle Clicker Online RPG price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-epic-free-bread-and-fred-20261126": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-bread-and-fred-20261126.json",
+    "video": "F:\\AI AGENT\\run_deals_20261129\\videos\\short-f869a844.mp4",
+    "data": {
+      "id": "deal-epic-free-bread-and-fred-20261126",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Bread and Fred is FREE on Epic Games | Claim Before Dec 3 | Free Game",
+      "video_script": "Bread and Fred is free to keep on the Epic Games Store until December 3, 9:30 PM India time. Normally it costs 539 rupees. Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
+          "label": "Bread and Fred"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-1kqx5.jpg",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 3"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-pr4o2.jpg",
+          "fact": "Epic Games Store",
+          "sub": "Normally Rs 539"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Bread and Fred is free to keep on the Epic Games Store until December 3, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/bread-and-fred-1db362\n\nChecked on the Epic Games Store and Steam India (INR) on Nov 29 2026, 12:35 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Bread and Fred",
+        "Bread and Fred free",
+        "Bread and Fred price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

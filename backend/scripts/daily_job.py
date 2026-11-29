@@ -310,7 +310,7 @@ def make_store_deals(poster: Poster, shorts: int, longs: int) -> None:
              len(data["epic_now"]), len(data["epic_next"]), len(data["steam_free"]), len(data["steam_deals"]),
              ", ".join(data["events"]) or "-", data["franchise_sales"])
     games = _load(GAME_MANIFEST)
-    todo = [s for s in deals.short_specs(data) if s["id"] not in games][:max(shorts, 0)]
+    todo = deals.short_specs(data, skip=set(games), limit=max(shorts, 0))  # NudeNet + rating check per game
     if not todo and shorts > 0:
         log.info("  no new free games or deals since the last run")
     for spec in todo:

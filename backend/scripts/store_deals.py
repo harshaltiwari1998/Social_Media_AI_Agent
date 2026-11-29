@@ -175,6 +175,81 @@ def _adult(details: dict) -> bool:
     return bool(_ADULT_WORDS.search(text))
 
 
+_GORE_WORDS = re.compile(r"\bgore\b|\bgory\b|blood-?soaked|bloody|dismember|decapitat|tortur|cannibal|mutilat|"
+                         r"splatter|brutal violence|graphic violence|disturbing", re.I)
+
+
+def _mature(details: dict) -> bool:
+    """Owner 2026-11-29 ("nudity and gore wale videos mat banana"): besides _adult, also skip Steam content descriptors
+    2 (frequent violence or gore) and 5 (general mature content), an age gate of 17+ and gore words."""
+    cd = details.get("content_descriptors") or {}
+    if set(cd.get("ids") or []) & {1, 2, 3, 4, 5}:
+        return True
+    try:
+        if int(str(details.get("required_age") or 0).strip() or 0) >= 17:
+            return True
+    except ValueError:
+        return True
+    text = " ".join([details.get("name") or "", details.get("short_description") or "", cd.get("notes") or "",
+                     *[g.get("description", "") for g in details.get("genres") or []]])
+    return _adult(details) or bool(_GORE_WORDS.search(text))
+
+
+def _norm(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
+def _epic_mature(name: str) -> bool:
+    """Epic's free-games feed has no age rating, so the same game is looked up on Steam (exact name) and checked there.
+    Not on Steam = allowed; its pictures still go through NudeNet and the owner watches the video."""
+    try:
+        items = _get_json("https://store.steampowered.com/api/storesearch/", {"term": name, "cc": "in", "l": "english"}).get("items") or []
+    except (httpx.HTTPError, ValueError):
+        return True  # cannot check -> leave it out
+    for item in items:
+        if _norm(item.get("name") or "") == _norm(name):
+            details = _steam_details(int(item["id"]))
+            return not details or _mature(details)
+    return bool(_ADULT_WORDS.search(name) or _GORE_WORDS.search(name))
+
+
+# NudeNet on every picture before it goes into a video (owner 2026-11-29: "agar ye he kahi pe to image mat dalna kisi
+# bhi gandi chiz ka"). Exposed parts at a low score, or covered breasts / buttocks at a high score (revealing outfits).
+_EXPOSED = {"FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "FEMALE_BREAST_EXPOSED", "ANUS_EXPOSED", "BUTTOCKS_EXPOSED"}
+_COVERED = {"FEMALE_BREAST_COVERED", "BUTTOCKS_COVERED", "FEMALE_GENITALIA_COVERED"}
+
+
+def image_ok(ref: str) -> bool:
+    """False when NudeNet flags the picture, or when it cannot be checked (fails closed)."""
+    import tempfile
+
+    from app.media import safety
+    from scripts.game_videos import fetch_image
+    try:
+        img = fetch_image(ref)
+        det = safety._detector()
+    except Exception:  # noqa: BLE001 - fail closed
+        return False
+    with tempfile.TemporaryDirectory() as tmp:
+        f = Path(tmp) / "img.jpg"
+        img.save(f, quality=92)
+        hits = det.detect(str(f))
+    return not any((h["class"] in _EXPOSED and h["score"] >= 0.25) or (h["class"] in _COVERED and h["score"] >= 0.55)
+                   for h in hits)
+
+
+def safe_game(game: dict) -> bool:
+    """Keeps only the pictures NudeNet passes; a game with fewer than 2 clean pictures is left out."""
+    if game["store"] == "epic" and _epic_mature(game["name"]):
+        return False
+    refs = [f"url:{r}" if r.startswith("http") else r for r in game["images"]]  # Epic gives plain links
+    clean = [ref for ref in refs if image_ok(ref)]
+    if len(clean) < 2:
+        return False
+    game["images"] = clean
+    return True
+
+
 def _steam_details(appid: int) -> dict:
     data = _get_json(STEAM_DETAILS, {"appids": appid, "cc": "in", "l": "english"}).get(str(appid)) or {}
     return (data.get("data") or {}) if data.get("success") else {}
@@ -242,8 +317,8 @@ def fetch_steam() -> tuple[list[dict], list[dict], list[str], int]:
         price = details.get("price_overview") or {}
         if not details or price.get("currency") != "INR" or not price.get("discount_percent"):
             continue  # not discounted any more / not sold in India
-        if _adult(details):
-            continue  # a platform warned the owner about an adult game in a deal video (2026-11-14)
+        if _adult(details) or _mature(details):
+            continue  # adult game warning (2026-11-14); no gore / mature games either (owner 2026-11-29)
         percent = int(price["discount_percent"])
         if percent < MIN_DEAL_PERCENT and seen["tag"] is None:
             continue
@@ -391,10 +466,23 @@ def _short_spec(game: dict, data: dict) -> dict:
     }
 
 
-def short_specs(data: dict) -> list[dict]:
-    """Every short worth making today, best first: Epic free, Steam free, Epic next week, Steam deals."""
+def short_specs(data: dict, skip: set | frozenset = frozenset(), limit: int | None = None) -> list[dict]:
+    """Every short worth making today, best first: Epic free, Steam free, Epic next week, Steam deals. With `limit`,
+    only the first `limit` not in `skip` whose game passes safe_game (Epic rating check + NudeNet on every picture)."""
     games = [*data["epic_now"], *data["steam_free"], *data["epic_next"], *data["steam_deals"]]
-    return [_short_spec(g, data) for g in games]
+    if limit is None:
+        return [_short_spec(g, data) for g in games]
+    out = []
+    for g in games:
+        if len(out) >= limit:
+            break
+        if _short_id(g) in skip:
+            continue
+        if not safe_game(g):
+            print(f"  left out (mature rating or flagged picture): {g['name']}", file=sys.stderr)
+            continue
+        out.append(_short_spec(g, data))
+    return out
 
 
 # --------------------------------------------------------------------------- long videos

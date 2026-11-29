@@ -584,6 +584,15 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   in a 25 Oct roundup and the "Evenicle" short: "adult wale games mat dalna"): `store_deals._adult` skips Steam
   content descriptors 1/3/4 (any nudity / sexual content - this also drops Cyberpunk, GTA V, Skyrim) and adult words
   in the name / description / genres. Old deal uploads are not retried (`daily_job.retry_pending` skips them - offers expire).
+- **Deal videos are back, 2 a day, after review** (owner 2026-11-29, Black Friday / Steam sale: "Steam and Epic games ke bhi
+  videos ko banao and nudity and gore wale videos mat banana ... agar ye he kahi pe to image mat dalna kisi bhi gandi chiz
+  ka"): the 05:00 laptop task (`.cache/cineai_daily.py`) runs `laptop_batch.py deals_<date> --deals-shorts 2` and pushes them
+  to the phone review page (HarryBeast Gaming YouTube + Instagram; gaming Facebook gets `skip:fb-volume`). Extra filters in
+  `store_deals`: `_mature` also skips Steam descriptors 2 (frequent violence / gore) and 5 (general mature), age gate 17+ and
+  gore words; Epic games are looked up on Steam by exact name (`_epic_mature`); every picture goes through NudeNet
+  (`image_ok`: exposed >= 0.25, covered breasts / buttocks >= 0.55, fails closed) and a game with fewer than 2 clean pictures
+  is left out (`safe_game`, called by `short_specs(limit=...)`). Epic's plain image links get the `url:` prefix there (Epic
+  shorts could not build before). Still look at every frame before pushing them for review.
 - **Store deals** (when running): the store APIs are the source (no two-source check), prices are Steam India INR, and
   every description says when it was checked. Deals under 30% off are skipped unless the store features them.
 - **Copyright**: never clip third-party films, TV shows or other people's videos (refused: Haunted 3D, TMKOC).
@@ -707,6 +716,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-11-29 - Deal shorts again, 2 a day for review: stricter store_deals filter (no gore / mature ratings, Epic games checked on Steam, NudeNet on every picture).
 - 2026-11-29 - Instagram GTA 6 at YouTube's pace (1 short / 2 h, 1 long / 5 h, YouTube's order; hourly task, `gta6_hourly.py --youtube-pace`); Yu-Gi-Oh 2 a day to Instagram + 2 a day to YouTube (`.cache/ygo_daily.py`).
 - 2026-11-29 - Daily caps per platform after review (`review_cloud.DAILY_CAPS`): Pokemon 1 a day on gaming YouTube / Instagram / Facebook, Hindi movie shorts 5 a day on CineAI YouTube and on AI Trend Poster Instagram + Facebook; CineAI daily task builds 3 new + 2 review (no reel).
 - 2026-11-28 - Max 1 Pokemon short a day on YouTube (`review_cloud.POKE_YT_PER_DAY`); 6 extras private, released 1 a day (`release_private`).

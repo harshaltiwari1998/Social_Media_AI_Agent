@@ -7,5 +7,8 @@ cd /d "%~dp0.."
 set PYTHONUNBUFFERED=1
 set PYTHONIOENCODING=utf-8
 if not exist logs mkdir logs
+rem drop lines already posted from the phone review page first (else VLC showed uploaded ones again, 2026-11-29)
+".venv\Scripts\python.exe" scripts\review_cloud.py sync >> logs\evolution_laptop.log 2>&1
 ".venv\Scripts\python.exe" scripts\laptop_batch.py evo --evolution --max-shorts 3 --review >> logs\evolution_laptop.log 2>&1
+".venv\Scripts\python.exe" scripts\review_cloud.py sync >> logs\evolution_laptop.log 2>&1
 ".venv\Scripts\python.exe" scripts\evolution_review.py >> logs\evolution_laptop.log 2>&1

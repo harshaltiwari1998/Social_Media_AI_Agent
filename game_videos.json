@@ -13334,5 +13334,111 @@
         "epic games free games this week"
       ]
     }
+  },
+  "deal-epic-next-strange-antiquities-20261203": {
+    "spec": "scripts/specs/deals/short/deal-epic-next-strange-antiquities-20261203.json",
+    "video": "F:\\AI AGENT\\run_deals_20261130\\videos\\short-b93d9b2c.mp4",
+    "data": {
+      "id": "deal-epic-next-strange-antiquities-20261203",
+      "slot": "deals",
+      "badge": "NEXT FREE GAME",
+      "headline": "Free game alert",
+      "title": "Next Free Game on Epic Games | Strange Antiquities Free from Dec 3",
+      "video_script": "Strange Antiquities will be free on the Epic Games Store from December 3. Normally it costs 639 rupees. Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. Set a reminder so you don't miss it. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+          "label": "Strange Antiquities"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-3sker.jpg",
+          "fact": "Free next week",
+          "sub": "Epic Games | from Dec 3"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
+          "fact": "Epic Games Store",
+          "sub": "Normally Rs 639"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+          "fact": "Coming free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Strange Antiquities will be free on the Epic Games Store from December 3.\nhttps://store.epicgames.com/en-US/p/strange-antiquities-e37660\n\nChecked on the Epic Games Store and Steam India (INR) on Nov 30 2026, 20:03 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Strange Antiquities",
+        "Strange Antiquities free",
+        "Strange Antiquities price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-2909400-85": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-2909400-85.json",
+    "video": "F:\\AI AGENT\\run_deals_20261130\\videos\\short-9f42b429.mp4",
+    "data": {
+      "id": "deal-steam-deal-2909400-85",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "FINAL FANTASY VII REBIRTH 85% OFF on Steam | Now Rs 524 | Steam Deal Nov 30",
+      "video_script": "FINAL FANTASY VII REBIRTH is on sale on Steam at 85 percent off, down from 3,499 rupees to just 524 rupees. The deal ends on December 2. The Unknown Journey Continues... After escaping the city of Midgar, Cloud and his friends set out on a journey across the planet. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+          "label": "FINAL FANTASY VII REBIRTH"
+        },
+        {
+          "image": "steam:2909400:0",
+          "fact": "-85%  Rs 524",
+          "sub": "was Rs 3,499"
+        },
+        {
+          "image": "steam:2909400:1",
+          "fact": "Action + Adventure + RPG",
+          "sub": "Square Enix"
+        },
+        {
+          "image": "steam:2909400:2",
+          "fact": "Ends Dec 2",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "FINAL FANTASY VII REBIRTH is on sale on Steam at 85 percent off, down from 3,499 rupees to just 524 rupees. The deal ends on December 2.\nhttps://store.steampowered.com/app/2909400\n\nChecked on the Epic Games Store and Steam India (INR) on Nov 30 2026, 20:03 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "FINAL FANTASY VII REBIRTH",
+        "FINAL FANTASY VII REBIRTH sale",
+        "FINAL FANTASY VII REBIRTH price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

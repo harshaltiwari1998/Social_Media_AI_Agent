@@ -13440,5 +13440,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "force-3-19-march-2027": {
+    "spec": "scripts/specs/movies/movie_new_47_force-3-19-march-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261130\\videos\\short-a7daeff9.mp4"
+  },
+  "aadarsha-kutumbam-box-office": {
+    "spec": "scripts/specs/movies/movie_review_42_aadarsha-kutumbam-box-office.json",
+    "video": "F:\\AI AGENT\\run_cine_20261130\\videos\\short-1b1747d3.mp4"
+  },
+  "drummer-boy-opening": {
+    "spec": "scripts/specs/movies/movie_review_40_drummer-boy-opening.json",
+    "video": "F:\\AI AGENT\\run_cine_20261130\\videos\\short-c13adc33.mp4"
   }
 }

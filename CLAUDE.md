@@ -417,6 +417,11 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `.cache/cinema_rebuild.py <run folder> [n,...]`. Specs 1-62 got their cues from `.cache/yugioh_cues.py` (card name /
   section question / "Number N" found in the script, `OVERRIDES` for the odd ones) and were re-rendered in run_ygo,
   run_ygo_gods, run_ygo_gods_dl before their held YouTube uploads (their Instagram posts were already out of sync).
+  Owner's voice on Yu-Gi-Oh (owner 2026-12-01: "har jagah me mera aavaj dalo"): every Yu-Gi-Oh video not on YouTube yet
+  (run_ygo, run_ygo_gods_dl, run_ygo_gods) and batch 3 (run_ygo3) is re-rendered in place with the owner's voice by
+  `.cache/ygo_revoice.py` (cinema_rebuild per video, pauses 04:40-06:40 / 20:05-21:30 for the other GPU voice tasks,
+  done ids in `<run>/_revoiced.txt`, log `backend/logs/ygo_revoice.log`). Everything built on the laptop already speaks
+  in the owner's voice (`OWNER_VOICE=true`); only CI builds and videos made before 2026-11-24 have the AI voice.
 - Payana Museum shorts (owner's own phone videos of 14 Nov, `F:/AI AGENT/VID20261114*.mp4`): `.cache/carmuseum_specs.py` (25
   shorts, English text, original sound, facts from the museum boards / Wikipedia), `.cache/carmuseum_build.py`, approved by
   the owner 2026-11-16 (`carmuseum_out/approved.txt`), posted by `.cache/carmuseum_post.py <n>` to Instagram + gaming Facebook
@@ -716,6 +721,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-01 - Queued Yu-Gi-Oh videos re-voiced in the owner's voice (`.cache/ygo_revoice.py`); chapter 3 part 5 + 6 streams downloaded from YouTube (no local recording).
 - 2026-11-30 - CineAI daily task waits for the internet and retries a failed batch; 3 movie specs got Wikipedia pictures that exist (Force 3, Aadarsha Kutumbam, Drummer Boy).
 - 2026-11-29 - Evolution task runs `review_cloud.py sync` before building and before VLC (it showed Scyther / Snivy / Tepig / Zubat, already posted from the phone page).
 - 2026-11-29 - Deal shorts again, 2 a day for review: stricter store_deals filter (no gore / mature ratings, Epic games checked on Steam, NudeNet on every picture).

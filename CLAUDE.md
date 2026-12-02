@@ -712,7 +712,12 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   First run: 86 clips, 4.8 GB; second (same day) 38 more. Run folders too: `_cleanup/runs_inventory.py [--delete]` maps
   every `run_*` video (review queues, game/palworld_videos.json, evolution `final.mp4`, rashifal `made_all.json`) to its
   post, keeps anything with a hold / failed / rejected row, checks YouTube (both channels) + Instagram (both accounts) and
-  deletes the rest (a posted evolution line = its whole folder) - 38 videos, 2.1 GB on 2026-11-26. Kept: Yu-Gi-Oh (82 YouTube
+  deletes the rest (a posted evolution line = its whole folder) - 38 videos, 2.1 GB on 2026-11-26.
+  2026-12-02 (owner: "jitne shorts upload ho gaye he saare channels me ... delete kar do"): 89 GTA 6 clips (16.9 GB) +
+  20 run-folder videos (movies, deals, rashifal, 4 Yu-Gi-Oh; 1.4 GB). Kept: anything private / held / not on YouTube yet
+  (Yu-Gi-Oh YouTube queue, 8 YouTube-held evolution shorts, day3b short 68 is PRIVATE on YouTube) and the Chapter 1 mission
+  videos (the gaming Facebook Page still takes 1 a day). `gta6_hourly.py --facebook` only posts shorts still on disk, so
+  deleted shorts never reach Facebook. Kept: Yu-Gi-Oh (82 YouTube
   holds, 35 not on Instagram), `run_evo/pokemon/scyther` (6.6 GB, never posted).
 - No working paid image/video model (Pollinations empty, Gemini Veo/image need billing).
 - Instagram API cannot change the cover of already-posted Reels.
@@ -721,6 +726,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-02 - Posted clips deleted again (89 GTA 6 + 20 run-folder videos, 18.3 GB); Chapter 3 Part 7 stream downloaded.
 - 2026-12-01 - Queued Yu-Gi-Oh videos re-voiced in the owner's voice (`.cache/ygo_revoice.py`); chapter 3 part 5 + 6 streams downloaded from YouTube (no local recording).
 - 2026-11-30 - CineAI daily task waits for the internet and retries a failed batch; 3 movie specs got Wikipedia pictures that exist (Force 3, Aadarsha Kutumbam, Drummer Boy).
 - 2026-11-29 - Evolution task runs `review_cloud.py sync` before building and before VLC (it showed Scyther / Snivy / Tepig / Zubat, already posted from the phone page).

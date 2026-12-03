@@ -2212,5 +2212,111 @@
   ],
   "preview": "previews/67.mp4",
   "added": "2026-12-03 11:01"
+ },
+ {
+  "n": 68,
+  "trend_id": "custom:motion-poke-goomy",
+  "kind": "short",
+  "text": "Goomy Evolves Into Sliggoo and Goodra | Mega, Dynamax and Gigantamax What If\n\nGoomy to Sliggoo to Goodra, then Mega Goodra, Dynamax Goodra, Gigantamax Goodra - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Goodra and Gigantamax Goodra. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Jim Yosef - Link [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/link\n\n#Pokemon #PokemonEvolution #Goodra #Gigantamax #Shorts",
+  "tags": [
+   "Goomy",
+   "Sliggoo",
+   "Goodra",
+   "Mega Goodra",
+   "Dynamax Goodra",
+   "Gigantamax Goodra",
+   "Goomy evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "dragon type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "goomy",
+   "stages": [
+    "goomy",
+    "sliggoo",
+    "goodra"
+   ],
+   "type": "dragon",
+   "megas": [],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_goodra.png",
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_goodra.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/68.mp4"
+  ],
+  "light": [
+   "videos/68.light.mp4"
+  ],
+  "preview": "previews/68.mp4",
+  "added": "2026-12-03 22:00"
+ },
+ {
+  "n": 69,
+  "trend_id": "custom:motion-poke-oshawott",
+  "kind": "short",
+  "text": "Oshawott Evolves Into Dewott and Samurott | Mega, Dynamax and Gigantamax What If\n\nOshawott to Dewott to Samurott, then Mega Samurott, Dynamax Samurott, Gigantamax Samurott - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Samurott and Gigantamax Samurott. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Electro-Light - Symbolism [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/symbolism\n\n#Pokemon #PokemonEvolution #Samurott #Gigantamax #Shorts",
+  "tags": [
+   "Oshawott",
+   "Dewott",
+   "Samurott",
+   "Mega Samurott",
+   "Dynamax Samurott",
+   "Gigantamax Samurott",
+   "Oshawott evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "water type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "oshawott",
+   "stages": [
+    "oshawott",
+    "dewott",
+    "samurott"
+   ],
+   "type": "water",
+   "megas": [],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_samurott.png",
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_samurott.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/69.mp4"
+  ],
+  "light": [
+   "videos/69.light.mp4"
+  ],
+  "preview": "previews/69.mp4",
+  "added": "2026-12-03 22:01"
  }
 ]

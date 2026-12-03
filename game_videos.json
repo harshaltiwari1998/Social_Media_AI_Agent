@@ -13456,5 +13456,111 @@
   "eetha-4-december-2026": {
     "spec": "scripts/specs/movies/movie_new_60_eetha-4-december-2026.json",
     "video": "F:\\AI AGENT\\run_cine_20261203\\videos\\short-6874f12e.mp4"
+  },
+  "deal-steam-deal-960090-80": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-960090-80.json",
+    "video": "F:\\AI AGENT\\run_deals_20261203\\videos\\short-f83bb216.mp4",
+    "data": {
+      "id": "deal-steam-deal-960090-80",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "Bloons TD 6 80% OFF on Steam | Now Rs 87 | Steam Deal Dec 3",
+      "video_script": "Today's Steam Midweek Deal is Bloons TD 6 at 80 percent off, down from 439 rupees to just 87 rupees. The Bloons are back and better than ever! Get ready for a massive 3D tower defense game designed to give you hours and hours of the best strategy gaming available. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/header.jpg?t=1782123772",
+          "label": "Bloons TD 6"
+        },
+        {
+          "image": "steam:960090:0",
+          "fact": "-80%  Rs 87",
+          "sub": "was Rs 439"
+        },
+        {
+          "image": "steam:960090:1",
+          "fact": "Strategy",
+          "sub": "Ninja Kiwi"
+        },
+        {
+          "image": "steam:960090:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is Bloons TD 6 at 80 percent off, down from 439 rupees to just 87 rupees.\nhttps://store.steampowered.com/app/960090\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 3 2026, 08:27 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Bloons TD 6",
+        "Bloons TD 6 sale",
+        "Bloons TD 6 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-2904000-55": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-2904000-55.json",
+    "video": "F:\\AI AGENT\\run_deals_20261203\\videos\\short-32fd19a4.mp4",
+    "data": {
+      "id": "deal-steam-deal-2904000-55",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "The Spell Brigade 55% OFF on Steam | Now Rs 274 | Steam Deal Dec 3",
+      "video_script": "Today's Steam Midweek Deal is The Spell Brigade at 55 percent off, down from 610 rupees to just 274 rupees. Survivors-like with ONLINE CO-OP for 1-4 players. Team up with your wizard friends to slay hordes of dark creatures. Complete team-based objectives, unlock new upgrades and create overpowered spell synergies. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/c0d486d416483141406331bd9831794693860115/header_alt_assets_5.jpg?t=1795623173",
+          "label": "The Spell Brigade"
+        },
+        {
+          "image": "steam:2904000:0",
+          "fact": "-55%  Rs 274",
+          "sub": "was Rs 610"
+        },
+        {
+          "image": "steam:2904000:1",
+          "fact": "Action + Casual + Indie",
+          "sub": "Bolt Blaster Games"
+        },
+        {
+          "image": "steam:2904000:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is The Spell Brigade at 55 percent off, down from 610 rupees to just 274 rupees.\nhttps://store.steampowered.com/app/2904000\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 3 2026, 08:27 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "The Spell Brigade",
+        "The Spell Brigade sale",
+        "The Spell Brigade price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

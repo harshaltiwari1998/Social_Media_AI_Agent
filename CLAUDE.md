@@ -329,6 +329,19 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   bed (7945-7965), a small statue of a naked woman Jason holds (7832-7870, found only on the strip check of the renders); day 7 the Delights strip club with a fully nude dancer (455-750), Caleb's ex-boss naked on the tractor
   (4660-4690), a naked woman in the woods after the alien light (5150-5325). Also cut: blood-pool close-ups, a drugs talk,
   the "Delights Dancers" card menu, close-ups of Lucia's hips in the clothes shop. Both rendered + strip-checked 2026-11-23 (day 6 = 128 shorts + 6 long after the statue cut); every in-plan scan hit was already among the opened whole-file hits. Approved 2026-11-23 ("haan", subtitle swear word / Vicki close-up / pills line kept) and added to the hourly queue (only day6 long 5 and day7 long 1 are under 15 min).
+  GTA 6 days 8-17 (owner 2026-12-02: "Clip it all" - every new recording, plus the YouTube Part 7 stream): plans `gta6_day8`,
+  `day8b` (YouTube download), `day9` ... `day17` = 1,059 shorts + 42 long, each from `gameplay_out/<plan>/make_plan.py` after
+  every 10 s sheet and every strict-scan hit was opened. Render queue: `gameplay_out/_run_build.sh <plans>` (log
+  `_build_queue.log`), strip check `gameplay_out/_tools/strips.py <plan>` (+ `zoom.py` for close looks, `hitsheet.py` for
+  hit sheets). Results of the strip checks are in `gameplay_out/_review_holds.json` (`hold` = never push for review,
+  `ask` = owner decides, renames) - stricter than before: chest-framed bra / bandeau / tube-top shots, crouched or bent-over
+  rear close-ups, bodies, drug scenes, strip clubs and slurs in the game subtitles are cut (`_tools/subs_scan.py <plan>`
+  OCRs the subtitles of every planned range from the saved `_frames` and lists slurs / sexual / drug lines in
+  `check/subs_flags.txt`). **Day 9 was first planned and rendered from the frames of the deleted day-7 recording** (its
+  `_frames` folder was stale) - those renders are in `gta6_day9/_wrong_v1/` (never posted); rescanned and replanned
+  2026-12-03 (93 shorts + 4 long; male strip show / Jason in a thong 1:24-1:42 cut). Before planning, check that
+  `_frames` holds as many frames as the recording is long (2 a second). None of days 8-17 is posted - all wait for the
+  owner's review.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`
   (white "GTA" + "VI" in a Vice City sunset gradient with a pink glow - our own design, not Rockstar's trademarked logo)
   replaces the red text badge on every short whose plan game is in `LOGOS`. `.cache/gta6_relogo.py` re-renders the shorts not
@@ -734,6 +747,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-03 - GTA 6 days 8-17 planned and rendering (1,059 shorts + 42 long, `_review_holds.json`, subtitle OCR check `subs_scan.py`); day 9 replanned from its real recording.
 - 2026-12-03 - Evolution queue refilled (10 lines with own fan Mega / Gigantamax designs); Oshawott / Goomy / Vulpix Megas redrawn; review push keeps the fan-made forms in the text.
 - 2026-12-02 - Evolution task opens only that evening's new shorts in VLC (it replayed the 6 old waiting lines every night).
 - 2026-12-02 - Posted clips deleted again (89 GTA 6 + 20 run-folder videos, 18.3 GB); Chapter 3 Part 7 stream downloaded.

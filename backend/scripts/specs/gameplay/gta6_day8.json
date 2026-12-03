@@ -1,0 +1,715 @@
+{
+ "name": "gta6_day8",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-11-22 20-56-58.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Port Gellhorn",
+  "Leonida",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "2:17:45 recording of 22 Nov 2026 (20:56). Strict 2 fps NudeNet: 283 hits, every one looked at.",
+ "shorts": [
+  {
+   "start": 90,
+   "dur": 45,
+   "title": "Lucia Takes the Red Coupe"
+  },
+  {
+   "start": 135,
+   "dur": 45,
+   "title": "Swapping for a Dirt Bike"
+  },
+  {
+   "start": 190,
+   "dur": 55,
+   "title": "Dirt Bike Through Port Gellhorn"
+  },
+  {
+   "start": 245,
+   "dur": 55,
+   "title": "Watkins Garage Visit"
+  },
+  {
+   "start": 300,
+   "dur": 60,
+   "title": "Highway Wheelie Ride"
+  },
+  {
+   "start": 360,
+   "dur": 60,
+   "title": "Dirt Bike Crash"
+  },
+  {
+   "start": 430,
+   "dur": 55,
+   "title": "Stealing a Red Sedan"
+  },
+  {
+   "start": 485,
+   "dur": 55,
+   "title": "Behind on the Motel Rent"
+  },
+  {
+   "start": 540,
+   "dur": 40,
+   "title": "Motel Neighbor Talk"
+  },
+  {
+   "start": 580,
+   "dur": 40,
+   "title": "The Walls Are Paper Thin"
+  },
+  {
+   "start": 620,
+   "dur": 50,
+   "title": "Cash From the ATM"
+  },
+  {
+   "start": 670,
+   "dur": 50,
+   "title": "Paying Linda the Rent"
+  },
+  {
+   "start": 720,
+   "dur": 60,
+   "title": "Checking on Jason"
+  },
+  {
+   "start": 780,
+   "dur": 60,
+   "title": "Lucia Patches Up Jason"
+  },
+  {
+   "start": 840,
+   "dur": 58,
+   "title": "A Call From Home"
+  },
+  {
+   "start": 898,
+   "dur": 57,
+   "title": "Is Everything Okay"
+  },
+  {
+   "start": 1040,
+   "dur": 60,
+   "title": "Meeting the Mechanic Neighbor"
+  },
+  {
+   "start": 1100,
+   "dur": 57,
+   "title": "Fixing the 67 Muscle Car"
+  },
+  {
+   "start": 1157,
+   "dur": 56,
+   "title": "Changing the Tires"
+  },
+  {
+   "start": 1213,
+   "dur": 57,
+   "title": "Engine Trouble"
+  },
+  {
+   "start": 1270,
+   "dur": 60,
+   "title": "The Mechanic Says Thanks"
+  },
+  {
+   "start": 1330,
+   "dur": 55,
+   "title": "Off-Road Buggy Ride"
+  },
+  {
+   "start": 1385,
+   "dur": 55,
+   "title": "Buggy Crash in Traffic"
+  },
+  {
+   "start": 1440,
+   "dur": 60,
+   "title": "Buggy to Moses' Garage"
+  },
+  {
+   "start": 1500,
+   "dur": 40,
+   "title": "New Orange Buggy"
+  },
+  {
+   "start": 1540,
+   "dur": 40,
+   "title": "Racing Through Port Gellhorn"
+  },
+  {
+   "start": 1580,
+   "dur": 40,
+   "title": "Sneaking Into the Junkyard"
+  },
+  {
+   "start": 2080,
+   "dur": 40,
+   "title": "Escape in the Jeep"
+  },
+  {
+   "start": 2120,
+   "dur": 40,
+   "title": "Jeep Delivery to Moses"
+  },
+  {
+   "start": 2160,
+   "dur": 47,
+   "title": "Moses Pays Up"
+  },
+  {
+   "start": 2207,
+   "dur": 46,
+   "title": "Map Tour of Port Gellhorn"
+  },
+  {
+   "start": 2253,
+   "dur": 47,
+   "title": "Buggy to the Gun Store"
+  },
+  {
+   "start": 2300,
+   "dur": 40,
+   "title": "Gun Store Shopping"
+  },
+  {
+   "start": 2340,
+   "dur": 40,
+   "title": "Buying a Revolver"
+  },
+  {
+   "start": 2380,
+   "dur": 40,
+   "title": "Adding a Suppressor"
+  },
+  {
+   "start": 2420,
+   "dur": 50,
+   "title": "Ice House Stop"
+  },
+  {
+   "start": 2470,
+   "dur": 50,
+   "title": "New Job From Moses"
+  },
+  {
+   "start": 2520,
+   "dur": 60,
+   "title": "Searching the Train Yard"
+  },
+  {
+   "start": 2580,
+   "dur": 60,
+   "title": "Stealing the Box Truck"
+  },
+  {
+   "start": 2640,
+   "dur": 60,
+   "title": "Box Truck Over the Bridge"
+  },
+  {
+   "start": 2700,
+   "dur": 60,
+   "title": "Driving to the Port"
+  },
+  {
+   "start": 2760,
+   "dur": 60,
+   "title": "Port Delivery"
+  },
+  {
+   "start": 2820,
+   "dur": 60,
+   "title": "Port Truck Yard"
+  },
+  {
+   "start": 2880,
+   "dur": 60,
+   "title": "Semi Trucks at the Port"
+  },
+  {
+   "start": 2940,
+   "dur": 60,
+   "title": "Running Through the Refinery"
+  },
+  {
+   "start": 3000,
+   "dur": 60,
+   "title": "Utility Cart Escape"
+  },
+  {
+   "start": 3060,
+   "dur": 60,
+   "title": "Cops on Her Tail"
+  },
+  {
+   "start": 3120,
+   "dur": 60,
+   "title": "Hiding From the Police"
+  },
+  {
+   "start": 3180,
+   "dur": 60,
+   "title": "Texts While Hiding"
+  },
+  {
+   "start": 3340,
+   "dur": 40,
+   "title": "Stealing a Blue Pickup"
+  },
+  {
+   "start": 3380,
+   "dur": 40,
+   "title": "Pickup on the Train Tracks"
+  },
+  {
+   "start": 3480,
+   "dur": 60,
+   "title": "Sunset Pickup Ride"
+  },
+  {
+   "start": 3540,
+   "dur": 60,
+   "title": "Back to the Docks"
+  },
+  {
+   "start": 3600,
+   "dur": 50,
+   "title": "Sneaking Through the Docks"
+  },
+  {
+   "start": 3650,
+   "dur": 50,
+   "title": "Into the Water"
+  },
+  {
+   "start": 3700,
+   "dur": 47,
+   "title": "Swimming in the Bay"
+  },
+  {
+   "start": 3747,
+   "dur": 46,
+   "title": "Hiding Under the Pier"
+  },
+  {
+   "start": 3793,
+   "dur": 47,
+   "title": "Back to the Dock Ladder"
+  },
+  {
+   "start": 4140,
+   "dur": 60,
+   "title": "Night Dock Sneak"
+  },
+  {
+   "start": 4200,
+   "dur": 60,
+   "title": "Stun Gun Takedown"
+  },
+  {
+   "start": 4260,
+   "dur": 60,
+   "title": "Hiding the Guard"
+  },
+  {
+   "start": 5345,
+   "dur": 57,
+   "title": "Stealing the Karin Futo"
+  },
+  {
+   "start": 5402,
+   "dur": 58,
+   "title": "Night Escape in the Futo"
+  },
+  {
+   "start": 5460,
+   "dur": 60,
+   "title": "Night Drive to Moses"
+  },
+  {
+   "start": 5520,
+   "dur": 60,
+   "title": "Futo Delivered"
+  },
+  {
+   "start": 5580,
+   "dur": 60,
+   "title": "Night Quad Bike Ride"
+  },
+  {
+   "start": 5640,
+   "dur": 60,
+   "title": "Quad Through the Construction Site"
+  },
+  {
+   "start": 5700,
+   "dur": 60,
+   "title": "Quad Bike Jumps"
+  },
+  {
+   "start": 5760,
+   "dur": 35,
+   "title": "Unloading the Trunk"
+  },
+  {
+   "start": 5795,
+   "dur": 35,
+   "title": "Back at the Motel Lot"
+  },
+  {
+   "start": 6110,
+   "dur": 45,
+   "title": "Morning at the Motel"
+  },
+  {
+   "start": 6155,
+   "dur": 45,
+   "title": "Motel Neighbors' Plans"
+  },
+  {
+   "start": 6200,
+   "dur": 40,
+   "title": "Quad Ride Across Town"
+  },
+  {
+   "start": 6240,
+   "dur": 40,
+   "title": "Into the Neighborhood"
+  },
+  {
+   "start": 6280,
+   "dur": 47,
+   "title": "Steal the Yosemite 1500"
+  },
+  {
+   "start": 6327,
+   "dur": 46,
+   "title": "The Tow Truck Trick"
+  },
+  {
+   "start": 6373,
+   "dur": 47,
+   "title": "Yellow Pickup Getaway"
+  },
+  {
+   "start": 6420,
+   "dur": 60,
+   "title": "Yellow Pickup Delivery"
+  },
+  {
+   "start": 6480,
+   "dur": 60,
+   "title": "One Hell of a Truck"
+  },
+  {
+   "start": 6540,
+   "dur": 50,
+   "title": "Old Sedan Ride"
+  },
+  {
+   "start": 6590,
+   "dur": 50,
+   "title": "Texts on the Road"
+  },
+  {
+   "start": 6640,
+   "dur": 50,
+   "title": "Meeting Dunk"
+  },
+  {
+   "start": 6690,
+   "dur": 50,
+   "title": "Following Dunk"
+  },
+  {
+   "start": 6740,
+   "dur": 50,
+   "title": "Waiting for Dr. Bill"
+  },
+  {
+   "start": 6790,
+   "dur": 50,
+   "title": "Hiding Behind the Dumpster"
+  },
+  {
+   "start": 6840,
+   "dur": 60,
+   "title": "Grabbing Dr. Bill"
+  },
+  {
+   "start": 6900,
+   "dur": 60,
+   "title": "Five Seconds"
+  },
+  {
+   "start": 6960,
+   "dur": 45,
+   "title": "Driving Dr. Bill"
+  },
+  {
+   "start": 7015,
+   "dur": 60,
+   "title": "Into the Compound"
+  },
+  {
+   "start": 7075,
+   "dur": 60,
+   "title": "The Deal Goes Wrong"
+  },
+  {
+   "start": 7140,
+   "dur": 50,
+   "title": "Escaping the Compound"
+  },
+  {
+   "start": 7190,
+   "dur": 50,
+   "title": "Dr. Bill Knocks Himself Out"
+  },
+  {
+   "start": 7240,
+   "dur": 50,
+   "title": "New Plan at Night"
+  },
+  {
+   "start": 7290,
+   "dur": 50,
+   "title": "Dr. Bill and Peaches"
+  },
+  {
+   "start": 7340,
+   "dur": 50,
+   "title": "The Night Trade"
+  },
+  {
+   "start": 7390,
+   "dur": 50,
+   "title": "They Shot the Doctor"
+  },
+  {
+   "start": 7440,
+   "dur": 40,
+   "title": "Night Shootout"
+  },
+  {
+   "start": 7480,
+   "dur": 40,
+   "title": "Defend Yourself"
+  },
+  {
+   "start": 7575,
+   "dur": 60,
+   "title": "Finding Dunk"
+  },
+  {
+   "start": 7635,
+   "dur": 60,
+   "title": "Through the Dark Warehouse"
+  },
+  {
+   "start": 7700,
+   "dur": 40,
+   "title": "Dunk Found"
+  },
+  {
+   "start": 7740,
+   "dur": 40,
+   "title": "Gold Dust"
+  },
+  {
+   "start": 7780,
+   "dur": 47,
+   "title": "Driving Dunk Home"
+  },
+  {
+   "start": 7827,
+   "dur": 46,
+   "title": "Late Night Ride"
+  },
+  {
+   "start": 7873,
+   "dur": 47,
+   "title": "Dunk's Trailer"
+  },
+  {
+   "start": 7990,
+   "dur": 55,
+   "title": "Back to the Motel"
+  },
+  {
+   "start": 8045,
+   "dur": 55,
+   "title": "Moses' New Car List"
+  },
+  {
+   "start": 8100,
+   "dur": 38,
+   "title": "Visiting Dunk"
+  },
+  {
+   "start": 8138,
+   "dur": 37,
+   "title": "Dunk's Next Move"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia's Port Gellhorn Hustle - Dirt Bike, Rent and Jason",
+   "description": "Lucia rides a dirt bike through Port Gellhorn, pays Linda the motel rent, checks on Jason and helps the mechanic next door fix his '67.",
+   "thumb_text": "GTA 6 - Port Gellhorn",
+   "segments": [
+    {
+     "start": 90,
+     "dur": 450,
+     "label": "Dirt Bike Ride"
+    },
+    {
+     "start": 540,
+     "dur": 415,
+     "label": "Motel Rent and Jason"
+    },
+    {
+     "start": 1040,
+     "dur": 290,
+     "label": "The Mechanic Neighbor"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Moses' Car Jobs - Buggy, Gun Store and the Box Truck",
+   "description": "Lucia races buggies for Moses, delivers a jeep, shops at the gun store and steals a box truck from the train yard.",
+   "thumb_text": "GTA 6 - Car Jobs",
+   "segments": [
+    {
+     "start": 1330,
+     "dur": 290,
+     "label": "Buggy Rides"
+    },
+    {
+     "start": 2080,
+     "dur": 440,
+     "label": "Jeep Delivery and Gun Store"
+    },
+    {
+     "start": 2520,
+     "dur": 420,
+     "label": "The Box Truck Job"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Police Escape at the Port and the Night Dock Heist",
+   "description": "A run through the refinery with the cops behind her, a swim across the bay and stealing a Karin Futo from the docks at night.",
+   "thumb_text": "GTA 6 - Dock Heist",
+   "segments": [
+    {
+     "start": 2940,
+     "dur": 300,
+     "label": "Refinery Escape"
+    },
+    {
+     "start": 3330,
+     "dur": 270,
+     "label": "Stolen Pickup"
+    },
+    {
+     "start": 3600,
+     "dur": 240,
+     "label": "Swimming the Bay"
+    },
+    {
+     "start": 4140,
+     "dur": 180,
+     "label": "Night Docks"
+    },
+    {
+     "start": 5345,
+     "dur": 235,
+     "label": "Stealing the Futo"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Dunk and Dr. Bill - The Deal Gone Wrong",
+   "description": "Lucia steals a Yosemite 1500, meets Dunk, grabs Dr. Bill from the store and the night trade turns into a shootout.",
+   "thumb_text": "GTA 6 - Dr. Bill",
+   "segments": [
+    {
+     "start": 6110,
+     "dur": 530,
+     "label": "Morning Car Job"
+    },
+    {
+     "start": 6640,
+     "dur": 365,
+     "label": "Grabbing Dr. Bill"
+    },
+    {
+     "start": 7015,
+     "dur": 505,
+     "label": "The Night Trade"
+    },
+    {
+     "start": 7575,
+     "dur": 365,
+     "label": "Finding Dunk"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 955,
+   "end": 1035,
+   "why": "wardrobe: Lucia tries a see-through white tank top / cropped tops"
+  },
+  {
+   "start": 1620,
+   "end": 2075,
+   "why": "junkyard stealth: crouching camera fixed on Lucia's behind for minutes; bloody kill on a wall + bodies 1995-2075"
+  },
+  {
+   "start": 5180,
+   "end": 5345,
+   "why": "night dock stealth: the same crouching rear camera"
+  },
+  {
+   "start": 5830,
+   "end": 6110,
+   "why": "motel at night: bathroom, shower, Lucia in a bra, bed with Jason"
+  },
+  {
+   "start": 7005,
+   "end": 7015,
+   "why": "crude subtitle line (hand jobs)"
+  },
+  {
+   "start": 7520,
+   "end": 7575,
+   "why": "bodies on the ground after the night shootout"
+  },
+  {
+   "start": 7940,
+   "end": 7990,
+   "why": "Lucia lying next to shirtless Jason in bed"
+  },
+  {
+   "start": 8175,
+   "end": 8265,
+   "why": "woman in a bikini-style top at the motel"
+  }
+ ]
+}

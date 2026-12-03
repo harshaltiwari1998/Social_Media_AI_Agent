@@ -1,0 +1,614 @@
+{
+ "name": "gta6_day14",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-11-28 21-33-23.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Port Gellhorn",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "2:02 recording of 28 Nov 2026 (21:33). Strict 2 fps NudeNet: 316 hits, every one looked at.",
+ "shorts": [
+  {
+   "start": 545,
+   "dur": 50,
+   "title": "Gas Station Shopping"
+  },
+  {
+   "start": 595,
+   "dur": 50,
+   "title": "Reading Magazines"
+  },
+  {
+   "start": 645,
+   "dur": 50,
+   "title": "Night Trunk Check"
+  },
+  {
+   "start": 715,
+   "dur": 48,
+   "title": "Gun Store on the Map"
+  },
+  {
+   "start": 763,
+   "dur": 49,
+   "title": "Night Drive to the Gun Store"
+  },
+  {
+   "start": 812,
+   "dur": 48,
+   "title": "Walking to the Gun Store"
+  },
+  {
+   "start": 860,
+   "dur": 55,
+   "title": "Gun Store Body Armor"
+  },
+  {
+   "start": 915,
+   "dur": 55,
+   "title": "Pistol Shopping"
+  },
+  {
+   "start": 970,
+   "dur": 55,
+   "title": "Shotgun Shopping"
+  },
+  {
+   "start": 1025,
+   "dur": 55,
+   "title": "Rifle Shopping"
+  },
+  {
+   "start": 1080,
+   "dur": 60,
+   "title": "Grenade Launcher and Knives"
+  },
+  {
+   "start": 1140,
+   "dur": 60,
+   "title": "Weapon Mods"
+  },
+  {
+   "start": 1200,
+   "dur": 60,
+   "title": "Leaving the Gun Store"
+  },
+  {
+   "start": 1260,
+   "dur": 48,
+   "title": "Phone Messages"
+  },
+  {
+   "start": 1308,
+   "dur": 47,
+   "title": "Dusk Drive"
+  },
+  {
+   "start": 1365,
+   "dur": 46,
+   "title": "Highway at Sunset"
+  },
+  {
+   "start": 1411,
+   "dur": 47,
+   "title": "City Lights Drive"
+  },
+  {
+   "start": 1458,
+   "dur": 46,
+   "title": "Arriving at the Yard"
+  },
+  {
+   "start": 1504,
+   "dur": 46,
+   "title": "Lockpicking the Gate"
+  },
+  {
+   "start": 1600,
+   "dur": 40,
+   "title": "Walking Past the Bikers"
+  },
+  {
+   "start": 1640,
+   "dur": 40,
+   "title": "Car at the Bike Lot"
+  },
+  {
+   "start": 2235,
+   "dur": 52,
+   "title": "Motorbike Getaway"
+  },
+  {
+   "start": 2287,
+   "dur": 52,
+   "title": "Stash in the Trunk"
+  },
+  {
+   "start": 2339,
+   "dur": 53,
+   "title": "Western Nightblade Delivery"
+  },
+  {
+   "start": 2392,
+   "dur": 52,
+   "title": "Countryside Bike Ride"
+  },
+  {
+   "start": 2444,
+   "dur": 52,
+   "title": "Highway Bike Ride"
+  },
+  {
+   "start": 2496,
+   "dur": 52,
+   "title": "Bike Through Town"
+  },
+  {
+   "start": 2548,
+   "dur": 53,
+   "title": "Road to Port Gellhorn"
+  },
+  {
+   "start": 2601,
+   "dur": 52,
+   "title": "Bike Delivered to Moses"
+  },
+  {
+   "start": 2653,
+   "dur": 52,
+   "title": "Burnout Scooters ATV"
+  },
+  {
+   "start": 2760,
+   "dur": 58,
+   "title": "ATV Next to the Train"
+  },
+  {
+   "start": 2818,
+   "dur": 59,
+   "title": "ATV Across the Tracks"
+  },
+  {
+   "start": 2877,
+   "dur": 58,
+   "title": "Car Jacking on the Street"
+  },
+  {
+   "start": 2950,
+   "dur": 55,
+   "title": "White Sedan Drive"
+  },
+  {
+   "start": 3005,
+   "dur": 55,
+   "title": "Back Road Drive"
+  },
+  {
+   "start": 3060,
+   "dur": 55,
+   "title": "Off-Road Swerve"
+  },
+  {
+   "start": 3115,
+   "dur": 55,
+   "title": "Weapon Wheel Stop"
+  },
+  {
+   "start": 3170,
+   "dur": 55,
+   "title": "Freeway Drive"
+  },
+  {
+   "start": 3225,
+   "dur": 55,
+   "title": "Roadwork Zone"
+  },
+  {
+   "start": 3280,
+   "dur": 55,
+   "title": "Highway Traffic"
+  },
+  {
+   "start": 3335,
+   "dur": 55,
+   "title": "Highway Crash"
+  },
+  {
+   "start": 3390,
+   "dur": 55,
+   "title": "Car Swap on the Highway"
+  },
+  {
+   "start": 3445,
+   "dur": 55,
+   "title": "Vice City Streets"
+  },
+  {
+   "start": 3500,
+   "dur": 55,
+   "title": "Collect Moses' Gift"
+  },
+  {
+   "start": 3580,
+   "dur": 32,
+   "title": "Downtown Drive"
+  },
+  {
+   "start": 3612,
+   "dur": 33,
+   "title": "Street Crash"
+  },
+  {
+   "start": 3858,
+   "dur": 54,
+   "title": "Map Planning"
+  },
+  {
+   "start": 3912,
+   "dur": 53,
+   "title": "Drive Across Vice City"
+  },
+  {
+   "start": 4135,
+   "dur": 35,
+   "title": "Drive Through Vice City"
+  },
+  {
+   "start": 4170,
+   "dur": 35,
+   "title": "Under the Overpass"
+  },
+  {
+   "start": 4230,
+   "dur": 35,
+   "title": "Drive to Andy's House"
+  },
+  {
+   "start": 4447,
+   "dur": 59,
+   "title": "Phone Messages in the Car"
+  },
+  {
+   "start": 4506,
+   "dur": 59,
+   "title": "Package Delivery Drive"
+  },
+  {
+   "start": 4705,
+   "dur": 54,
+   "title": "Leaving the Mansions"
+  },
+  {
+   "start": 4759,
+   "dur": 54,
+   "title": "Gas Station Fill-Up"
+  },
+  {
+   "start": 4813,
+   "dur": 54,
+   "title": "Town Drive"
+  },
+  {
+   "start": 4867,
+   "dur": 54,
+   "title": "Highway Roadwork"
+  },
+  {
+   "start": 4921,
+   "dur": 54,
+   "title": "Back to Port Gellhorn"
+  },
+  {
+   "start": 5040,
+   "dur": 55,
+   "title": "Garage Respray"
+  },
+  {
+   "start": 5105,
+   "dur": 46,
+   "title": "UTV Ride"
+  },
+  {
+   "start": 5151,
+   "dur": 47,
+   "title": "La Cascara Motel on the Map"
+  },
+  {
+   "start": 5198,
+   "dur": 46,
+   "title": "UTV Through Traffic"
+  },
+  {
+   "start": 5244,
+   "dur": 46,
+   "title": "UTV Over the Bridge"
+  },
+  {
+   "start": 5855,
+   "dur": 55,
+   "title": "Truck Escape"
+  },
+  {
+   "start": 5910,
+   "dur": 55,
+   "title": "Truck Through Port Gellhorn"
+  },
+  {
+   "start": 6015,
+   "dur": 51,
+   "title": "Truck Chase"
+  },
+  {
+   "start": 6066,
+   "dur": 52,
+   "title": "Truck by the Railway"
+  },
+  {
+   "start": 6215,
+   "dur": 53,
+   "title": "Truck Off the Tracks"
+  },
+  {
+   "start": 6268,
+   "dur": 54,
+   "title": "Shooting Range on the Map"
+  },
+  {
+   "start": 6322,
+   "dur": 53,
+   "title": "Blue Pickup"
+  },
+  {
+   "start": 6375,
+   "dur": 53,
+   "title": "Neighborhood Drive"
+  },
+  {
+   "start": 6428,
+   "dur": 54,
+   "title": "Phone Apps"
+  },
+  {
+   "start": 6482,
+   "dur": 53,
+   "title": "Gearing Up at the Trunk"
+  },
+  {
+   "start": 6855,
+   "dur": 55,
+   "title": "Red Sports Car"
+  },
+  {
+   "start": 6910,
+   "dur": 55,
+   "title": "Randy on the Map"
+  },
+  {
+   "start": 6965,
+   "dur": 55,
+   "title": "Sunset Drive"
+  },
+  {
+   "start": 7020,
+   "dur": 55,
+   "title": "Tucker's Citrus Farms"
+  },
+  {
+   "start": 7075,
+   "dur": 55,
+   "title": "Roadwork at Dusk"
+  },
+  {
+   "start": 7130,
+   "dur": 55,
+   "title": "Back to Randy's Garage"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Gun Store Shopping Spree",
+   "description": "Lucia stops at a gas station, drives to the gun store at night and buys body armor, pistols, shotguns and rifles.",
+   "thumb_text": "GTA 6 - Gun Store",
+   "segments": [
+    {
+     "start": 545,
+     "dur": 150,
+     "label": "Gas Station"
+    },
+    {
+     "start": 715,
+     "dur": 640,
+     "label": "Gun Store"
+    },
+    {
+     "start": 1365,
+     "dur": 185,
+     "label": "Night Drive"
+    },
+    {
+     "start": 1600,
+     "dur": 80,
+     "label": "The Bike Lot"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Western Nightblade Delivery and the ATV",
+   "description": "Lucia rides the Western Nightblade to Moses, takes an ATV past the trains and drives across Leonida to Moses' gift.",
+   "thumb_text": "GTA 6 - Nightblade",
+   "segments": [
+    {
+     "start": 2235,
+     "dur": 470,
+     "label": "Western Nightblade"
+    },
+    {
+     "start": 2760,
+     "dur": 175,
+     "label": "ATV and Trains"
+    },
+    {
+     "start": 2950,
+     "dur": 605,
+     "label": "Moses' Gift"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Port Gellhorn Drives - UTV, Truck and Sports Car",
+   "description": "A respray at the garage, a UTV ride, a truck chase by the railway and a red sports car at sunset to Randy's garage.",
+   "thumb_text": "GTA 6 - Port Gellhorn",
+   "segments": [
+    {
+     "start": 4705,
+     "dur": 270,
+     "label": "Town Drive"
+    },
+    {
+     "start": 5040,
+     "dur": 55,
+     "label": "Respray"
+    },
+    {
+     "start": 5105,
+     "dur": 185,
+     "label": "UTV"
+    },
+    {
+     "start": 5855,
+     "dur": 110,
+     "label": "Truck"
+    },
+    {
+     "start": 6015,
+     "dur": 103,
+     "label": "Truck Chase"
+    },
+    {
+     "start": 6215,
+     "dur": 320,
+     "label": "Pickup"
+    },
+    {
+     "start": 6855,
+     "dur": 330,
+     "label": "Sports Car"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 545,
+   "why": "Lucia in a bikini top, gas-station meth-front robbery, blood"
+  },
+  {
+   "start": 695,
+   "end": 715,
+   "why": "map tooltip: drugs through the bar"
+  },
+  {
+   "start": 1355,
+   "end": 1365,
+   "why": "map tooltip: gas station meth front"
+  },
+  {
+   "start": 1550,
+   "end": 1600,
+   "why": "fight, bodies with blood"
+  },
+  {
+   "start": 1680,
+   "end": 2235,
+   "why": "Final Chapter bar raid: drugs, crouched stealth, bodies"
+  },
+  {
+   "start": 2705,
+   "end": 2760,
+   "why": "outfit change into a bikini top"
+  },
+  {
+   "start": 2935,
+   "end": 2950,
+   "why": "map tooltip: Tyrone buys narcotics"
+  },
+  {
+   "start": 3555,
+   "end": 3580,
+   "why": "outfit change, bikini top"
+  },
+  {
+   "start": 3645,
+   "end": 3858,
+   "why": "Lucia in a bikini top, Tyrone's apartment"
+  },
+  {
+   "start": 3965,
+   "end": 4135,
+   "why": "gym in a bikini top"
+  },
+  {
+   "start": 4205,
+   "end": 4230,
+   "why": "Lucia out of the car in a bikini top"
+  },
+  {
+   "start": 4265,
+   "end": 4447,
+   "why": "Andy's house in a bikini top, vape talk"
+  },
+  {
+   "start": 4565,
+   "end": 4705,
+   "why": "deliveries in a bikini top"
+  },
+  {
+   "start": 4975,
+   "end": 5040,
+   "why": "garage walk in a bikini top"
+  },
+  {
+   "start": 5095,
+   "end": 5105,
+   "why": "walk in a bikini top"
+  },
+  {
+   "start": 5290,
+   "end": 5855,
+   "why": "trailer raid in a bikini top: bodies, blood"
+  },
+  {
+   "start": 5965,
+   "end": 6015,
+   "why": "shooting an NPC, bikini top"
+  },
+  {
+   "start": 6118,
+   "end": 6215,
+   "why": "walking the tracks in a bikini top"
+  },
+  {
+   "start": 6535,
+   "end": 6855,
+   "why": "stash-house raid (bodies, blood), then the bikini top again"
+  },
+  {
+   "start": 7185,
+   "end": 7330,
+   "why": "garage and street in a bikini top"
+  }
+ ]
+}

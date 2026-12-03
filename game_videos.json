@@ -13452,5 +13452,9 @@
   "drummer-boy-opening": {
     "spec": "scripts/specs/movies/movie_review_40_drummer-boy-opening.json",
     "video": "F:\\AI AGENT\\run_cine_20261130\\videos\\short-c13adc33.mp4"
+  },
+  "eetha-4-december-2026": {
+    "spec": "scripts/specs/movies/movie_new_60_eetha-4-december-2026.json",
+    "video": "F:\\AI AGENT\\run_cine_20261203\\videos\\short-6874f12e.mp4"
   }
 }

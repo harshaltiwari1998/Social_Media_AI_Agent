@@ -1,0 +1,46 @@
+{
+    "id": "yeh-prem-mol-liya-box-office",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 53,
+    "expires": "2026-12-24",
+    "headline": "Yeh Prem Mol Liya ka box office",
+    "title": "Yeh Prem Mol Liya Box Office 6 Din | Ayushmann Khurrana | Movie Box Office Hindi",
+    "video_script": "Ayushmann Khurrana और Sharvari की Yeh Prem Mol Liya 27 November 2026 को आई थी. Pinkvilla के मुताबिक 1 December तक 4 दिन में film ने करीब 15 करोड़ रुपये net कमाए, और पहले Monday को 55 प्रतिशत की गिरावट आई. Sacnilk के मुताबिक 2 December तक 6 दिन में India net करीब 19 करोड़ 65 लाख रुपये रहा. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Ayushmann Khurrana",
+            "label": "Yeh Prem Mol Liya - box office"
+        },
+        {
+            "image": "wiki:Ayushmann Khurrana",
+            "fact": "4 din - lagbhag 15 crore",
+            "sub": "Pinkvilla, 1 December"
+        },
+        {
+            "image": "wiki:Ayushmann Khurrana",
+            "fact": "6 din - lagbhag 19.65 crore",
+            "sub": "India net, Sacnilk, 2 December"
+        },
+        {
+            "image": "wiki:Ayushmann Khurrana",
+            "fact": "Pehle Monday 55% girawat",
+            "sub": "Opening day se"
+        }
+    ],
+    "description": "Yeh Prem Mol Liya ne 6 din mein India mein lagbhag 19.65 crore net kamaye (Sacnilk, 2 December 2026); Pinkvilla ke hisab se 4 din mein lagbhag 15 crore. Sources: Sacnilk, Pinkvilla.",
+    "hashtags": [
+        "YehPremMolLiya",
+        "AyushmannKhurrana",
+        "BoxOffice"
+    ],
+    "tags": [
+        "Yeh Prem Mol Liya",
+        "Ayushmann Khurrana",
+        "Sharvari",
+        "Sooraj Barjatya",
+        "box office",
+        "movie review Hindi"
+    ],
+    "joke": "Prem तो mol मिल जाता है, बस weekend की tickets महँगी पड़ती हैं."
+}

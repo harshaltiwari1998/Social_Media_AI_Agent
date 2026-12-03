@@ -1,0 +1,46 @@
+{
+    "id": "gunmaaster-g9-first-week",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 52,
+    "expires": "2026-12-24",
+    "headline": "Gunmaaster G9 ka box office",
+    "title": "Gunmaaster G9 Box Office 6 Din | Emraan Hashmi | Movie Box Office Hindi",
+    "video_script": "Emraan Hashmi की Gunmaaster G9 ने 27 November 2026 को release होकर पहले दिन करीब 3 करोड़ 65 लाख रुपये कमाए. Sacnilk के मुताबिक 2 December तक 6 दिन में India net करीब 19 करोड़ रुपये हुआ है और worldwide gross करीब 24 करोड़ रुपये. Movified के daily आंकड़े थोड़े कम हैं, trackers के numbers अलग होते हैं. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Emraan Hashmi",
+            "label": "Gunmaaster G9 - box office"
+        },
+        {
+            "image": "wiki:Emraan Hashmi",
+            "fact": "Day 1 - lagbhag 3.65 crore",
+            "sub": "27 November, Sacnilk"
+        },
+        {
+            "image": "wiki:Emraan Hashmi",
+            "fact": "6 din - lagbhag 19 crore",
+            "sub": "India net, 2 December"
+        },
+        {
+            "image": "wiki:Emraan Hashmi",
+            "fact": "Worldwide - lagbhag 24 crore",
+            "sub": "Gross, Sacnilk"
+        }
+    ],
+    "description": "Gunmaaster G9 ne 6 din mein India mein lagbhag 19 crore net kamaye (Sacnilk, 2 December 2026). Movified ke aankde thode alag hain. Sources: Sacnilk, Movified.",
+    "hashtags": [
+        "GunmaasterG9",
+        "EmraanHashmi",
+        "BoxOffice"
+    ],
+    "tags": [
+        "Gunmaaster G9",
+        "Emraan Hashmi",
+        "box office",
+        "Sacnilk",
+        "Movified",
+        "movie review Hindi"
+    ],
+    "joke": "Emraan की film में gun तो चलती है, popcorn का bill हमेशा ज़्यादा चलता है."
+}

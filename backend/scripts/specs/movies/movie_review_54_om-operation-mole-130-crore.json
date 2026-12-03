@@ -1,0 +1,46 @@
+{
+    "id": "om-operation-mole-130-crore",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 54,
+    "expires": "2026-12-24",
+    "headline": "O.M Operation Mole 130 crore",
+    "title": "OM Operation Mole 130 Crore Worldwide | Dhanush | Movie Box Office Hindi",
+    "video_script": "Dhanush और Mammootty की O.M Operation Mole 20 November 2026 को release हुई थी. Filmibeat और Sacnilk के मुताबिक 1 December तक 12 दिन में film का India net करीब 82 करोड़ रुपये और worldwide gross करीब 130 करोड़ रुपये हो गया. The Week के मुताबिक 10 दिन में worldwide gross करीब 123 करोड़ रुपये था. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Dhanush",
+            "label": "O.M Operation Mole - box office"
+        },
+        {
+            "image": "wiki:Dhanush",
+            "fact": "12 din - lagbhag 82 crore",
+            "sub": "India net, 1 December"
+        },
+        {
+            "image": "wiki:Dhanush",
+            "fact": "Worldwide - lagbhag 130 crore",
+            "sub": "Gross, Filmibeat"
+        },
+        {
+            "image": "wiki:Dhanush",
+            "fact": "10 din - lagbhag 123 crore",
+            "sub": "Worldwide, The Week"
+        }
+    ],
+    "description": "O.M Operation Mole ne 12 din mein India mein lagbhag 82 crore net aur worldwide lagbhag 130 crore gross kamaye (1 December 2026). Sources: Filmibeat, The Week, Sacnilk.",
+    "hashtags": [
+        "OMOperationMole",
+        "Dhanush",
+        "BoxOffice"
+    ],
+    "tags": [
+        "O.M Operation Mole",
+        "Dhanush",
+        "Mammootty",
+        "box office",
+        "Sacnilk",
+        "movie review Hindi"
+    ],
+    "joke": "Mole का नाम सुनकर हमें बस खाने का mole याद आता है."
+}

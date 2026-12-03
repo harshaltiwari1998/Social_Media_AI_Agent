@@ -1,0 +1,46 @@
+{
+    "id": "frostpunk-2-the-surge-december-14",
+    "slot": "new",
+    "order": 74,
+    "expires": "2026-12-15",
+    "headline": "Frostpunk 2: The Surge launches December 14",
+    "title": "Frostpunk 2 The Surge | Final DLC Dec 14 | Gaming News",
+    "video_script": "Frostpunk 2: The Surge, the third and final story expansion, launches on December fourteenth, twenty twenty six, for PC and consoles. Developer eleven bit studios sends you to a frozen valley to search for a relic tied to Nikola Tesla. New storm technology turns whiteouts into resources you can harvest and store. The story has branching outcomes. Will you survive the storm? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:4124760:1",
+            "label": "Frostpunk 2: The Surge"
+        },
+        {
+            "image": "steam:4124760:2",
+            "fact": "Dec 14, 2026",
+            "sub": "PC and consoles"
+        },
+        {
+            "image": "steam:4124760:3",
+            "fact": "Storms become resources",
+            "sub": "Harvest and store them"
+        },
+        {
+            "image": "steam:4124760:4",
+            "fact": "Final story expansion",
+            "sub": "Third DLC"
+        }
+    ],
+    "description": "Frostpunk 2: The Surge launches December 14, 2026. It is the third and final story expansion and needs the base game. Sources: Bleeding Cool, Mixed.",
+    "hashtags": [
+        "Frostpunk2",
+        "TheSurge",
+        "Gaming"
+    ],
+    "tags": [
+        "Frostpunk 2",
+        "The Surge",
+        "11 bit studios",
+        "DLC",
+        "city builder",
+        "Steam",
+        "December 2026"
+    ],
+    "joke": "Surviving the cold is hard, but the real danger is a citizen vote."
+}

@@ -1,0 +1,45 @@
+{
+    "id": "wish-upon-a-llama-december-9",
+    "slot": "new",
+    "order": 71,
+    "expires": "2026-12-10",
+    "headline": "Wish Upon A Llama launches December 9",
+    "title": "Wish Upon A Llama | Launches Dec 9 | Gaming News",
+    "video_script": "Wish Upon A Llama launches on December ninth, twenty twenty six for PS5, Xbox Series, PS4, Xbox One, Switch and PC. Developer Millionhare Studios and publisher Whitethorn Games made this cozy life sim. You are the new rancher of Llama Town, raising llamas, rabbits, capybaras and horses. Babies inherit traits from both parents, and you can run an adoption center. Which animal would you raise first? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:2262630:1",
+            "label": "Wish Upon A Llama"
+        },
+        {
+            "image": "steam:2262630:2",
+            "fact": "Dec 9, 2026",
+            "sub": "PS5, Xbox, Switch, PC"
+        },
+        {
+            "image": "steam:2262630:3",
+            "fact": "Breed and raise animals",
+            "sub": "Offspring inherit traits"
+        },
+        {
+            "image": "steam:2262630:4",
+            "fact": "Run an adoption center",
+            "sub": "Match pets with homes"
+        }
+    ],
+    "description": "Wish Upon A Llama launches December 9, 2026 on PS5, Xbox Series, PS4, Xbox One, Switch and PC. Sources: Gematsu, VGChartz.",
+    "hashtags": [
+        "WishUponALlama",
+        "CozyGames",
+        "Gaming"
+    ],
+    "tags": [
+        "Wish Upon A Llama",
+        "cozy life sim",
+        "Whitethorn Games",
+        "Millionhare Studios",
+        "animal breeding",
+        "December 2026"
+    ],
+    "joke": "The real challenge is picking just one llama to hug first."
+}

@@ -1,0 +1,46 @@
+{
+    "id": "silver-palace-december-14",
+    "slot": "new",
+    "order": 75,
+    "expires": "2026-12-15",
+    "headline": "Silver Palace launches globally December 14",
+    "title": "Silver Palace | Global Launch Dec 14 | Gaming News",
+    "video_script": "Silver Palace launches globally on December fourteenth, twenty twenty six, for PC, PlayStation 5, and mobile. The Unreal Engine five action RPG is set in a Victorian-inspired city fought over for a substance called Silverium. You play a detective who teams up with companions to uncover hidden conspiracies, with real-time character switching in combat. Will you take the case? Comment below!",
+    "scenes": [
+        {
+            "image": "yt:HdbINn5ciIs:maxresdefault",
+            "label": "Silver Palace"
+        },
+        {
+            "image": "yt:HdbINn5ciIs:maxres1",
+            "fact": "Dec 14, 2026",
+            "sub": "PC, PS5 and mobile"
+        },
+        {
+            "image": "yt:HdbINn5ciIs:maxres2",
+            "fact": "Victorian detective RPG",
+            "sub": "Anime-style action"
+        },
+        {
+            "image": "yt:HdbINn5ciIs:maxres3",
+            "fact": "Switch characters live",
+            "sub": "Team up in combat"
+        }
+    ],
+    "description": "Silver Palace launches globally on December 14, 2026 on PC (Epic Games Store), PlayStation 5, Android and iOS. Sources: RPGSite, MMOBomb.",
+    "hashtags": [
+        "SilverPalace",
+        "ActionRPG",
+        "Gaming"
+    ],
+    "tags": [
+        "Silver Palace",
+        "action RPG",
+        "Elementa",
+        "Silver Studio",
+        "Unreal Engine 5",
+        "PS5",
+        "December 2026"
+    ],
+    "joke": "Every good detective needs a hat and at least one very suspicious butler."
+}

@@ -1,0 +1,45 @@
+{
+    "id": "muri-wildwoods-december-7",
+    "slot": "new",
+    "order": 70,
+    "expires": "2026-12-08",
+    "headline": "Muri: Wildwoods launches December 7",
+    "title": "Muri Wildwoods | Cozy Cleaning Dec 7 | Gaming News",
+    "video_script": "Muri: Wildwoods launches on PC through Steam on December seventh, twenty twenty six. The cozy cleaning adventure comes from Speldosa Interactive. You play a tiny creature called a Muri, exploring a corrupted island. You clean away the corruption with a water gun that has several modes, befriend creatures and solve puzzles. Early on, a heron steals your water gun. Will you wash the Wildwoods clean? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:3284200:1",
+            "label": "Muri: Wildwoods"
+        },
+        {
+            "image": "steam:3284200:2",
+            "fact": "Dec 7, 2026",
+            "sub": "PC on Steam"
+        },
+        {
+            "image": "steam:3284200:3",
+            "fact": "Water gun modes",
+            "sub": "Clean the corruption"
+        },
+        {
+            "image": "steam:3284200:4",
+            "fact": "A heron steals your gun",
+            "sub": "Chase it through the woods"
+        }
+    ],
+    "description": "Muri: Wildwoods launches on PC via Steam on December 7, 2026. Sources: Gematsu, VGChartz.",
+    "hashtags": [
+        "MuriWildwoods",
+        "CozyGames",
+        "Gaming"
+    ],
+    "tags": [
+        "Muri Wildwoods",
+        "cozy game",
+        "cleaning game",
+        "Steam",
+        "Speldosa Interactive",
+        "December 2026"
+    ],
+    "joke": "Finally, a game where blaming the heron is part of the plot."
+}

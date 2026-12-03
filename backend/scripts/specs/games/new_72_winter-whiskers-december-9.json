@@ -1,0 +1,45 @@
+{
+    "id": "winter-whiskers-december-9",
+    "slot": "new",
+    "order": 72,
+    "expires": "2026-12-10",
+    "headline": "Winter Whiskers launches December 9",
+    "title": "Winter Whiskers | Snow Cleaning Dec 9 | Gaming News",
+    "video_script": "Winter Whiskers launches on PC through Steam on December ninth, twenty twenty six. The cozy cleaning game comes from Mango Leaf Games. You play Milo, a tiny stoat with a snow vacuum, who reconnects Winterlight Harbor after a blizzard. You turn snow into steam, melt icy obstacles and help townsfolk. There is no timer and no penalties. A free demo is already on Steam. Ready to clear the snow? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:4484810:1",
+            "label": "Winter Whiskers"
+        },
+        {
+            "image": "steam:4484810:2",
+            "fact": "Dec 9, 2026",
+            "sub": "PC on Steam"
+        },
+        {
+            "image": "steam:4484810:3",
+            "fact": "Snow vacuum and steam",
+            "sub": "Melt icy paths"
+        },
+        {
+            "image": "steam:4484810:4",
+            "fact": "No timer, no penalties",
+            "sub": "Free demo on Steam"
+        }
+    ],
+    "description": "Winter Whiskers launches on PC via Steam on December 9, 2026. Sources: Gematsu, TBreak.",
+    "hashtags": [
+        "WinterWhiskers",
+        "CozyGames",
+        "Gaming"
+    ],
+    "tags": [
+        "Winter Whiskers",
+        "cozy game",
+        "snow cleaning",
+        "Steam",
+        "Mango Leaf Games",
+        "December 2026"
+    ],
+    "joke": "Shoveling snow is a chore in real life, but a stoat with a vacuum makes it fun."
+}

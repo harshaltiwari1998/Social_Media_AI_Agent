@@ -1,0 +1,46 @@
+{
+    "id": "coral-island-switch-2-december-7",
+    "slot": "new",
+    "order": 69,
+    "expires": "2026-12-08",
+    "headline": "Coral Island comes to Switch 2 on December 7",
+    "title": "Coral Island | Switch 2 Dec 7 | Gaming News",
+    "video_script": "Coral Island is coming to Nintendo Switch 2 on December seventh, twenty twenty six. The farming sim from Stairway Games and publisher Balor Games arrives alongside the free version one point four update, called Kids Grow Up. Children now grow through four life stages, from baby to teenager. The Switch 2 version supports up to four players with cross-play. Will you raise a family on the island? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:1158160:1",
+            "label": "Coral Island on Switch 2"
+        },
+        {
+            "image": "steam:1158160:2",
+            "fact": "Dec 7, 2026",
+            "sub": "Switch 2 launch"
+        },
+        {
+            "image": "steam:1158160:3",
+            "fact": "Kids Grow Up update",
+            "sub": "Free version 1.4"
+        },
+        {
+            "image": "steam:1158160:4",
+            "fact": "Up to 4 players",
+            "sub": "Cross-play supported"
+        }
+    ],
+    "description": "Coral Island launches on Nintendo Switch 2 on December 7, 2026, with the free 1.4 Kids Grow Up update. Sources: Gematsu, Nintendo Everything.",
+    "hashtags": [
+        "CoralIsland",
+        "Switch2",
+        "Gaming"
+    ],
+    "tags": [
+        "Coral Island",
+        "Switch 2",
+        "farming sim",
+        "Kids Grow Up",
+        "Stairway Games",
+        "Balor Games",
+        "December 2026"
+    ],
+    "joke": "Raising kids on the island is easy, until they start picking their own hobbies."
+}

@@ -2267,5 +2267,56 @@
   ],
   "preview": "previews/69.mp4",
   "added": "2026-12-03 22:01"
+ },
+ {
+  "n": 70,
+  "trend_id": "custom:motion-poke-vulpix",
+  "kind": "short",
+  "text": "Vulpix Evolves Into Ninetales | Mega, Dynamax and Gigantamax What If\n\nVulpix to Ninetales, then Mega Ninetales, Dynamax Ninetales, Gigantamax Ninetales - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Ninetales and Gigantamax Ninetales. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Elektronomia - Energy [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/energy\n\n#Pokemon #PokemonEvolution #Ninetales #Gigantamax #Shorts",
+  "tags": [
+   "Vulpix",
+   "Ninetales",
+   "Mega Ninetales",
+   "Dynamax Ninetales",
+   "Gigantamax Ninetales",
+   "Vulpix evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "fire type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "vulpix",
+   "stages": [
+    "vulpix",
+    "ninetales"
+   ],
+   "type": "fire",
+   "megas": [],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_ninetales.png",
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_ninetales.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/70.mp4"
+  ],
+  "light": [
+   "videos/70.light.mp4"
+  ],
+  "preview": "previews/70.mp4",
+  "added": "2026-12-03 22:05"
  }
 ]

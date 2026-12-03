@@ -394,6 +394,17 @@ GMAX_DESIGN = {
                "cloud above its head", (170, 120, 220), "lavender", "the slime waterfall flows and rain falls"),
     "kommo-o": ("its scales grow into giant golden armour scales like bells and its head crest becomes a huge golden "
                 "scale crown", (255, 200, 60), "gold", "its golden scales shake and shine"),
+    # 2026-12-03 queue refill (owner: "Both"): finals with an official Mega but no Gigantamax
+    "ampharos": ("the glowing red orb on its tail grows into a HUGE crackling ball of yellow lightning and its forehead "
+                 "orb shines like a lighthouse beam", (255, 220, 60), "electric yellow", "its giant lightning orb crackles"),
+    "aggron": ("its two horns grow into two GIANT steel drill horns and huge iron armour plates rise along its back like "
+               "a fortress wall", (170, 180, 195), "steel grey", "its giant drill horns spin slowly"),
+    "victreebel": ("its leaf grows into a GIANT leaf umbrella over its head and long glowing green vines hang from its "
+                   "mouth like a curtain", (120, 200, 70), "leaf green", "its giant leaf sways and the vines swing"),
+    "chandelure": ("its four arm flames grow into four HUGE purple fire chandelier arms with many small floating flames "
+                   "around them like candles", (170, 90, 230), "violet", "its giant purple flames flicker"),
+    "baxcalibur": ("the ice blade on its back grows into a GIANT glowing ice sword taller than its body and ice crystals "
+                   "form along its tail", (150, 220, 255), "ice blue", "its giant ice sword shines"),
 }
 # Owner 2026-11-22 "where is its mega form": 9 Mega Hydreigon draws with FAN_PROMPT["mega"] ("more muscular build,
 # bigger claws") all came out as a standing dragon with clawed arms, legs and an extra head. The Gigantamax that worked
@@ -416,6 +427,31 @@ MEGA_DESIGN = {
     "typhlosion": "its collar of flames grows into a HUGE blazing ring of fire around its neck and the back of its head "
                   "that burns blue-white at the tips, dark navy armour plates with glowing orange cracks cover its back "
                   "and its forehead, and its eyes glow red. It keeps exactly ONE head",
+    # 2026-12-03 review of the 6 waiting lines: the generic v4 Mega turned Goodra into a spiky lizard, stood Samurott up
+    # on two legs like a person (it walks on four) and the old Mega Ninetales had a dust cloud under it
+    "goodra": "its two long antennae grow longer and curl at the ends with glowing green tips, smooth glossy purple "
+              "armour plates form along its back and the top of its thick tail, glowing green spots run along its sides "
+              "and its eyes glow fiercely. It keeps its round smooth slimy body, short arms and thick tail, NO spikes, "
+              "NO scales",
+    "samurott": "its golden helmet crest grows into a longer sharper golden blade horn, golden armour plates cover the "
+                "front of its blue legs, its white whiskers grow longer and flow back like a mane and glowing blue water "
+                "lines run along its body. It stays standing on its FOUR legs like the picture, it does NOT stand up on "
+                "two legs",
+    "ninetales": "the tips of its nine tails burn with bright blue-white fire, a small golden ornament sits on its "
+                 "forehead, the fur of its mane grows longer and flows like flames and its red eyes glow. It stays the "
+                 "slim cream-coloured fox on its FOUR legs with exactly NINE tails",
+    # 2026-12-03 queue refill: finals with an official Gigantamax but no Mega - one signature change, same body
+    "rillaboom": "its tree-stump drum gets a golden armoured rim with glowing green rings, its two drumsticks become "
+                 "glowing green branches and the fur on its head grows into a taller spiky green crest. It keeps its two "
+                 "arms, two legs and gorilla body",
+    "cinderace": "its fur collar turns into a blazing white-hot flame scarf, red armour pads cover its knees and its ears "
+                 "get glowing orange tips. It stays the slim rabbit on its two legs",
+    "inteleon": "its long tail becomes a sharper glowing blue blade fin, a clear water visor covers its eyes like a "
+                "sniper scope and dark blue armour lines its coat. It stays slim on its two legs",
+    "corviknight": "its black steel feathers get sharp silver edges, its wing tips become long steel blades and its red "
+                   "eyes glow with a silver crest on its head. It keeps its two wings and two legs",
+    "coalossal": "the coal on its body burns brighter with glowing lava cracks, two huge black rock shoulder plates form on "
+                 "its arms and its eyes burn orange. It keeps its two arms, two legs and coal body",
 }
 FAN_MEGA_ONE = ("Edit this picture of the Pokemon {name} into its MEGA EVOLUTION. Change ONLY this: {design}. Everything "
                 "else stays EXACTLY like the picture: the same pose, the same number of heads, arms, wings and tail, the "
@@ -450,7 +486,13 @@ POSE = {"crobat": "the bat hovers in the air flapping its four wings",
         "serperior": "the snake stays coiled low on the ground, its long body slowly sways",
         "salamence": "the dragon stays low on its four legs", "salamence-mega": "the dragon hovers in the air with its "
         "crescent wings spread wide, it does NOT stand up on two legs, its body keeps the same shape",
-        "flygon": "it hovers in the air with its wings buzzing and its legs hanging down", "haxorus": "it stays on its two legs"}
+        "flygon": "it hovers in the air with its wings buzzing and its legs hanging down", "haxorus": "it stays on its two legs",
+        "samurott": "it stays standing on its four legs and slowly sways its head, it does NOT stand up on two legs",
+        "ninetales": "the fox stays on its four legs and its nine tails sway slowly",
+        "goodra": "it stays upright on its two short legs and its long antennae sway",
+        "corviknight": "the bird stands on its two legs and slowly spreads its steel wings",
+        "rillaboom": "it stays on its two legs and beats its drum", "aggron": "it stays on its two legs",
+        "chandelure": "it floats in the air and its flames flicker", "victreebel": "the plant stays in place and sways"}
 
 
 def _main_colour(art) -> str:

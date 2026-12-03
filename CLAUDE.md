@@ -150,6 +150,14 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   lines up to Kommo-o have one). `POSE` pins the Wan pose: "stands tall" stood Mega Salamence up like a person. Wan broke Salamence and Mega Salamence
   again with the hover pose (humanoid body, ghost rings, a second face), so forms in `LOCAL_ANIM` get the local
   `fal_video.idle_clip` (breathing, aura, particles - the art never changes) instead of a Wan clip.
+  2026-12-03 (owner: "pokemon evolution ka bhi to decide hua tha?", picked "Both"): the queue had run out (all 53 lines
+  done since 30 Nov). The 6 waiting lines were checked on 30-frame strips: Chespin / Fennekin / Jangmo-o went to the review
+  page (#61-63); Oshawott (fan Mega Samurott stood up on two legs), Goomy (fan Mega Goodra turned into a spiky lizard) and
+  Vulpix (dust cloud under the old Mega Ninetales) got a `MEGA_DESIGN` + `POSE` and are redrawn by the 20:15 task (old
+  videos in `run_evo/pokemon/_old_review/`). 10 new lines queued, each with one official form and one fan form that has its
+  own design: official G-Max + `MEGA_DESIGN` (Grookey, Scorbunny, Sobble, Rookidee, Rolycoly), official Mega + `GMAX_DESIGN`
+  (Mareep, Aron, Litwick, Bellsprout, Frigibax). `review_cloud.py push` now reads the run folder's storyboards
+  (`pd.CACHE = run/pokemon`) - before, the fan-made forms fell out of the post text.
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by
@@ -726,6 +734,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-03 - Evolution queue refilled (10 lines with own fan Mega / Gigantamax designs); Oshawott / Goomy / Vulpix Megas redrawn; review push keeps the fan-made forms in the text.
 - 2026-12-02 - Evolution task opens only that evening's new shorts in VLC (it replayed the 6 old waiting lines every night).
 - 2026-12-02 - Posted clips deleted again (89 GTA 6 + 20 run-folder videos, 18.3 GB); Chapter 3 Part 7 stream downloaded.
 - 2026-12-01 - Queued Yu-Gi-Oh videos re-voiced in the owner's voice (`.cache/ygo_revoice.py`); chapter 3 part 5 + 6 streams downloaded from YouTube (no local recording).

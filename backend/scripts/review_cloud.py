@@ -94,6 +94,10 @@ def _pending(sources: list[Path]) -> list[dict]:
         rp = run / "pokemon" / "review_pending.json"
         if rp.exists():  # evolution shorts: text from pokemon_daily, posted like any gaming short
             from scripts import pokemon_daily as pd
+            # read the storyboards of THIS run folder: pd.CACHE follows MEDIA_OUTPUT_DIR, which push does not set, so
+            # built_forms found no storyboard and the fan-made forms fell out of the text (2026-12-03: #63 Jangmo-o was
+            # titled without "Mega", #61 / #62 had no fan-made Gigantamax note)
+            pd.CACHE = run / "pokemon"
             queue = {e["id"]: e for e in json.loads(pd.QUEUE.read_text(encoding="utf-8"))}
             for lid in json.loads(rp.read_text(encoding="utf-8")):
                 video = run / "pokemon" / lid / "final.mp4"

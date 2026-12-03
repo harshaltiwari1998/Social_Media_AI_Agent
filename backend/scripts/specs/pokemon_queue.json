@@ -468,5 +468,95 @@
    "dragonite"
   ],
   "type": "dragon"
+ },
+ {
+  "id": "grookey",
+  "stages": [
+   "grookey",
+   "thwackey",
+   "rillaboom"
+  ],
+  "type": "grass"
+ },
+ {
+  "id": "scorbunny",
+  "stages": [
+   "scorbunny",
+   "raboot",
+   "cinderace"
+  ],
+  "type": "fire"
+ },
+ {
+  "id": "sobble",
+  "stages": [
+   "sobble",
+   "drizzile",
+   "inteleon"
+  ],
+  "type": "water"
+ },
+ {
+  "id": "mareep",
+  "stages": [
+   "mareep",
+   "flaaffy",
+   "ampharos"
+  ],
+  "type": "electric"
+ },
+ {
+  "id": "aron",
+  "stages": [
+   "aron",
+   "lairon",
+   "aggron"
+  ],
+  "type": "steel"
+ },
+ {
+  "id": "litwick",
+  "stages": [
+   "litwick",
+   "lampent",
+   "chandelure"
+  ],
+  "type": "ghost"
+ },
+ {
+  "id": "rookidee",
+  "stages": [
+   "rookidee",
+   "corvisquire",
+   "corviknight"
+  ],
+  "type": "flying"
+ },
+ {
+  "id": "bellsprout",
+  "stages": [
+   "bellsprout",
+   "weepinbell",
+   "victreebel"
+  ],
+  "type": "grass"
+ },
+ {
+  "id": "frigibax",
+  "stages": [
+   "frigibax",
+   "arctibax",
+   "baxcalibur"
+  ],
+  "type": "dragon"
+ },
+ {
+  "id": "rolycoly",
+  "stages": [
+   "rolycoly",
+   "carkol",
+   "coalossal"
+  ],
+  "type": "rock"
  }
 ]

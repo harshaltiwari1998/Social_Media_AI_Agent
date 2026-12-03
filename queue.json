@@ -1939,5 +1939,148 @@
   ],
   "preview": "previews/60.mp4",
   "added": "2026-11-30 22:57"
+ },
+ {
+  "n": 61,
+  "trend_id": "custom:motion-poke-chespin",
+  "kind": "short",
+  "text": "Chespin Evolves Into Quilladin and Chesnaught | Mega, Dynamax and Gigantamax\n\nChespin to Quilladin to Chesnaught, then Mega Chesnaught, Dynamax Chesnaught - a Pokemon evolution animation, made with AI from the official artwork. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Lost Sky - Fearless [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/fearless\n\n#Pokemon #PokemonEvolution #Chesnaught #Gigantamax #Shorts",
+  "tags": [
+   "Chespin",
+   "Quilladin",
+   "Chesnaught",
+   "Mega Chesnaught",
+   "Dynamax Chesnaught",
+   "Chespin evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "grass type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "chespin",
+   "stages": [
+    "chespin",
+    "quilladin",
+    "chesnaught"
+   ],
+   "type": "grass",
+   "megas": [
+    "chesnaught-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {},
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/61.mp4"
+  ],
+  "light": [
+   "videos/61.light.mp4"
+  ],
+  "preview": "previews/61.mp4",
+  "added": "2026-12-03 08:00"
+ },
+ {
+  "n": 62,
+  "trend_id": "custom:motion-poke-fennekin",
+  "kind": "short",
+  "text": "Fennekin Evolves Into Braixen and Delphox | Mega, Dynamax and Gigantamax\n\nFennekin to Braixen to Delphox, then Mega Delphox, Dynamax Delphox - a Pokemon evolution animation, made with AI from the official artwork. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Spektrem - Shine [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/shine\n\n#Pokemon #PokemonEvolution #Delphox #Gigantamax #Shorts",
+  "tags": [
+   "Fennekin",
+   "Braixen",
+   "Delphox",
+   "Mega Delphox",
+   "Dynamax Delphox",
+   "Fennekin evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fire type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "fennekin",
+   "stages": [
+    "fennekin",
+    "braixen",
+    "delphox"
+   ],
+   "type": "fire",
+   "megas": [
+    "delphox-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {},
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/62.mp4"
+  ],
+  "light": [
+   "videos/62.light.mp4"
+  ],
+  "preview": "previews/62.mp4",
+  "added": "2026-12-03 08:01"
+ },
+ {
+  "n": 63,
+  "trend_id": "custom:motion-poke-jangmo-o",
+  "kind": "short",
+  "text": "Jangmo O Evolves Into Hakamo O and Kommo O | Dynamax and Gigantamax\n\nJangmo O to Hakamo O to Kommo O, then Dynamax Kommo O - a Pokemon evolution animation, made with AI from the official artwork. Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Elektronomia - Energy [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/energy\n\n#Pokemon #PokemonEvolution #KommoO #Gigantamax #Shorts",
+  "tags": [
+   "Jangmo O",
+   "Hakamo O",
+   "Kommo O",
+   "Dynamax Kommo O",
+   "Jangmo O evolution",
+   "Pokemon evolution",
+   "Dynamax",
+   "Gigantamax",
+   "dragon type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "jangmo-o",
+   "stages": [
+    "jangmo-o",
+    "hakamo-o",
+    "kommo-o"
+   ],
+   "type": "dragon",
+   "megas": [],
+   "gmax": null,
+   "primal": null,
+   "fan": {},
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/63.mp4"
+  ],
+  "light": [
+   "videos/63.light.mp4"
+  ],
+  "preview": "previews/63.mp4",
+  "added": "2026-12-03 08:02"
  }
 ]

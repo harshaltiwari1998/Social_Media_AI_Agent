@@ -747,6 +747,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-04 - Official G-Max forms are animated locally (`_local_anim`: any `-gmax` slug): Wan turned G-Max Cinderace into a horned demon and G-Max Inteleon into a Godzilla. Grookey / Scorbunny / Sobble approved by Claude (owner: no approval needed for evolutions + CineAI on 4 Dec), #71-73.
 - 2026-12-04 - Payana Museum shorts round 2: CineAI YouTube + AI Trend Poster Instagram + Facebook, 2 a day (owner).
 - 2026-12-04 - Evolution / fusion narration retries edge-tts "No audio was received" (`lucario_stone_video._tts`).
 - 2026-12-04 - Owner approved review #34-39, 41, 43, 61-66, 68-70 in chat (rejected #67; #64's NudeNet hit was a blurred flower print - false alarm); Yu-Gi-Oh daily task writes `logs/ygo_daily.log`; recordings of fully rendered GTA 6 days 8-12 + the 1 Dec duplicate of Part 7 deleted (F: was full).

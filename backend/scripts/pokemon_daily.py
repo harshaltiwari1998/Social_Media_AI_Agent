@@ -478,6 +478,10 @@ def _local_anim(who: str) -> str | None:
     """The Pokemon slug when this form is animated locally (LOCAL_ANIM, or a fan-made form of one), else None."""
     if who in LOCAL_ANIM:
         return who
+    # official G-Max art is a whole scene (Cinderace on a giant fireball, Inteleon on a tower): Wan turned Cinderace into
+    # a horned hairy demon and Inteleon into a Godzilla with a toothy mouth (2026-12-04) - keep the art, animate locally
+    if who.endswith("-gmax"):
+        return who
     if who.endswith(".png"):
         return next((x for x in LOCAL_ANIM if Path(who).stem.endswith("_" + x)), None)
     return None

@@ -13734,5 +13734,25 @@
         "epic games free games this week"
       ]
     }
+  },
+  "athimanoharam-24-december": {
+    "spec": "scripts/specs/movies/movie_new_65_athimanoharam-24-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-01937fe7.mp4"
+  },
+  "bad-day-netflix-11-december": {
+    "spec": "scripts/specs/movies/movie_new_64_bad-day-netflix-11-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-ac3e3f8d.mp4"
+  },
+  "ray-gunn-netflix-18-december": {
+    "spec": "scripts/specs/movies/movie_new_63_ray-gunn-netflix-18-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-2c0ac91d.mp4"
+  },
+  "yeh-prem-mol-liya-box-office": {
+    "spec": "scripts/specs/movies/movie_review_53_yeh-prem-mol-liya-box-office.json",
+    "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-edce3f4b.mp4"
+  },
+  "gunmaaster-g9-first-week": {
+    "spec": "scripts/specs/movies/movie_review_52_gunmaaster-g9-first-week.json",
+    "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-03ccadfd.mp4"
   }
 }

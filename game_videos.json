@@ -13608,5 +13608,25 @@
       },
       "forms": true
     }
+  },
+  "alias-rukmini-nithiin-4-december": {
+    "spec": "scripts/specs/movies/movie_new_69_alias-rukmini-nithiin-4-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-127c0711.mp4"
+  },
+  "ganesh-dust-to-stardust-11-december": {
+    "spec": "scripts/specs/movies/movie_new_67_ganesh-dust-to-stardust-11-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-353fd61b.mp4"
+  },
+  "moonwalk-24-december": {
+    "spec": "scripts/specs/movies/movie_new_66_moonwalk-24-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-1a875a98.mp4"
+  },
+  "aakasamlo-oka-tara-43-crore": {
+    "spec": "scripts/specs/movies/movie_review_55_aakasamlo-oka-tara-43-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-9e9cc07c.mp4"
+  },
+  "om-operation-mole-130-crore": {
+    "spec": "scripts/specs/movies/movie_review_54_om-operation-mole-130-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-163dc2fc.mp4"
   }
 }

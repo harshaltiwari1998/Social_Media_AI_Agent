@@ -67,7 +67,8 @@ FB_PAUSED_SKIP = "skip:fb-paused"
 FB_MAIN_PAUSED = True
 # 2026-11-25 the owner chose the Page again for the daily rashifal (after review) - the only thing that still goes there
 # 2026-11-26 the owner added Hindi movie shorts ("Hindi movies and rashifal") - still only after the owner's review
-FB_MAIN_ALLOWED = ("custom:rashifal-", "custom:movie-")
+# 2026-12-04 the owner added the Payana Museum shorts (CineAI YouTube + AI Trend Poster Instagram / Facebook)
+FB_MAIN_ALLOWED = ("custom:rashifal-", "custom:movie-", "custom:carmuseum-")
 
 
 def fb_main_allowed(trend_id: str) -> bool:

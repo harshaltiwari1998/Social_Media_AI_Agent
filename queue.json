@@ -2474,5 +2474,127 @@
   ],
   "preview": "previews/73.mp4",
   "added": "2026-12-04 23:40"
+ },
+ {
+  "n": 74,
+  "trend_id": "custom:movie-alias-rukmini-nithiin-4-december",
+  "kind": "short",
+  "text": "Alias Rukmini Release 4 December 2026 | Nithiin | Movie News Hindi\n\nNithiin ki Telugu film Alias Rukmini 4 December 2026 ko release hogi, Nani present kar rahe hain. Sources: Hollywood Reporter India, Telangana Today.\n\n#AliasRukmini #Nithiin #MovieNews #Movies #Bollywood #Shorts",
+  "tags": [
+   "Alias Rukmini",
+   "Nithiin",
+   "Nani",
+   "Aafiya Sayed",
+   "Telugu",
+   "December 2026",
+   "movie news Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [
+   {
+    "t": 14.0,
+    "hits": [
+     [
+      "FEMALE_BREAST_EXPOSED",
+      0.78
+     ]
+    ],
+    "frame": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-127c0711.mp4.nsfw\\00014.0.jpg"
+   }
+  ],
+  "source": "run_cine_20261204",
+  "files": [
+   "videos/74.mp4.part00",
+   "videos/74.mp4.part01"
+  ],
+  "light": [
+   "videos/74.light.mp4"
+  ],
+  "preview": "previews/74.mp4",
+  "added": "2026-12-05 00:16"
+ },
+ {
+  "n": 75,
+  "trend_id": "custom:movie-ganesh-dust-to-stardust-11-december",
+  "kind": "short",
+  "text": "Ganesh Dust to Stardust Release 11 December 2026 | Ganesh Acharya | Movie News Hindi\n\nGanesh Acharya ki biopic Ganesh Dust to Stardust 11 December 2026 ko theatres mein aa rahi hai. Sources: Pinkvilla, Siasat.\n\n#GaneshAcharya #DustToStardust #MovieNews #Movies #Bollywood #Shorts",
+  "tags": [
+   "Ganesh Dust to Stardust",
+   "Ganesh Acharya",
+   "biopic",
+   "Bollywood",
+   "December 2026",
+   "movie news Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_20261204",
+  "files": [
+   "videos/75.mp4.part00",
+   "videos/75.mp4.part01"
+  ],
+  "light": [
+   "videos/75.light.mp4"
+  ],
+  "preview": "previews/75.mp4",
+  "added": "2026-12-05 00:19"
+ },
+ {
+  "n": 76,
+  "trend_id": "custom:movie-moonwalk-24-december",
+  "kind": "short",
+  "text": "Moonwalk Release 24 December 2026 | Prabhudeva | A R Rahman | Movie News Hindi\n\nPrabhudeva aur A R Rahman ki Moonwalk 24 December 2026 ko Tamil Telugu Hindi mein release hogi. Sources: DT Next, Telangana Today.\n\n#Moonwalk #Prabhudeva #ARRahman #Movies #MovieNews #Bollywood #Shorts",
+  "tags": [
+   "Moonwalk",
+   "Prabhudeva",
+   "A R Rahman",
+   "Manoj NS",
+   "Tamil",
+   "December 2026",
+   "movie news Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_20261204",
+  "files": [
+   "videos/76.mp4.part00",
+   "videos/76.mp4.part01",
+   "videos/76.mp4.part02"
+  ],
+  "light": [
+   "videos/76.light.mp4"
+  ],
+  "preview": "previews/76.mp4",
+  "added": "2026-12-05 00:20"
+ },
+ {
+  "n": 77,
+  "trend_id": "custom:movie-aakasamlo-oka-tara-43-crore",
+  "kind": "short",
+  "text": "Aakasamlo Oka Tara 13 Din Box Office | Dulquer Salmaan | Movie Box Office Hindi\n\nAakasamlo Oka Tara ne 13 din mein India mein lagbhag 43.38 crore net kamaye (2 December 2026), worldwide gross lagbhag 69.82 crore. Sources: Sacnilk, ScreenStat.\n\n#AakasamloOkaTara #DulquerSalmaan #BoxOffice #Movies #MovieNews #Bollywood #Shorts",
+  "tags": [
+   "Aakasamlo Oka Tara",
+   "Dulquer Salmaan",
+   "Telugu",
+   "box office",
+   "Sacnilk",
+   "movie review Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_20261204",
+  "files": [
+   "videos/77.mp4.part00",
+   "videos/77.mp4.part01"
+  ],
+  "light": [
+   "videos/77.light.mp4"
+  ],
+  "preview": "previews/77.mp4",
+  "added": "2026-12-05 00:22"
  }
 ]

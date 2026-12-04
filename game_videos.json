@@ -13562,5 +13562,51 @@
         "epic games free games this week"
       ]
     }
+  },
+  "poke-chespin": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "chespin",
+      "stages": [
+        "chespin",
+        "quilladin",
+        "chesnaught"
+      ],
+      "type": "grass",
+      "megas": [
+        "chesnaught-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_chesnaught.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-fennekin": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "fennekin",
+      "stages": [
+        "fennekin",
+        "braixen",
+        "delphox"
+      ],
+      "type": "fire",
+      "megas": [
+        "delphox-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_delphox.png"
+      },
+      "forms": true
+    }
   }
 }

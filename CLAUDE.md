@@ -35,7 +35,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   picked from the build folder name, and `pokemon_daily.post_text` / `fusion_post_text` / `stone_forms.post_text` add NCS's
   credit block ("Music: ... [NCS Release] / Music provided by NoCopyrightSounds / Free Download/Stream: ncs.io/...").
   `"music": false` in a storyboard turns it off.
-  edge-tts now and then answers "No audio was received" - `video_gen.generate_video` retries narration 4x.
+  edge-tts now and then answers "No audio was received" - `video_gen.generate_video` retries narration 4x, `lucario_stone_video._tts` (evolution / fusion / stone shorts) 5x since 2026-12-04 (Scorbunny + Sobble failed on it twice).
 - **Images**: Wikipedia/Commons (`wiki:`, `wikifile:` - asked for at 1920 px; a download that times out is retried with the 960 px
   copy: one original that never finished downloading failed every movie long-video run 28 Oct - 11 Nov 2026), Steam screenshots (`steam:<appid>:<n>`), Palworld
   wiki art (`pal:<Name>`), official YouTube frames (`yt:`), official Pokemon artwork on a
@@ -747,6 +747,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-04 - Evolution / fusion narration retries edge-tts "No audio was received" (`lucario_stone_video._tts`).
 - 2026-12-04 - Owner approved review #34-39, 41, 43, 61-66, 68-70 in chat (rejected #67; #64's NudeNet hit was a blurred flower print - false alarm); Yu-Gi-Oh daily task writes `logs/ygo_daily.log`; recordings of fully rendered GTA 6 days 8-12 + the 1 Dec duplicate of Part 7 deleted (F: was full).
 - 2026-12-03 - GTA 6 days 8-17 planned and rendering (1,059 shorts + 42 long, `_review_holds.json`, subtitle OCR check `subs_scan.py`); day 9 replanned from its real recording.
 - 2026-12-03 - Evolution queue refilled (10 lines with own fan Mega / Gigantamax designs); Oshawott / Goomy / Vulpix Megas redrawn; review push keeps the fan-made forms in the text.

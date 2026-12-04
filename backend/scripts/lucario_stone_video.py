@@ -60,15 +60,25 @@ async def _tts(text: str, mp3: Path) -> list[tuple[str, float, float]]:
     # evolution / fusion / stone shorts narrate here, not through video_gen: the owner's voice too (OWNER_VOICE, laptop)
     owner = settings.owner_voice and VOICE.startswith("en-")
     voice, rate = (settings.owner_voice_en, settings.owner_voice_rate) if owner else (VOICE, RATE)
-    words = []
-    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
-    with mp3.open("wb") as f:
-        async for chunk in comm.stream():
-            if chunk["type"] == "audio":
-                f.write(chunk["data"])
-            elif chunk["type"] == "WordBoundary":
-                s = chunk["offset"] / 1e7
-                words.append((chunk["text"], s, s + chunk["duration"] / 1e7))
+    import asyncio
+
+    # edge-tts now and then answers "No audio was received" (Scorbunny / Sobble / Oshawott failed on it, Dec 2026) - retry
+    for attempt in range(5):
+        words = []
+        try:
+            comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+            with mp3.open("wb") as f:
+                async for chunk in comm.stream():
+                    if chunk["type"] == "audio":
+                        f.write(chunk["data"])
+                    elif chunk["type"] == "WordBoundary":
+                        s = chunk["offset"] / 1e7
+                        words.append((chunk["text"], s, s + chunk["duration"] / 1e7))
+            break
+        except (edge_tts.exceptions.NoAudioReceived, edge_tts.exceptions.WebSocketError, OSError):
+            if attempt == 4:
+                raise
+            await asyncio.sleep(10 * (attempt + 1))
     if owner:
         from app.media.video_gen import _to_owner_voice
 

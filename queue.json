@@ -2318,5 +2318,161 @@
   ],
   "preview": "previews/70.mp4",
   "added": "2026-12-03 22:05"
+ },
+ {
+  "n": 71,
+  "trend_id": "custom:motion-poke-grookey",
+  "kind": "short",
+  "text": "Grookey Evolves Into Thwackey and Rillaboom | Mega, Dynamax and Gigantamax What If\n\nGrookey to Thwackey to Rillaboom, then Mega Rillaboom, Dynamax Rillaboom, Gigantamax Rillaboom - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Rillaboom. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Electro-Light - Symbolism [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/symbolism\n\n#Pokemon #PokemonEvolution #Rillaboom #Gigantamax #Shorts",
+  "tags": [
+   "Grookey",
+   "Thwackey",
+   "Rillaboom",
+   "Mega Rillaboom",
+   "Dynamax Rillaboom",
+   "Gigantamax Rillaboom",
+   "Grookey evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "grass type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "grookey",
+   "stages": [
+    "grookey",
+    "thwackey",
+    "rillaboom"
+   ],
+   "type": "grass",
+   "megas": [],
+   "gmax": "rillaboom-gmax",
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_rillaboom.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/71.mp4"
+  ],
+  "light": [
+   "videos/71.light.mp4"
+  ],
+  "preview": "previews/71.mp4",
+  "added": "2026-12-04 23:39"
+ },
+ {
+  "n": 72,
+  "trend_id": "custom:motion-poke-scorbunny",
+  "kind": "short",
+  "text": "Scorbunny Evolves Into Raboot and Cinderace | Mega, Dynamax and Gigantamax What If\n\nScorbunny to Raboot to Cinderace, then Mega Cinderace, Dynamax Cinderace, Gigantamax Cinderace - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Cinderace. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Spektrem - Shine [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/shine\n\n#Pokemon #PokemonEvolution #Cinderace #Gigantamax #Shorts",
+  "tags": [
+   "Scorbunny",
+   "Raboot",
+   "Cinderace",
+   "Mega Cinderace",
+   "Dynamax Cinderace",
+   "Gigantamax Cinderace",
+   "Scorbunny evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "fire type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "scorbunny",
+   "stages": [
+    "scorbunny",
+    "raboot",
+    "cinderace"
+   ],
+   "type": "fire",
+   "megas": [],
+   "gmax": "cinderace-gmax",
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_cinderace.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/72.mp4"
+  ],
+  "light": [
+   "videos/72.light.mp4"
+  ],
+  "preview": "previews/72.mp4",
+  "added": "2026-12-04 23:40"
+ },
+ {
+  "n": 73,
+  "trend_id": "custom:motion-poke-sobble",
+  "kind": "short",
+  "text": "Sobble Evolves Into Drizzile and Inteleon | Mega, Dynamax and Gigantamax What If\n\nSobble to Drizzile to Inteleon, then Mega Inteleon, Dynamax Inteleon, Gigantamax Inteleon - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Inteleon. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Electro-Light - Symbolism [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/symbolism\n\n#Pokemon #PokemonEvolution #Inteleon #Gigantamax #Shorts",
+  "tags": [
+   "Sobble",
+   "Drizzile",
+   "Inteleon",
+   "Mega Inteleon",
+   "Dynamax Inteleon",
+   "Gigantamax Inteleon",
+   "Sobble evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "water type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "sobble",
+   "stages": [
+    "sobble",
+    "drizzile",
+    "inteleon"
+   ],
+   "type": "water",
+   "megas": [],
+   "gmax": "inteleon-gmax",
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_inteleon.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/73.mp4"
+  ],
+  "light": [
+   "videos/73.light.mp4"
+  ],
+  "preview": "previews/73.mp4",
+  "added": "2026-12-04 23:40"
  }
 ]

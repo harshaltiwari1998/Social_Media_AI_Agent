@@ -13628,5 +13628,111 @@
   "om-operation-mole-130-crore": {
     "spec": "scripts/specs/movies/movie_review_54_om-operation-mole-130-crore.json",
     "video": "F:\\AI AGENT\\run_cine_20261204\\videos\\short-163dc2fc.mp4"
+  },
+  "deal-epic-free-strange-antiquities-20261203": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-strange-antiquities-20261203.json",
+    "video": "F:\\AI AGENT\\run_deals_20261204\\videos\\short-319afa03.mp4",
+    "data": {
+      "id": "deal-epic-free-strange-antiquities-20261203",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Strange Antiquities is FREE on Epic Games | Claim Before Dec 10 | Free Game",
+      "video_script": "Strange Antiquities is free to keep on the Epic Games Store until December 10, 9:30 PM India time. Normally it costs 639 rupees. Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+          "label": "Strange Antiquities"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-3sker.jpg",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 10"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1ozyj.png",
+          "fact": "Epic Games Store",
+          "sub": "Normally Rs 639"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Strange Antiquities is free to keep on the Epic Games Store until December 10, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/strange-antiquities-e37660\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 4 2026, 23:01 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Strange Antiquities",
+        "Strange Antiquities free",
+        "Strange Antiquities price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-221260-90": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-221260-90.json",
+    "video": "F:\\AI AGENT\\run_deals_20261204\\videos\\short-1a88e837.mp4",
+    "data": {
+      "id": "deal-steam-deal-221260-90",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "Little Inferno 90% OFF on Steam | Now Rs 69 | Steam Deal Dec 4",
+      "video_script": "Today's Steam Daily Deal is Little Inferno at 90 percent off, down from 690 rupees to just 69 rupees. Throw your toys into your fire, and play with them as they burn. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/221260/header.jpg?t=1668741117",
+          "label": "Little Inferno"
+        },
+        {
+          "image": "steam:221260:0",
+          "fact": "-90%  Rs 69",
+          "sub": "was Rs 690"
+        },
+        {
+          "image": "steam:221260:1",
+          "fact": "Adventure + Casual + Indie",
+          "sub": "Tomorrow Corporation"
+        },
+        {
+          "image": "steam:221260:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is Little Inferno at 90 percent off, down from 690 rupees to just 69 rupees.\nhttps://store.steampowered.com/app/221260\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 4 2026, 23:01 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Little Inferno",
+        "Little Inferno sale",
+        "Little Inferno price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

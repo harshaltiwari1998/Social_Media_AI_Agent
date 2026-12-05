@@ -13860,5 +13860,27 @@
         "epic games free games this week"
       ]
     }
+  },
+  "poke-jangmo-o": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "jangmo-o",
+      "stages": [
+        "jangmo-o",
+        "hakamo-o",
+        "kommo-o"
+      ],
+      "type": "dragon",
+      "megas": [],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v4_kommo-o.png",
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_kommo-o.png"
+      },
+      "forms": true
+    }
   }
 }

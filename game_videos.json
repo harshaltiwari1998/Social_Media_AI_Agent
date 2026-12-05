@@ -13754,5 +13754,111 @@
   "gunmaaster-g9-first-week": {
     "spec": "scripts/specs/movies/movie_review_52_gunmaaster-g9-first-week.json",
     "video": "F:\\AI AGENT\\run_cine_20261205\\videos\\short-03ccadfd.mp4"
+  },
+  "deal-steam-deal-368390-55": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-368390-55.json",
+    "video": "F:\\AI AGENT\\run_deals_20261205\\videos\\short-87e7bbea.mp4",
+    "data": {
+      "id": "deal-steam-deal-368390-55",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "The Darkside Detective 55% OFF on Steam | Now Rs 303 | Steam Deal Dec 5",
+      "video_script": "Today's Steam Daily Deal is The Darkside Detective at 55 percent off, down from 674 rupees to just 303 rupees. Grab your trench coat, tune your sixth sense and join the Darkside Division as they investigate the outright bizarre, the downright dangerous and the confusing cases of Twin Lakes. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368390/bfb030ac13b9fd3d465ec3f1ec5a646e7acbd737/header.jpg?t=1790982153",
+          "label": "The Darkside Detective"
+        },
+        {
+          "image": "steam:368390:0",
+          "fact": "-55%  Rs 303",
+          "sub": "was Rs 674"
+        },
+        {
+          "image": "steam:368390:1",
+          "fact": "Adventure + Casual + Indie",
+          "sub": "Spooky Doorway"
+        },
+        {
+          "image": "steam:368390:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is The Darkside Detective at 55 percent off, down from 674 rupees to just 303 rupees.\nhttps://store.steampowered.com/app/368390\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 5 2026, 05:21 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "The Darkside Detective",
+        "The Darkside Detective sale",
+        "The Darkside Detective price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-2001120-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-2001120-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261205\\videos\\short-489bfa08.mp4",
+    "data": {
+      "id": "deal-steam-deal-2001120-40",
+      "slot": "deals",
+      "badge": "STEAM WEEKEND DEAL",
+      "headline": "Steam deal",
+      "title": "Split Fiction 40% OFF on Steam | Now Rs 1,499 | Steam Deal Dec 5",
+      "video_script": "Today's Steam Weekend Deal is Split Fiction at 40 percent off, down from 2,499 rupees to just 1,499 rupees. Embrace mind-blowing moments as you’re pulled deep into the many worlds of Split Fiction, a boundary-pushing co-op adventure. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+          "label": "Split Fiction"
+        },
+        {
+          "image": "steam:2001120:0",
+          "fact": "-40%  Rs 1,499",
+          "sub": "was Rs 2,499"
+        },
+        {
+          "image": "steam:2001120:1",
+          "fact": "Action + Adventure",
+          "sub": "Hazelight Studios"
+        },
+        {
+          "image": "steam:2001120:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Weekend Deal is Split Fiction at 40 percent off, down from 2,499 rupees to just 1,499 rupees.\nhttps://store.steampowered.com/app/2001120\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 5 2026, 05:21 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Split Fiction",
+        "Split Fiction sale",
+        "Split Fiction price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

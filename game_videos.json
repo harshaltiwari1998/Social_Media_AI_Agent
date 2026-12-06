@@ -13886,5 +13886,27 @@
   "ramayana-1050-crore-day-28": {
     "spec": "scripts/specs/movies/movie_review_51_ramayana-1050-crore-day-28.json",
     "video": "F:\\AI AGENT\\run_cine_20261206\\videos\\short-990139d3.mp4"
+  },
+  "poke-goomy": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "goomy",
+      "stages": [
+        "goomy",
+        "sliggoo",
+        "goodra"
+      ],
+      "type": "dragon",
+      "megas": [],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_goodra.png",
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_goodra.png"
+      },
+      "forms": true
+    }
   }
 }

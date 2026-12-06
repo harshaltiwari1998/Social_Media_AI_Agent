@@ -175,6 +175,10 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   small enclosed holes filled) and `_drop_ground` only peels grey / dusty-beige pixels in the lowest 22 %; the three were
   recut from their `_raw.png`. `FAN_GMAX_ONE` no longer says "the same ... legs" (Victreebel got legs from it 6 times);
   `PARTS` notes for Chandelure, Victreebel (no feet, no face in the mouth) and Coalossal (no tail).
+  #68-73 (Goomy ... Sobble) were already approved on the review queue with the OLD files, waiting for the 1-a-day cap:
+  `.cache/review_replace.py "<run>" <trend_id> ...` swaps an entry's files on `review-queue` in place (same number). A
+  rebuilt video that is already on the queue must be swapped like this, or CI posts the old one. Owner approved all 9
+  rebuilt lines (#68-73, #91-93) on 2026-12-06; they go out 1 a day.
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by

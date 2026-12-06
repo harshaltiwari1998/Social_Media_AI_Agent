@@ -670,7 +670,12 @@
     },
     {
      "start": 7485,
-     "dur": 250,
+     "dur": 77,
+     "label": "The House"
+    },
+    {
+     "start": 7570,
+     "dur": 165,
      "label": "The House"
     },
     {
@@ -841,6 +846,11 @@
    "start": 7455,
    "end": 7485,
    "why": "close-up of Mia's low-cut top"
+  },
+  {
+   "start": 7562,
+   "end": 7570,
+   "why": "Lucia bent over in the short dress, rear view (helping Mia)"
   },
   {
    "start": 7735,

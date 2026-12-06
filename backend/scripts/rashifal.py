@@ -353,15 +353,246 @@ def post_combined(item: dict, day: date) -> bool:
     return pid is not None
 
 
+# ------------------------------------------------------------------ weekly + monthly rashifal (owner 2026-12-06: the
+# AI Trend Poster Facebook Page becomes "Aaj Ka Rashifal", rashifal / phaladesh only - "Daily + weekly + monthly").
+# Same sky as the daily one, plus the slow planets: the traditional gochar table of houses (counted from the rashi) in
+# which each planet is favourable - Sun 3 6 10 11, Mars 3 6 11, Mercury 2 4 6 8 10 11, Jupiter 2 5 7 9 11,
+# Venus 1 2 3 4 5 8 9 11 12, Saturn 3 6 11. Calm wording, no fear, health or money advice, "for entertainment".
+PLANETS = {  # key: (skyfield body, Hindi name, favourable houses, area, good line, careful line)
+    "sun": ("sun", "सूर्य", {3, 6, 10, 11}, "मान-सम्मान",
+            "कार्यक्षेत्र में पहचान और मान-सम्मान मिल सकता है।", "अहंकार से बचें, बड़ों की बात ध्यान से सुनें।"),
+    "mars": ("mars", "मंगल", {3, 6, 11}, "साहस",
+             "साहस और ऊर्जा भरपूर रहेगी, रुके काम आगे बढ़ सकते हैं।", "गुस्से और जल्दबाज़ी से बचें।"),
+    "mercury": ("mercury", "बुध", {2, 4, 6, 8, 10, 11}, "बुद्धि",
+                "पढ़ाई, बातचीत और नए विचारों में मन लगेगा।", "बातचीत में गलतफहमी से बचें, बात साफ रखें।"),
+    "venus": ("venus", "शुक्र", {1, 2, 3, 4, 5, 8, 9, 11, 12}, "रिश्ते",
+              "परिवार और दोस्तों के साथ अच्छा समय बीतेगा।", "रिश्तों में धैर्य रखें, छोटी बातों को तूल न दें।"),
+    "jupiter": ("jupiter barycenter", "गुरु", {2, 5, 7, 9, 11}, "भाग्य",
+                "बड़ों और गुरुजनों का साथ मिलेगा, भाग्य साथ दे सकता है।", "सलाह लेकर ही बड़े फैसले करें।"),
+    "saturn": ("saturn barycenter", "शनि", {3, 6, 11}, "मेहनत",
+               "मेहनत का फल मिलने के योग हैं।", "धैर्य रखें, मेहनत में कमी न आने दें।"),
+}
+WEEKDAYS = ["सोमवार", "मंगलवार", "बुधवार", "गुरुवार", "शुक्रवार", "शनिवार", "रविवार"]
+MOON_GOOD = {1, 3, 6, 7, 10, 11}  # houses in which the Moon's gochar is traditionally favourable
+
+
+def planets(day: date) -> dict:
+    """Sidereal rashi (0-11) of the Sun, Moon and the five planets at 6:00 IST - skyfield + DE421, Lahiri ayanamsa."""
+    from skyfield.api import Loader
+    from skyfield.framelib import ecliptic_frame
+
+    load = Loader(str(ROOT / ".cache" / "skyfield"))
+    ts, eph = load.timescale(), load("de421.bsp")
+    t = ts.from_datetime(datetime(day.year, day.month, day.day, 6, 0, tzinfo=IST))
+    ayanamsa = 23.853 + (day.year + day.timetuple().tm_yday / 365.25 - 2000) * 50.29 / 3600
+    out = {}
+    for key, body in [("moon", "moon")] + [(k, v[0]) for k, v in PLANETS.items()]:
+        lon = (eph["earth"].at(t).observe(eph[body]).apparent().frame_latlon(ecliptic_frame)[1].degrees - ayanamsa) % 360
+        out[key] = int(lon // 30)
+    return out
+
+
+def _house(planet_rashi: int, r: int) -> int:
+    return (planet_rashi - r) % 12 + 1
+
+
+def _tone(score: int, week: bool) -> tuple[str, str]:
+    span = "सप्ताह" if week else "महीना"
+    if score >= 4:
+        return f"शुभ {span}", f"ग्रहों का साथ अच्छा है, यह {span} उत्साह भरा रह सकता है।"
+    if score >= 2:
+        return f"मिला-जुला {span}", f"यह {span} मिला-जुला रहेगा, संतुलन से हर काम बनेगा।"
+    return f"धैर्य का {span}", f"यह {span} धैर्य से चलने का है, सोच-समझकर कदम बढ़ाएं।"
+
+
+def week_reading(r: int, monday: date) -> dict:
+    """Weekly reading for rashi r: overall tone from the five planets + Sun, and the Moon's path through the week."""
+    p = planets(monday + timedelta(days=3))
+    score = sum(_house(p[k], r) in PLANETS[k][2] for k in PLANETS)
+    head, line = _tone(score, week=True)
+    moon = [planets(monday + timedelta(days=d))["moon"] for d in range(7)]
+    parts = [(0, "सप्ताह की शुरुआत"), (3, "सप्ताह के बीच"), (6, "सप्ताह के अंत में")]
+    path = [f"{label}: {GOCHAR[_house(moon[d], r)][0]}।" for d, label in parts]
+    best = max(range(7), key=lambda d: (_house(moon[d], r) in MOON_GOOD, -abs(d - 3)))
+    jup = PLANETS["jupiter"]
+    jline = jup[4] if _house(p["jupiter"], r) in jup[2] else jup[5]
+    return {"head": head, "line": line, "path": path, "best_day": WEEKDAYS[best], "jupiter": jline}
+
+
+def month_reading(r: int, first: date) -> dict:
+    """Monthly reading for rashi r: tone + one line each for the Sun, Venus and Saturn at mid-month."""
+    p = planets(first + timedelta(days=14))
+    score = sum(_house(p[k], r) in PLANETS[k][2] for k in PLANETS)
+    head, line = _tone(score, week=False)
+    lines = []
+    for k in ("sun", "venus", "saturn"):
+        _, hname, good, area, ok, careful = PLANETS[k]
+        lines.append((area, ok if _house(p[k], r) in good else careful))
+    return {"head": head, "line": line, "areas": lines}
+
+
+def sun_ingress(first: date) -> tuple[date, int] | None:
+    """The day of the month the Sun enters a new sidereal rashi (sankranti) and that rashi - None if not this month."""
+    nxt = date(first.year + first.month // 12, first.month % 12 + 1, 1)
+    prev = planets(first)["sun"]
+    d = first + timedelta(days=1)
+    while d < nxt:
+        cur = planets(d)["sun"]
+        if cur != prev:
+            return d, cur
+        d += timedelta(days=1)
+    return None
+
+
+def period_video(kind: str, start: date, out: Path) -> dict:
+    """ONE video with all 12 rashis for a week (kind 'week', start = Monday) or a month (kind 'month', start = 1st)."""
+    from moviepy.editor import VideoFileClip, concatenate_videoclips
+
+    week = kind == "week"
+    if week:
+        end = start + timedelta(days=6)
+        when = f"{start.day} {MONTHS[start.month - 1]} - {end.day} {MONTHS[end.month - 1]} {end.year}"
+        label, badge = "साप्ताहिक राशिफल", "साप्ताहिक राशिफल"
+    else:
+        when = f"{MONTHS[start.month - 1]} {start.year}"
+        label, badge = "मासिक राशिफल", "मासिक राशिफल"
+    out.mkdir(parents=True, exist_ok=True)
+
+    def card(name: str, lines: list[tuple[str, int, tuple]], seed: int, art: Image.Image | None = None) -> str:
+        c = _dim(art) if art is not None else _stars((120, 90, 200), seed)
+        y = 240
+        for text, size, colour in lines:
+            y = _text(c, text, size, y, colour, lines=3) + 28
+        path = out / f"{kind}_{name}.png"
+        c.save(path)
+        return str(path.resolve())
+
+    # intro: title + the 12 symbols, like the daily video
+    c = _stars((120, 90, 200), 11 if week else 13)
+    y = _text(c, label, 96, 150, GOLD)
+    _text(c, when, 52, y)
+    for i in range(12):
+        art = _art(i)
+        if art is not None:
+            tile = art.resize((166, 166), Image.LANCZOS)
+            mask = Image.new("L", (166, 166), 0)
+            ImageDraw.Draw(mask).rounded_rectangle([0, 0, 165, 165], radius=22, fill=255)
+            c.paste(tile, (193 + (i % 4) * 176, 400 + (i // 4) * 176), mask)
+    intro = out / f"{kind}_intro.png"
+    c.save(intro)
+    extra = ""
+    if not week:
+        ing = sun_ingress(start)
+        if ing:
+            extra = f" इस महीने {ing[0].day} {MONTHS[ing[0].month - 1]} को सूर्य {RASHIS[ing[1]][0]} राशि में प्रवेश करेंगे।"
+    segs = [([str(intro.resolve())], f"{label}, {when}।{extra} मेष से मीन तक सभी बारह राशियों का हाल, अपनी राशि तक ज़रूर देखें!", label)]
+    for r in range(12):
+        name, _, lord, colour, num, _ = RASHIS[r]
+        art = _art(r)
+        title_card = card(f"{r:02d}_1", [(f"{name} राशि", 110, GOLD), (when, 54, WHITE)], r * 7 + 1, art)
+        if week:
+            w = week_reading(r, start)
+            pics = [title_card,
+                    card(f"{r:02d}_2", [(w["head"], 104, GOLD), (w["line"], 58, WHITE)], r * 7 + 2, art),
+                    card(f"{r:02d}_3", [(p, 56, WHITE) for p in w["path"]], r * 7 + 3, art),
+                    card(f"{r:02d}_4", [(f"शुभ दिन: {w['best_day']}", 84, GOLD), (f"शुभ रंग: {colour}", 70, GOLD),
+                                        (f"शुभ अंक: {num}", 70, GOLD)], r * 7 + 4, art)]
+            text = (f"{name} राशि। {w['line']} {' '.join(w['path'])} {w['jupiter']} शुभ दिन {w['best_day']}, "
+                    f"शुभ रंग {colour}।")
+        else:
+            m = month_reading(r, start)
+            pics = [title_card,
+                    card(f"{r:02d}_2", [(m["head"], 104, GOLD), (m["line"], 58, WHITE)], r * 7 + 2, art),
+                    card(f"{r:02d}_3", [(f"{a}: {t}", 54, WHITE) for a, t in m["areas"]], r * 7 + 3, art),
+                    card(f"{r:02d}_4", [(f"शुभ रंग: {colour}", 84, GOLD), (f"शुभ अंक: {num}", 84, GOLD),
+                                        (f"स्वामी ग्रह: {lord}", 60, WHITE)], r * 7 + 4, art)]
+            text = f"{name} राशि। {m['line']} " + " ".join(t for _, t in m["areas"]) + f" शुभ रंग {colour}, शुभ अंक {num}।"
+        segs.append((pics, text, f"{name} {label}"))
+    segs.append(([card("outro", [("आपकी राशि कौन सी है?", 100, GOLD), ("कमेंट में लिखें", 80, WHITE)], 9)],
+                 f"{humor.pick('rashifal_hi', f'{kind}-{start}')} यह राशिफल ग्रहों की चाल और ज्योतिष परंपरा पर आधारित है, "
+                 "सिर्फ मनोरंजन के लिए। अपनी राशि कमेंट में लिखें!", label))
+    clips, chapters, t = [], [], 0.0
+    for n, (pics, text, head) in enumerate(segs):
+        res = generate_video(pics, head, text, headline=head, badge=badge)
+        if not res.get("success"):
+            return {"video": None, "error": res.get("error")}
+        clip = VideoFileClip(res["data"]["path"])
+        if 1 <= n <= 12:
+            chapters.append(f"{int(t) // 60}:{int(t) % 60:02d} {RASHIS[n - 1][0]}")
+        t += clip.duration
+        clips.append(clip)
+    path = out / f"rashifal-{kind}-{start.isoformat()}.mp4"
+    concatenate_videoclips(clips, method="compose").write_videofile(
+        str(path), fps=30, codec="libx264", audio_codec="aac", preset="medium", threads=4, logger=None,
+        temp_audiofile=str(out / f"tmp_{kind}.m4a"))
+    eng = "Weekly Rashifal" if week else "Monthly Rashifal"
+    title = f"{label} {when} | सभी 12 राशियां | {eng}"
+    desc = (f"{label} {when} - मेष से मीन तक सभी 12 राशियां, ग्रहों की गोचर स्थिति के अनुसार।{extra}\n"
+            "यह राशिफल ज्योतिष परंपरा पर आधारित है और सिर्फ मनोरंजन के लिए है।\n\n0:00 " + label + "\n"
+            + "\n".join(chapters) + f"\n\n#Rashifal #{eng.replace(' ', '')} #Horoscope #AajKaRashifal")
+    return {"video": str(path), "text": f"{title}\n\n{desc}", "seconds": round(t, 1),
+            "trend": f"custom:rashifal-{kind}-{start.isoformat() if week else start.strftime('%Y-%m')}"}
+
+
+def post_auto(item: dict, trend: str) -> bool:
+    """Owner 2026-12-06: rashifal posts without asking - but only after the automatic nudity scan (fails closed).
+    Posts at once to the Facebook Page + its Instagram; True when both are up."""
+    from app.media import safety
+    from app.pipeline import store
+    from app.pipeline.orchestrator import _POSTERS
+
+    hits = safety.scan_video(item["video"])
+    if hits:
+        print(f"NudeNet hits {[round(h['t']) for h in hits][:10]} - not posted, needs a human look", flush=True)
+        return False
+    ok = True
+    for platform in ("facebook", "instagram"):
+        if store.already_posted(trend, platform):
+            continue
+        r = _POSTERS[platform].post_video(item["video"], item["text"])
+        store.record_post(trend, platform, r.post_id, r.dry_run)
+        print(f"{platform}:", r.post_id if r.success else f"FAILED {str(r.error)[:200]}", flush=True)
+        ok &= bool(r.success)
+    return ok
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("--date", required=True, help="YYYY-MM-DD or 'tomorrow' (IST)")
+    ap.add_argument("--date", help="YYYY-MM-DD, 'today' or 'tomorrow' (IST)")
+    ap.add_argument("--week", help="weekly rashifal for the week starting this Monday (YYYY-MM-DD) or 'next'")
+    ap.add_argument("--month", help="monthly rashifal for YYYY-MM or 'this'")
+    ap.add_argument("--auto", action="store_true",
+                    help="owner 2026-12-06: post at once to the Facebook Page + Instagram after the NudeNet scan")
     ap.add_argument("--festival")
     ap.add_argument("--post", action="store_true", help="schedule them on the AI Trend Poster Facebook Page")
     ap.add_argument("--separate", action="store_true", help="the old 12 separate shorts instead of ONE combined video")
     ap.add_argument("--post-approved", action="store_true",
                     help="post the video already made for --date (the owner watched it) to the FB Page + Instagram")
     args = ap.parse_args()
+    today = datetime.now(IST).date()
+    if args.week or args.month:
+        settings.tts_voice = "hi-IN-SwaraNeural"
+        if args.week:
+            start = (today + timedelta(days=7 - today.weekday()) if args.week == "next"
+                     else date.fromisoformat(args.week))
+            kind = "week"
+        else:
+            start = today.replace(day=1) if args.month == "this" else date.fromisoformat(args.month + "-01")
+            kind = "month"
+        out = Path(settings.media_output_dir) / "rashifal" / f"{kind}-{start.isoformat()}"
+        made = out / "made.json"
+        item = json.loads(made.read_text(encoding="utf-8")) if made.exists() else None
+        if not item or not item.get("video"):
+            item = period_video(kind, start, out)
+            made.write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(kind, item.get("video") or item.get("error"), item.get("seconds"), flush=True)
+        if not item.get("video") or (args.auto and not post_auto(item, item["trend"])):
+            sys.exit(1)
+        return
+    if not args.date:
+        ap.error("--date, --week or --month is needed")
+    if args.date == "today":
+        args.date = today.isoformat()
     if args.post_approved:  # owner 2026-11-25: rashifal is shown first, then posted exactly as watched
         day = (datetime.now(IST).date() + timedelta(days=1) if args.date == "tomorrow" else date.fromisoformat(args.date))
         made = Path(settings.media_output_dir) / "rashifal" / day.isoformat() / "made_all.json"
@@ -379,10 +610,15 @@ def main() -> None:
         if args.post and any(store.already_posted(f"custom:rashifal-{day.isoformat()}-{k}", "facebook") for k in ("all", "00")):
             print(f"rashifal for {day} is already scheduled - nothing to do")
             return
-        item = combined(day, sk, args.festival, out)
+        made_all = out / "made_all.json"
+        item = json.loads(made_all.read_text(encoding="utf-8")) if made_all.exists() else None
+        if not item or not item.get("video") or not Path(item["video"]).exists():
+            item = combined(day, sk, args.festival, out)
+            made_all.write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
         print("combined:", item.get("video") or item.get("error"), item.get("seconds"))
-        (out / "made_all.json").write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
         if not item["video"] or (args.post and not post_combined(item, day)):
+            sys.exit(1)
+        if args.auto and not post_auto(item, f"custom:rashifal-{day.isoformat()}-all"):
             sys.exit(1)
         return
     made = []

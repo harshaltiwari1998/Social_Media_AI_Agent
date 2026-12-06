@@ -2937,5 +2937,167 @@
   ],
   "preview": "previews/90.mp4",
   "added": "2026-12-06 19:04"
+ },
+ {
+  "n": 91,
+  "trend_id": "custom:motion-poke-aron",
+  "kind": "short",
+  "text": "Aron Evolves Into Lairon and Aggron | Mega, Dynamax and Gigantamax What If\n\nAron to Lairon to Aggron, then Mega Aggron, Dynamax Aggron, Gigantamax Aggron - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Gigantamax Aggron. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Elektronomia - Energy [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/energy\n\n#Pokemon #PokemonEvolution #Aggron #Gigantamax #Shorts",
+  "tags": [
+   "Aron",
+   "Lairon",
+   "Aggron",
+   "Mega Aggron",
+   "Dynamax Aggron",
+   "Gigantamax Aggron",
+   "Aron evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "steel type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "aron",
+   "stages": [
+    "aron",
+    "lairon",
+    "aggron"
+   ],
+   "type": "steel",
+   "megas": [
+    "aggron-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_aggron.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/91.mp4"
+  ],
+  "light": [
+   "videos/91.light.mp4"
+  ],
+  "preview": "previews/91.mp4",
+  "added": "2026-12-06 22:33"
+ },
+ {
+  "n": 92,
+  "trend_id": "custom:motion-poke-litwick",
+  "kind": "short",
+  "text": "Litwick Evolves Into Lampent and Chandelure | Mega, Dynamax and Gigantamax What If\n\nLitwick to Lampent to Chandelure, then Mega Chandelure, Dynamax Chandelure, Gigantamax Chandelure - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Gigantamax Chandelure. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Electro-Light - Symbolism [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/symbolism\n\n#Pokemon #PokemonEvolution #Chandelure #Gigantamax #Shorts",
+  "tags": [
+   "Litwick",
+   "Lampent",
+   "Chandelure",
+   "Mega Chandelure",
+   "Dynamax Chandelure",
+   "Gigantamax Chandelure",
+   "Litwick evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "ghost type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "litwick",
+   "stages": [
+    "litwick",
+    "lampent",
+    "chandelure"
+   ],
+   "type": "ghost",
+   "megas": [
+    "chandelure-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_chandelure.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/92.mp4"
+  ],
+  "light": [
+   "videos/92.light.mp4"
+  ],
+  "preview": "previews/92.mp4",
+  "added": "2026-12-06 22:34"
+ },
+ {
+  "n": 93,
+  "trend_id": "custom:motion-poke-mareep",
+  "kind": "short",
+  "text": "Mareep Evolves Into Flaaffy and Ampharos | Mega, Dynamax and Gigantamax What If\n\nMareep to Flaaffy to Ampharos, then Mega Ampharos, Dynamax Ampharos, Gigantamax Ampharos - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Gigantamax Ampharos. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Elektronomia - Energy [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/energy\n\n#Pokemon #PokemonEvolution #Ampharos #Gigantamax #Shorts",
+  "tags": [
+   "Mareep",
+   "Flaaffy",
+   "Ampharos",
+   "Mega Ampharos",
+   "Dynamax Ampharos",
+   "Gigantamax Ampharos",
+   "Mareep evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "electric type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "mareep",
+   "stages": [
+    "mareep",
+    "flaaffy",
+    "ampharos"
+   ],
+   "type": "electric",
+   "megas": [
+    "ampharos-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_ampharos.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/93.mp4"
+  ],
+  "light": [
+   "videos/93.light.mp4"
+  ],
+  "preview": "previews/93.mp4",
+  "added": "2026-12-06 22:34"
  }
 ]

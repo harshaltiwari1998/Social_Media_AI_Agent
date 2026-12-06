@@ -9,11 +9,11 @@
     "video_script": "Cameron Diaz की action comedy Bad Day Netflix पर 11 December 2026 को आ रही है. Film को Jake Szymanski ने direct किया है. Cameron Diaz इसमें Joy नाम की single mother बनी हैं, जिसका पूरा दिन उलझता चला जाता है. Ed O'Neill और Danielle Brooks भी cast में हैं. आप ये weekend पर देखोगे? Comment करो!",
     "scenes": [
         {
-            "image": "wiki:Cameron Diaz",
+            "image": "wikifile:Cameron Diaz 15 April 2014.jpg",
             "label": "Bad Day"
         },
         {
-            "image": "wiki:Cameron Diaz",
+            "image": "wikifile:Cameron Diaz 15 April 2014.jpg",
             "fact": "Netflix release",
             "sub": "11 December 2026"
         },
@@ -23,7 +23,7 @@
             "sub": "Joy ke role mein"
         },
         {
-            "image": "wiki:Cameron Diaz",
+            "image": "wikifile:Cameron Diaz 15 April 2014.jpg",
             "fact": "Director Jake Szymanski",
             "sub": "Action comedy"
         }

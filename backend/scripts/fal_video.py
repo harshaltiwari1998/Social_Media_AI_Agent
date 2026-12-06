@@ -322,17 +322,29 @@ def idle_clip(spec: dict, work: Path, out: Path) -> Path:
     art, (px, py) = _poke_art(spec["idle"], work)
     cx, cy = px + art.width / 2, py + art.height / 2
     pad = 160
-    tint = Image.new("RGBA", art.size, col + (255,))
-    tint.putalpha(art.getchannel("A"))
-    aura = Image.new("RGBA", (art.width + 2 * pad, art.height + 2 * pad), (0, 0, 0, 0))
-    aura.alpha_composite(tint, (pad, pad))
-    aura = aura.filter(ImageFilter.GaussianBlur(45))
+    def _aura(c):
+        tint = Image.new("RGBA", art.size, tuple(c) + (255,))
+        tint.putalpha(art.getchannel("A"))
+        a = Image.new("RGBA", (art.width + 2 * pad, art.height + 2 * pad), (0, 0, 0, 0))
+        a.alpha_composite(tint, (pad, pad))
+        return a.filter(ImageFilter.GaussianBlur(45))
+
+    # "rainbow": the Mega Evolution aura cycles through the rainbow (2026-12-06: every Mega is animated locally now)
+    rainbow = [(255, 70, 70), (255, 170, 40), (255, 240, 70), (80, 230, 110), (70, 160, 255), (190, 90, 255)]
+    auras = [_aura(c) for c in rainbow] if spec.get("rainbow") else [_aura(col)]
     rng = np.random.default_rng(7)
     parts = rng.random((70, 4))  # x offset, phase, speed, size
+    pcols = [rainbow[int(i * len(rainbow) / len(parts)) % len(rainbow)] for i in range(len(parts))] if spec.get("rainbow") \
+        else [col] * len(parts)
 
     def frame(t):
         grow = min(1.0, t / (secs * 0.7)) if power else 0.0
         canvas = base.copy()
+        if len(auras) > 1:  # one full trip round the rainbow every 2.5 s
+            f = (t / 2.5 * len(auras)) % len(auras)
+            aura = Image.blend(auras[int(f)], auras[(int(f) + 1) % len(auras)], f - int(f))
+        else:
+            aura = auras[0]
         # aura: pulses gently, swells while powering up
         s = (1.0 + 0.05 * np.sin(2 * np.pi * t / 1.4)) * (1.0 + 0.35 * grow)
         a = aura.resize((int(aura.width * s), int(aura.height * s)), Image.BILINEAR)
@@ -342,13 +354,13 @@ def idle_clip(spec: dict, work: Path, out: Path) -> Path:
         # rising energy particles in the type colour
         d = ImageDraw.Draw(canvas)
         speed_up = 1.0 + 2.0 * grow
-        for x0, ph, sp, sz in parts:
+        for (x0, ph, sp, sz), pc in zip(parts, pcols):
             p = (ph + t * (0.12 + 0.25 * sp) * speed_up) % 1.0
             x = cx + (x0 - 0.5) * art.width * 1.3
             y = py + art.height + 60 - p * (art.height + 300)
             r = 5 + sz * 10
             alpha = int(220 * np.sin(np.pi * p))
-            d.ellipse([x - r, y - r, x + r, y + r], fill=col + (alpha,))
+            d.ellipse([x - r, y - r, x + r, y + r], fill=tuple(pc) + (alpha,))
             d.ellipse([x - r / 2.5, y - r / 2.5, x + r / 2.5, y + r / 2.5], fill=(255, 255, 255, alpha))
         # the creature: breathes (stretches up a little), floats and sways
         br = 0.018 * np.sin(2 * np.pi * t / 1.6)

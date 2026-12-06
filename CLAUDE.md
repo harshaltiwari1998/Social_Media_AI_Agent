@@ -158,6 +158,23 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   own design: official G-Max + `MEGA_DESIGN` (Grookey, Scorbunny, Sobble, Rookidee, Rolycoly), official Mega + `GMAX_DESIGN`
   (Mareep, Aron, Litwick, Bellsprout, Frigibax). `review_cloud.py push` now reads the run folder's storyboards
   (`pd.CACHE = run/pokemon`) - before, the fan-made forms fell out of the post text.
+  **Art check before every build + local Megas** (owner 2026-12-06: "Pokemon evolution banane se pahile dekh lo ki kaisa
+  he uska evolution and koi evolution nahi he to fan made aacha banao, mega bakwas ban raha he ... animation se pura bekar
+  kar deta he uska attire"): Wan put a water dragon next to Mega Ampharos and reshaped its mane, distorted Mega Aggron's
+  face and wiped the eyes off fan G-Max Aggron; the fan G-Max Chandelure had two legs and a dark body. Now EVERY Mega /
+  Primal / Gigantamax form (official or fan) is animated locally (`_local_anim` -> `fal_video.idle_clip`, power mode, a
+  rainbow aura for Megas) - Wan only moves the normal stages. And `--review` builds a line only when its id is in
+  `pokemon/art_approved.json` (`pokemon_daily.py --art-ok <id>`); for the next unchecked lines the run only draws the forms
+  and writes `pokemon/art_check/<id>.jpg` (all stages + Mega / Primal / G-Max with "official" / "FAN" labels). Claude
+  looks at the sheet (body plan, face, colours), redraws bad fan art (delete the png + `--art-sheet <id>`, add a `PARTS` /
+  design note first), then `--art-ok`. The 9 lines waiting for review were re-animated by `.cache/evo_local_forms.py`
+  (edits the built storyboard, keeps each line's art; old video `final.wan.mp4`); Ampharos + Chandelure fan G-Max redrawn.
+  The same check found broken cutouts in earlier fan Megas: the old `_drop_ground` (every beige pixel in the lower 55 %)
+  had cut Mega Ninetales' cream body off flat, and the white-gap pass of `_key_flat` had erased Mega Cinderace's white
+  body and punched holes in Mega Goodra / fan G-Max Ampharos. Fan art is now cut by `_fan_cut` (flood-fill cut OR rembg,
+  small enclosed holes filled) and `_drop_ground` only peels grey / dusty-beige pixels in the lowest 22 %; the three were
+  recut from their `_raw.png`. `FAN_GMAX_ONE` no longer says "the same ... legs" (Victreebel got legs from it 6 times);
+  `PARTS` notes for Chandelure, Victreebel (no feet, no face in the mouth) and Coalossal (no tail).
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by
@@ -784,7 +801,8 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
-- 2026-12-06 - Rashifal: weekly + monthly videos (`rashifal.py --week / --month`), posted without review (`--auto`) by the new 04:00 / Sunday 18:30 laptop tasks; the main Facebook Page is rashifal-only ("Aaj Ka Rashifal"), its 33 movie / museum videos deleted.
+- 2026-12-06 - Evolution shorts: every Mega / Primal / G-Max animated locally (no Wan); a line is built only after its art sheet is checked (`--art-ok`, `art_check/`); 9 waiting lines re-animated, Ampharos / Chandelure fan G-Max redrawn.
+- 2026-12-06 - Rashifal: weekly + monthly videos (`rashifal.py --week / --month`), posted without review (`--auto`) by the new 04:00 / Sunday 18:30 laptop tasks; the main Facebook Page is rashifal-only ("Aaj Ka Rashifal"), its 33 movie / museum videos deleted (all 33 done).
 - 2026-12-06 - AI Trend Poster Facebook Page: rashifal only (owner) - movie and museum shorts no longer go there (`store.FB_MAIN_ALLOWED`).
 - 2026-12-06 - GTA 6 Chapter 1: 9 NudeNet-held missions cleared (false alarms), missions 22 + 24 cut and rebuilt; the 4 full-length Chapter 1 videos upload from the laptop, one a day (`.cache/gta6_full_upload.py`, task 14:00); Day 17 long 4 cut again (bent-over rear shot).
 - 2026-12-06 - GTA 6 days 9 + 13-17 strip-checked: more cuts (rear close-ups, chest framing), affected long videos re-rendered; Day 9 long 2-4 were stale wrong renders.

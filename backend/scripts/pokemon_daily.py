@@ -291,6 +291,19 @@ PARTS = {"crobat": "Crobat is a round purple bat with FOUR wings (two big upper 
          # and stood Flygon up as a muscular fighter with big arms
          "typhlosion": "Typhlosion has exactly ONE head (the one in the picture) and its round cream-and-navy body; "
                        "no second or third head, no heads in the flames. ",
+         # 2026-12-06: the fan G-Max turned its pointed bottom into two black legs and its glass head dark blue
+         "chandelure": "Chandelure is a FLOATING chandelier ghost: a round pale lavender glass head with two yellow eyes, "
+                       "four curled black arms with a purple flame at each end, a purple flame on top of its head, and "
+                       "its body ends at the bottom in ONE single pointed black tip. It has NO legs and NO feet - nothing "
+                       "under the pointed tip - and its glass head stays pale lavender. ",
+         # 2026-12-06 art check: the fan G-Max gave Victreebel a horn, a second face inside its mouth and two feet;
+         # the fan Mega gave Coalossal a lizard tail
+         "victreebel": "Victreebel is a yellow pitcher-plant BELL with green spots, two big green leaves at its sides and "
+                       "one brown vine from the top of its head. Its huge mouth is open with pink lips and two small "
+                       "white fangs - nothing inside the mouth but darkness: NO face, NO eyes, NO tongue in it. It has NO "
+                       "horn, NO legs and NO feet - no little leaf feet either; its round bottom stays smooth and round and FLOATS a "
+                       "little above nothing, no shadow under it. ",
+         "coalossal": "Coalossal is a coal-rock giant standing on two short legs with two rock arms; it has NO tail. ",
          "flygon": "Flygon is a SLIM green dragon-insect that FLIES: a thin body, small thin arms, thin legs hanging down, "
                    "a long thin tail - it is NOT muscular and does NOT stand on the ground. "}
 FAN_PROMPT = {
@@ -395,8 +408,11 @@ GMAX_DESIGN = {
     "kommo-o": ("its scales grow into giant golden armour scales like bells and its head crest becomes a huge golden "
                 "scale crown", (255, 200, 60), "gold", "its golden scales shake and shine"),
     # 2026-12-03 queue refill (owner: "Both"): finals with an official Mega but no Gigantamax
-    "ampharos": ("the glowing red orb on its tail grows into a HUGE crackling ball of yellow lightning and its forehead "
-                 "orb shines like a lighthouse beam", (255, 220, 60), "electric yellow", "its giant lightning orb crackles"),
+    # 2026-12-06: "forehead orb shines like a lighthouse beam" drew a yellow beam out of its head and the tail kept its small
+    # orb next to a separate floating ball - the orb itself grows now, no beam
+    "ampharos": ("the small red orb at the tip of its tail grows into ONE HUGE glowing red orb crackling with yellow "
+                 "lightning, still attached to the tip of its tail (no second orb), its forehead orb glows bright red "
+                 "and sharp yellow lightning-bolt plates grow along the black stripes of its neck", (255, 220, 60), "electric yellow", "its giant lightning orb crackles"),
     "aggron": ("its two horns grow into two GIANT steel drill horns and huge iron armour plates rise along its back like "
                "a fortress wall", (170, 180, 195), "steel grey", "its giant drill horns spin slowly"),
     "victreebel": ("its leaf grows into a GIANT leaf umbrella over its head and long glowing green vines hang from its "
@@ -461,7 +477,7 @@ FAN_MEGA_ONE = ("Edit this picture of the Pokemon {name} into its MEGA EVOLUTION
                 "only, exactly one face per head.")
 FAN_GMAX_ONE = ("Edit this picture of the Pokemon {name} into its GIGANTAMAX form. Change ONLY this, like an official "
                 "Gigantamax form: {design}. Everything else stays EXACTLY like the picture: the same head, face, eyes, "
-                "snout, horns, legs and pose, the same {colour} body colours. The whole body stays clearly visible - do "
+                "snout, horns, body shape and pose (no legs or feet added), the same {colour} body colours. The whole body stays clearly visible - do "
                 "NOT cover it with fire, flames, smoke, aura or energy, NO mane of energy around the body. Angry glaring "
                 "eyes, menacing, NOT cute. Plain pure white background (#FFFFFF), nothing behind it, no ground, no text. "
                 "Official Pokemon artwork style, ONE creature only, exactly one face per head.")
@@ -480,10 +496,17 @@ def _local_anim(who: str) -> str | None:
         return who
     # official G-Max art is a whole scene (Cinderace on a giant fireball, Inteleon on a tower): Wan turned Cinderace into
     # a horned hairy demon and Inteleon into a Godzilla with a toothy mouth (2026-12-04) - keep the art, animate locally
-    if who.endswith("-gmax"):
+    # 2026-12-06 owner: "mega bakwas ban raha he ... animation se pura bekar kar deta he uska attire" - Wan put a water
+    # dragon next to Mega Ampharos and reshaped its mane, distorted Mega Aggron's face and wiped the eyes off fan G-Max
+    # Aggron. EVERY Mega / Primal / Gigantamax form (official or fan-made) is animated locally now; Wan only moves the
+    # normal evolution stages.
+    if who.endswith("-gmax") or "-mega" in who or who.endswith("-primal"):
         return who
     if who.endswith(".png"):
-        return next((x for x in LOCAL_ANIM if Path(who).stem.endswith("_" + x)), None)
+        stem = Path(who).stem
+        if stem.startswith(("fan_mega", "fan_gmax")):
+            return stem.rsplit("_", 1)[-1]  # fan_gmax_v3_kommo-o -> kommo-o (its types colour the aura)
+        return next((x for x in LOCAL_ANIM if stem.endswith("_" + x)), None)
     return None
 # Wan poses (2026-11-21, Mega Salamence: "stands tall" made Wan stand it up like a person, with ghost rings around it)
 POSE = {"crobat": "the bat hovers in the air flapping its four wings",
@@ -556,7 +579,7 @@ def fan_form(slug: str, kind: str) -> str:
     shutil.copy(raw, out.with_name(f"fan_{kind}_{slug}_raw.png"))
     # the prompt asks for plain white: a border flood fill is cleaner here than rembg, which left grey patches around
     # Mega Groudon's flames (2026-11-17)
-    _key_flat(raw, out)
+    _fan_cut(Path(raw), out)
     # the free ZeroGPU Space sometimes draws dust / ground behind it (Mega Haxorus 2026-11-20): when the flat cut leaves
     # the picture's border mostly solid, rembg's anime model cuts it instead
     import numpy as np
@@ -594,27 +617,29 @@ def _drop_dust(png: Path) -> None:
 
 
 def _drop_ground(png: Path) -> None:
-    """Erase a dust cloud / ground shadow from the lower part of a cut-out drawing: greyish, beige or brown pixels that
-    are connected to the transparent outside (2026-11-27). Unlike _drop_dust, pale parts INSIDE the outline (Serperior's
-    cream belly) stay, because the body's outline separates them from the outside."""
+    """Erase a dust cloud / ground shadow from the bottom of a cut-out drawing: low-saturation pixels connected to the
+    transparent outside, peeled from the outside in (3 layers), only in the lowest 22 % (2026-11-27). Pale parts INSIDE
+    the outline (Serperior's cream belly) stay. 2026-12-06: the old version also took every beige pixel of the lower
+    55 % and cut Mega Ninetales' cream body off flat at the middle - cream (saturation ~0.3) is kept now."""
     import numpy as np
     from PIL import Image
     from scipy import ndimage
 
     px = np.asarray(Image.open(png).convert("RGBA")).copy()
-    rgb = px[..., :3].astype(float) / 255
-    mx, mn = rgb.max(-1), rgb.min(-1)
-    sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1e-6), 0)
-    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-    d = np.maximum(mx - mn, 1e-6)
-    hue = np.where(mx == r, ((g - b) / d) % 6, np.where(mx == g, (b - r) / d + 2, (r - g) / d + 4)) * 60
-    # only grey or beige / brown: Mega Flygon's pale green body (sat ~0.3) was erased with the dust (2026-11-28)
-    cand = (px[..., 3] > 0) & (mx > 0.25) & ((sat < 0.12) | ((sat < 0.45) & (hue >= 15) & (hue <= 60)))
-    outside = px[..., 3] == 0
-    lab, _ = ndimage.label(cand | outside)
-    touching = np.unique(lab[outside])
-    low = np.arange(px.shape[0])[:, None] > px.shape[0] * 0.45
-    px[np.isin(lab, touching[touching > 0]) & cand & low, 3] = 0
+    low = np.arange(px.shape[0])[:, None] > px.shape[0] * 0.78
+    for _ in range(3):
+        rgb = px[..., :3].astype(float) / 255
+        mx, mn = rgb.max(-1), rgb.min(-1)
+        sat = np.where(mx > 0, (mx - mn) / np.maximum(mx, 1e-6), 0)
+        r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+        d = np.maximum(mx - mn, 1e-6)
+        hue = np.where(mx == r, ((g - b) / d) % 6, np.where(mx == g, (b - r) / d + 2, (r - g) / d + 4)) * 60
+        # grey, or dusty beige / brown - Goodra's pale lavender bottom is not dust
+        cand = (px[..., 3] > 0) & (mx > 0.3) & (mx < 0.95) & ((sat < 0.08) | ((sat < 0.22) & (hue >= 15) & (hue <= 60)))
+        outside = px[..., 3] < 30
+        lab, _ = ndimage.label(cand | outside)
+        touching = np.unique(lab[outside])
+        px[np.isin(lab, touching[touching > 0]) & cand & low, 3] = 0
     lab, n = ndimage.label(px[..., 3] > 20)
     if n > 1:  # loose specks of the cloud
         sizes = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
@@ -694,8 +719,10 @@ def storyboard(entry: dict) -> dict:
         if slug:  # Wan breaks this design - animated locally, the art can never change shape
             col = list(TYPE_TINT.get(_types(slug)[-1], ((140, 190, 255), ""))[0])
             stem = Path(who).stem
-            return {"idle": who, "background": bg, "seconds": 5, "color": col,
-                    "mode": "power" if ("-mega" in who or stem.startswith(("fan_mega", "fan_gmax"))) else "idle",
+            mega = "-mega" in who or stem.startswith("fan_mega")
+            return {"idle": who, "background": bg, "seconds": 5, "color": col, **({"rainbow": True} if mega else {}),
+                    "mode": "power" if (mega or who.endswith(("-gmax", "-primal")) or stem.startswith("fan_gmax"))
+                    else "idle",
                     **({"white_in": fade} if fade else {})}
         return {"image": {"poke": who, "background": bg}, "shots": [[prompt, 5]], **({"white_in": fade} if fade else {})}
     evolve = lambda a, b, mega=False: {"evolve": [a, b], "background": bg, "seconds": 3.2, "mega": mega}  # noqa: E731
@@ -993,7 +1020,7 @@ def _qwen_draw(prompt: str, refs: list, provider_ok: bool = False) -> Path:
     return Path(img if isinstance(img, str) else img["path"])
 
 
-def _cutout(src: Path, out: Path) -> Path:
+def _cutout(src: Path, out: Path, crop: bool = True) -> Path:
     """Background removal for the fused art: rembg's "isnet-anime" model (laptop: backend/.cache/u2net, md5
     6f184e75...; GitHub's release download 504'd, the same file is huggingface.co/skytnt/anime-seg isnetis.onnx). The
     border flood fill (_key_flat) cannot cope with a gradient background next to white clothes (Gogeta's pants were
@@ -1002,19 +1029,22 @@ def _cutout(src: Path, out: Path) -> Path:
 
     home = os.environ.setdefault("U2NET_HOME", str(ROOT / ".cache" / "u2net"))
     if not (Path(home) / "isnet-anime.onnx").exists():
-        return _key_flat(src, out)
+        return _key_flat(src, out, crop=crop)
     try:
         from PIL import Image
         from rembg import new_session, remove
     except ImportError:
-        return _key_flat(src, out)
+        return _key_flat(src, out, crop=crop)
     res = remove(Image.open(src).convert("RGB"), session=new_session("isnet-anime"))
+    if not crop:
+        res.save(out)
+        return out
     box = res.getchannel("A").point(lambda v: 255 if v > 16 else 0).getbbox()
     res.crop(box).save(out)
     return out
 
 
-def _key_flat(src: Path, out: Path, tol: int = 38, min_gap: int = 80, gap_tol: int = 12) -> Path:
+def _key_flat(src: Path, out: Path, tol: int = 38, min_gap: int = 80, gap_tol: int = 12, crop: bool = True) -> Path:
     """Cut the creature out of a flat (not pure) background colour: everything near the border's median colour that
     touches the border goes, plus enclosed gaps of that colour (between legs) bigger than min_gap pixels. Small
     saturated details (Arceus's green gems) differ by more than tol and stay. Edge pixels lose the background tint."""
@@ -1051,7 +1081,35 @@ def _key_flat(src: Path, out: Path, tol: int = 38, min_gap: int = 80, gap_tol: i
     o1, o2 = [c for c in range(3) if c != dom]
     rgb[..., dom] = np.where(edge, np.minimum(rgb[..., dom], np.maximum(rgb[..., o1], rgb[..., o2]) + 10), rgb[..., dom])
     res = Image.fromarray(np.dstack([np.clip(rgb, 0, 255), np.asarray(alpha_img)]).astype(np.uint8), "RGBA")
-    res.crop(res.getchannel("A").getbbox()).save(out)
+    (res.crop(res.getchannel("A").getbbox()) if crop else res).save(out)
+    return out
+
+
+def _fan_cut(src: Path, out: Path) -> Path:
+    """Fan Mega / G-Max cutout: the flood-fill cut keeps glowing parts rembg drops (fan G-Max Ampharos' lightning orb),
+    rembg keeps white body parts the flood fill's gap pass punches out (its white belly, 2026-12-06) - keep a pixel
+    when either says it is the creature."""
+    import numpy as np
+    from PIL import Image
+
+    _key_flat(src, out, crop=False)
+    key = Image.open(out).convert("RGBA")
+    tmp = out.with_name(out.stem + "_rembg.png")
+    _cutout(src, tmp, crop=False)
+    rem = Image.open(tmp).convert("RGBA")
+    tmp.unlink(missing_ok=True)
+    if rem.size == key.size:
+        a = np.maximum(np.asarray(key.getchannel("A")), np.asarray(rem.getchannel("A")))
+        from scipy import ndimage
+        lab, n = ndimage.label(a < 128)  # small see-through holes inside the body (a white highlight on the orb)
+        if n:
+            sizes = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
+            border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]])))
+            small = [i + 1 for i, z in enumerate(sizes) if z < a.size * 0.003 and i + 1 not in border]
+            a = np.where(np.isin(lab, small), 255, a)
+        rgb = np.asarray(Image.open(src).convert("RGB"))
+        key = Image.fromarray(np.dstack([rgb, a]).astype(np.uint8), "RGBA")
+    key.crop(key.getchannel("A").point(lambda v: 255 if v > 16 else 0).getbbox()).save(out)
     return out
 
 
@@ -1243,6 +1301,41 @@ def make_fusion(pair: dict, poster, games: dict) -> None:
 
 REVIEW = CACHE / "review_pending.json"
 REJECTED = CACHE / "review_rejected.json"
+# Owner 2026-12-06: "Pokemon evolution banane se pahile dekh lo ki kaisa he uska evolution and koi evolution nahi he to
+# fan made aacha banao". With --review a line is only BUILT once its art sheet (every stage + Mega / Primal / Gigantamax,
+# official or fan-made) was looked at and the line id put in art_approved.json (--art-ok). Before that the run only
+# draws its forms and writes the sheet to CACHE/art_check/<id>.jpg (no Wan clip, no video).
+ART_OK = CACHE / "art_approved.json"
+
+
+def art_sheet(entry: dict) -> Path:
+    """Draw (or load) every form of a line and put them side by side with their names: CACHE/art_check/<id>.jpg."""
+    from PIL import Image, ImageDraw, ImageFont
+
+    e = with_forms(entry)
+    fan = e.get("fan", {})
+    forms = [(x, _name(x)) for x in e["stages"]]
+    forms += [(e["primal"], "Primal (official)")] if e.get("primal") else []
+    forms += [(m, mega_name(m) + " (official)") for m in e.get("megas", [])]
+    forms += [(fan["mega"], "FAN Mega")] if not e.get("megas") and fan.get("mega") else []
+    forms += [(e["gmax"], "G-Max (official)")] if e.get("gmax") else [(fan["gmax"], "FAN G-Max")] if fan.get("gmax") else []
+    tile = 420
+    sheet = Image.new("RGB", (tile * len(forms), tile + 50), (70, 70, 80))
+    draw = ImageDraw.Draw(sheet)
+    try:
+        font = ImageFont.truetype("arial.ttf", 26)
+    except OSError:
+        font = ImageFont.load_default()
+    for i, (who, label) in enumerate(forms):
+        im = _art(who)
+        im.thumbnail((tile - 20, tile - 20))
+        sheet.paste(im, (i * tile + (tile - im.width) // 2, 10 + (tile - 20 - im.height) // 2), im)
+        draw.text((i * tile + 12, tile + 8), label, fill=(255, 255, 255), font=font)
+    out = CACHE / "art_check" / f"{entry['id']}.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out, quality=88)
+    log.info("   art sheet %s", out)
+    return out
 
 
 def _ids(path: Path) -> list[str]:
@@ -1347,6 +1440,8 @@ def main() -> None:
     parser.add_argument("--review", action="store_true", help="build new evolution lines but post nothing")
     parser.add_argument("--post-approved", metavar="IDS", help="comma list of reviewed lines to post now")
     parser.add_argument("--reject", metavar="IDS", help="comma list of reviewed lines the owner rejected")
+    parser.add_argument("--art-sheet", metavar="IDS", help="draw the forms of these lines and write their art sheets, build nothing")
+    parser.add_argument("--art-ok", metavar="IDS", help="comma list of lines whose art sheet was checked - --review builds only these")
     args = parser.parse_args()
     queue = json.loads(QUEUE.read_text(encoding="utf-8"))
     pairs = [p for fam in FAMILIES for p in load_pairs(fam)]
@@ -1363,6 +1458,13 @@ def main() -> None:
                         handlers=[logging.FileHandler(log_dir / f"pokemon-{date.today()}.log", encoding="utf-8"), logging.StreamHandler()])
     for noisy in ("httpx", "httpcore", "googleapiclient.discovery_cache"):
         logging.getLogger(noisy).setLevel(logging.WARNING)
+    if args.art_ok:
+        _set_ids(ART_OK, _ids(ART_OK) + [x.strip() for x in args.art_ok.split(",") if x.strip()])
+        log.info("art approved: %s", args.art_ok)
+    if args.art_sheet:
+        for lid in [x.strip() for x in args.art_sheet.split(",") if x.strip()]:
+            art_sheet(next(e for e in queue if e["id"] == lid))
+        return
     poster = dj.Poster()
     games = dj._load(dj.GAME_MANIFEST)
 
@@ -1403,7 +1505,23 @@ def main() -> None:
             log.exception("   %s failed", lid)
             dj.HEALTH["build_failed"] += 1
     held = set(_ids(REVIEW)) | set(_ids(REJECTED))  # waiting for the owner / turned down: no new build
-    evos = [("evo", e) for e in queue if f"poke-{e['id']}" not in games and e["id"] not in held][: args.max_shorts]
+    todo = [e for e in queue if f"poke-{e['id']}" not in games and e["id"] not in held]
+    if args.review:  # only lines whose art was checked; the next unchecked ones get their forms drawn + a sheet
+        art_ok = set(_ids(ART_OK))
+        for e in [e for e in todo if e["id"] not in art_ok][: args.max_shorts]:
+            sheet = CACHE / "art_check" / f"{e['id']}.jpg"
+            if sheet.exists():
+                continue
+            try:
+                art_sheet(e)
+                log.info("   %s: art drawn - waiting for the art check (--art-ok %s)", e["id"], e["id"])
+            except fv.QuotaExhausted as exc:
+                log.info("   free GPU quota used up while drawing art (%s)", str(exc)[:120])
+                break
+            except Exception:
+                log.exception("   art for %s failed", e["id"])
+        todo = [e for e in todo if e["id"] in art_ok]
+    evos = [("evo", e) for e in todo][: args.max_shorts]
     fusions = []
     for fam, cap in (("pokemon", args.max_fusions), ("pal", args.max_pal_fusions), ("dbz", args.max_dbz_fusions)):
         k = FAMILIES[fam]["key"]

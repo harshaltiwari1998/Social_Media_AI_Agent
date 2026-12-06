@@ -68,7 +68,10 @@ FB_MAIN_PAUSED = True
 # 2026-11-25 the owner chose the Page again for the daily rashifal (after review) - the only thing that still goes there
 # 2026-11-26 the owner added Hindi movie shorts ("Hindi movies and rashifal") - still only after the owner's review
 # 2026-12-04 the owner added the Payana Museum shorts (CineAI YouTube + AI Trend Poster Instagram / Facebook)
-FB_MAIN_ALLOWED = ("custom:rashifal-", "custom:movie-", "custom:carmuseum-")
+# 2026-12-06 owner: "Facebook ... AI Trends wala usme mujhe only Rashifal and faladesh ke videos hi upload hona chahiye, ye
+# movies and other chize nahi" - the Page becomes a rashifal-only Page (movie / museum shorts get skip:fb-paused there;
+# CineAI YouTube and the Instagram account are not changed by this)
+FB_MAIN_ALLOWED = ("custom:rashifal-",)
 
 
 def fb_main_allowed(trend_id: str) -> bool:

@@ -468,7 +468,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
 - Payana Museum shorts (owner's own phone videos of 14 Nov, `F:/AI AGENT/VID20261114*.mp4`): `.cache/carmuseum_specs.py` (25
   shorts, English text, original sound, facts from the museum boards / Wikipedia), `.cache/carmuseum_build.py`, approved by
   the owner 2026-11-16 (`carmuseum_out/approved.txt`), posted by `.cache/carmuseum_post.py <n>` to Instagram + gaming Facebook
-  (2 a day there, `custom:carmuseum-` in `store.FB_GAMING_DAILY`) while YouTube is frozen by the strike. Round 2 (owner 2026-12-04: "Add it on a CineAI instead of HarryBeastGaming youtube channel and post in instagram and facebook also"): all 25 go to the CineAI YouTube channel + AI Trend Poster Instagram + Facebook (`custom:carmuseum-` in `store.FB_MAIN_ALLOWED`), 2 a day by the 18:00 task (`carmuseum_post.py 2`, log `logs/carmuseum_post.log` when run by hand); the round-1 gaming Facebook posts were deleted in the Page wipe.
+  (2 a day there, `custom:carmuseum-` in `store.FB_GAMING_DAILY`) while YouTube is frozen by the strike. Round 2 (owner 2026-12-04: "Add it on a CineAI instead of HarryBeastGaming youtube channel and post in instagram and facebook also"): all 25 go to the CineAI YouTube channel + AI Trend Poster Instagram (Facebook too until 2026-12-06, when the Page became rashifal-only), 2 a day by the 18:00 task (`carmuseum_post.py 2`, log `logs/carmuseum_post.log` when run by hand); the round-1 gaming Facebook posts were deleted in the Page wipe.
 - `daily_job.py` picks the lowest-`order` unposted, unexpired spec per slot (`--from-end` takes the
   highest, for manual batches that must not collide with scheduled runs).
   A failed build is not recorded, so the same spec comes back every run: a slot now tries up to 2 more specs (long
@@ -613,7 +613,9 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   5 a day on `youtube_movies` (CineAI) and 5 a day each on `instagram` + `facebook` (AI Trend Poster); the rashifal is not
   counted. An approved video over a cap stays open there and goes up on a later 6-hourly run (approval order). GTA 6 posting
   (`gta6_hourly.py`, `gta6-youtube.yml`) is not touched by these caps.
-  `store.FB_MAIN_ALLOWED` = the rashifal + `custom:movie-` prefixes (the only things posted to the paused main Page).
+  `store.FB_MAIN_ALLOWED` = only the rashifal prefix since 2026-12-06 (owner: "AI Trends wala usme mujhe only Rashifal and
+  faladesh ke videos hi upload hona chahiye, ye movies and other chize nahi"): the AI Trend Poster Facebook Page is a
+  rashifal-only Page; Hindi movie and museum shorts still go to CineAI YouTube + the AI Trend Poster Instagram.
   Evolution text on the queue comes from `pokemon_daily.built_forms` (forms read from the line's storyboard, nothing
   drawn). Before 2026-11-28 the push used the bare queue entry: #1-9 of 26 Nov (Fuecoco ... Turtwig) went up titled
   "Pokemon Evolution Animation" with no Mega / Gigantamax and no fan-made note.
@@ -692,7 +694,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   `gta6_hourly.py --facebook` only once `fb_gaming_backup/deleted.txt` holds every id of `videos_list.json`; shorts in
   best-100 (re-edited) order, then story order, only files still on disk; ids with an old real Facebook id are skipped.
   Pokemon (approved) go through `FB_GAMING_ALWAYS`. Wipe finished 2026-11-28 (all 1,173 deleted) and
-  `FB_GAMING_PAUSED` set to False the same day. Main Page: `FB_MAIN_ALLOWED` now also has `custom:movie-` (Hindi movie shorts after review, `run_cine4`).
+  `FB_GAMING_PAUSED` set to False the same day. Main Page: `FB_MAIN_ALLOWED` also had `custom:movie-` (Hindi movie shorts after review, `run_cine4`) until 2026-12-06 - now rashifal only.
 - **Gaming Facebook Page volume** (owner 2026-11-14): only Pokemon evolutions, fusions (Pokemon / Dragon Ball / Mewtwo
   stones / compilations) and at most 2 own-stream clips a day (IST) go to `facebook_gaming` (GTA 6 launch shorts: 6 a day,
   owner 2026-11-19 - `"gameplay:gta6_"` (all GTA 6 plans together) comes first in `store.FB_GAMING_DAILY`; `merge_state.py` lets a real post
@@ -770,6 +772,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-06 - AI Trend Poster Facebook Page: rashifal only (owner) - movie and museum shorts no longer go there (`store.FB_MAIN_ALLOWED`).
 - 2026-12-06 - GTA 6 Chapter 1: 9 NudeNet-held missions cleared (false alarms), missions 22 + 24 cut and rebuilt; the 4 full-length Chapter 1 videos upload from the laptop, one a day (`.cache/gta6_full_upload.py`, task 14:00); Day 17 long 4 cut again (bent-over rear shot).
 - 2026-12-06 - GTA 6 days 9 + 13-17 strip-checked: more cuts (rear close-ups, chest framing), affected long videos re-rendered; Day 9 long 2-4 were stale wrong renders.
 - 2026-12-06 - Yu-Gi-Oh needs no owner review (owner); batch 3 (`run_ygo3`, 20 videos) frame-checked and added to the 2-a-day drip.

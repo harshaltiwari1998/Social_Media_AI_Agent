@@ -570,7 +570,17 @@
     },
     {
      "start": 4560,
-     "dur": 480,
+     "dur": 360,
+     "label": "Night Ride"
+    },
+    {
+     "start": 4930,
+     "dur": 25,
+     "label": "Night Ride"
+    },
+    {
+     "start": 4985,
+     "dur": 55,
      "label": "Night Ride"
     }
    ]
@@ -596,6 +606,16 @@
    "start": 4436,
    "end": 4446,
    "why": "black screen"
+  },
+  {
+   "start": 4920,
+   "end": 4930,
+   "why": "crouched rear close-up in shorts"
+  },
+  {
+   "start": 4955,
+   "end": 4985,
+   "why": "open jacket over a bra-style top, chest-framed front shots"
   },
   {
    "start": 5040,

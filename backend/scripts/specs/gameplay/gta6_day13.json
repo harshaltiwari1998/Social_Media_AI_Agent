@@ -609,7 +609,12 @@
    "segments": [
     {
      "start": 0,
-     "dur": 125,
+     "dur": 66,
+     "label": "To the Beach"
+    },
+    {
+     "start": 84,
+     "dur": 41,
      "label": "To the Beach"
     },
     {
@@ -689,13 +694,18 @@
      "label": "Lucia's Car"
     },
     {
-     "start": 6005,
-     "dur": 410,
+     "start": 6025,
+     "dur": 390,
      "label": "Marked Bills"
     },
     {
      "start": 6520,
-     "dur": 455,
+     "dur": 288,
+     "label": "Bridge Standoff"
+    },
+    {
+     "start": 6820,
+     "dur": 155,
      "label": "Bridge Standoff"
     },
     {
@@ -717,12 +727,22 @@
    "segments": [
     {
      "start": 7500,
-     "dur": 360,
+     "dur": 306,
+     "label": "Motorbike"
+    },
+    {
+     "start": 7816,
+     "dur": 44,
      "label": "Motorbike"
     },
     {
      "start": 8265,
-     "dur": 470,
+     "dur": 53,
+     "label": "Military Truck"
+    },
+    {
+     "start": 8328,
+     "dur": 407,
      "label": "Military Truck"
     },
     {
@@ -732,13 +752,23 @@
     },
     {
      "start": 9300,
-     "dur": 200,
+     "dur": 112,
+     "label": "The Hangar"
+    },
+    {
+     "start": 9420,
+     "dur": 80,
      "label": "The Hangar"
     }
    ]
   }
  ],
  "excluded": [
+  {
+   "start": 66,
+   "end": 84,
+   "why": "beach NPCs in swimwear"
+  },
   {
    "start": 125,
    "end": 200,
@@ -785,9 +815,19 @@
    "why": "armored-truck shootout: bodies on the road"
   },
   {
+   "start": 6005,
+   "end": 6025,
+   "why": "guard lying on the ground, bent-over rear camera climbing into the truck"
+  },
+  {
    "start": 6415,
    "end": 6520,
    "why": "trailer raid: crude subtitle, crouched rear camera"
+  },
+  {
+   "start": 6808,
+   "end": 6820,
+   "why": "crude subtitle line"
   },
   {
    "start": 6975,
@@ -805,9 +845,19 @@
    "why": "narcotics-facility talk, long static rear camera on Lucia"
   },
   {
+   "start": 7806,
+   "end": 7816,
+   "why": "rear camera from below on the ladder"
+  },
+  {
    "start": 7860,
    "end": 8265,
    "why": "warehouse raid: blood and bodies"
+  },
+  {
+   "start": 8318,
+   "end": 8328,
+   "why": "chest close-up of an NPC woman"
   },
   {
    "start": 8735,
@@ -818,6 +868,11 @@
    "start": 9255,
    "end": 9300,
    "why": "bridge jumpers in swimwear, crude line"
+  },
+  {
+   "start": 9412,
+   "end": 9420,
+   "why": "chest-framed close-up of Lucia leaning"
   },
   {
    "start": 9500,

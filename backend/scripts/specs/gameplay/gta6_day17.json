@@ -569,7 +569,12 @@
     },
     {
      "start": 1380,
-     "dur": 420,
+     "dur": 8,
+     "label": "Day Drives"
+    },
+    {
+     "start": 1410,
+     "dur": 390,
      "label": "Day Drives"
     },
     {
@@ -618,12 +623,22 @@
    "segments": [
     {
      "start": 5340,
-     "dur": 305,
+     "dur": 120,
+     "label": "Cops at Night"
+    },
+    {
+     "start": 5490,
+     "dur": 155,
      "label": "Cops at Night"
     },
     {
      "start": 5675,
-     "dur": 270,
+     "dur": 145,
+     "label": "Van and Car"
+    },
+    {
+     "start": 5831,
+     "dur": 114,
      "label": "Van and Car"
     },
     {
@@ -645,7 +660,7 @@
    "segments": [
     {
      "start": 7200,
-     "dur": 35,
+     "dur": 20,
      "label": "Coffee With Mia"
     },
     {
@@ -659,8 +674,13 @@
      "label": "The House"
     },
     {
-     "start": 7925,
-     "dur": 245,
+     "start": 7931,
+     "dur": 29,
+     "label": "Excavator"
+    },
+    {
+     "start": 7974,
+     "dur": 196,
      "label": "Excavator"
     },
     {
@@ -669,8 +689,8 @@
      "label": "The Mansion"
     },
     {
-     "start": 8515,
-     "dur": 340,
+     "start": 8530,
+     "dur": 325,
      "label": "Supercar"
     }
    ]
@@ -681,6 +701,36 @@
    "start": 0,
    "end": 100,
    "why": "Lucia in a low-cut top, chest in frame"
+  },
+  {
+   "start": 145,
+   "end": 153,
+   "why": "bending into the trunk in a short dress"
+  },
+  {
+   "start": 165,
+   "end": 195,
+   "why": "crouched in a short dress"
+  },
+  {
+   "start": 220,
+   "end": 230,
+   "why": "bending into the trunk in a short dress"
+  },
+  {
+   "start": 265,
+   "end": 275,
+   "why": "bending into the trunk in a short dress"
+  },
+  {
+   "start": 355,
+   "end": 370,
+   "why": "crouched in a short dress"
+  },
+  {
+   "start": 385,
+   "end": 395,
+   "why": "bending into the trunk in a short dress"
   },
   {
    "start": 415,
@@ -701,6 +751,11 @@
    "start": 1315,
    "end": 1355,
    "why": "bedroom, Jason in bed"
+  },
+  {
+   "start": 1388,
+   "end": 1410,
+   "why": "rear close-up in a short dress, hallway + trunk"
   },
   {
    "start": 2415,
@@ -733,9 +788,19 @@
    "why": "crude line in the subtitles"
   },
   {
+   "start": 5460,
+   "end": 5490,
+   "why": "crawling through grass in a short dress, rear camera"
+  },
+  {
    "start": 5645,
    "end": 5675,
    "why": "NPCs knocked down on the road"
+  },
+  {
+   "start": 5820,
+   "end": 5831,
+   "why": "crouched beside a car in a short dress"
   },
   {
    "start": 5945,
@@ -763,6 +828,11 @@
    "why": "fight with an NPC"
   },
   {
+   "start": 7220,
+   "end": 7235,
+   "why": "close-up of Mia low-cut top"
+  },
+  {
    "start": 7235,
    "end": 7340,
    "why": "close-ups of Mia's low-cut top"
@@ -778,6 +848,16 @@
    "why": "crouched rear camera, fight, close-ups of Mia's low-cut top"
   },
   {
+   "start": 7925,
+   "end": 7931,
+   "why": "rear close-up in a tight dress"
+  },
+  {
+   "start": 7960,
+   "end": 7974,
+   "why": "bent-over rear close-up at the excavator"
+  },
+  {
    "start": 8170,
    "end": 8235,
    "why": "close-ups of Mia's low-cut top, NPC rear close-up"
@@ -786,6 +866,11 @@
    "start": 8325,
    "end": 8515,
    "why": "mansion break-in: crouched rear close-ups"
+  },
+  {
+   "start": 8515,
+   "end": 8530,
+   "why": "bent-over rear close-up in the garage"
   }
  ]
 }

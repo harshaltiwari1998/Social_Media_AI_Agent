@@ -483,8 +483,8 @@
    "thumb_text": "GTA 6 - Raul's Job",
    "segments": [
     {
-     "start": 165,
-     "dur": 430,
+     "start": 173,
+     "dur": 422,
      "label": "Meeting Raul"
     },
     {
@@ -494,7 +494,12 @@
     },
     {
      "start": 1150,
-     "dur": 115,
+     "dur": 7,
+     "label": "We Passed the Test"
+    },
+    {
+     "start": 1165,
+     "dur": 100,
      "label": "We Passed the Test"
     }
    ]
@@ -511,7 +516,12 @@
     },
     {
      "start": 1948,
-     "dur": 347,
+     "dur": 94,
+     "label": "Mangrove Search"
+    },
+    {
+     "start": 2050,
+     "dur": 245,
      "label": "Mangrove Search"
     },
     {
@@ -538,12 +548,22 @@
     },
     {
      "start": 3212,
-     "dur": 403,
+     "dur": 21,
+     "label": "Zorrusso"
+    },
+    {
+     "start": 3241,
+     "dur": 374,
      "label": "Zorrusso"
     },
     {
      "start": 3625,
-     "dur": 410,
+     "dur": 270,
+     "label": "Find Halifax"
+    },
+    {
+     "start": 3915,
+     "dur": 120,
      "label": "Find Halifax"
     }
    ]
@@ -608,6 +628,11 @@
    "why": "low rear camera on the stairs"
   },
   {
+   "start": 165,
+   "end": 173,
+   "why": "chest-framed close-up, Lucia in tube top"
+  },
+  {
    "start": 595,
    "end": 612,
    "why": "wounded cop with blood"
@@ -616,6 +641,11 @@
    "start": 1135,
    "end": 1150,
    "why": "subtitle: ripping off coke dealers"
+  },
+  {
+   "start": 1157,
+   "end": 1165,
+   "why": "chest-framed close-up, tube top"
   },
   {
    "start": 1265,
@@ -633,6 +663,11 @@
    "why": "slur in the subtitles"
   },
   {
+   "start": 1363,
+   "end": 1376,
+   "why": "chest-framed close-up, tube top"
+  },
+  {
    "start": 1385,
    "end": 1395,
    "why": "NPC lying on the road"
@@ -641,6 +676,11 @@
    "start": 1935,
    "end": 1948,
    "why": "NPC lying on the ground"
+  },
+  {
+   "start": 2042,
+   "end": 2050,
+   "why": "chest-framed close-up, tube top"
   },
   {
    "start": 2295,
@@ -673,14 +713,29 @@
    "why": "rear close-up"
   },
   {
+   "start": 3233,
+   "end": 3241,
+   "why": "chest-framed close-up, tube top"
+  },
+  {
    "start": 3615,
    "end": 3625,
    "why": "crude line in the subtitles"
   },
   {
+   "start": 3895,
+   "end": 3915,
+   "why": "bent-over rear close-up after the SUV rollover"
+  },
+  {
    "start": 4035,
    "end": 4045,
    "why": "crude sexual line in the subtitles"
+  },
+  {
+   "start": 4082,
+   "end": 4090,
+   "why": "NPC in swimwear"
   },
   {
    "start": 4225,
@@ -736,6 +791,11 @@
    "start": 6565,
    "end": 6612,
    "why": "garage in the tube top"
+  },
+  {
+   "start": 6612,
+   "end": 6618,
+   "why": "Lucia in only the tube top"
   },
   {
    "start": 6685,

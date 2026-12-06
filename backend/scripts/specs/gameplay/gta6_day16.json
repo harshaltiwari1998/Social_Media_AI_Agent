@@ -615,7 +615,12 @@
    "segments": [
     {
      "start": 6880,
-     "dur": 255,
+     "dur": 51,
+     "label": "Trailer Thefts"
+    },
+    {
+     "start": 7033,
+     "dur": 102,
      "label": "Trailer Thefts"
     },
     {
@@ -758,6 +763,11 @@
    "why": "fishnet top on foot, Tyrone's apartment, shirtless man"
   },
   {
+   "start": 5100,
+   "end": 5143,
+   "why": "crouched rear camera at the pawn shop back door"
+  },
+  {
    "start": 5145,
    "end": 5155,
    "why": "crude line"
@@ -768,6 +778,11 @@
    "why": "crouched rear camera"
   },
   {
+   "start": 5185,
+   "end": 5230,
+   "why": "safe cracking: crouched / bent-over rear camera"
+  },
+  {
    "start": 5440,
    "end": 5490,
    "why": "burned man at the ambulance"
@@ -776,6 +791,11 @@
    "start": 5555,
    "end": 5610,
    "why": "chest-framed front shots"
+  },
+  {
+   "start": 6931,
+   "end": 7033,
+   "why": "trailer theft: bent-over rear close-ups"
   },
   {
    "start": 7135,
@@ -796,6 +816,11 @@
    "start": 7810,
    "end": 7820,
    "why": "chest framing"
+  },
+  {
+   "start": 7820,
+   "end": 7845,
+   "why": "back room: crouched rear camera, chest framing from above"
   },
   {
    "start": 7845,

@@ -341,7 +341,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `_frames` folder was stale) - those renders are in `gta6_day9/_wrong_v1/` (never posted); rescanned and replanned
   2026-12-03 (93 shorts + 4 long; male strip show / Jason in a thong 1:24-1:42 cut). Before planning, check that
   `_frames` holds as many frames as the recording is long (2 a second). None of days 8-17 is posted - all wait for the
-  owner's review.
+  owner's review. Day 9's long 2-4 were still the `_wrong_v1` files after the replan (`build` skips an existing
+  `long_N.mp4`, so copying old renders aside is not enough - move or delete them); found 2026-12-06 and re-rendered.
+  Strip checks of days 13-17 + 9 (2026-12-06) also cut crouched / bent-over rear close-ups in short dresses / shorts,
+  chest-framed tube-top / open-jacket shots and Mia's low-cut top from the long videos (the builder ignores `excluded` -
+  long segments that touch a cut are split by hand and re-rendered); the outfits themselves (crop tops, tube top under a
+  shrug, short tight dress) are an `ask` for the owner in `_review_holds.json`.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`
   (white "GTA" + "VI" in a Vice City sunset gradient with a pink glow - our own design, not Rockstar's trademarked logo)
   replaces the red text badge on every short whose plan game is in `LOGOS`. `.cache/gta6_relogo.py` re-renders the shorts not
@@ -750,6 +755,7 @@ All gaming workflows share the `daily-gaming` concurrency group (never two write
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-06 - GTA 6 days 9 + 13-17 strip-checked: more cuts (rear close-ups, chest framing), affected long videos re-rendered; Day 9 long 2-4 were stale wrong renders.
 - 2026-12-06 - Yu-Gi-Oh needs no owner review (owner); batch 3 (`run_ygo3`, 20 videos) frame-checked and added to the 2-a-day drip.
 - 2026-12-04 - Official G-Max forms are animated locally (`_local_anim`: any `-gmax` slug): Wan turned G-Max Cinderace into a horned demon and G-Max Inteleon into a Godzilla. Grookey / Scorbunny / Sobble approved by Claude (owner: no approval needed for evolutions + CineAI on 4 Dec), #71-73.
 - 2026-12-04 - Payana Museum shorts round 2: CineAI YouTube + AI Trend Poster Instagram + Facebook, 2 a day (owner).

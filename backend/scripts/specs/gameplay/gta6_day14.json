@@ -450,8 +450,8 @@
    "thumb_text": "GTA 6 - Nightblade",
    "segments": [
     {
-     "start": 2235,
-     "dur": 470,
+     "start": 2245,
+     "dur": 460,
      "label": "Western Nightblade"
     },
     {
@@ -473,13 +473,8 @@
    "segments": [
     {
      "start": 4705,
-     "dur": 270,
+     "dur": 260,
      "label": "Town Drive"
-    },
-    {
-     "start": 5040,
-     "dur": 55,
-     "label": "Respray"
     },
     {
      "start": 5105,
@@ -536,6 +531,11 @@
    "why": "Final Chapter bar raid: drugs, crouched stealth, bodies"
   },
   {
+   "start": 2235,
+   "end": 2245,
+   "why": "bodies on the floor after the bar raid"
+  },
+  {
    "start": 2705,
    "end": 2760,
    "why": "outfit change into a bikini top"
@@ -574,6 +574,11 @@
    "start": 4565,
    "end": 4705,
    "why": "deliveries in a bikini top"
+  },
+  {
+   "start": 4965,
+   "end": 5105,
+   "why": "Lucia in a bikini top, bare back in the light"
   },
   {
    "start": 4975,

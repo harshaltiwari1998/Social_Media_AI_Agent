@@ -1,0 +1,46 @@
+{
+    "id": "king-100-nagarjuna-24-december",
+    "category": "movies",
+    "slot": "movie_new",
+    "order": 75,
+    "expires": "2026-12-24",
+    "headline": "King 100 24 December",
+    "title": "King 100 Nagarjuna Release 24 December 2026 | Movie News Hindi",
+    "video_script": "Nagarjuna की 100वीं film King 100 24 December 2026 को theatres में आ रही है. इसे Ra Karthik ने direct किया है और Annapurna Studios ने बनाया है. उसी दिन Shah Rukh Khan की King और Mohanlal की Athimanoharam भी आ रही हैं. आप कौन सी देखोगे? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Nagarjuna (actor)",
+            "label": "King 100"
+        },
+        {
+            "image": "wiki:Nagarjuna (actor)",
+            "fact": "Release date",
+            "sub": "24 December 2026"
+        },
+        {
+            "image": "wiki:Nagarjuna (actor)",
+            "fact": "Nagarjuna",
+            "sub": "100th film"
+        },
+        {
+            "image": "wiki:Nagarjuna (actor)",
+            "fact": "Director",
+            "sub": "Ra Karthik"
+        }
+    ],
+    "description": "Nagarjuna ki 100vi film King 100 24 December 2026 ko release hogi. Sources: Hollywood Reporter India, Filmy Focus.",
+    "hashtags": [
+        "King100",
+        "Nagarjuna",
+        "MovieNews"
+    ],
+    "tags": [
+        "King 100",
+        "Nagarjuna",
+        "Ra Karthik",
+        "Telugu",
+        "December 2026",
+        "movie news Hindi"
+    ],
+    "joke": "Christmas पर तीन बड़ी films एक साथ, और टिकट खिड़की पर भीड़ भी तीन गुना."
+}

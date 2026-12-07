@@ -1,0 +1,46 @@
+{
+    "id": "tropico-7-january-28",
+    "slot": "new",
+    "order": 78,
+    "expires": "2027-01-28",
+    "headline": "Tropico 7 launches January 28",
+    "title": "Tropico 7 | Release Date Jan 28 | Gaming News",
+    "video_script": "Tropico 7 launches on January twenty eighth, twenty twenty seven. Publisher Kalypso Media lists PC, Xbox Series X and S, PlayStation 5 and Nintendo Switch 2, and the game is coming to Game Pass. Gaming Minds Studios is the developer. Players who pre-order the Deluxe Edition get access forty eight hours before launch. Will you rule your own island? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:1853440:1",
+            "label": "Tropico 7"
+        },
+        {
+            "image": "steam:1853440:2",
+            "fact": "Jan 28, 2027",
+            "sub": "PC, Xbox, PS5, Switch 2"
+        },
+        {
+            "image": "steam:1853440:3",
+            "fact": "Coming to Game Pass",
+            "sub": "Kalypso Media"
+        },
+        {
+            "image": "steam:1853440:4",
+            "fact": "Deluxe Edition",
+            "sub": "48 hours early access"
+        }
+    ],
+    "description": "Tropico 7 launches January 28, 2027 on PC, Xbox Series X and S, PS5 and Switch 2. Sources: Kalypso Media, Steam.",
+    "hashtags": [
+        "Tropico7",
+        "CityBuilder",
+        "Gaming"
+    ],
+    "tags": [
+        "Tropico 7",
+        "Kalypso Media",
+        "Gaming Minds",
+        "city builder",
+        "Game Pass",
+        "Switch 2",
+        "January 2027"
+    ],
+    "joke": "El Presidente promises everything, which is exactly why the budget never works."
+}

@@ -1,0 +1,46 @@
+{
+    "id": "king-srk-24-december",
+    "category": "movies",
+    "slot": "movie_new",
+    "order": 70,
+    "expires": "2026-12-24",
+    "headline": "King 24 December ko",
+    "title": "King Shah Rukh Khan Release 24 December 2026 | Movie News Hindi",
+    "video_script": "Shah Rukh Khan की film King 24 December 2026 को theatres में आ रही है. इसे Siddharth Anand ने direct किया है और इसमें Suhana Khan भी हैं. Film Hindi के साथ Tamil, Telugu, Kannada और Malayalam में भी आएगी. आप पहले दिन देखोगे? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:King (2026 film)",
+            "label": "King"
+        },
+        {
+            "image": "wiki:King (2026 film)",
+            "fact": "Release date",
+            "sub": "24 December 2026"
+        },
+        {
+            "image": "wiki:Shah Rukh Khan",
+            "fact": "Shah Rukh Khan",
+            "sub": "Lead role"
+        },
+        {
+            "image": "wiki:King (2026 film)",
+            "fact": "Director",
+            "sub": "Siddharth Anand"
+        }
+    ],
+    "description": "Shah Rukh Khan ki film King 24 December 2026 ko release hogi, director Siddharth Anand. Sources: Esquire India, Siasat.",
+    "hashtags": [
+        "King",
+        "ShahRukhKhan",
+        "MovieNews"
+    ],
+    "tags": [
+        "King",
+        "Shah Rukh Khan",
+        "Siddharth Anand",
+        "Suhana Khan",
+        "December 2026",
+        "movie news Hindi"
+    ],
+    "joke": "King नाम है तो पहले दिन की टिकट के लिए भी लाइन राजा जैसी ही लगेगी."
+}

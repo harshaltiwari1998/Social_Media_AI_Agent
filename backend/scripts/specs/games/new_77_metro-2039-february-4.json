@@ -1,0 +1,47 @@
+{
+    "id": "metro-2039-february-4",
+    "slot": "new",
+    "order": 77,
+    "expires": "2027-02-04",
+    "headline": "Metro 2039 launches February 4",
+    "title": "Metro 2039 | Release Date Feb 4 | Gaming News",
+    "video_script": "Metro 2039 launches on February fourth, twenty twenty seven, on PlayStation 5, Xbox Series X and S, and PC. Publisher Deep Silver and developer four A Games say the game has gone gold on all platforms, so development is finished. Console players get a sixty frames per second performance mode at launch. Some regions in Asia and Oceania get the game a day later, on February fifth. Are you ready to go back underground? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:2590240:1",
+            "label": "Metro 2039"
+        },
+        {
+            "image": "steam:2590240:2",
+            "fact": "Feb 4, 2027",
+            "sub": "PS5, Xbox Series X and S, PC"
+        },
+        {
+            "image": "steam:2590240:3",
+            "fact": "Gone gold",
+            "sub": "Ready for launch"
+        },
+        {
+            "image": "steam:2590240:4",
+            "fact": "60 FPS mode on consoles",
+            "sub": "Some regions get it Feb 5"
+        }
+    ],
+    "description": "Metro 2039 launches February 4, 2027 on PS5, Xbox Series X and S and PC, and has gone gold. Sources: Deep Silver, Notebookcheck.",
+    "hashtags": [
+        "Metro2039",
+        "4AGames",
+        "Gaming"
+    ],
+    "tags": [
+        "Metro 2039",
+        "4A Games",
+        "Deep Silver",
+        "release date",
+        "PS5",
+        "Xbox",
+        "PC",
+        "February 2027"
+    ],
+    "joke": "The Metro always has a delay, but this time it is only the game that is not delayed."
+}

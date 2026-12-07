@@ -1,0 +1,46 @@
+{
+    "id": "train-mysskin-3-day-6-crore",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 57,
+    "expires": "2026-12-28",
+    "headline": "Train 3 din mein 6 crore",
+    "title": "Train Tamil 3 Din Box Office Vijay Sethupathi | Movie Box Office Hindi",
+    "video_script": "Vijay Sethupathi की Tamil film Train 4 December 2026 को आई थी, इसे Mysskin ने direct किया है. Sacnilk के मुताबिक 3 दिन में India net करीब 6 करोड़ 28 लाख रुपये हुआ है, जबकि TrackTollywood ने करीब 5 करोड़ 58 लाख बताए. Sunday को Tamil occupancy 25 percent से कम रही. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Train (2026 film)",
+            "label": "Train - box office"
+        },
+        {
+            "image": "wiki:Train (2026 film)",
+            "fact": "3 din - lagbhag 5.6 se 6.3 crore",
+            "sub": "India net, 6 December"
+        },
+        {
+            "image": "wiki:Train (2026 film)",
+            "fact": "Sunday - lagbhag 2.13 crore",
+            "sub": "Sacnilk"
+        },
+        {
+            "image": "wiki:Train (2026 film)",
+            "fact": "Director Mysskin",
+            "sub": "Vijay Sethupathi lead"
+        }
+    ],
+    "description": "Train ne 3 din mein India mein lagbhag 5.6 se 6.3 crore net kamaye (6 December 2026). Sources: Sacnilk, TrackTollywood.",
+    "hashtags": [
+        "Train",
+        "VijaySethupathi",
+        "BoxOffice"
+    ],
+    "tags": [
+        "Train",
+        "Vijay Sethupathi",
+        "Mysskin",
+        "Tamil",
+        "box office",
+        "movie review Hindi"
+    ],
+    "joke": "Train समय पर आई, अब देखना है कि कमाई भी समय पर पटरी पर आती है या नहीं."
+}

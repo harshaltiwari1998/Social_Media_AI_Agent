@@ -13908,5 +13908,111 @@
       },
       "forms": true
     }
+  },
+  "deal-steam-deal-1217060-45": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1217060-45.json",
+    "video": "F:\\AI AGENT\\run_deals_20261207\\videos\\short-41900aac.mp4",
+    "data": {
+      "id": "deal-steam-deal-1217060-45",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "Gunfire Reborn 45% OFF on Steam | Now Rs 477 | Steam Deal Dec 8",
+      "video_script": "Today's Steam Midweek Deal is Gunfire Reborn at 45 percent off, down from 869 rupees to just 477 rupees. Gunfire Reborn is a level-based adventure game featuring FPS, Roguelite and RPG. Players can control heroes with various abilities to experience diverse Build gameplay, use various weapons to explore procedurally-generated levels. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/2d08f9361140dbcce54866752797ee9ad9c41ff5/header_alt_assets_0.jpg?t=1796642467",
+          "label": "Gunfire Reborn"
+        },
+        {
+          "image": "steam:1217060:0",
+          "fact": "-45%  Rs 477",
+          "sub": "was Rs 869"
+        },
+        {
+          "image": "steam:1217060:1",
+          "fact": "Action + Adventure + Indie",
+          "sub": "Gunfire Reborn Studio"
+        },
+        {
+          "image": "steam:1217060:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is Gunfire Reborn at 45 percent off, down from 869 rupees to just 477 rupees.\nhttps://store.steampowered.com/app/1217060\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 8 2026, 01:08 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Gunfire Reborn",
+        "Gunfire Reborn sale",
+        "Gunfire Reborn price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-2133760-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-2133760-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261207\\videos\\short-cfe56005.mp4",
+    "data": {
+      "id": "deal-steam-deal-2133760-40",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "Tiny Bookshop 40% OFF on Steam | Now Rs 528 | Steam Deal Dec 8",
+      "video_script": "Today's Steam Midweek Deal is Tiny Bookshop at 40 percent off, down from 880 rupees to just 528 rupees. Leave everything behind and open a tiny bookshop by the sea in this cozy narrative management game. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/519031e524f64d61ea58b75df39dccfe31b68834/header.jpg?t=1796667829",
+          "label": "Tiny Bookshop"
+        },
+        {
+          "image": "steam:2133760:0",
+          "fact": "-40%  Rs 528",
+          "sub": "was Rs 880"
+        },
+        {
+          "image": "steam:2133760:1",
+          "fact": "Casual + Indie + RPG",
+          "sub": "neoludic games"
+        },
+        {
+          "image": "steam:2133760:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is Tiny Bookshop at 40 percent off, down from 880 rupees to just 528 rupees.\nhttps://store.steampowered.com/app/2133760\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 8 2026, 01:08 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Tiny Bookshop",
+        "Tiny Bookshop sale",
+        "Tiny Bookshop price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

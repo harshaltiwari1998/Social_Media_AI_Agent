@@ -816,6 +816,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-08 - Weepinbell + Victreebel animated locally (`LOCAL_ANIM`: Wan gave them legs and turned Weepinbell to the camera); Bellsprout rebuilt, Bellsprout + Rookidee approved (#101-102).
 - 2026-12-08 - GTA 6 Instagram + gaming Facebook post from GitHub (`gta6-youtube.yml` -> `gta6_youtube_cloud.py social`), same pace as before; laptop GTA 6 posting off (hourly task only relogo + push-long, FB Daily task disabled); long branch keeps each platform's next videos.
 - 2026-12-08 - Deleted (owner): the full Chapter 1 Story / Free Roam / Highlights renders (41 GB, upload disabled), the pre-cut Story + missions 22/24 (`_old_before_cut`, 23 GB), day 9 `_wrong_v1` (7.3 GB) + 76 posted GTA 6 clips and 29 posted run-folder videos (checked on YouTube + Instagram, 5.2 GB); review #94-100 approved.
 - 2026-12-08 - All laptop pipeline tasks run one at a time through `.cache/one_at_a_time.py` (shared lock, low CPU priority); tasks were paused 7 Dec evening and re-enabled with it.

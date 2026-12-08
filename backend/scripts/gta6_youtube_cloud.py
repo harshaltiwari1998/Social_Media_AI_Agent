@@ -64,7 +64,7 @@ def _git(*args: str, cwd: Path) -> str:
     return subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True).stdout
 
 
-def push(n: int) -> None:
+def push(n: int, if_low: int | None = None) -> None:
     run = REPO.parent / "run_gta6"
     out = REPO.parent / "gameplay_out"
     os.environ["MEDIA_OUTPUT_DIR"] = str(run)
@@ -96,6 +96,26 @@ def push(n: int) -> None:
     queue = json.loads(queue_file.read_text(encoding="utf-8")) if queue_file.exists() else []
     have = {q["tid"] for q in queue}
     (wt / "shorts").mkdir(exist_ok=True)
+    if if_low is not None:
+        # laptop hourly top-up (2026-12-08: the queue ran dry - YouTube + Instagram had no GTA 6 short left on GitHub)
+        import sqlite3
+        _git("fetch", "-q", "origin", "gaming-state", cwd=REPO)
+        state = Path(tempfile.mkdtemp()) / "state.sqlite3"
+        state.write_bytes(subprocess.run(["git", "show", "origin/gaming-state:pipeline_store.sqlite3"], cwd=REPO,
+                                         check=True, capture_output=True).stdout)
+        done: dict[str, set] = {"youtube": set(), IG: set()}
+        for db in (state, run / "pipeline_store.sqlite3"):
+            c = sqlite3.connect(db)
+            for tid, pl, pid in c.execute("select trend_id, platform, post_id from posted_trends where platform in "
+                                          "('youtube', ?) and trend_id like 'gameplay:gta6_%'", (IG,)):
+                if pid and pid != store.HOLD and not pid.startswith("hold:"):
+                    done[pl].add(tid)
+            c.close()
+        left = {p: sum(1 for q in queue if q["tid"] not in done[p]) for p in done}
+        need = {p for p in done if left[p] < if_low}  # each platform posts from the same queue at its own pace
+        print(f"shorts waiting on {BRANCH}: youtube {left['youtube']}, instagram {left[IG]}", flush=True)
+        if not need:
+            return
 
     added, size = 0, 0
 
@@ -118,7 +138,11 @@ def push(n: int) -> None:
                 break
             tid = f"gameplay:{name}:short{k:02d}"
             video = out / name / f"short_{k:02d}.mp4"
-            if tid in have or not video.exists() or not yt_open(store, tid):
+            if tid in have or not video.exists():
+                continue
+            if if_low is None and not yt_open(store, tid):
+                continue
+            if if_low is not None and not any(tid not in done[p] for p in need):
                 continue
             if f"{k:02d}" not in with_logo and not gc.has_official_logo(video):
                 continue
@@ -675,7 +699,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["push", "post", "push-long", "post-long", "v2-sync", "social"])
     ap.add_argument("n", type=int, nargs="?", default=1)
-    ap.add_argument("--if-low", type=int, default=2, help="push-long: only when fewer than this many wait on GitHub")
+    ap.add_argument("--if-low", type=int, default=None, help="push / push-long: only when fewer than this many wait on GitHub")
     a = ap.parse_args()
-    {"push": lambda: push(a.n), "post": lambda: post(a.n), "push-long": lambda: push_long(a.n, a.if_low),
+    {"push": lambda: push(a.n, a.if_low), "post": lambda: post(a.n),
+     "push-long": lambda: push_long(a.n, 2 if a.if_low is None else a.if_low),
      "post-long": post_long, "v2-sync": v2_sync, "social": social}[a.mode]()

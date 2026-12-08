@@ -3320,5 +3320,57 @@
   ],
   "preview": "previews/100.mp4",
   "added": "2026-12-08 06:19"
+ },
+ {
+  "n": 101,
+  "trend_id": "custom:motion-poke-rookidee",
+  "kind": "short",
+  "text": "Rookidee Evolves Into Corvisquire and Corviknight | Mega, Dynamax and Gigantamax What If\n\nRookidee to Corvisquire to Corviknight, then Mega Corviknight, Dynamax Corviknight, Gigantamax Corviknight - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Mega Corviknight. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: DEAF KEV - Invincible [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/invincible\n\n#Pokemon #PokemonEvolution #Corviknight #Gigantamax #Shorts",
+  "tags": [
+   "Rookidee",
+   "Corvisquire",
+   "Corviknight",
+   "Mega Corviknight",
+   "Dynamax Corviknight",
+   "Gigantamax Corviknight",
+   "Rookidee evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "flying type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "rookidee",
+   "stages": [
+    "rookidee",
+    "corvisquire",
+    "corviknight"
+   ],
+   "type": "flying",
+   "megas": [],
+   "gmax": "corviknight-gmax",
+   "primal": null,
+   "fan": {
+    "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_corviknight.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/101.mp4"
+  ],
+  "light": [
+   "videos/101.light.mp4"
+  ],
+  "preview": "previews/101.mp4",
+  "added": "2026-12-08 20:37"
  }
 ]

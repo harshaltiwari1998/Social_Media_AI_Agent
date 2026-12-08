@@ -573,7 +573,9 @@ def main() -> None:
     if args.week or args.month:
         settings.tts_voice = "hi-IN-SwaraNeural"
         if args.week:
-            start = (today + timedelta(days=7 - today.weekday()) if args.week == "next"
+            # "next" = the coming Monday. On a Monday it is TODAY: the Sunday task runs late when the laptop was off
+            # (2026-12-07 it started Monday 19:58 and was making 14-20 Dec instead of 7-13 Dec).
+            start = (today + timedelta(days=(7 - today.weekday()) % 7) if args.week == "next"
                      else date.fromisoformat(args.week))
             kind = "week"
         else:

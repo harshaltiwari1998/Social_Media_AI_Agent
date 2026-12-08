@@ -74,6 +74,46 @@ async def _synthesize_narration(text: str, output_path: Path) -> list[_Word]:
     return words
 
 
+class _GpuVoiceLock:
+    """One owner-voice model on the GPU at a time (2026-12-07: after the laptop woke up, 4 catch-up tasks - CineAI,
+    daily + weekly rashifal, Yu-Gi-Oh re-voice - loaded Chatterbox together on the 4 GB RTX 3050; the laptop lagged and
+    one run crashed with 0xC0000005). A byte lock on tools/voice/gpu.lock, taken here in the caller so the wait does not
+    count against the subprocess timeout. Windows frees the lock when the holding process dies."""
+
+    def __enter__(self):
+        try:
+            import msvcrt
+        except ImportError:  # CI / Linux: no owner voice there anyway
+            self.f = None
+            return self
+        path = Path(settings.owner_voice_python).resolve().parents[2] / "gpu.lock"
+        self.f = open(path, "a+b")
+        waited = 0.0
+        while True:
+            try:
+                self.f.seek(0)
+                msvcrt.locking(self.f.fileno(), msvcrt.LK_NBLCK, 1)
+                break
+            except OSError:
+                if waited == 0:
+                    logger.info("owner voice: waiting for the GPU (another voice job is running)")
+                time.sleep(5)
+                waited += 5
+        if waited:
+            logger.info("owner voice: got the GPU after %.0f s", waited)
+        return self
+
+    def __exit__(self, *exc):
+        if self.f:
+            import msvcrt
+
+            try:
+                self.f.seek(0)
+                msvcrt.locking(self.f.fileno(), msvcrt.LK_UNLCK, 1)
+            finally:
+                self.f.close()
+
+
 def _to_owner_voice(audio_path: Path) -> None:
     """Replace audio_path (edge-tts mp3) with the same narration in the owner's voice (scripts/owner_voice.py,
     Chatterbox VC in its own venv). Same length, so the word timings stay valid. Fails loudly: with OWNER_VOICE on,
@@ -84,8 +124,9 @@ def _to_owner_voice(audio_path: Path) -> None:
 
     script = Path(__file__).resolve().parents[2] / "scripts" / "owner_voice.py"
     wav = audio_path.with_suffix(".owner.wav")
-    subprocess.run([settings.owner_voice_python, str(script), str(audio_path), str(wav), settings.owner_voice_ref],
-                   check=True, capture_output=True, timeout=900)
+    with _GpuVoiceLock():
+        subprocess.run([settings.owner_voice_python, str(script), str(audio_path), str(wav), settings.owner_voice_ref],
+                       check=True, capture_output=True, timeout=900)
     tmp = audio_path.with_suffix(".owner" + audio_path.suffix)
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "192k",
                     str(tmp)], check=True)
@@ -106,8 +147,9 @@ def _owner_voice_hindi(text: str, audio_path: Path) -> list[_Word]:
     txt = audio_path.with_suffix(".owner.txt")
     wav = audio_path.with_suffix(".owner.wav")
     txt.write_text(text, encoding="utf-8")
-    subprocess.run([settings.owner_voice_python, str(script), "--tts", "hi", str(txt), str(wav), settings.owner_voice_ref],
-                   check=True, capture_output=True, timeout=1800)
+    with _GpuVoiceLock():
+        subprocess.run([settings.owner_voice_python, str(script), "--tts", "hi", str(txt), str(wav),
+                        settings.owner_voice_ref], check=True, capture_output=True, timeout=1800)
     timing = json.loads(Path(str(wav) + ".json").read_text(encoding="utf-8"))
     words: list[_Word] = []
     for sentence, start, end in timing:

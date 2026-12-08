@@ -1,5 +1,9 @@
-name: GTA 6 to YouTube (1 short every 2 h, 1 long every 5 h)
+name: GTA 6 to YouTube + Instagram + Facebook (YouTube + Instagram 1 short / 2 h, 1 long / 5 h)
 
+# Owner 2026-12-08 ("GTA 6 Instagram + Facebook: har ghante ... iska workflow bana do"): the same run also posts the
+# same queued files to the gaming Instagram (1 short every 2 h, 1 long <= 15 min every 5 h) and the gaming Facebook Page
+# (1 short every 4 h, max 5 a day IST, 1 long a day) - scripts/gta6_youtube_cloud.py social. The laptop no longer posts
+# GTA 6 there, so the laptop can stay off.
 # Owner 2026-11-23: "me office me laptop open nahi kar sakta hu to aap kuch karo jisse har 2 ghante me youtube me shorts
 # jaye GTA 6 ke"; 2026-11-25: "youtube gaming ke liye 4 ghante me 10 shorts"; 2026-11-27: "1 short every 2 hours and 1 long every 5 hours". The laptop pushes owner-approved,
 # nudity-checked GTA 6 shorts (with the GTA VI logo) to the branch clips/gta6-youtube (scripts/gta6_youtube_cloud.py
@@ -48,6 +52,12 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements-ci.txt
 
+      - name: Install cloudflared
+        run: |
+          # Instagram pulls each video from a temporary public URL (app/social/public_tunnel.py)
+          sudo curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 || echo "::warning::cloudflared download failed - Instagram uploads will retry next round"
+          sudo chmod +x /usr/local/bin/cloudflared || true
+
       - name: Write YouTube credentials
         env:
           YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
@@ -57,12 +67,16 @@ jobs:
           printf '%s' "$YOUTUBE_CLIENT_SECRET_JSON" > .cache/youtube_client_secret.json
           printf '%s' "$YOUTUBE_TOKEN_JSON" > .cache/youtube_token.json
 
-      - name: Upload GTA 6 videos for ~5.5 hours (1 short every 2 h, 1 long every 5 h)
+      - name: Post GTA 6 videos for ~5.5 hours (YouTube, Instagram, Facebook)
         env:
           DRY_RUN: "false"
           YOUTUBE_CLIENT_SECRET_FILE: .cache/youtube_client_secret.json
           YOUTUBE_NONINTERACTIVE: "1"
           YOUTUBE_CATEGORY_ID: "20"
+          META_GAMING_PAGE_ID: ${{ secrets.META_GAMING_PAGE_ID }}
+          META_GAMING_IG_USER_ID: ${{ secrets.META_GAMING_IG_USER_ID }}
+          META_GAMING_ACCESS_TOKEN: ${{ secrets.META_GAMING_ACCESS_TOKEN }}
+          CLOUDFLARED_PATH: /usr/local/bin/cloudflared
           PYTHONUNBUFFERED: "1"
         run: |
           git config --global user.name "github-actions[bot]"
@@ -100,6 +114,7 @@ jobs:
             if restore; then
               python scripts/gta6_youtube_cloud.py post-long || echo "::warning::long video step failed - next round"
               python scripts/gta6_youtube_cloud.py post 1 || echo "::warning::post step failed - next round"
+              python scripts/gta6_youtube_cloud.py social || echo "::warning::Instagram / Facebook step failed - next round"
               save || true
             else
               echo "::warning::gaming-state missing - not posting without the posted-videos record"

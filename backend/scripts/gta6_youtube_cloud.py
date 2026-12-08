@@ -42,6 +42,8 @@ STORY_FIRST = [("gta6_launch", range(1, 42)), ("gta6_day2", range(1, 21))]
 PER_4H = 1  # shorts per batch
 GAP_H = 2  # hours between two short batches (counted from the last short of the batch)
 LONG_GAP_H = 5  # hours between two GTA 6 long videos (Chapter 1 missions first)
+IG, FB = "instagram_gaming", "facebook_gaming"
+IG_MAX_LONG_S = 15 * 60 - 5  # Instagram Reel limit
 
 
 def caption(plan: dict, title: str) -> str:
@@ -215,17 +217,27 @@ def _long_text(plan: dict, n: int, lv: dict, dest: Path) -> tuple[str, str]:
     return title, text
 
 
-def _yt_done(dbs: list[Path]) -> set[str]:
+def _long_done(dbs: list[Path], platform: str) -> set[str]:
+    """GTA 6 long videos that need nothing more on this platform: a real id; on YouTube / Instagram also a skip marker
+    (Instagram: over 15 min). On Facebook only a real id - the old volume / paused skips are posted now."""
     import sqlite3
+    skip_ok = "" if platform == FB else " or post_id like 'skip:%'"
     done = set()
     for db in dbs:
         if db.exists() and db.stat().st_size:
             c = sqlite3.connect(db)
             done |= {r[0] for r in c.execute(
-                "select trend_id from posted_trends where platform='youtube' and (trend_id like 'gameplay:gta6_%:long%' "
-                "or trend_id like 'gameplay:gta6_ch1:%') and post_id is not null and post_id != '' and post_id not like 'hold:%'")}
+                "select trend_id from posted_trends where platform=? and (trend_id like 'gameplay:gta6_%:long%' "
+                "or trend_id like 'gameplay:gta6_ch1:%') and post_id is not null and post_id != '' and post_id not like 'hold:%' "
+                f"and (post_id not like 'skip:%'{skip_ok})", (platform,))}
             c.close()
     return done
+
+
+# How many of each platform's next long videos the branch keeps (owner 2026-12-08: Instagram + Facebook from GitHub
+# too). YouTube gets n (push-long N); Facebook (1 a day) and Instagram (1 every 5 h, <= 15 min) lag behind YouTube, so
+# their next ones are other missions - 2 each keeps the branch at ~8 GB at most.
+LONG_KEEP = {FB: 2, IG: 2}
 
 
 def push_long(n: int, if_low: int) -> None:
@@ -237,12 +249,13 @@ def push_long(n: int, if_low: int) -> None:
     state = Path(tempfile.mkdtemp()) / "state.sqlite3"
     state.write_bytes(subprocess.run(["git", "show", "origin/gaming-state:pipeline_store.sqlite3"], cwd=REPO,
                                      check=True, capture_output=True).stdout)
-    done = _yt_done([state, run / "pipeline_store.sqlite3"])
+    dbs = [state, run / "pipeline_store.sqlite3"]
+    keep = {"youtube": n, **LONG_KEEP}
+    done = {p: _long_done(dbs, p) for p in keep}
     r = httpx.get(f"{RAW_LONG}/queue.json", timeout=60, follow_redirects=True)
-    left = [q for q in (r.json() if r.status_code == 200 else []) if q["tid"] not in done]
-    if len(left) >= if_low:
-        print(f"{len(left)} long videos still waiting on {LONG_BRANCH} - nothing to push", flush=True)
-        return
+    on_branch = r.json() if r.status_code == 200 else []
+    left = {p: [q for q in on_branch if q["tid"] not in done[p] and (p != IG or q.get("dur", 0) <= IG_MAX_LONG_S)]
+            for p in keep}
     held = json.loads((run / "hourly_held.json").read_text()) if (run / "hourly_held.json").exists() else []
     cleared = json.loads((run / "hourly_cleared.json").read_text()) if (run / "hourly_cleared.json").exists() else []
     # owner 2026-11-26: every Chapter 1 mission as its own video, one in each 4-hour batch - they go first; the plan
@@ -260,21 +273,39 @@ def push_long(n: int, if_low: int) -> None:
             title, text = _long_text(plan, k, lv, out / name)
             cands.append((tid, out / name / f"long_{k}.mp4", out / name / f"long_{k}_thumb.jpg", title, text,
                           plan.get("tags", []), f"{name}_long{k}"))
-    picks = []
+    # each platform's next long videos (YouTube n, Facebook / Instagram LONG_KEEP; Instagram only <= 15 min)
+    want: dict[str, list] = {p: [] for p in keep}
+    dur: dict[str, float] = {}
+    clean: dict[str, bool] = {}
     for c in cands:
         tid, video = c[0], c[1]
-        if len(picks) >= n or tid in done or not video.exists():
+        if not video.exists() or all(tid in done[p] or len(want[p]) >= keep[p] for p in keep):
             continue
         if tid in held and tid not in cleared:
             print(f"{tid}: held in hourly_held.json - left out", flush=True)
             continue
-        if tid not in cleared and safety.scan_video(video):
-            print(f"{tid}: NudeNet hit - left out", flush=True)
+        if tid not in clean:
+            clean[tid] = tid in cleared or not safety.scan_video(video)
+            if not clean[tid]:
+                print(f"{tid}: NudeNet hit - left out", flush=True)
+        if not clean[tid]:
             continue
-        picks.append(c)
-    if not picks:
-        print("no GTA 6 long video left for YouTube", flush=True)
+        dur[tid] = dur.get(tid) or _duration(video)
+        for p in keep:
+            if tid not in done[p] and len(want[p]) < keep[p] and (p != IG or dur[tid] <= IG_MAX_LONG_S):
+                want[p].append(tid)
+    # rebuild when YouTube runs low, or when a platform's NEXT long video (story order) is not on the branch - else
+    # Facebook / Instagram would post later missions from YouTube's batch and skip their own next one
+    on = {q["tid"] for q in on_branch}
+    low = [p for p in keep if (p == "youtube" and len(left[p]) < if_low and set(want[p]) - on)
+           or (p != "youtube" and want[p] and want[p][0] not in on)]
+    if not low:
+        print("long videos waiting on " + LONG_BRANCH + ": "
+              + ", ".join(f"{p} {len(left[p])}" for p in keep) + " - nothing to push", flush=True)
         return
+    wanted = set().union(*want.values())
+    picks = [c for c in cands if c[0] in wanted]
+    print(f"rebuilding {LONG_BRANCH} for {', '.join(low)}: " + ", ".join(f"{p} {want[p]}" for p in keep), flush=True)
     wt = REPO.parent / "wt_gta6yt_long"
     if wt.exists():
         subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=REPO)
@@ -315,7 +346,7 @@ def push_long(n: int, if_low: int) -> None:
                 if size >= STEP:
                     flush(f"GTA 6 long videos: {base}")
                     size = 0
-        entry = {"tid": tid, "parts": parts, "title": title, "text": text, "tags": tags}
+        entry = {"tid": tid, "parts": parts, "title": title, "text": text, "tags": tags, "dur": round(dur[tid], 1)}
         if thumb.exists():
             shutil.copy(thumb, wt / f"longs/{base}_thumb.jpg")
             entry["thumb"] = f"longs/{base}_thumb.jpg"
@@ -373,6 +404,187 @@ def post_long() -> None:
         return
     store.record_post(q["tid"], "youtube", res.post_id, res.dry_run)
     print(f"{q['tid']}: {'ok ' + str(res.post_id) if res.success else 'FAILED ' + str(res.error)[:200]}", flush=True)
+
+
+# ---------- Instagram + gaming Facebook from GitHub (owner 2026-12-08: "GTA 6 Instagram + Facebook ... iska workflow
+# bana do") ----------
+# Same files as YouTube (clips/gta6-youtube shorts, clips/gta6-youtube-long longs), same pace the laptop task kept:
+# Instagram 1 short every 2 h + 1 long video (<= 15 min, Reel limit) every 5 h (owner 2026-11-29: "same as youtube");
+# gaming Facebook 1 short every 4 h, at most 5 a day (IST) + 1 long video a day (owner 2026-11-26). Queue order (re-edited
+# best-100 first, then story order; missions first for longs). The laptop no longer posts GTA 6 to Instagram / Facebook.
+SHORT_LIKES = ("gameplay:gta6_%:short%",)
+LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch1:%")
+IG_SHORT_GAP_H, IG_LONG_GAP_H = 2, 5
+FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONGS_DAY = 4, 5, 1
+IG_CAP = 95  # Instagram allows 100 API posts in 24 h per account; 5 kept for the other gaming posts
+IG_TOO_LONG = "skip:ig-too-long"
+SLACK_H = 0.2  # a round that comes a few minutes early still counts as on time
+REAL = ("dry_run=0 and post_id is not null and post_id != '' and post_id not like 'hold:%' "
+        "and post_id not like 'skip:%'")
+
+
+def _hours_since(store, platform: str, likes: tuple[str, ...]) -> float:
+    c = store._get_conn()
+    row = c.execute(f"select max(posted_at) from posted_trends where platform=? and {REAL} and ("
+                    + " or ".join("trend_id like ?" for _ in likes) + ")", (platform, *likes)).fetchone()
+    c.close()
+    if not row or not row[0]:
+        return float("inf")
+    last = datetime.fromisoformat(row[0])
+    last = last if last.tzinfo else last.replace(tzinfo=timezone.utc)
+    return (datetime.now(timezone.utc) - last).total_seconds() / 3600
+
+
+def _today_ist(store, platform: str, likes: tuple[str, ...]) -> int:
+    ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+    start = (ist.replace(hour=0, minute=0, second=0, microsecond=0) - timedelta(hours=5, minutes=30)).isoformat()
+    c = store._get_conn()
+    n = c.execute(f"select count(*) from posted_trends where platform=? and {REAL} and posted_at >= ? and ("
+                  + " or ".join("trend_id like ?" for _ in likes) + ")", (platform, start, *likes)).fetchone()[0]
+    c.close()
+    return n
+
+
+def _open_on(store, tid: str, platform: str) -> bool:
+    """Not on that platform yet: no row, a failed try, the review hold; on Facebook also the old paused / volume skip
+    markers (a real id of the wiped Page is left alone - like the laptop's fb_open)."""
+    c = store._get_conn()
+    row = c.execute("select post_id from posted_trends where trend_id=? and platform=?", (tid, platform)).fetchone()
+    c.close()
+    pid = row[0] if row else None
+    if not pid or pid == store.HOLD:
+        return True
+    return platform == FB and pid in (store.FB_SKIP, store.FB_PAUSED_SKIP)
+
+
+def _fetch(urls: list[str], dest: Path) -> Path:
+    import httpx
+    with open(dest, "wb") as f:
+        for url in urls:
+            with httpx.stream("GET", url, timeout=300, follow_redirects=True) as r:
+                r.raise_for_status()
+                for chunk in r.iter_bytes():
+                    f.write(chunk)
+    return dest
+
+
+def _duration(video: Path) -> float:
+    import re
+    err = subprocess.run([gc.FF, "-i", str(video)], capture_output=True, text=True).stderr
+    m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+    return int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]) if m else float("inf")
+
+
+def _ig_copy(video: Path, long: bool) -> Path:
+    """Instagram pulls the file through a tunnel: shorts ~3 Mbps, long videos 720p30 ~2.2 Mbps (as on the laptop)."""
+    out = video.with_name(video.stem + (".ig.mp4" if long else ".light.mp4"))
+    v = (["-vf", "scale=1280:720,fps=30", "-b:v", "2200k", "-maxrate", "2600k", "-bufsize", "5200k"] if long else
+         ["-b:v", "3000k", "-maxrate", "3500k", "-bufsize", "7000k"])
+    subprocess.run([gc.FF, "-v", "error", "-y", "-i", str(video), "-c:v", "libx264", "-preset", "veryfast", *v,
+                    "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)], check=True)
+    return out
+
+
+def _short_file(q: dict, tmp: Path) -> Path:
+    video = _fetch([f"{RAW}/{q['file']}"], tmp / Path(q["file"]).name)
+    if q.get("logo") != "official":  # pushed before 2026-11-28: still our own "GTA VI" badge
+        swapped = video.with_name("official_" + video.name)
+        gc.swap_gta6_logo(video, swapped)
+        video = swapped
+    return video
+
+
+def _ig_used(ig) -> int | None:
+    import httpx
+    try:
+        r = httpx.get(f"https://graph.facebook.com/v21.0/{ig.ig_user_id}/content_publishing_limit",
+                      params={"fields": "quota_usage", "access_token": ig.token}, timeout=30).json()
+        return int(r["data"][0]["quota_usage"])
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def social() -> None:
+    import httpx
+
+    from app.pipeline import store
+    from app.pipeline.orchestrator import _POSTERS
+
+    ig, fb = _POSTERS[IG], _POSTERS[FB]
+    orig_wait = ig._wait_until_ready  # long reels need longer processing (as on the laptop)
+    ig._wait_until_ready = lambda cid, timeout_s=1800.0: orig_wait(cid, timeout_s)
+    shorts = httpx.get(f"{RAW}/queue.json", timeout=60, follow_redirects=True).raise_for_status().json()
+    r = httpx.get(f"{RAW_LONG}/queue.json", timeout=60, follow_redirects=True)
+    longs = r.json() if r.status_code == 200 else []
+    used = _ig_used(ig)
+    ig_ok = used is None or used < IG_CAP
+    print(f"instagram quota used: {used}", flush=True)
+
+    def post_short(platform: str, gap_h: float, day_cap: int | None) -> None:
+        since = _hours_since(store, platform, SHORT_LIKES)
+        if since < gap_h - SLACK_H:
+            print(f"{platform}: last GTA 6 short {since:.1f} h ago - next after {gap_h} h", flush=True)
+            return
+        if day_cap is not None and _today_ist(store, platform, SHORT_LIKES) >= day_cap:
+            print(f"{platform}: {day_cap} GTA 6 shorts today (IST) - done for the day", flush=True)
+            return
+        q = next((q for q in shorts if _open_on(store, q["tid"], platform)), None)
+        if q is None:
+            print(f"::warning::{platform}: no GTA 6 short left on {BRANCH} - push more from the laptop", flush=True)
+            return
+        with tempfile.TemporaryDirectory() as tmp:
+            video = _short_file(q, Path(tmp))
+            if platform == IG:
+                res = ig.post_video(str(_ig_copy(video, False)), q["caption"][:2100], tags=q["tags"])
+            else:
+                res = fb.post_video(str(video), q["caption"])
+        store.record_post(q["tid"], platform, res.post_id, res.dry_run)
+        print(f"{q['tid']} {platform}: {'ok ' + str(res.post_id) if res.success else 'FAILED ' + str(res.error)[:200]}",
+              flush=True)
+
+    def post_long(platform: str) -> None:
+        if platform == IG:
+            since = _hours_since(store, IG, LONG_LIKES)
+            if since < IG_LONG_GAP_H - SLACK_H:
+                print(f"{IG}: last GTA 6 long video {since:.1f} h ago - next after {IG_LONG_GAP_H} h", flush=True)
+                return
+        elif _today_ist(store, FB, LONG_LIKES) >= FB_LONGS_DAY:
+            print(f"{FB}: today's GTA 6 long video is up", flush=True)
+            return
+        for q in longs:
+            if not _open_on(store, q["tid"], platform):
+                continue
+            if platform == IG and q.get("dur", 0) > IG_MAX_LONG_S:
+                store.record_post(q["tid"], IG, IG_TOO_LONG, False)  # over Instagram's 15 min - never goes there
+                continue
+            with tempfile.TemporaryDirectory() as tmp:
+                video = _fetch([f"{RAW_LONG}/{p}" for p in q["parts"]], Path(tmp) / "long.mp4")
+                if platform == IG and _duration(video) > IG_MAX_LONG_S:
+                    store.record_post(q["tid"], IG, IG_TOO_LONG, False)
+                    print(f"{q['tid']}: over 15 min - not for Instagram", flush=True)
+                    continue
+                text = f"{q['title']}\n\n{q['text']}"
+                if platform == IG:
+                    res = ig.post_video(str(_ig_copy(video, True)),
+                                        (text + "\nFull video on YouTube: HarryBeast Gaming")[:2100], tags=q["tags"])
+                else:
+                    res = fb.post_video(str(video), text)
+            store.record_post(q["tid"], platform, res.post_id, res.dry_run)
+            print(f"{q['tid']} {platform}: {'ok ' + str(res.post_id) if res.success else 'FAILED ' + str(res.error)[:200]}",
+                  flush=True)
+            return
+        print(f"{platform}: no GTA 6 long video waiting on {LONG_BRANCH}", flush=True)
+
+    for name, step in [("instagram short", lambda: ig_ok and post_short(IG, IG_SHORT_GAP_H, None)),
+                       ("instagram long", lambda: ig_ok and post_long(IG)),
+                       ("facebook short", lambda: post_short(FB, FB_SHORT_GAP_H, FB_SHORTS_DAY)),
+                       ("facebook long", lambda: post_long(FB))]:
+        try:
+            step()
+        except Exception as e:  # noqa: BLE001 - one platform failing must not stop the others
+            print(f"::warning::{name} failed: {str(e)[:300]}", flush=True)
+    if not ig_ok:
+        print(f"instagram: {used}/100 API posts in 24 h - waits", flush=True)
 
 
 def v2_sync() -> None:
@@ -461,9 +673,9 @@ def v2_sync() -> None:
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["push", "post", "push-long", "post-long", "v2-sync"])
+    ap.add_argument("mode", choices=["push", "post", "push-long", "post-long", "v2-sync", "social"])
     ap.add_argument("n", type=int, nargs="?", default=1)
     ap.add_argument("--if-low", type=int, default=2, help="push-long: only when fewer than this many wait on GitHub")
     a = ap.parse_args()
     {"push": lambda: push(a.n), "post": lambda: post(a.n), "push-long": lambda: push_long(a.n, a.if_low),
-     "post-long": post_long, "v2-sync": v2_sync}[a.mode]()
+     "post-long": post_long, "v2-sync": v2_sync, "social": social}[a.mode]()

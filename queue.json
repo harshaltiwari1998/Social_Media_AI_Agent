@@ -3372,5 +3372,59 @@
   ],
   "preview": "previews/101.mp4",
   "added": "2026-12-08 20:37"
+ },
+ {
+  "n": 102,
+  "trend_id": "custom:motion-poke-bellsprout",
+  "kind": "short",
+  "text": "Bellsprout Evolves Into Weepinbell and Victreebel | Mega, Dynamax and Gigantamax What If\n\nBellsprout to Weepinbell to Victreebel, then Mega Victreebel, Dynamax Victreebel, Gigantamax Victreebel - a Pokemon evolution animation, made with AI from the official artwork. Fan-made, not in the games: Gigantamax Victreebel. Mega, Dynamax or Gigantamax, which form is your favourite? Comment below!\n\nMusic: Spektrem - Shine [NCS Release]\nMusic provided by NoCopyrightSounds\nFree Download/Stream: http://ncs.io/shine\n\n#Pokemon #PokemonEvolution #Victreebel #Gigantamax #Shorts",
+  "tags": [
+   "Bellsprout",
+   "Weepinbell",
+   "Victreebel",
+   "Mega Victreebel",
+   "Dynamax Victreebel",
+   "Gigantamax Victreebel",
+   "Bellsprout evolution",
+   "Pokemon evolution",
+   "Mega Evolution",
+   "Dynamax",
+   "Gigantamax",
+   "fan made Pokemon",
+   "Pokemon what if",
+   "grass type Pokemon",
+   "Pokemon animation",
+   "Pokemon",
+   "Pokemon shorts"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "evolution": {
+   "id": "bellsprout",
+   "stages": [
+    "bellsprout",
+    "weepinbell",
+    "victreebel"
+   ],
+   "type": "grass",
+   "megas": [
+    "victreebel-mega"
+   ],
+   "gmax": null,
+   "primal": null,
+   "fan": {
+    "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_victreebel.png"
+   },
+   "forms": true
+  },
+  "source": "run_evo",
+  "files": [
+   "videos/102.mp4"
+  ],
+  "light": [
+   "videos/102.light.mp4"
+  ],
+  "preview": "previews/102.mp4",
+  "added": "2026-12-08 20:45"
  }
 ]

@@ -349,6 +349,9 @@ def upload(plan: dict, limit: int | None = None, long_limit: int | None = None,
             if platform == "facebook_gaming" and not store.fb_gaming_allowed(trend_id):
                 print(f"{kind} {n} facebook_gaming: skipped (2 own clips a day on the Page)", flush=True)
                 continue
+            if platform == "youtube" and not store.youtube_gaming_allowed(trend_id):
+                print(f"{kind} {n} youtube: skipped (gaming channel takes only GTA 6)", flush=True)
+                continue
             poster = _POSTERS[platform]
             if platform == "youtube" and kind == "long":
                 thumb = dest / f"long_{n}_thumb.jpg"

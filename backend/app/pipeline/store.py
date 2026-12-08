@@ -123,6 +123,21 @@ def fb_gaming_allowed(trend_id: str) -> bool:
     return False
 
 
+# owner 2026-12-08: "abhi se mere youtube harrybeast gaming channel pe GTA 6 pe hi focus karo koi aur video nahi jana
+# chahiye" - the HarryBeast Gaming YouTube channel ("youtube") takes only GTA 6 from now on; everything else gets this
+# skip marker there (other platforms unchanged). CineAI ("youtube_movies") is not touched.
+YT_GAMING_ONLY = ("gameplay:gta6_",)
+YT_GTA6_SKIP = "skip:yt-gta6-only"
+
+
+def youtube_gaming_allowed(trend_id: str) -> bool:
+    """True for GTA 6 uploads; anything else is skipped on the gaming YouTube channel (marker recorded, never retried)."""
+    if trend_id.startswith(YT_GAMING_ONLY):
+        return True
+    record_post(trend_id, "youtube", YT_GTA6_SKIP, False)
+    return False
+
+
 HOLD = "hold:review"  # built, waiting for the owner's approval (owner rule 2026-11-16) - counts as "posted" for retries
 
 

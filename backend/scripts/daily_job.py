@@ -119,6 +119,9 @@ class Poster:
             if name == "facebook_gaming" and not store.fb_gaming_allowed(trend_id):
                 log.info("  %s: skipped (Page gets only fusions / evolutions / 2 own clips a day)", name)
                 continue
+            if name == "youtube" and not store.youtube_gaming_allowed(trend_id):
+                log.info("  youtube: skipped (gaming channel takes only GTA 6, owner 2026-12-08)")
+                continue
             if name == "facebook" and not store.fb_main_allowed(trend_id):
                 log.info("  %s: skipped (main Page paused, owner 2026-11-20)", name)
                 continue
@@ -356,6 +359,9 @@ def post_long(poster: Poster, spec: dict, entry: dict, safety_ok: bool = False) 
             continue
         if name == "facebook_gaming" and not store.fb_gaming_allowed(trend_id):
             log.info("  %s: skipped (Page gets only fusions / evolutions / 2 own clips a day)", name)
+            continue
+        if name == "youtube" and not store.youtube_gaming_allowed(trend_id):
+            log.info("  youtube: skipped (gaming channel takes only GTA 6, owner 2026-12-08)")
             continue
         if name == "facebook" and not store.fb_main_allowed(trend_id):
             log.info("  %s: skipped (main Page paused, owner 2026-11-20)", name)

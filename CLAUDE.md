@@ -625,6 +625,11 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 
 ## Decisions and owner rules (do not break)
 
+- **HarryBeast Gaming YouTube = GTA 6 only** (owner 2026-12-08: "abhi se mere youtube harrybeast gaming channel pe GTA 6 pe hi
+  focus karo koi aur video nahi jana chahiye"): `store.youtube_gaming_allowed` lets only `gameplay:gta6_*` onto the `youtube`
+  platform; everything else (Pokemon, Yu-Gi-Oh, deals, other games) gets `skip:yt-gta6-only` there and still goes to Instagram /
+  Facebook as before. Called in `daily_job.Poster.post` / `post_long`, `gameplay_clips.upload` and `review_cloud.post`; the
+  Yu-Gi-Oh drip is Instagram-only, the private Pokemon shorts stay private. CineAI (`youtube_movies`) is not affected.
 - **NOTHING IS POSTED WITHOUT THE OWNER'S APPROVAL** (owner 2026-11-16; exceptions since 2026-12-06: Yu-Gi-Oh, which Claude checks itself, and the rashifal, NudeNet-checked). The YouTube channel was TERMINATED over an
   adult game in a deal video (appealed back), then got a community-guideline strike (no YouTube uploads for a week from
   ~2026-11-16) - over: the first upload after it (Deino evolution, `ZTwLTNT76YU`) went through on 2026-11-23 (last one before it: 15 Nov 17:52 IST) for the "GRAND TIDDY ADVENTURES" deal short of 14 Nov: its Steam screenshot showed sexual content. It was
@@ -816,6 +821,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-08 - HarryBeast Gaming YouTube takes only GTA 6 (owner): `store.youtube_gaming_allowed`, `skip:yt-gta6-only` (merge_state lets it replace a hold); Yu-Gi-Oh daily drip Instagram only.
 - 2026-12-08 - GTA 6 short queue refills itself: the hourly laptop task runs `gta6_youtube_cloud.py push 24 --if-low 12` (pushes the next shorts for whichever of YouTube / Instagram has < 12 left on `clips/gta6-youtube`, counted from gaming-state); Instagram had run dry at 15:20.
 - 2026-12-08 - Weepinbell + Victreebel animated locally (`LOCAL_ANIM`: Wan gave them legs and turned Weepinbell to the camera); Bellsprout rebuilt, Bellsprout + Rookidee approved (#101-102).
 - 2026-12-08 - GTA 6 Instagram + gaming Facebook post from GitHub (`gta6-youtube.yml` -> `gta6_youtube_cloud.py social`), same pace as before; laptop GTA 6 posting off (hourly task only relogo + push-long, FB Daily task disabled); long branch keeps each platform's next videos.

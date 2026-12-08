@@ -249,6 +249,8 @@ def release_private(store) -> None:
     published video); each run makes the next one public when no Pokemon short is on the channel yet today."""
     if not PRIVATE_POKE.exists() or _yt_poke_today(store) >= POKE_YT_PER_DAY:
         return
+    if not any(t.startswith(store.YT_GAMING_ONLY) for t, _ in json.loads(PRIVATE_POKE.read_text(encoding="utf-8"))):
+        return  # owner 2026-12-08: the gaming channel takes only GTA 6 - the private Pokemon shorts stay private
     from app.social.youtube import YouTubePoster
     from googleapiclient.discovery import build
     yt = build("youtube", "v3", credentials=YouTubePoster("youtube")._get_credentials())
@@ -302,6 +304,7 @@ def post() -> None:
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long" else poster.targets(cat, q.get("platforms")))
         dj.store.clear_hold(tid)  # hold:review markers (strike-time YouTube holds too) - the owner said yes now
         open_ = [t for t in targets if not dj.store.already_posted(tid, t)]
+        open_ = [t for t in open_ if t != "youtube" or dj.store.youtube_gaming_allowed(tid)]  # GTA 6 only (2026-12-08)
         full = [t for t in open_ if _capped(dj.store, tid, t)]
         if full:  # stays open there: a later run (every 6 h) posts it on another day
             open_ = [t for t in open_ if t not in full]

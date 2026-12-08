@@ -14124,5 +14124,48 @@
         "epic games free games this week"
       ]
     }
+  },
+  "poke-oshawott": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "oshawott",
+      "stages": [
+        "oshawott",
+        "dewott",
+        "samurott"
+      ],
+      "type": "water",
+      "megas": [],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_samurott.png",
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_samurott.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-vulpix": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "vulpix",
+      "stages": [
+        "vulpix",
+        "ninetales"
+      ],
+      "type": "fire",
+      "megas": [],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_ninetales.png",
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_ninetales.png"
+      },
+      "forms": true
+    }
   }
 }

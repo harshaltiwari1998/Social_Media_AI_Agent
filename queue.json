@@ -3262,5 +3262,63 @@
   ],
   "preview": "previews/98.mp4",
   "added": "2026-12-08 01:18"
+ },
+ {
+  "n": 99,
+  "trend_id": "custom:movie-king-24-december-2026",
+  "kind": "short",
+  "text": "King Release 24 December 2026 | Shah Rukh Khan Suhana Khan | Movie News Hindi\n\nShah Rukh Khan ki King 24 December 2026 ko release hogi. Director Siddharth Anand. Sources: Outlook India, Pinkvilla, Gulf News, Hollywood Reporter India.\n\n#King #ShahRukhKhan #MovieNews #Movies #Bollywood #Shorts",
+  "tags": [
+   "King",
+   "Shah Rukh Khan",
+   "Siddharth Anand",
+   "Suhana Khan",
+   "Deepika Padukone",
+   "movie news Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_20261208",
+  "files": [
+   "videos/99.mp4.part00",
+   "videos/99.mp4.part01"
+  ],
+  "light": [
+   "videos/99.light.mp4"
+  ],
+  "preview": "previews/99.mp4",
+  "added": "2026-12-08 06:19"
+ },
+ {
+  "n": 100,
+  "trend_id": "custom:game-deal-steam-deal-367520-50",
+  "kind": "short",
+  "text": "Hollow Knight 50% OFF on Steam | Now Rs 345 | Steam Deal Dec 8\n\nHollow Knight is on sale on Steam at 50 percent off, down from 690 rupees to just 345 rupees. The deal ends on December 14.\nhttps://store.steampowered.com/app/367520\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 8 2026, 06:11 IST. Prices and dates change - check the store before you buy.\n\n#FreeGames #EpicGames #SteamSale #GameDeals #Gaming #GamingNews #Shorts",
+  "tags": [
+   "Hollow Knight",
+   "Hollow Knight sale",
+   "Hollow Knight price",
+   "free games",
+   "epic games free game",
+   "steam sale",
+   "steam deals",
+   "game deals today",
+   "free pc games",
+   "steam sale india",
+   "epic games free games this week"
+  ],
+  "category": "gaming",
+  "platforms": null,
+  "safety": [],
+  "source": "run_deals_20261208",
+  "files": [
+   "videos/100.mp4"
+  ],
+  "light": [
+   "videos/100.light.mp4"
+  ],
+  "preview": "previews/100.mp4",
+  "added": "2026-12-08 06:19"
  }
 ]

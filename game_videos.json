@@ -14018,5 +14018,111 @@
   "king-24-december-2026": {
     "spec": "scripts/specs/movies/movie_new_61_king-24-december-2026.json",
     "video": "F:\\AI AGENT\\run_cine_20261208\\videos\\short-8bfd7553.mp4"
+  },
+  "deal-steam-deal-4080220-60": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-4080220-60.json",
+    "video": "F:\\AI AGENT\\run_deals_20261208\\videos\\short-fde257bc.mp4",
+    "data": {
+      "id": "deal-steam-deal-4080220-60",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "EA SPORTS FC™ 27 60% OFF on Steam | Now Rs 2,399 | Steam Deal Dec 8",
+      "video_script": "EA SPORTS FC™ 27 is on sale on Steam at 60 percent off, down from 5,999 rupees to just 2,399 rupees. Welcome to The World’s Game in EA SPORTS FC™ 27. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
+          "label": "EA SPORTS FC™ 27"
+        },
+        {
+          "image": "steam:4080220:0",
+          "fact": "-60%  Rs 2,399",
+          "sub": "was Rs 5,999"
+        },
+        {
+          "image": "steam:4080220:1",
+          "fact": "Simulation + Sports",
+          "sub": "EA CANADA, EA Romania"
+        },
+        {
+          "image": "steam:4080220:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "EA SPORTS FC™ 27 is on sale on Steam at 60 percent off, down from 5,999 rupees to just 2,399 rupees.\nhttps://store.steampowered.com/app/4080220\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 8 2026, 06:11 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "EA SPORTS FC™ 27",
+        "EA SPORTS FC™ 27 sale",
+        "EA SPORTS FC™ 27 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-367520-50": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-367520-50.json",
+    "video": "F:\\AI AGENT\\run_deals_20261208\\videos\\short-beb20eb5.mp4",
+    "data": {
+      "id": "deal-steam-deal-367520-50",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Hollow Knight 50% OFF on Steam | Now Rs 345 | Steam Deal Dec 8",
+      "video_script": "Hollow Knight is on sale on Steam at 50 percent off, down from 690 rupees to just 345 rupees. The deal ends on December 14. Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+          "label": "Hollow Knight"
+        },
+        {
+          "image": "steam:367520:0",
+          "fact": "-50%  Rs 345",
+          "sub": "was Rs 690"
+        },
+        {
+          "image": "steam:367520:1",
+          "fact": "Action + Adventure + Indie",
+          "sub": "Team Cherry"
+        },
+        {
+          "image": "steam:367520:2",
+          "fact": "Ends Dec 14",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Hollow Knight is on sale on Steam at 50 percent off, down from 690 rupees to just 345 rupees. The deal ends on December 14.\nhttps://store.steampowered.com/app/367520\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 8 2026, 06:11 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Hollow Knight",
+        "Hollow Knight sale",
+        "Hollow Knight price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

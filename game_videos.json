@@ -14167,5 +14167,25 @@
       },
       "forms": true
     }
+  },
+  "king-100-nagarjuna-24-december": {
+    "spec": "scripts/specs/movies/movie_new_75_king-100-nagarjuna-24-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-2effb64d.mp4"
+  },
+  "avengers-doomsday-17-december-india": {
+    "spec": "scripts/specs/movies/movie_new_71_avengers-doomsday-17-december-india.json",
+    "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-8ab66fef.mp4"
+  },
+  "king-srk-24-december": {
+    "spec": "scripts/specs/movies/movie_new_70_king-srk-24-december.json",
+    "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-f25f8270.mp4"
+  },
+  "vrushakarma-3-day-box-office": {
+    "spec": "scripts/specs/movies/movie_review_59_vrushakarma-3-day-box-office.json",
+    "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-0617e8ee.mp4"
+  },
+  "drishyam-3-hindi-590-crore-worldwide": {
+    "spec": "scripts/specs/movies/movie_review_58_drishyam-3-hindi-590-crore-worldwide.json",
+    "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-bf419683.mp4"
   }
 }

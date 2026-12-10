@@ -14216,5 +14216,111 @@
   "eetha-opening-weekend-26-crore": {
     "spec": "scripts/specs/movies/movie_review_56_eetha-opening-weekend-26-crore.json",
     "video": "F:\\AI AGENT\\run_cine_20261210\\videos\\short-3b0f2968.mp4"
+  },
+  "deal-steam-deal-844590-75": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-844590-75.json",
+    "video": "F:\\AI AGENT\\run_deals_20261210\\videos\\short-f45c2244.mp4",
+    "data": {
+      "id": "deal-steam-deal-844590-75",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "Hypnospace Outlaw 75% OFF on Steam | Now Rs 132 | Steam Deal Dec 10",
+      "video_script": "Today's Steam Daily Deal is Hypnospace Outlaw at 75 percent off, down from 529 rupees to just 132 rupees. Greetings Enforcer, and thank you for enlisting in the Hypnospace Patrol Department! As the world falls into its slumber, Hypnospace becomes a bustling global village. These virtual streets aren't going to police themselves! Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/header.jpg?t=1755257643",
+          "label": "Hypnospace Outlaw"
+        },
+        {
+          "image": "steam:844590:0",
+          "fact": "-75%  Rs 132",
+          "sub": "was Rs 529"
+        },
+        {
+          "image": "steam:844590:1",
+          "fact": "Simulation",
+          "sub": "Tendershoot, Michael Lasch"
+        },
+        {
+          "image": "steam:844590:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is Hypnospace Outlaw at 75 percent off, down from 529 rupees to just 132 rupees.\nhttps://store.steampowered.com/app/844590\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 10 2026, 10:45 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Hypnospace Outlaw",
+        "Hypnospace Outlaw sale",
+        "Hypnospace Outlaw price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-3065800-50": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-3065800-50.json",
+    "video": "F:\\AI AGENT\\run_deals_20261210\\videos\\short-45a7dd4a.mp4",
+    "data": {
+      "id": "deal-steam-deal-3065800-50",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Marathon 50% OFF on Steam | Now Rs 1,224 | Steam Deal Dec 10",
+      "video_script": "Marathon is on sale on Steam at 50 percent off, down from 2,449 rupees to just 1,224 rupees. A world beyond life and self. Download your consciousness into a bio-cybernetic shell in Bungie’s multiplayer sci-fi shooter. Fight, explore and face the horrors of Tau Ceti IV, with a crew or solo. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1796761588",
+          "label": "Marathon"
+        },
+        {
+          "image": "steam:3065800:0",
+          "fact": "-50%  Rs 1,224",
+          "sub": "was Rs 2,449"
+        },
+        {
+          "image": "steam:3065800:1",
+          "fact": "Action",
+          "sub": "Bungie"
+        },
+        {
+          "image": "steam:3065800:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Marathon is on sale on Steam at 50 percent off, down from 2,449 rupees to just 1,224 rupees.\nhttps://store.steampowered.com/app/3065800\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 10 2026, 10:45 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Marathon",
+        "Marathon sale",
+        "Marathon price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

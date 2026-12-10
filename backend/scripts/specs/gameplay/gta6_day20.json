@@ -909,18 +909,13 @@
     },
     {
      "start": 992,
-     "dur": 83,
+     "dur": 60,
      "label": "Motorcycle"
     },
     {
      "start": 1145,
-     "dur": 20,
+     "dur": 17,
      "label": "Rooftop"
-    },
-    {
-     "start": 1175,
-     "dur": 30,
-     "label": "Garage"
     },
     {
      "start": 1245,
@@ -946,7 +941,17 @@
    "segments": [
     {
      "start": 1800,
-     "dur": 655,
+     "dur": 34,
+     "label": "Freeway Run"
+    },
+    {
+     "start": 1839,
+     "dur": 211,
+     "label": "Freeway Run"
+    },
+    {
+     "start": 2056,
+     "dur": 399,
      "label": "Freeway Run"
     },
     {
@@ -956,7 +961,12 @@
     },
     {
      "start": 2495,
-     "dur": 230,
+     "dur": 195,
+     "label": "Deer Hunt"
+    },
+    {
+     "start": 2697,
+     "dur": 28,
      "label": "Deer Hunt"
     },
     {
@@ -988,7 +998,12 @@
     },
     {
      "start": 3092,
-     "dur": 723,
+     "dur": 350,
+     "label": "Street Race"
+    },
+    {
+     "start": 3447,
+     "dur": 368,
      "label": "Street Race"
     }
    ]
@@ -1015,27 +1030,47 @@
     },
     {
      "start": 4097,
-     "dur": 479,
+     "dur": 436,
+     "label": "First Fleeca"
+    },
+    {
+     "start": 4538,
+     "dur": 38,
      "label": "First Fleeca"
     },
     {
      "start": 4586,
-     "dur": 169,
+     "dur": 154,
      "label": "Second Fleeca"
     },
     {
-     "start": 4768,
-     "dur": 88,
+     "start": 4750,
+     "dur": 5,
+     "label": "Second Fleeca"
+    },
+    {
+     "start": 4773,
+     "dur": 17,
+     "label": "Big Fleeca"
+    },
+    {
+     "start": 4811,
+     "dur": 45,
      "label": "Big Fleeca"
     },
     {
      "start": 4876,
-     "dur": 119,
+     "dur": 60,
+     "label": "Getaway"
+    },
+    {
+     "start": 4941,
+     "dur": 54,
      "label": "Getaway"
     },
     {
      "start": 5005,
-     "dur": 110,
+     "dur": 104,
      "label": "Valentina"
     }
    ]
@@ -1067,7 +1102,27 @@
     },
     {
      "start": 7686,
-     "dur": 259,
+     "dur": 8,
+     "label": "Find Nicole"
+    },
+    {
+     "start": 7707,
+     "dur": 79,
+     "label": "Find Nicole"
+    },
+    {
+     "start": 7791,
+     "dur": 89,
+     "label": "Find Nicole"
+    },
+    {
+     "start": 7889,
+     "dur": 4,
+     "label": "Find Nicole"
+    },
+    {
+     "start": 7920,
+     "dur": 25,
      "label": "Find Nicole"
     },
     {
@@ -1089,7 +1144,12 @@
     },
     {
      "start": 8850,
-     "dur": 75,
+     "dur": 34,
+     "label": "Chaos"
+    },
+    {
+     "start": 8889,
+     "dur": 36,
      "label": "Chaos"
     },
     {
@@ -1154,6 +1214,11 @@
    "why": "weapon wheel, bodies in blood"
   },
   {
+   "start": 1052,
+   "end": 1075,
+   "why": "crouched rear close-up, sneaking"
+  },
+  {
    "start": 1075,
    "end": 1088,
    "why": "body"
@@ -1169,9 +1234,19 @@
    "why": "crouched sneaking, rear"
   },
   {
+   "start": 1162,
+   "end": 1165,
+   "why": "bent over the roof hatch"
+  },
+  {
    "start": 1165,
    "end": 1175,
    "why": "crawling at the skylight"
+  },
+  {
+   "start": 1175,
+   "end": 1205,
+   "why": "crouched rear close-up in the biker garage"
   },
   {
    "start": 1205,
@@ -1209,6 +1284,16 @@
    "why": "Dre'Quan's call - slurs"
   },
   {
+   "start": 1834,
+   "end": 1839,
+   "why": "slur in a subtitle"
+  },
+  {
+   "start": 2050,
+   "end": 2056,
+   "why": "drug line"
+  },
+  {
    "start": 2455,
    "end": 2465,
    "why": "hanging animal parts"
@@ -1217,6 +1302,11 @@
    "start": 2486,
    "end": 2495,
    "why": "bloody counter"
+  },
+  {
+   "start": 2690,
+   "end": 2697,
+   "why": "crude subtitle line"
   },
   {
    "start": 2725,
@@ -1244,6 +1334,11 @@
    "why": "map"
   },
   {
+   "start": 3442,
+   "end": 3447,
+   "why": "crude subtitle line"
+  },
+  {
    "start": 3815,
    "end": 3848,
    "why": "weapon wheel, map"
@@ -1264,9 +1359,19 @@
    "why": "chest-framed mesh top"
   },
   {
+   "start": 4533,
+   "end": 4538,
+   "why": "crude subtitle line"
+  },
+  {
    "start": 4576,
    "end": 4586,
    "why": "weapon wheel"
+  },
+  {
+   "start": 4740,
+   "end": 4750,
+   "why": "crouched rear close-up at the bank"
   },
   {
    "start": 4755,
@@ -1274,14 +1379,34 @@
    "why": "bent over the bank counter"
   },
   {
+   "start": 4768,
+   "end": 4773,
+   "why": "bent-over rear at the counter"
+  },
+  {
+   "start": 4790,
+   "end": 4811,
+   "why": "bent-over rear close-ups"
+  },
+  {
    "start": 4856,
    "end": 4876,
    "why": "map, weapon wheel"
   },
   {
+   "start": 4936,
+   "end": 4941,
+   "why": "crouched rear close-up"
+  },
+  {
    "start": 4995,
    "end": 5005,
    "why": "rear close-up"
+  },
+  {
+   "start": 5109,
+   "end": 5117,
+   "why": "crude TV line"
   },
   {
    "start": 5115,
@@ -1369,6 +1494,26 @@
    "why": "rear close-up"
   },
   {
+   "start": 7694,
+   "end": 7707,
+   "why": "bent over the chair, rear"
+  },
+  {
+   "start": 7786,
+   "end": 7791,
+   "why": "crude subtitle line"
+  },
+  {
+   "start": 7880,
+   "end": 7889,
+   "why": "sexual subtitle lines"
+  },
+  {
+   "start": 7893,
+   "end": 7920,
+   "why": "crouched rear close-ups, sneaking"
+  },
+  {
    "start": 7945,
    "end": 8015,
    "why": "Nicole chest-framed, guard on the floor, carrying Nicole out"
@@ -1382,6 +1527,11 @@
    "start": 8835,
    "end": 8850,
    "why": "Kyle's mutated close-up"
+  },
+  {
+   "start": 8884,
+   "end": 8889,
+   "why": "blood spray"
   },
   {
    "start": 8925,

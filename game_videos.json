@@ -14187,5 +14187,26 @@
   "drishyam-3-hindi-590-crore-worldwide": {
     "spec": "scripts/specs/movies/movie_review_58_drishyam-3-hindi-590-crore-worldwide.json",
     "video": "F:\\AI AGENT\\run_cine_20261209\\videos\\short-bf419683.mp4"
+  },
+  "poke-grookey": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "grookey",
+      "stages": [
+        "grookey",
+        "thwackey",
+        "rillaboom"
+      ],
+      "type": "grass",
+      "megas": [],
+      "gmax": "rillaboom-gmax",
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_rillaboom.png"
+      },
+      "forms": true
+    }
   }
 }

@@ -14322,5 +14322,26 @@
         "epic games free games this week"
       ]
     }
+  },
+  "poke-scorbunny": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "scorbunny",
+      "stages": [
+        "scorbunny",
+        "raboot",
+        "cinderace"
+      ],
+      "type": "fire",
+      "megas": [],
+      "gmax": "cinderace-gmax",
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_cinderace.png"
+      },
+      "forms": true
+    }
   }
 }

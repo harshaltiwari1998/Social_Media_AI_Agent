@@ -279,5 +279,157 @@
   "b": "lugia",
   "name": "Gengia",
   "if_sprite": "249.94"
+ },
+ {
+  "a": "blastoise",
+  "b": "charizard",
+  "name": "Blastizard",
+  "if_sprite": "9.6",
+  "aura": "blue water and orange fire",
+  "daily": true
+ },
+ {
+  "a": "zapdos",
+  "b": "articuno",
+  "name": "Zapcuno",
+  "if_sprite": "145.144",
+  "aura": "yellow lightning and icy blue",
+  "daily": true
+ },
+ {
+  "a": "gyarados",
+  "b": "dragonite",
+  "name": "Gyaranite",
+  "if_sprite": "130.149",
+  "aura": "deep blue",
+  "daily": true
+ },
+ {
+  "a": "tyranitar",
+  "b": "charizard",
+  "name": "Tyrizard",
+  "if_sprite": "248.6",
+  "aura": "green and fiery orange",
+  "daily": true
+ },
+ {
+  "a": "pikachu",
+  "b": "charizard",
+  "name": "Pikazard",
+  "if_sprite": "25.6",
+  "aura": "yellow lightning and orange fire",
+  "daily": true
+ },
+ {
+  "a": "alakazam",
+  "b": "gengar",
+  "name": "Alakagar",
+  "if_sprite": "65.94",
+  "aura": "purple psychic",
+  "daily": true
+ },
+ {
+  "a": "raikou",
+  "b": "arcanine",
+  "name": "Raikanine",
+  "if_sprite": "243.59",
+  "aura": "yellow lightning",
+  "daily": true
+ },
+ {
+  "a": "dragonite",
+  "b": "gyarados",
+  "name": "Dragados",
+  "if_sprite": "149.130",
+  "aura": "orange and blue",
+  "daily": true
+ },
+ {
+  "a": "ho-oh",
+  "b": "charizard",
+  "name": "Ho-Ozard",
+  "if_sprite": "250.6",
+  "aura": "rainbow fire",
+  "daily": true
+ },
+ {
+  "a": "scizor",
+  "b": "heracross",
+  "name": "Scizcross",
+  "if_sprite": "212.214",
+  "aura": "red",
+  "daily": true
+ },
+ {
+  "a": "articuno",
+  "b": "lapras",
+  "name": "Articras",
+  "if_sprite": "144.131",
+  "aura": "icy blue",
+  "daily": true
+ },
+ {
+  "a": "venusaur",
+  "b": "charizard",
+  "name": "Venuzard",
+  "if_sprite": "3.6",
+  "aura": "green leaf and orange fire",
+  "daily": true
+ },
+ {
+  "a": "tyranitar",
+  "b": "dragonite",
+  "name": "Tyranite",
+  "if_sprite": "248.149",
+  "aura": "green and orange",
+  "daily": true
+ },
+ {
+  "a": "moltres",
+  "b": "charizard",
+  "name": "Moltizard",
+  "if_sprite": "146.6",
+  "aura": "fiery orange",
+  "daily": true
+ },
+ {
+  "a": "lugia",
+  "b": "charizard",
+  "name": "Lugizard",
+  "if_sprite": "249.6",
+  "aura": "silver and purple",
+  "daily": true
+ },
+ {
+  "a": "gyarados",
+  "b": "charizard",
+  "name": "Gyarazard",
+  "if_sprite": "130.6",
+  "aura": "blue water",
+  "daily": true
+ },
+ {
+  "a": "arcanine",
+  "b": "ninetales",
+  "name": "Arcatales",
+  "if_sprite": "59.38",
+  "aura": "golden fire",
+  "daily": true
+ },
+ {
+  "a": "venusaur",
+  "b": "gyarados",
+  "name": "Venurados",
+  "if_sprite": "3.130",
+  "aura": "green and blue",
+  "daily": true
+ },
+ {
+  "a": "gengar",
+  "b": "charizard",
+  "name": "Gengizard",
+  "if_sprite": "94.6",
+  "aura": "purple ghost fire",
+  "daily": true
  }
 ]

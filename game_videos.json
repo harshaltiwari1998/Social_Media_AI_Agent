@@ -14208,5 +14208,13 @@
       },
       "forms": true
     }
+  },
+  "train-mysskin-3-day-6-crore": {
+    "spec": "scripts/specs/movies/movie_review_57_train-mysskin-3-day-6-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261210\\videos\\short-c20df387.mp4"
+  },
+  "eetha-opening-weekend-26-crore": {
+    "spec": "scripts/specs/movies/movie_review_56_eetha-opening-weekend-26-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261210\\videos\\short-3b0f2968.mp4"
   }
 }

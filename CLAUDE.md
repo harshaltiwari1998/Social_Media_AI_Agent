@@ -374,6 +374,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   hit opened: no exposed nudity in any of the three (day 18 has men in briefs / a thong - Halifax, cut). Cut lists are in each
   `make_plan.py` docstring (drug lines and map tooltips, the Real Dimez strip-club night, Tyrone's Kitty Litter synthetics,
   rear / chest close-ups, bodies). Rendered through the one-at-a-time lock; NOT posted - waiting for the owner's review.
+  Cuts found on the strip check go into `STRIP_CUTS` in the plan's `make_plan.py`: the shorts that contain them are held in
+  `_review_holds.json`, and the long segments are split around them. `build` gives the pieces of a split segment one
+  chapter. The old `_work/seg_*` files must be deleted first, because they are cached by index.
   Running the render through the lock needs Git Bash by full path (`C:/Program Files/Git/bin/bash.exe`): a bare `bash` is
   WSL's and exits 1 at once.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`

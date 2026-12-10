@@ -281,7 +281,9 @@ def build(plan: dict, only: str | None = None) -> Path:
                 if not part.exists():
                     render_segment(src, seg["start"], seg["dur"], ov, part)
                 parts.append(part)
-                chapters.append(f"{_ts(t)} {seg['label']}")
+                # a segment split around a cut keeps its label: one chapter for all its pieces
+                if not k or seg["label"] != lv["segments"][k - 1]["label"]:
+                    chapters.append(f"{_ts(t)} {seg['label']}")
                 t += seg["dur"]
             listing = work / f"concat_{n}.txt"
             listing.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")

@@ -589,12 +589,17 @@
    "segments": [
     {
      "start": 0,
-     "dur": 125,
+     "dur": 21,
+     "label": "Rally Car"
+    },
+    {
+     "start": 25,
+     "dur": 100,
      "label": "Rally Car"
     },
     {
      "start": 268,
-     "dur": 277,
+     "dur": 266,
      "label": "Highway and Pickup"
     },
     {
@@ -604,7 +609,12 @@
     },
     {
      "start": 2297,
-     "dur": 158,
+     "dur": 63,
+     "label": "Dirt Track"
+    },
+    {
+     "start": 2367,
+     "dur": 88,
      "label": "Dirt Track"
     },
     {
@@ -646,7 +656,12 @@
     },
     {
      "start": 1606,
-     "dur": 149,
+     "dur": 45,
+     "label": "Marsh"
+    },
+    {
+     "start": 1654,
+     "dur": 101,
      "label": "Marsh"
     },
     {
@@ -683,7 +698,12 @@
     },
     {
      "start": 3860,
-     "dur": 103,
+     "dur": 78,
+     "label": "Kirk"
+    },
+    {
+     "start": 3942,
+     "dur": 21,
      "label": "Kirk"
     },
     {
@@ -692,8 +712,18 @@
      "label": "Helicopter Hunt"
     },
     {
-     "start": 4248,
-     "dur": 437,
+     "start": 4270,
+     "dur": 236,
+     "label": "Mr. Mangrove"
+    },
+    {
+     "start": 4527,
+     "dur": 127,
+     "label": "Mr. Mangrove"
+    },
+    {
+     "start": 4660,
+     "dur": 25,
      "label": "Mr. Mangrove"
     }
    ]
@@ -730,7 +760,12 @@
     },
     {
      "start": 5656,
-     "dur": 377,
+     "dur": 231,
+     "label": "Armored Van"
+    },
+    {
+     "start": 5894,
+     "dur": 139,
      "label": "Armored Van"
     },
     {
@@ -757,12 +792,17 @@
     },
     {
      "start": 6496,
-     "dur": 102,
+     "dur": 54,
      "label": "Downtown"
     },
     {
-     "start": 8240,
-     "dur": 205,
+     "start": 6566,
+     "dur": 32,
+     "label": "Downtown"
+    },
+    {
+     "start": 8246,
+     "dur": 199,
      "label": "Supercar"
     },
     {
@@ -780,6 +820,11 @@
  ],
  "excluded": [
   {
+   "start": 21,
+   "end": 25,
+   "why": "chest-framed bandeau close-up"
+  },
+  {
    "start": 125,
    "end": 140,
    "why": "close-up of Lucia at the car"
@@ -788,6 +833,11 @@
    "start": 155,
    "end": 268,
    "why": "pause menu and map (map tooltip: drugs at the boatyard)"
+  },
+  {
+   "start": 534,
+   "end": 545,
+   "why": "crouched rear at the pickup"
   },
   {
    "start": 545,
@@ -825,6 +875,11 @@
    "why": "climbing onto the airboat, rear shot"
   },
   {
+   "start": 1651,
+   "end": 1654,
+   "why": "bent-over rear close-up"
+  },
+  {
    "start": 1755,
    "end": 1778,
    "why": "map"
@@ -848,6 +903,11 @@
    "start": 2285,
    "end": 2297,
    "why": "crawling rear shot"
+  },
+  {
+   "start": 2360,
+   "end": 2367,
+   "why": "drug abuse line"
   },
   {
    "start": 2455,
@@ -895,6 +955,11 @@
    "why": "map"
   },
   {
+   "start": 3938,
+   "end": 3942,
+   "why": "chest-framed close-up"
+  },
+  {
    "start": 3963,
    "end": 3977,
    "why": "subtitle names fentanyl"
@@ -903,6 +968,21 @@
    "start": 4195,
    "end": 4248,
    "why": "Lucia lying knocked out"
+  },
+  {
+   "start": 4248,
+   "end": 4270,
+   "why": "Lucia lying on the floor (frog dream)"
+  },
+  {
+   "start": 4506,
+   "end": 4527,
+   "why": "Lucia lying on the floor, chest framed; body"
+  },
+  {
+   "start": 4654,
+   "end": 4660,
+   "why": "blood on the floor"
   },
   {
    "start": 4685,
@@ -940,6 +1020,11 @@
    "why": "chest-framed tube top"
   },
   {
+   "start": 5887,
+   "end": 5894,
+   "why": "crude subtitle line"
+  },
+  {
    "start": 6033,
    "end": 6050,
    "why": "subtitle: coke and molly"
@@ -960,6 +1045,11 @@
    "why": "market NPCs in sports bras, map"
   },
   {
+   "start": 6550,
+   "end": 6566,
+   "why": "crude subtitle lines"
+  },
+  {
    "start": 6598,
    "end": 6985,
    "why": "cop raid and apartment search: chest-framed tube top, bent-over rear shots"
@@ -968,6 +1058,11 @@
    "start": 6985,
    "end": 8240,
    "why": "Real Dimez night: Jack of Hearts strip club, slurs, weed / coke lines, house party"
+  },
+  {
+   "start": 8240,
+   "end": 8246,
+   "why": "crude subtitle line"
   },
   {
    "start": 8445,

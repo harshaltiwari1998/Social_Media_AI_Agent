@@ -623,8 +623,8 @@
      "label": "Gun Store"
     },
     {
-     "start": 540,
-     "dur": 315,
+     "start": 548,
+     "dur": 307,
      "label": "Night Walk"
     },
     {
@@ -651,7 +651,12 @@
     },
     {
      "start": 1800,
-     "dur": 180,
+     "dur": 140,
+     "label": "Train and Bike"
+    },
+    {
+     "start": 1953,
+     "dur": 27,
      "label": "Train and Bike"
     },
     {
@@ -673,7 +678,12 @@
     },
     {
      "start": 2794,
-     "dur": 431,
+     "dur": 269,
+     "label": "Raul and Evelyn"
+    },
+    {
+     "start": 3069,
+     "dur": 156,
      "label": "Raul and Evelyn"
     },
     {
@@ -705,7 +715,12 @@
     },
     {
      "start": 4610,
-     "dur": 390,
+     "dur": 297,
+     "label": "Getaway"
+    },
+    {
+     "start": 4913,
+     "dur": 87,
      "label": "Getaway"
     }
    ]
@@ -721,18 +736,23 @@
      "label": "Night Out"
     },
     {
-     "start": 5305,
-     "dur": 75,
-     "label": "Donovan Banks"
-    },
-    {
      "start": 5455,
      "dur": 100,
      "label": "Getaway"
     },
     {
      "start": 5568,
-     "dur": 612,
+     "dur": 79,
+     "label": "Night Ride"
+    },
+    {
+     "start": 5653,
+     "dur": 336,
+     "label": "Night Ride"
+    },
+    {
+     "start": 5995,
+     "dur": 185,
      "label": "Night Ride"
     },
     {
@@ -760,9 +780,19 @@
    "why": "settings menu"
   },
   {
+   "start": 542,
+   "end": 548,
+   "why": "slur in a subtitle"
+  },
+  {
    "start": 855,
    "end": 895,
    "why": "pawn shop robbery: woman in a sports bra at gunpoint, body on the floor"
+  },
+  {
+   "start": 1940,
+   "end": 1953,
+   "why": "low rear close-up on the escalator"
   },
   {
    "start": 1980,
@@ -778,6 +808,11 @@
    "start": 2788,
    "end": 2794,
    "why": "subtitle: running drugs for a cartel"
+  },
+  {
+   "start": 3063,
+   "end": 3069,
+   "why": "crude subtitle line"
   },
   {
    "start": 3225,
@@ -810,9 +845,19 @@
    "why": "street brawl over the stash: hammer, people on the ground, blood"
   },
   {
+   "start": 4907,
+   "end": 4913,
+   "why": "crude subtitle line"
+  },
+  {
    "start": 5288,
    "end": 5305,
    "why": "crouched rear shots at the back door"
+  },
+  {
+   "start": 5305,
+   "end": 5380,
+   "why": "guard's body and blood, bent-over rear close-ups at the safe"
   },
   {
    "start": 5380,
@@ -823,6 +868,16 @@
    "start": 5555,
    "end": 5568,
    "why": "crash, man on the ground"
+  },
+  {
+   "start": 5647,
+   "end": 5653,
+   "why": "crude subtitle lines"
+  },
+  {
+   "start": 5989,
+   "end": 5995,
+   "why": "crude subtitle line"
   },
   {
    "start": 6180,

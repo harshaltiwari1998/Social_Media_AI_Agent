@@ -1,0 +1,45 @@
+{
+    "id": "warhammer-40k-dark-heresy-january-28",
+    "slot": "new",
+    "order": 81,
+    "expires": "2027-01-28",
+    "headline": "Dark Heresy launches January 28",
+    "title": "Warhammer 40K Dark Heresy | Jan 28 Release | Gaming News",
+    "video_script": "Warhammer forty thousand Dark Heresy launches on January twenty eighth, twenty twenty seven. Owlcat Games is releasing the Inquisition RPG on PlayStation 5, Xbox Series X and S, and PC through Steam, GOG and the Epic Games Store. A Switch 2 version will follow later. Which class will you play? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:3710600:1",
+            "label": "Dark Heresy"
+        },
+        {
+            "image": "steam:3710600:2",
+            "fact": "Jan 28, 2027",
+            "sub": "Release date"
+        },
+        {
+            "image": "steam:3710600:3",
+            "fact": "PS5, Xbox, PC",
+            "sub": "Switch 2 later"
+        },
+        {
+            "image": "steam:3710600:4",
+            "fact": "Owlcat Games",
+            "sub": "Inquisition RPG"
+        }
+    ],
+    "description": "Warhammer 40,000: Dark Heresy from Owlcat Games launches January 28, 2027 on PS5, Xbox Series X and S and PC. Sources: Gematsu, RPG Site, Windows Central.",
+    "hashtags": [
+        "DarkHeresy",
+        "Warhammer40K",
+        "Gaming"
+    ],
+    "tags": [
+        "Warhammer 40000 Dark Heresy",
+        "Owlcat Games",
+        "RPG",
+        "Inquisition",
+        "January 2027",
+        "PS5"
+    ],
+    "joke": "In the grim darkness of the far future, there is still a pre-order bonus."
+}

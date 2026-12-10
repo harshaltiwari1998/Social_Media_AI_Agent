@@ -1,0 +1,45 @@
+{
+    "id": "metroid-ravenous-january-28",
+    "slot": "new",
+    "order": 80,
+    "expires": "2027-01-28",
+    "headline": "Metroid Ravenous launches January 28",
+    "title": "Metroid Ravenous | Release Date Jan 28 | Gaming News",
+    "video_script": "Metroid Ravenous, a new two D Metroid adventure starring Samus Aran, launches on January twenty eighth, twenty twenty seven. Nintendo revealed it in a September Nintendo Direct, and it is exclusive to Nintendo Switch 2. Will Samus survive the hostile planet? Comment below!",
+    "scenes": [
+        {
+            "image": "wiki:Metroid Ravenous",
+            "label": "Metroid Ravenous"
+        },
+        {
+            "image": "wiki:Metroid Ravenous",
+            "fact": "Jan 28, 2027",
+            "sub": "Release date"
+        },
+        {
+            "image": "wiki:Metroid Ravenous",
+            "fact": "Switch 2 only",
+            "sub": "Nintendo"
+        },
+        {
+            "image": "wiki:Metroid Ravenous",
+            "fact": "2D Metroid",
+            "sub": "Samus Aran"
+        }
+    ],
+    "description": "Metroid Ravenous, a 2D Samus Aran adventure, launches January 28, 2027 exclusively on Nintendo Switch 2. Sources: Nintendo, Engadget, Gematsu.",
+    "hashtags": [
+        "MetroidRavenous",
+        "Nintendo",
+        "Gaming"
+    ],
+    "tags": [
+        "Metroid Ravenous",
+        "Samus Aran",
+        "Nintendo Switch 2",
+        "Nintendo Direct",
+        "2D Metroid",
+        "January 2027"
+    ],
+    "joke": "Samus has saved the galaxy many times and still never once asked for a day off."
+}

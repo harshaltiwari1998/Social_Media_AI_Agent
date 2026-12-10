@@ -1,0 +1,45 @@
+{
+    "id": "titan-quest-2-january-19",
+    "slot": "new",
+    "order": 79,
+    "expires": "2027-01-19",
+    "headline": "Titan Quest II launches January 19",
+    "title": "Titan Quest II | Full Launch Jan 19 | Gaming News",
+    "video_script": "Titan Quest two leaves early access and launches fully on January nineteenth, twenty twenty seven. Developer Grimlore Games and publisher THQ Nordic are bringing the Greek mythology action RPG to PC, PlayStation 5 and Xbox Series X and S. If you already own the early access version, you keep playing it. Will you hunt monsters with Hermes on your side? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:1154030:1",
+            "label": "Titan Quest II"
+        },
+        {
+            "image": "steam:1154030:2",
+            "fact": "Jan 19, 2027",
+            "sub": "Full launch"
+        },
+        {
+            "image": "steam:1154030:3",
+            "fact": "PC, PS5, Xbox",
+            "sub": "Grimlore Games"
+        },
+        {
+            "image": "steam:1154030:4",
+            "fact": "Greek myth ARPG",
+            "sub": "THQ Nordic"
+        }
+    ],
+    "description": "Titan Quest II launches in full on January 19, 2027 for PC, PS5 and Xbox Series X and S. Sources: Gematsu, VGChartz, THQ Nordic.",
+    "hashtags": [
+        "TitanQuest2",
+        "ARPG",
+        "Gaming"
+    ],
+    "tags": [
+        "Titan Quest II",
+        "THQ Nordic",
+        "Grimlore Games",
+        "action RPG",
+        "early access",
+        "January 2027"
+    ],
+    "joke": "After years of early access, the monsters finally get a proper release date to fear."
+}

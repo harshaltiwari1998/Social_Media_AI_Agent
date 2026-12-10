@@ -1,0 +1,993 @@
+{
+ "name": "gta6_day19",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-07 21-26-13.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Jason",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Part 9 of Chapter 3 (owner's OBS recording 2026-12-07 21:26). Strict 2 fps NudeNet: every hit looked at.",
+ "shorts": [
+  {
+   "start": 0,
+   "dur": 42,
+   "title": "Lucia's Rally Car"
+  },
+  {
+   "start": 42,
+   "dur": 41,
+   "title": "Waiting in the Parking Lot"
+  },
+  {
+   "start": 83,
+   "dur": 42,
+   "title": "Hanging Out at the Lot"
+  },
+  {
+   "start": 268,
+   "dur": 46,
+   "title": "Rally Car on the Highway"
+  },
+  {
+   "start": 314,
+   "dur": 46,
+   "title": "Freeway Drive"
+  },
+  {
+   "start": 360,
+   "dur": 46,
+   "title": "Crash on the Highway"
+  },
+  {
+   "start": 406,
+   "dur": 46,
+   "title": "Taking a White Pickup"
+  },
+  {
+   "start": 452,
+   "dur": 47,
+   "title": "Country Road Drive"
+  },
+  {
+   "start": 499,
+   "dur": 46,
+   "title": "Arriving at the House"
+  },
+  {
+   "start": 748,
+   "dur": 52,
+   "title": "Stolen Gold Sports Car"
+  },
+  {
+   "start": 800,
+   "dur": 53,
+   "title": "Driving the Car to Randy"
+  },
+  {
+   "start": 853,
+   "dur": 52,
+   "title": "Highway Run to Randy's"
+  },
+  {
+   "start": 905,
+   "dur": 50,
+   "title": "Delivering the Car to Randy"
+  },
+  {
+   "start": 1068,
+   "dur": 31,
+   "title": "Catching a Ride"
+  },
+  {
+   "start": 1099,
+   "dur": 31,
+   "title": "Swamp Village"
+  },
+  {
+   "start": 1268,
+   "dur": 47,
+   "title": "Walk to the Airboat"
+  },
+  {
+   "start": 1315,
+   "dur": 47,
+   "title": "Airboat Ride"
+  },
+  {
+   "start": 1362,
+   "dur": 46,
+   "title": "Airboat Through the Swamp"
+  },
+  {
+   "start": 1408,
+   "dur": 47,
+   "title": "Searching for Tree Effigies"
+  },
+  {
+   "start": 1466,
+   "dur": 50,
+   "title": "Searching the Grassland"
+  },
+  {
+   "start": 1516,
+   "dur": 49,
+   "title": "Finding a Tree Effigy"
+  },
+  {
+   "start": 1606,
+   "dur": 50,
+   "title": "Airboat Across the Water"
+  },
+  {
+   "start": 1656,
+   "dur": 49,
+   "title": "Wading Through the Marsh"
+  },
+  {
+   "start": 1705,
+   "dur": 50,
+   "title": "Effigy Hunt Continues"
+  },
+  {
+   "start": 1778,
+   "dur": 52,
+   "title": "Deep in the Mangroves"
+  },
+  {
+   "start": 1830,
+   "dur": 53,
+   "title": "Another Tree Effigy"
+  },
+  {
+   "start": 1883,
+   "dur": 52,
+   "title": "Last Effigy Found"
+  },
+  {
+   "start": 1992,
+   "dur": 42,
+   "title": "Walking the Wetlands"
+  },
+  {
+   "start": 2034,
+   "dur": 41,
+   "title": "Into the Tall Grass"
+  },
+  {
+   "start": 2087,
+   "dur": 47,
+   "title": "Flamingos in the Swamp"
+  },
+  {
+   "start": 2134,
+   "dur": 46,
+   "title": "Wading to the Road"
+  },
+  {
+   "start": 2252,
+   "dur": 33,
+   "title": "Goodbye to the Swamp Witch"
+  },
+  {
+   "start": 2297,
+   "dur": 53,
+   "title": "Arriving at the Dirt Track"
+  },
+  {
+   "start": 2350,
+   "dur": 52,
+   "title": "Ride to the Track"
+  },
+  {
+   "start": 2402,
+   "dur": 53,
+   "title": "Exploring the Dirt Track"
+  },
+  {
+   "start": 2466,
+   "dur": 51,
+   "title": "Finding a Challenge Vehicle"
+  },
+  {
+   "start": 2517,
+   "dur": 51,
+   "title": "Leaving the Track"
+  },
+  {
+   "start": 2598,
+   "dur": 32,
+   "title": "Carjacking on the Overpass"
+  },
+  {
+   "start": 2630,
+   "dur": 33,
+   "title": "Downtown Highway"
+  },
+  {
+   "start": 2676,
+   "dur": 48,
+   "title": "Highway Chase Downtown"
+  },
+  {
+   "start": 2724,
+   "dur": 48,
+   "title": "Weaving Through Traffic"
+  },
+  {
+   "start": 2772,
+   "dur": 48,
+   "title": "City Driving"
+  },
+  {
+   "start": 2820,
+   "dur": 52,
+   "title": "Walking Downtown"
+  },
+  {
+   "start": 2872,
+   "dur": 53,
+   "title": "Under the Bridge"
+  },
+  {
+   "start": 3092,
+   "dur": 36,
+   "title": "Escaping the Neighborhood"
+  },
+  {
+   "start": 3168,
+   "dur": 44,
+   "title": "Texts From the Crew"
+  },
+  {
+   "start": 3212,
+   "dur": 43,
+   "title": "Phone Messages in the Car"
+  },
+  {
+   "start": 3318,
+   "dur": 56,
+   "title": "Ride to the Compound"
+  },
+  {
+   "start": 3374,
+   "dur": 57,
+   "title": "Final Chapter Compound"
+  },
+  {
+   "start": 3431,
+   "dur": 56,
+   "title": "Picking Up Kyle's Chemicals"
+  },
+  {
+   "start": 3487,
+   "dur": 57,
+   "title": "Driving the Van Back"
+  },
+  {
+   "start": 3544,
+   "dur": 56,
+   "title": "Night Van Delivery"
+  },
+  {
+   "start": 3600,
+   "dur": 60,
+   "title": "Van Ride to Kyle"
+  },
+  {
+   "start": 3660,
+   "dur": 59,
+   "title": "Kyle's Farm"
+  },
+  {
+   "start": 3719,
+   "dur": 59,
+   "title": "Kyle's Big Strawberries"
+  },
+  {
+   "start": 3778,
+   "dur": 60,
+   "title": "Fruit Talk With Kyle"
+  },
+  {
+   "start": 3860,
+   "dur": 52,
+   "title": "Meeting Kirk"
+  },
+  {
+   "start": 3912,
+   "dur": 51,
+   "title": "Boarding the Helicopter"
+  },
+  {
+   "start": 3977,
+   "dur": 55,
+   "title": "Helicopter Hunt"
+  },
+  {
+   "start": 4032,
+   "dur": 54,
+   "title": "Spotlight on Mr. Mangrove"
+  },
+  {
+   "start": 4086,
+   "dur": 54,
+   "title": "Sniper From the Chopper"
+  },
+  {
+   "start": 4140,
+   "dur": 55,
+   "title": "Landing Near the Shacks"
+  },
+  {
+   "start": 4248,
+   "dur": 52,
+   "title": "Eat More Flies"
+  },
+  {
+   "start": 4300,
+   "dur": 53,
+   "title": "Lost in the Swamp"
+  },
+  {
+   "start": 4353,
+   "dur": 52,
+   "title": "Finding Kirk"
+  },
+  {
+   "start": 4405,
+   "dur": 53,
+   "title": "Kirk's Warning"
+  },
+  {
+   "start": 4458,
+   "dur": 52,
+   "title": "Back at the Helicopter"
+  },
+  {
+   "start": 4510,
+   "dur": 58,
+   "title": "Lucia Wakes Up"
+  },
+  {
+   "start": 4568,
+   "dur": 59,
+   "title": "Standoff With Mr. Mangrove"
+  },
+  {
+   "start": 4627,
+   "dur": 58,
+   "title": "Escaping the Shack"
+  },
+  {
+   "start": 4697,
+   "dur": 59,
+   "title": "Night Helicopter Flight"
+  },
+  {
+   "start": 4756,
+   "dur": 58,
+   "title": "Flying Over Vice City"
+  },
+  {
+   "start": 4814,
+   "dur": 59,
+   "title": "Landing at the Yard"
+  },
+  {
+   "start": 4897,
+   "dur": 51,
+   "title": "Sneaking Into the Yard"
+  },
+  {
+   "start": 4948,
+   "dur": 50,
+   "title": "Forklift Work"
+  },
+  {
+   "start": 4998,
+   "dur": 51,
+   "title": "Searching the Containers"
+  },
+  {
+   "start": 5049,
+   "dur": 51,
+   "title": "Loot in the Trailer"
+  },
+  {
+   "start": 5100,
+   "dur": 52,
+   "title": "Robbing an Office"
+  },
+  {
+   "start": 5152,
+   "dur": 53,
+   "title": "Collectible Card"
+  },
+  {
+   "start": 5205,
+   "dur": 52,
+   "title": "Truck Getaway at Night"
+  },
+  {
+   "start": 5257,
+   "dur": 53,
+   "title": "Night Drive Home"
+  },
+  {
+   "start": 5310,
+   "dur": 52,
+   "title": "Next House"
+  },
+  {
+   "start": 5410,
+   "dur": 52,
+   "title": "Raiding the Shed"
+  },
+  {
+   "start": 5462,
+   "dur": 53,
+   "title": "Loading the Trunk"
+  },
+  {
+   "start": 5528,
+   "dur": 34,
+   "title": "Leaving in a Hurry"
+  },
+  {
+   "start": 5562,
+   "dur": 33,
+   "title": "Calling a Ride"
+  },
+  {
+   "start": 5606,
+   "dur": 32,
+   "title": "Meeting Billy"
+  },
+  {
+   "start": 5656,
+   "dur": 52,
+   "title": "Dirt Bikes With Billy"
+  },
+  {
+   "start": 5708,
+   "dur": 52,
+   "title": "Off-Road Ride"
+  },
+  {
+   "start": 5760,
+   "dur": 55,
+   "title": "Bike Gang on the Highway"
+  },
+  {
+   "start": 5815,
+   "dur": 54,
+   "title": "Stopping the Armored Van"
+  },
+  {
+   "start": 5869,
+   "dur": 55,
+   "title": "Blowing the Van Doors"
+  },
+  {
+   "start": 5924,
+   "dur": 54,
+   "title": "Escape on Dirt Bikes"
+  },
+  {
+   "start": 5978,
+   "dur": 55,
+   "title": "Through the Tunnel"
+  },
+  {
+   "start": 6050,
+   "dur": 48,
+   "title": "Meeting Ricardo"
+  },
+  {
+   "start": 6098,
+   "dur": 47,
+   "title": "Splitting the Loot"
+  },
+  {
+   "start": 6157,
+   "dur": 39,
+   "title": "Ride to Andy's House"
+  },
+  {
+   "start": 6196,
+   "dur": 39,
+   "title": "Andy's Place"
+  },
+  {
+   "start": 6300,
+   "dur": 54,
+   "title": "Delivering Cellerica Products"
+  },
+  {
+   "start": 6354,
+   "dur": 54,
+   "title": "Blue Tuned Car"
+  },
+  {
+   "start": 6408,
+   "dur": 54,
+   "title": "Arriving at the Market"
+  },
+  {
+   "start": 6496,
+   "dur": 51,
+   "title": "Market Drive"
+  },
+  {
+   "start": 6547,
+   "dur": 51,
+   "title": "Downtown Streets"
+  },
+  {
+   "start": 8240,
+   "dur": 50,
+   "title": "Coffee With Jason"
+  },
+  {
+   "start": 8290,
+   "dur": 50,
+   "title": "Walk Past the Police"
+  },
+  {
+   "start": 8340,
+   "dur": 52,
+   "title": "Renting a Supercar"
+  },
+  {
+   "start": 8392,
+   "dur": 53,
+   "title": "Supercar Crash"
+  },
+  {
+   "start": 8458,
+   "dur": 38,
+   "title": "Street Race Meet"
+  },
+  {
+   "start": 8496,
+   "dur": 39,
+   "title": "Mural Tour Race Start"
+  },
+  {
+   "start": 8546,
+   "dur": 57,
+   "title": "Mural Tour Race"
+  },
+  {
+   "start": 8603,
+   "dur": 56,
+   "title": "Racing Through Downtown"
+  },
+  {
+   "start": 8659,
+   "dur": 57,
+   "title": "Final Lap"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia's Rally Car, a Car for Randy and the Dirt Track",
+   "description": "Lucia's rally car, a white pickup on country roads, a stolen gold sports car for Randy, the dirt track and a downtown highway drive.",
+   "thumb_text": "GTA 6 - Car for Randy",
+   "segments": [
+    {
+     "start": 0,
+     "dur": 125,
+     "label": "Rally Car"
+    },
+    {
+     "start": 268,
+     "dur": 277,
+     "label": "Highway and Pickup"
+    },
+    {
+     "start": 748,
+     "dur": 207,
+     "label": "Car for Randy"
+    },
+    {
+     "start": 2297,
+     "dur": 158,
+     "label": "Dirt Track"
+    },
+    {
+     "start": 2466,
+     "dur": 102,
+     "label": "Challenge Vehicle"
+    },
+    {
+     "start": 2598,
+     "dur": 65,
+     "label": "Overpass"
+    },
+    {
+     "start": 2676,
+     "dur": 249,
+     "label": "Downtown"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Kirk's Tree Effigy Hunt in the Swamp",
+   "description": "Lucia takes an airboat through the swamp to find Kirk's tree effigies and meets the Swamp Witch.",
+   "thumb_text": "GTA 6 - Swamp Effigies",
+   "segments": [
+    {
+     "start": 1068,
+     "dur": 62,
+     "label": "Swamp Village"
+    },
+    {
+     "start": 1268,
+     "dur": 187,
+     "label": "Airboat"
+    },
+    {
+     "start": 1466,
+     "dur": 99,
+     "label": "First Effigy"
+    },
+    {
+     "start": 1606,
+     "dur": 149,
+     "label": "Marsh"
+    },
+    {
+     "start": 1778,
+     "dur": 157,
+     "label": "Mangroves"
+    },
+    {
+     "start": 1992,
+     "dur": 83,
+     "label": "Wetlands"
+    },
+    {
+     "start": 2087,
+     "dur": 93,
+     "label": "Flamingos"
+    },
+    {
+     "start": 2252,
+     "dur": 33,
+     "label": "Swamp Witch"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Kyle's Chemicals and the Hunt for Mr. Mangrove",
+   "description": "Kyle's chemicals from the Final Chapter compound and Kirk's helicopter hunt for Mr. Mangrove in the swamp.",
+   "thumb_text": "GTA 6 - Mr. Mangrove",
+   "segments": [
+    {
+     "start": 3318,
+     "dur": 520,
+     "label": "Kyle's Chemicals"
+    },
+    {
+     "start": 3860,
+     "dur": 103,
+     "label": "Kirk"
+    },
+    {
+     "start": 3977,
+     "dur": 218,
+     "label": "Helicopter Hunt"
+    },
+    {
+     "start": 4248,
+     "dur": 437,
+     "label": "Mr. Mangrove"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Night Robberies and Billy's Armored Van Job",
+   "description": "A night helicopter flight, robbing a yard, an office and a shed, then Billy's armored van job on dirt bikes.",
+   "thumb_text": "GTA 6 - Armored Van",
+   "segments": [
+    {
+     "start": 4697,
+     "dur": 176,
+     "label": "Night Flight"
+    },
+    {
+     "start": 4897,
+     "dur": 465,
+     "label": "Night Robberies"
+    },
+    {
+     "start": 5410,
+     "dur": 105,
+     "label": "The Shed"
+    },
+    {
+     "start": 5528,
+     "dur": 67,
+     "label": "Getaway"
+    },
+    {
+     "start": 5606,
+     "dur": 32,
+     "label": "Billy"
+    },
+    {
+     "start": 5656,
+     "dur": 377,
+     "label": "Armored Van"
+    },
+    {
+     "start": 6050,
+     "dur": 95,
+     "label": "Ricardo"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Andy's Delivery, a Supercar and the Mural Tour Race",
+   "description": "Andy's Cellerica delivery, coffee with Jason, a rented supercar and the Mural Tour race through downtown Vice City.",
+   "thumb_text": "GTA 6 - Mural Tour",
+   "segments": [
+    {
+     "start": 6157,
+     "dur": 78,
+     "label": "Andy"
+    },
+    {
+     "start": 6300,
+     "dur": 162,
+     "label": "Delivery"
+    },
+    {
+     "start": 6496,
+     "dur": 102,
+     "label": "Downtown"
+    },
+    {
+     "start": 8240,
+     "dur": 205,
+     "label": "Supercar"
+    },
+    {
+     "start": 8458,
+     "dur": 77,
+     "label": "Race Meet"
+    },
+    {
+     "start": 8546,
+     "dur": 170,
+     "label": "Mural Tour Race"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 125,
+   "end": 140,
+   "why": "close-up of Lucia at the car"
+  },
+  {
+   "start": 155,
+   "end": 268,
+   "why": "pause menu and map (map tooltip: drugs at the boatyard)"
+  },
+  {
+   "start": 545,
+   "end": 728,
+   "why": "crouched stealth at the house garage: rear close-ups, bending into the car"
+  },
+  {
+   "start": 728,
+   "end": 748,
+   "why": "map"
+  },
+  {
+   "start": 955,
+   "end": 1068,
+   "why": "map (weed farming tooltip)"
+  },
+  {
+   "start": 1130,
+   "end": 1268,
+   "why": "map"
+  },
+  {
+   "start": 1455,
+   "end": 1466,
+   "why": "map"
+  },
+  {
+   "start": 1565,
+   "end": 1576,
+   "why": "map"
+  },
+  {
+   "start": 1597,
+   "end": 1606,
+   "why": "climbing onto the airboat, rear shot"
+  },
+  {
+   "start": 1755,
+   "end": 1778,
+   "why": "map"
+  },
+  {
+   "start": 1935,
+   "end": 1992,
+   "why": "map (lab tooltip)"
+  },
+  {
+   "start": 2075,
+   "end": 2087,
+   "why": "map"
+  },
+  {
+   "start": 2180,
+   "end": 2252,
+   "why": "Swamp Witch in a bikini top, Lucia chest-framed"
+  },
+  {
+   "start": 2285,
+   "end": 2297,
+   "why": "crawling rear shot"
+  },
+  {
+   "start": 2455,
+   "end": 2466,
+   "why": "climbing over a barrier, crouched"
+  },
+  {
+   "start": 2568,
+   "end": 2598,
+   "why": "blank screen and map (lab tooltip)"
+  },
+  {
+   "start": 2663,
+   "end": 2676,
+   "why": "crude subtitle line"
+  },
+  {
+   "start": 2925,
+   "end": 2936,
+   "why": "chest-framed tube top (mugging)"
+  },
+  {
+   "start": 2968,
+   "end": 2977,
+   "why": "chest-framed tube top"
+  },
+  {
+   "start": 2995,
+   "end": 3092,
+   "why": "synthetics lab search, crawling through a window, man lying on the road"
+  },
+  {
+   "start": 3128,
+   "end": 3168,
+   "why": "map"
+  },
+  {
+   "start": 3255,
+   "end": 3318,
+   "why": "map, Dook's pickup offer"
+  },
+  {
+   "start": 3838,
+   "end": 3860,
+   "why": "map"
+  },
+  {
+   "start": 3963,
+   "end": 3977,
+   "why": "subtitle names fentanyl"
+  },
+  {
+   "start": 4195,
+   "end": 4248,
+   "why": "Lucia lying knocked out"
+  },
+  {
+   "start": 4685,
+   "end": 4697,
+   "why": "map"
+  },
+  {
+   "start": 4873,
+   "end": 4897,
+   "why": "map"
+  },
+  {
+   "start": 5362,
+   "end": 5378,
+   "why": "bent-over rear shot"
+  },
+  {
+   "start": 5395,
+   "end": 5410,
+   "why": "person lying by the shed"
+  },
+  {
+   "start": 5515,
+   "end": 5528,
+   "why": "weapon wheel"
+  },
+  {
+   "start": 5595,
+   "end": 5606,
+   "why": "blank screen"
+  },
+  {
+   "start": 5638,
+   "end": 5656,
+   "why": "chest-framed tube top"
+  },
+  {
+   "start": 6033,
+   "end": 6050,
+   "why": "subtitle: coke and molly"
+  },
+  {
+   "start": 6145,
+   "end": 6157,
+   "why": "map"
+  },
+  {
+   "start": 6235,
+   "end": 6300,
+   "why": "Andy's vape promo shoot, low-cut top close-ups"
+  },
+  {
+   "start": 6462,
+   "end": 6496,
+   "why": "market NPCs in sports bras, map"
+  },
+  {
+   "start": 6598,
+   "end": 6985,
+   "why": "cop raid and apartment search: chest-framed tube top, bent-over rear shots"
+  },
+  {
+   "start": 6985,
+   "end": 8240,
+   "why": "Real Dimez night: Jack of Hearts strip club, slurs, weed / coke lines, house party"
+  },
+  {
+   "start": 8445,
+   "end": 8458,
+   "why": "pedestrian knocked down"
+  },
+  {
+   "start": 8535,
+   "end": 8546,
+   "why": "console overlay"
+  },
+  {
+   "start": 8716,
+   "end": 8728,
+   "why": "blank screen"
+  },
+  {
+   "start": 8748,
+   "end": 8781,
+   "why": "chest-framed tube top, menu"
+  }
+ ]
+}

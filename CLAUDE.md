@@ -368,6 +368,14 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   chest-framed tube-top / open-jacket shots and Mia's low-cut top from the long videos (the builder ignores `excluded` -
   long segments that touch a cut are split by hand and re-rendered); the outfits themselves (crop tops, tube top under a
   shrug, short tight dress) are an `ask` for the owner in `_review_holds.json`.
+  GTA 6 days 18-20 (owner 2026-12-10: "kal maine stream bhi kiya uska recording download kar lo and kaam shuru karo"):
+  `gta6_day18` (Part 8, `2026-12-03 21-30-04.mp4`) = 117 shorts + 5 long, `gta6_day19` (Part 9, `2026-12-07 21-26-13.mp4`) =
+  112 + 5, `gta6_day20` (Part 10, the 9 Dec YouTube stream downloaded with yt-dlp) = 171 + 7. Every sheet and every strict-scan
+  hit opened: no exposed nudity in any of the three (day 18 has men in briefs / a thong - Halifax, cut). Cut lists are in each
+  `make_plan.py` docstring (drug lines and map tooltips, the Real Dimez strip-club night, Tyrone's Kitty Litter synthetics,
+  rear / chest close-ups, bodies). Rendered through the one-at-a-time lock; NOT posted - waiting for the owner's review.
+  Running the render through the lock needs Git Bash by full path (`C:/Program Files/Git/bin/bash.exe`): a bare `bash` is
+  WSL's and exits 1 at once.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`
   (white "GTA" + "VI" in a Vice City sunset gradient with a pink glow - our own design, not Rockstar's trademarked logo)
   replaces the red text badge on every short whose plan game is in `LOGOS`. `.cache/gta6_relogo.py` re-renders the shorts not
@@ -821,6 +829,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-10 - GTA 6 Parts 8-10 planned (`gta6_day18` / `day19` / `day20`: 400 shorts + 17 long), rendering, not posted.
 - 2026-12-08 - HarryBeast Gaming YouTube takes only GTA 6 (owner): `store.youtube_gaming_allowed`, `skip:yt-gta6-only` (merge_state lets it replace a hold); Yu-Gi-Oh daily drip Instagram only.
 - 2026-12-08 - GTA 6 short queue refills itself: the hourly laptop task runs `gta6_youtube_cloud.py push 24 --if-low 12` (pushes the next shorts for whichever of YouTube / Instagram has < 12 left on `clips/gta6-youtube`, counted from gaming-state); Instagram had run dry at 15:20.
 - 2026-12-08 - Weepinbell + Victreebel animated locally (`LOCAL_ANIM`: Wan gave them legs and turned Weepinbell to the camera); Bellsprout rebuilt, Bellsprout + Rookidee approved (#101-102).

@@ -1,0 +1,858 @@
+{
+ "name": "gta6_day18",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-03 21-30-04.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Jason",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Part 8 of Chapter 3 (owner's OBS recording 2026-12-03 21:30). Strict 2 fps NudeNet: every hit looked at.",
+ "shorts": [
+  {
+   "start": 120,
+   "dur": 58,
+   "title": "Sunset Drive"
+  },
+  {
+   "start": 178,
+   "dur": 57,
+   "title": "Tuned Silver Car"
+  },
+  {
+   "start": 255,
+   "dur": 45,
+   "title": "Heading to the Gun Store"
+  },
+  {
+   "start": 300,
+   "dur": 60,
+   "title": "Gun Store Shopping"
+  },
+  {
+   "start": 360,
+   "dur": 60,
+   "title": "Pistol Attachments"
+  },
+  {
+   "start": 420,
+   "dur": 60,
+   "title": "Picking a Rifle"
+  },
+  {
+   "start": 480,
+   "dur": 60,
+   "title": "Yasmani's Jewelry Jobs"
+  },
+  {
+   "start": 540,
+   "dur": 55,
+   "title": "Night Drive in Vice City"
+  },
+  {
+   "start": 595,
+   "dur": 55,
+   "title": "Late Night Cruise"
+  },
+  {
+   "start": 650,
+   "dur": 60,
+   "title": "Night Walk Downtown"
+  },
+  {
+   "start": 710,
+   "dur": 48,
+   "title": "Dark Alley Walk"
+  },
+  {
+   "start": 758,
+   "dur": 49,
+   "title": "Sneaking Through the Back Streets"
+  },
+  {
+   "start": 807,
+   "dur": 48,
+   "title": "Finding the Pawn Shop"
+  },
+  {
+   "start": 895,
+   "dur": 60,
+   "title": "Running From the Pawn Shop"
+  },
+  {
+   "start": 955,
+   "dur": 42,
+   "title": "Stealing a Car for Randy"
+  },
+  {
+   "start": 997,
+   "dur": 41,
+   "title": "Getaway in the Stolen Car"
+  },
+  {
+   "start": 1038,
+   "dur": 42,
+   "title": "Randy's Wanted Car"
+  },
+  {
+   "start": 1080,
+   "dur": 56,
+   "title": "Night Drive Across Town"
+  },
+  {
+   "start": 1136,
+   "dur": 56,
+   "title": "Highway at Night"
+  },
+  {
+   "start": 1192,
+   "dur": 56,
+   "title": "Neon Streets"
+  },
+  {
+   "start": 1248,
+   "dur": 56,
+   "title": "Driving to Randy's"
+  },
+  {
+   "start": 1304,
+   "dur": 56,
+   "title": "City Lights Cruise"
+  },
+  {
+   "start": 1360,
+   "dur": 40,
+   "title": "Randy's Garage"
+  },
+  {
+   "start": 1400,
+   "dur": 40,
+   "title": "New Jobs on the Map"
+  },
+  {
+   "start": 1440,
+   "dur": 55,
+   "title": "Blue Underglow Ride"
+  },
+  {
+   "start": 1495,
+   "dur": 55,
+   "title": "Drive to the Docks"
+  },
+  {
+   "start": 1550,
+   "dur": 60,
+   "title": "Meeting Karim"
+  },
+  {
+   "start": 1610,
+   "dur": 48,
+   "title": "Raul and Lucia at the Bar"
+  },
+  {
+   "start": 1658,
+   "dur": 47,
+   "title": "Raul's Plan"
+  },
+  {
+   "start": 1705,
+   "dur": 47,
+   "title": "Bar Talk With Raul"
+  },
+  {
+   "start": 1752,
+   "dur": 48,
+   "title": "Planning the Guardia Job"
+  },
+  {
+   "start": 1800,
+   "dur": 60,
+   "title": "Dirt Bike Chase"
+  },
+  {
+   "start": 1860,
+   "dur": 60,
+   "title": "Lucia at the Metro Station"
+  },
+  {
+   "start": 1920,
+   "dur": 60,
+   "title": "Lucia Boards the Train"
+  },
+  {
+   "start": 2030,
+   "dur": 50,
+   "title": "Jason at the Boatyard"
+  },
+  {
+   "start": 2080,
+   "dur": 35,
+   "title": "Boat Chase on a Dirt Bike"
+  },
+  {
+   "start": 2115,
+   "dur": 35,
+   "title": "Mission Failed"
+  },
+  {
+   "start": 2150,
+   "dur": 52,
+   "title": "Second Try"
+  },
+  {
+   "start": 2202,
+   "dur": 53,
+   "title": "Chasing the Boat"
+  },
+  {
+   "start": 2255,
+   "dur": 53,
+   "title": "Speedboat Pursuit"
+  },
+  {
+   "start": 2308,
+   "dur": 52,
+   "title": "Failed Again"
+  },
+  {
+   "start": 2360,
+   "dur": 32,
+   "title": "Boat Chase at Night"
+  },
+  {
+   "start": 2392,
+   "dur": 33,
+   "title": "Closing In on the Boat"
+  },
+  {
+   "start": 2505,
+   "dur": 59,
+   "title": "Train Stopped"
+  },
+  {
+   "start": 2564,
+   "dur": 58,
+   "title": "Boat Shootout"
+  },
+  {
+   "start": 2622,
+   "dur": 59,
+   "title": "Helicopter Attack"
+  },
+  {
+   "start": 2681,
+   "dur": 59,
+   "title": "Escape by Boat"
+  },
+  {
+   "start": 2740,
+   "dur": 48,
+   "title": "On Raul's Yacht"
+  },
+  {
+   "start": 2794,
+   "dur": 46,
+   "title": "Raul Has a Job"
+  },
+  {
+   "start": 2840,
+   "dur": 40,
+   "title": "The Unknown Stuntman"
+  },
+  {
+   "start": 2880,
+   "dur": 55,
+   "title": "Walk Through the Marina"
+  },
+  {
+   "start": 2935,
+   "dur": 55,
+   "title": "Visiting Evelyn"
+  },
+  {
+   "start": 2990,
+   "dur": 60,
+   "title": "Evelyn's Antique Shop"
+  },
+  {
+   "start": 3050,
+   "dur": 58,
+   "title": "Motorbike Ride for Two"
+  },
+  {
+   "start": 3108,
+   "dur": 59,
+   "title": "Riding Through Vice City"
+  },
+  {
+   "start": 3167,
+   "dur": 58,
+   "title": "Texts on the Phone"
+  },
+  {
+   "start": 3260,
+   "dur": 40,
+   "title": "Jet Ski Chase"
+  },
+  {
+   "start": 3300,
+   "dur": 40,
+   "title": "Chasing Halifax"
+  },
+  {
+   "start": 3340,
+   "dur": 58,
+   "title": "Bicycle Pursuit"
+  },
+  {
+   "start": 3398,
+   "dur": 57,
+   "title": "Halifax Gets Away"
+  },
+  {
+   "start": 3745,
+   "dur": 55,
+   "title": "Purple Hot Rod"
+  },
+  {
+   "start": 3800,
+   "dur": 55,
+   "title": "Hot Rod Crash"
+  },
+  {
+   "start": 3855,
+   "dur": 55,
+   "title": "Swapping Cars"
+  },
+  {
+   "start": 3910,
+   "dur": 50,
+   "title": "Purple Hot Rod Drive"
+  },
+  {
+   "start": 3960,
+   "dur": 50,
+   "title": "Cruising to the Garage"
+  },
+  {
+   "start": 4010,
+   "dur": 50,
+   "title": "Hot Rod on the Highway"
+  },
+  {
+   "start": 4060,
+   "dur": 50,
+   "title": "Arriving at the Garage"
+  },
+  {
+   "start": 4110,
+   "dur": 58,
+   "title": "Lucia Takes the UTV"
+  },
+  {
+   "start": 4183,
+   "dur": 53,
+   "title": "Stash Bags in the Trunk"
+  },
+  {
+   "start": 4236,
+   "dur": 53,
+   "title": "UTV Ride"
+  },
+  {
+   "start": 4289,
+   "dur": 53,
+   "title": "UTV in Traffic"
+  },
+  {
+   "start": 4353,
+   "dur": 36,
+   "title": "Walking With the Stash"
+  },
+  {
+   "start": 4389,
+   "dur": 36,
+   "title": "Busy Crossroads"
+  },
+  {
+   "start": 4610,
+   "dur": 50,
+   "title": "Truck Getaway"
+  },
+  {
+   "start": 4660,
+   "dur": 50,
+   "title": "Construction Site"
+  },
+  {
+   "start": 4710,
+   "dur": 60,
+   "title": "Dusty Road Escape"
+  },
+  {
+   "start": 4770,
+   "dur": 60,
+   "title": "Car Swap on the Road"
+  },
+  {
+   "start": 4850,
+   "dur": 45,
+   "title": "Stash in the Trunk"
+  },
+  {
+   "start": 4895,
+   "dur": 45,
+   "title": "Sports Car Ride"
+  },
+  {
+   "start": 4940,
+   "dur": 60,
+   "title": "Join Billy on a Job"
+  },
+  {
+   "start": 5090,
+   "dur": 40,
+   "title": "Blue Tuned Car"
+  },
+  {
+   "start": 5130,
+   "dur": 40,
+   "title": "Dirt Lot Meet"
+  },
+  {
+   "start": 5175,
+   "dur": 60,
+   "title": "Night Out Downtown"
+  },
+  {
+   "start": 5235,
+   "dur": 53,
+   "title": "Sneaking to the Back Door"
+  },
+  {
+   "start": 5305,
+   "dur": 37,
+   "title": "Robbing Donovan Banks"
+  },
+  {
+   "start": 5342,
+   "dur": 38,
+   "title": "Cracking the Safe"
+  },
+  {
+   "start": 5455,
+   "dur": 50,
+   "title": "Getaway Car"
+  },
+  {
+   "start": 5505,
+   "dur": 50,
+   "title": "Fence the Stolen Goods"
+  },
+  {
+   "start": 5568,
+   "dur": 48,
+   "title": "Clean Getaway"
+  },
+  {
+   "start": 5616,
+   "dur": 48,
+   "title": "Night Streets"
+  },
+  {
+   "start": 5664,
+   "dur": 48,
+   "title": "Scooter Swap"
+  },
+  {
+   "start": 5712,
+   "dur": 48,
+   "title": "Scooter Ride"
+  },
+  {
+   "start": 5760,
+   "dur": 60,
+   "title": "Motorbike Night Ride"
+  },
+  {
+   "start": 5820,
+   "dur": 60,
+   "title": "Freeway on Two Wheels"
+  },
+  {
+   "start": 5880,
+   "dur": 60,
+   "title": "Riding Into the Night"
+  },
+  {
+   "start": 5940,
+   "dur": 60,
+   "title": "Cops Inbound"
+  },
+  {
+   "start": 6000,
+   "dur": 60,
+   "title": "Roadside Stop"
+  },
+  {
+   "start": 6060,
+   "dur": 60,
+   "title": "Back on the Bike"
+  },
+  {
+   "start": 6120,
+   "dur": 60,
+   "title": "Tank Almost Empty"
+  },
+  {
+   "start": 6215,
+   "dur": 50,
+   "title": "Lucia Walks the Night"
+  },
+  {
+   "start": 6265,
+   "dur": 50,
+   "title": "Car Talk With Jason"
+  },
+  {
+   "start": 6335,
+   "dur": 60,
+   "title": "Yellow SUV for Randy"
+  },
+  {
+   "start": 6395,
+   "dur": 60,
+   "title": "Night Drive to Randy"
+  },
+  {
+   "start": 6455,
+   "dur": 60,
+   "title": "Almost There"
+  },
+  {
+   "start": 6515,
+   "dur": 45,
+   "title": "Randy Checks the Car"
+  },
+  {
+   "start": 6560,
+   "dur": 45,
+   "title": "BuckMe Payment"
+  },
+  {
+   "start": 6605,
+   "dur": 45,
+   "title": "Next Car on the List"
+  },
+  {
+   "start": 6715,
+   "dur": 42,
+   "title": "Into the Warehouse"
+  },
+  {
+   "start": 6757,
+   "dur": 41,
+   "title": "Searching the Warehouse"
+  },
+  {
+   "start": 6798,
+   "dur": 42,
+   "title": "Sneaking Out of the Warehouse"
+  },
+  {
+   "start": 6840,
+   "dur": 58,
+   "title": "Visit to Yasmani"
+  },
+  {
+   "start": 6898,
+   "dur": 57,
+   "title": "Yasmani's Next Job"
+  },
+  {
+   "start": 6965,
+   "dur": 50,
+   "title": "Night Drive Downtown"
+  },
+  {
+   "start": 7032,
+   "dur": 43,
+   "title": "Scooter Ride With Jason"
+  },
+  {
+   "start": 7085,
+   "dur": 47,
+   "title": "Moped Ride"
+  },
+  {
+   "start": 7132,
+   "dur": 46,
+   "title": "Night Cruise to the Beach"
+  },
+  {
+   "start": 7178,
+   "dur": 47,
+   "title": "Ocean Drive at Night"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Gun Store, Night Jobs and a Car for Randy",
+   "description": "Jason buys guns, walks the back streets of Vice City at night, steals a car Randy wants and drives it across town.",
+   "thumb_text": "GTA 6 - Night Jobs",
+   "segments": [
+    {
+     "start": 120,
+     "dur": 115,
+     "label": "Sunset Drive"
+    },
+    {
+     "start": 255,
+     "dur": 285,
+     "label": "Gun Store"
+    },
+    {
+     "start": 540,
+     "dur": 315,
+     "label": "Night Walk"
+    },
+    {
+     "start": 895,
+     "dur": 545,
+     "label": "A Car for Randy"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Raul, Karim and the Guardia Brothers Boat Chase",
+   "description": "Meeting Karim at the docks, Raul's plan at the bar, Lucia on the train and Jason's dirt bike and boat chase.",
+   "thumb_text": "GTA 6 - Boat Chase",
+   "segments": [
+    {
+     "start": 1440,
+     "dur": 170,
+     "label": "Karim"
+    },
+    {
+     "start": 1610,
+     "dur": 190,
+     "label": "Raul's Plan"
+    },
+    {
+     "start": 1800,
+     "dur": 180,
+     "label": "Train and Bike"
+    },
+    {
+     "start": 2030,
+     "dur": 395,
+     "label": "Boat Chase"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Boat Shootout, Raul's Yacht and Evelyn's Antique Shop",
+   "description": "A boat shootout with a helicopter, a job from Raul on his yacht, Evelyn's antique shop and the Halifax chase.",
+   "thumb_text": "GTA 6 - Raul and Evelyn",
+   "segments": [
+    {
+     "start": 2505,
+     "dur": 283,
+     "label": "Boat Shootout"
+    },
+    {
+     "start": 2794,
+     "dur": 431,
+     "label": "Raul and Evelyn"
+    },
+    {
+     "start": 3260,
+     "dur": 195,
+     "label": "Chasing Halifax"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Purple Hot Rod and Lucia's Stash Run in Port Gellhorn",
+   "description": "A purple hot rod, a UTV ride with stash bags, a truck getaway and a car swap on the dusty roads of Port Gellhorn.",
+   "thumb_text": "GTA 6 - Stash Run",
+   "segments": [
+    {
+     "start": 3745,
+     "dur": 423,
+     "label": "Purple Hot Rod"
+    },
+    {
+     "start": 4183,
+     "dur": 159,
+     "label": "UTV Ride"
+    },
+    {
+     "start": 4353,
+     "dur": 72,
+     "label": "Crossroads"
+    },
+    {
+     "start": 4610,
+     "dur": 390,
+     "label": "Getaway"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Yasmani's Jewelry Jobs and Cars for Randy",
+   "description": "Robbing Donovan Banks, a clean getaway, a night motorbike ride, a yellow SUV for Randy and a visit to Yasmani.",
+   "thumb_text": "GTA 6 - Jewelry Jobs",
+   "segments": [
+    {
+     "start": 5090,
+     "dur": 198,
+     "label": "Night Out"
+    },
+    {
+     "start": 5305,
+     "dur": 75,
+     "label": "Donovan Banks"
+    },
+    {
+     "start": 5455,
+     "dur": 100,
+     "label": "Getaway"
+    },
+    {
+     "start": 5568,
+     "dur": 612,
+     "label": "Night Ride"
+    },
+    {
+     "start": 6215,
+     "dur": 100,
+     "label": "Night Walk"
+    },
+    {
+     "start": 6335,
+     "dur": 315,
+     "label": "Randy"
+    },
+    {
+     "start": 6715,
+     "dur": 240,
+     "label": "Warehouse and Yasmani"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 120,
+   "why": "settings menu"
+  },
+  {
+   "start": 855,
+   "end": 895,
+   "why": "pawn shop robbery: woman in a sports bra at gunpoint, body on the floor"
+  },
+  {
+   "start": 1980,
+   "end": 2030,
+   "why": "Lucia crouched over the Guardia Brother in a short dress"
+  },
+  {
+   "start": 2425,
+   "end": 2505,
+   "why": "train fight: bent-over / crouched shots in the short dress, men knocked down"
+  },
+  {
+   "start": 2788,
+   "end": 2794,
+   "why": "subtitle: running drugs for a cartel"
+  },
+  {
+   "start": 3225,
+   "end": 3260,
+   "why": "Maryam's pool: bikini top, Halifax in an open robe and briefs"
+  },
+  {
+   "start": 3455,
+   "end": 3589,
+   "why": "foot chase: rear close-ups in the short dress, bent over, Halifax lying on the road"
+  },
+  {
+   "start": 3589,
+   "end": 3745,
+   "why": "storage unit: Halifax tied up in a thong, shot, blood"
+  },
+  {
+   "start": 4168,
+   "end": 4183,
+   "why": "bending at the police car trunk"
+  },
+  {
+   "start": 4342,
+   "end": 4353,
+   "why": "UTV crash, Lucia on the ground"
+  },
+  {
+   "start": 4425,
+   "end": 4610,
+   "why": "street brawl over the stash: hammer, people on the ground, blood"
+  },
+  {
+   "start": 5288,
+   "end": 5305,
+   "why": "crouched rear shots at the back door"
+  },
+  {
+   "start": 5380,
+   "end": 5455,
+   "why": "jewelry store: bodies in blood"
+  },
+  {
+   "start": 5555,
+   "end": 5568,
+   "why": "crash, man on the ground"
+  },
+  {
+   "start": 6180,
+   "end": 6215,
+   "why": "person lying on the road"
+  },
+  {
+   "start": 6315,
+   "end": 6335,
+   "why": "map tooltip: drugs at the boatyard"
+  },
+  {
+   "start": 6650,
+   "end": 6715,
+   "why": "warehouse victims in blood, body"
+  },
+  {
+   "start": 6955,
+   "end": 6965,
+   "why": "crude subtitle line"
+  },
+  {
+   "start": 7015,
+   "end": 7032,
+   "why": "scooter rider knocked down"
+  },
+  {
+   "start": 7075,
+   "end": 7085,
+   "why": "people on the ground after a scooter crash"
+  }
+ ]
+}

@@ -14465,5 +14465,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-cheekie-wavwal-ice-break-guide": {
+    "spec": "scripts/specs/games/aniimo_303_aniimo-cheekie-wavwal-ice-break-guide.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261211\\videos\\short-3c0d2fd9.mp4"
+  },
+  "aniimo-soleon-helion-ultimate-form": {
+    "spec": "scripts/specs/games/aniimo_302_soleon-helion-ultimate-form.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261211\\videos\\short-93500ab7.mp4"
+  },
+  "palworld-guide-knocklem-steel-guardian-mode-mining-transport": {
+    "spec": "scripts/specs/games/palguide_212_knocklem-steel-guardian-mode-mining-transport.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261211\\videos\\short-2f563703.mp4"
   }
 }

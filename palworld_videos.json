@@ -8938,5 +8938,48 @@
       "unique": false,
       "key": "Arsox 5"
     }
+  },
+  "Splatterina 5": {
+    "spec": "scripts/specs/palworld_splatterina_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261211\\videos\\short-24b7cfb0.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Splatterina",
+      "caption": "5 ways to breed Splatterina in Palworld 1.0: Lapure + Moldron, Azurmane + Omascul, Flaracle + Gildra, Dupin + Cryolinx, Blazamut + Starryon.",
+      "video_script": "Here are five ways to breed Splatterina in Palworld one point zero. Combo one: breed Lapure with Moldron on your Breeding Farm, then add a cake. Combo two: pair Azurmane and Omascul together, and you get the same egg. Combo three: Flaracle plus Gildra works too, so use whichever Pals you have. Combo four: Dupin with Cryolinx is another easy option. Combo five: breed Blazamut with Starryon on your Breeding Farm, then add a cake. Every egg hatches into Splatterina. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Lapure",
+        "Moldron"
+      ],
+      "combos": [
+        [
+          "Lapure",
+          "Moldron"
+        ],
+        [
+          "Azurmane",
+          "Omascul"
+        ],
+        [
+          "Flaracle",
+          "Gildra"
+        ],
+        [
+          "Dupin",
+          "Cryolinx"
+        ],
+        [
+          "Blazamut",
+          "Starryon"
+        ]
+      ],
+      "child": "Splatterina",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Splatterina 5"
+    }
   }
 }

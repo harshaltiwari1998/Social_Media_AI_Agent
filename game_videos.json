@@ -14359,5 +14359,111 @@
   "maatrubhumi-3-day-box-office": {
     "spec": "scripts/specs/movies/movie_review_60_maatrubhumi-3-day-box-office.json",
     "video": "F:\\AI AGENT\\run_cine_20261211\\videos\\short-1f97c5b1.mp4"
+  },
+  "deal-epic-free-skull-and-bones-deluxe-edition-20261210": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-skull-and-bones-deluxe-edition-20261210.json",
+    "video": "F:\\AI AGENT\\run_deals_20261211\\videos\\short-ba877653.mp4",
+    "data": {
+      "id": "deal-epic-free-skull-and-bones-deluxe-edition-20261210",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Skull and Bones Deluxe Edition is FREE on Epic Games | Claim Before Dec 17 | Free Game",
+      "video_script": "Skull and Bones Deluxe Edition is free to keep on the Epic Games Store until December 17, 9:30 PM India time. Skull and Bones Deluxe Edition Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+          "label": "Skull and Bones Deluxe Edition"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_StorePortrait_1200x1600_1200x1600-a4d44d021eb64dff871dc2cdb10c390a",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 17"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Skull and Bones Deluxe Edition is free to keep on the Epic Games Store until December 17, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 11 2026, 21:19 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Skull and Bones Deluxe Edition",
+        "Skull and Bones Deluxe Edition free",
+        "Skull and Bones Deluxe Edition price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-361420-90": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-361420-90.json",
+    "video": "F:\\AI AGENT\\run_deals_20261211\\videos\\short-411f7a62.mp4",
+    "data": {
+      "id": "deal-steam-deal-361420-90",
+      "slot": "deals",
+      "badge": "STEAM WEEKEND DEAL",
+      "headline": "Steam deal",
+      "title": "ASTRONEER 90% OFF on Steam | Now Rs 149 | Steam Deal Dec 11",
+      "video_script": "Today's Steam Weekend Deal is ASTRONEER at 90 percent off, down from 1,499 rupees to just 149 rupees. The deal ends on December 17. Interact with strange new worlds in a unique and tactile way, molding the environment itself as if it were clay in your hands. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+          "label": "ASTRONEER"
+        },
+        {
+          "image": "steam:361420:0",
+          "fact": "-90%  Rs 149",
+          "sub": "was Rs 1,499"
+        },
+        {
+          "image": "steam:361420:1",
+          "fact": "Adventure + Indie",
+          "sub": "System Era Softworks"
+        },
+        {
+          "image": "steam:361420:2",
+          "fact": "Ends Dec 17",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Weekend Deal is ASTRONEER at 90 percent off, down from 1,499 rupees to just 149 rupees. The deal ends on December 17.\nhttps://store.steampowered.com/app/361420\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 11 2026, 21:19 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "ASTRONEER",
+        "ASTRONEER sale",
+        "ASTRONEER price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

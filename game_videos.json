@@ -14343,5 +14343,21 @@
       },
       "forms": true
     }
+  },
+  "sharwanand-sreenu-vaitla-14-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_78_sharwanand-sreenu-vaitla-14-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261211\\videos\\short-3b633215.mp4"
+  },
+  "sambarala-yeti-gattu-12-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_77_sambarala-yeti-gattu-12-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261211\\videos\\short-1d2496a0.mp4"
+  },
+  "mahakali-8-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_76_mahakali-8-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261211\\videos\\short-0e1652bf.mp4"
+  },
+  "maatrubhumi-3-day-box-office": {
+    "spec": "scripts/specs/movies/movie_review_60_maatrubhumi-3-day-box-office.json",
+    "video": "F:\\AI AGENT\\run_cine_20261211\\videos\\short-1f97c5b1.mp4"
   }
 }

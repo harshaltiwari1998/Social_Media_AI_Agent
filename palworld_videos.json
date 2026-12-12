@@ -8981,5 +8981,48 @@
       "unique": false,
       "key": "Splatterina 5"
     }
+  },
+  "Frostplume 5": {
+    "spec": "scripts/specs/palworld_frostplume_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261212\\videos\\short-0c9fc878.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Frostplume",
+      "caption": "5 ways to breed Frostplume in Palworld 1.0: Whalaska + Majex, Jormuntide + Helzephyr, Eidrolon + Skutlass, Lyleen + Vaelet, Anubis + Palumba.",
+      "video_script": "Here are five ways to breed Frostplume in Palworld one point zero. Combo one: breed Whalaska with Majex on your Breeding Farm, then add a cake. Combo two: pair Jormuntide and Helzephyr together, and you get the same egg. Combo three: Eidrolon plus Skutlass works too, so use whichever Pals you have. Combo four: Lyleen with Vaelet is another easy option. Combo five: breed Anubis with Palumba on your Breeding Farm, then add a cake. Every egg hatches into Frostplume. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Whalaska",
+        "Majex"
+      ],
+      "combos": [
+        [
+          "Whalaska",
+          "Majex"
+        ],
+        [
+          "Jormuntide",
+          "Helzephyr"
+        ],
+        [
+          "Eidrolon",
+          "Skutlass"
+        ],
+        [
+          "Lyleen",
+          "Vaelet"
+        ],
+        [
+          "Anubis",
+          "Palumba"
+        ]
+      ],
+      "child": "Frostplume",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Frostplume 5"
+    }
   }
 }

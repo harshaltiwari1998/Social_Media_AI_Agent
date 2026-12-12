@@ -14583,5 +14583,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-pranky-three-forms-healer-where-to-find": {
+    "spec": "scripts/specs/games/aniimo_301_pranky-three-forms-healer-where-to-find.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261212\\videos\\short-f3feecfd.mp4"
+  },
+  "aniimo-pomegg-pomawk-or-dazmand-evolution": {
+    "spec": "scripts/specs/games/aniimo_300_pomegg-pomawk-or-dazmand-evolution.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261212\\videos\\short-92950425.mp4"
+  },
+  "palworld-guide-kikit-sandball-soccer-ground-defense-sakurajima": {
+    "spec": "scripts/specs/games/palguide_211_kikit-sandball-soccer-ground-defense-sakurajima.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261212\\videos\\short-6fc17e80.mp4"
   }
 }

@@ -14639,5 +14639,28 @@
       },
       "forms": true
     }
+  },
+  "poke-litwick": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "litwick",
+      "stages": [
+        "litwick",
+        "lampent",
+        "chandelure"
+      ],
+      "type": "ghost",
+      "megas": [
+        "chandelure-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_chandelure.png"
+      },
+      "forms": true
+    }
   }
 }

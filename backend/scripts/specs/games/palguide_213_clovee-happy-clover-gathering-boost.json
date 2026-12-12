@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-clovee-happy-clover-gathering-boost",
+  "slot": "palguide",
+  "order": 213,
+  "headline": "Clovee Guide",
+  "title": "Clovee | Happy Clover Gathering Boost | Palworld Guide",
+  "video_script": "Clovee is a small Grass Pal with a big base perk. Its partner skill, Happy Clover, raises the Gathering work suitability level of all other Pals at your base by one while Clovee is there. It does not stack, so one Clovee is enough. Clovee itself works at Planting level one and Gathering level one. Will you add one to your base? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Clovee",
+      "label": "Clovee"
+    },
+    {
+      "image": "steam:1623730:8",
+      "fact": "Happy Clover",
+      "sub": "Gathering plus one for other Pals"
+    },
+    {
+      "image": "steam:1623730:13",
+      "fact": "Does Not Stack",
+      "sub": "One Clovee is enough"
+    },
+    {
+      "image": "steam:1623730:17",
+      "fact": "Planting Lv 1",
+      "sub": "Gathering Lv 1 too"
+    }
+  ],
+  "description": "Palworld 1.0 Clovee guide: Grass Pal, partner skill Happy Clover (+1 Gathering suitability for all other base Pals, does not stack), Planting 1 and Gathering 1. Checked on the Palworld Wiki and PalDB on December 12, 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Clovee",
+    "Palworld Happy Clover",
+    "Palworld gathering Pals",
+    "Palworld partner skills",
+    "Palworld base tips",
+    "Palworld 1.0",
+    "Palworld guide"
+  ],
+  "joke": "Clovee brings good luck to the base, and the base still finds a way to run out of berries."
+}

@@ -1,22 +1,25 @@
-name: Daily rashifal shorts
+name: Daily rashifal
 
-# scripts/rashifal.py: tomorrow's 12 Hindi rashifal shorts (one per rashi; Moon position from skyfield + JPL DE421,
-# traditional Chandra gochar reading) -> the main Facebook Page "AI Trend Poster" only, scheduled for 06:00-06:55
-# IST the next morning. Runs the evening before, so even a run hours late is ready in time. No laptop needed.
+# Owner 2026-12-13 ("rashifal ka Github workflow bana do to us time pe chal jana chahiye"): the laptop task (04:00 IST,
+# owner's Hindi voice) ran hours late or not at all while the laptop slept, so GitHub makes and posts the rashifal
+# that is still due - today's combined video from 05:30 IST, the monthly one on the 1st, the weekly one from Sunday
+# 20:00 IST - to the "Aaj Ka Rashifal" Facebook Page + its Instagram, NudeNet-checked, no review (owner 2026-12-06).
+# scripts/rashifal_due.py decides what is due from gaming-state, so a run with nothing to do ends in seconds and a
+# video the laptop already posted is never posted again. CI has no GPU: its videos use the edge-tts voice.
+# GitHub starts scheduled runs late or not at all here, so the gta6-youtube chain (a round every ~30 min) also
+# starts this workflow whenever rashifal_due.py lists a job.
 on:
-  # Schedule REMOVED 2026-11-16 (owner): the YouTube channel was terminated over an adult game in a deal video and
-  # had to be appealed back - nothing may post without the owner's approval. Run by hand only after review.
+  schedule:
+    - cron: "5 0,1,2,3,5 * * *"     # 05:35-10:35 IST
+    - cron: "40 14,16 * * 0"        # Sunday 20:10 + 22:10 IST (weekly)
   workflow_dispatch:
     inputs:
-      date:
-        description: "Day to make (YYYY-MM-DD or tomorrow)"
-        default: "tomorrow"
-      festival:
-        description: "Festival name in Hindi for the cards (optional, e.g. दिवाली)"
+      job:
+        description: "Force one job, e.g. '--date today', '--week next', '--month this' (empty = what is due)"
         default: ""
 
 concurrency:
-  group: daily-gaming
+  group: rashifal  # own group: a waiting run in the shared daily-gaming group would cancel other waiting runs
   cancel-in-progress: false
 
 permissions:
@@ -24,8 +27,8 @@ permissions:
 
 jobs:
   rashifal:
-    runs-on: ubuntu-24.04  # pinned: ubuntu-latest moves to Ubuntu 26 from 2026-10-19
-    timeout-minutes: 60
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
     defaults:
       run:
         working-directory: backend
@@ -42,27 +45,42 @@ jobs:
           for f in pipeline_store.sqlite3 palworld_videos.json game_videos.json; do
             git show "origin/gaming-state:$f" > "media_output/$f" 2>/dev/null || rm -f "media_output/$f"
           done
+          test -s media_output/pipeline_store.sqlite3
+
+      - name: What is due
+        id: due
+        env:
+          FORCE: ${{ github.event.inputs.job }}
+        run: |
+          if [ -n "$FORCE" ]; then jobs="$FORCE"; else jobs=$(python3 scripts/rashifal_due.py media_output/pipeline_store.sqlite3); fi
+          echo "due: ${jobs:-nothing}"
+          { echo "jobs<<EOF"; echo "$jobs"; echo "EOF"; } >> "$GITHUB_OUTPUT"
 
       - name: Restore ephemeris cache
+        if: steps.due.outputs.jobs != ''
         uses: actions/cache@v5
         with:
           path: backend/.cache/skyfield
           key: skyfield-de421
 
       - uses: actions/setup-python@v6
+        if: steps.due.outputs.jobs != ''
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: backend/requirements-ci.txt
 
       - name: Install dependencies
+        if: steps.due.outputs.jobs != ''
         run: |
           pip install -r requirements-ci.txt
           sudo apt-get install -y -q fonts-dejavu-core  # zodiac glyphs
+          # Instagram pulls the video from a temporary public URL (app/social/public_tunnel.py)
+          sudo curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o /usr/local/bin/cloudflared https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 || echo "::warning::cloudflared download failed - Instagram will be retried by the next run"
+          sudo chmod +x /usr/local/bin/cloudflared || true
 
-      # The run died 2 s into rashifal.py every day 7-10 Nov: this workflow never fetched the Hindi fonts the other
-      # workflows download, and the ephemeris came straight from JPL with no retry.
       - name: Install Hindi font and ephemeris
+        if: steps.due.outputs.jobs != ''
         run: |
           mkdir -p .cache/fonts .cache/skyfield
           for w in Bold Regular; do
@@ -72,19 +90,42 @@ jobs:
             curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o .cache/skyfield/de421.bsp https://ssd.jpl.nasa.gov/ftp/eph/planets/bsp/de421.bsp || curl -fsSL --retry 5 --retry-all-errors --retry-delay 5 -o .cache/skyfield/de421.bsp https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/a_old_versions/de421.bsp
           fi
 
-      - name: Make and schedule tomorrow's rashifal
+      - name: Make and post
+        if: steps.due.outputs.jobs != ''
         env:
           DRY_RUN: "false"
+          JOBS: ${{ steps.due.outputs.jobs }}
+          FORCE: ${{ github.event.inputs.job }}
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          CLOUDFLARED_PATH: /usr/local/bin/cloudflared
           PYTHONUNBUFFERED: "1"
         run: |
-          day="${{ github.event.inputs.date || 'tomorrow' }}"
-          fest="${{ github.event.inputs.festival }}"
-          python scripts/rashifal.py --date "$day" --post ${fest:+--festival "$fest"}
+          fail=0
+          while read -r job; do
+            [ -z "$job" ] && continue
+            echo "== rashifal.py $job"
+            # build first (several minutes) ...
+            ok=0
+            for attempt in 1 2 3; do
+              python scripts/rashifal.py $job && { ok=1; break; }
+              sleep 60
+            done
+            [ $ok = 1 ] || { echo "::error::could not make rashifal $job"; fail=1; continue; }
+            # ... then re-read the latest record right before posting: the laptop may have posted it meanwhile
+            git fetch -q --depth 1 origin gaming-state && git show FETCH_HEAD:pipeline_store.sqlite3 > /tmp/latest.sqlite3 \
+              && [ -s /tmp/latest.sqlite3 ] && cp /tmp/latest.sqlite3 media_output/pipeline_store.sqlite3
+            if [ -z "$FORCE" ] && ! python3 scripts/rashifal_due.py media_output/pipeline_store.sqlite3 | grep -qx -- "$job"; then
+              echo "already posted meanwhile - skipped"
+              continue
+            fi
+            python scripts/rashifal.py $job --auto || { echo "::error::rashifal $job not fully posted"; fail=1; }
+          done <<< "$JOBS"
+          exit $fail
 
       - name: Save posting state
-        if: always()
+        if: always() && steps.due.outputs.jobs != ''
         run: |
           # Merge into the LATEST gaming-state (never copy over it), retry on a rejected push.
           git config --global user.name "github-actions[bot]"

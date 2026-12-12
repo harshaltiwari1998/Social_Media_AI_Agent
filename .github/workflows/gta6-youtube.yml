@@ -78,6 +78,7 @@ jobs:
           META_GAMING_ACCESS_TOKEN: ${{ secrets.META_GAMING_ACCESS_TOKEN }}
           CLOUDFLARED_PATH: /usr/local/bin/cloudflared
           PYTHONUNBUFFERED: "1"
+          GH_TOKEN: ${{ github.token }}  # starts daily-rashifal.yml when a rashifal is due
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -116,6 +117,15 @@ jobs:
               python scripts/gta6_youtube_cloud.py post 1 || echo "::warning::post step failed - next round"
               python scripts/gta6_youtube_cloud.py social || echo "::warning::Instagram / Facebook step failed - next round"
               save || true
+              # owner 2026-12-13: rashifal on time even with the laptop asleep - start daily-rashifal.yml when a
+              # rashifal is due (scripts/rashifal_due.py; at most once every 2 hours from this run)
+              if [ -z "$rashifal_started" ] || [ $((SECONDS - rashifal_started)) -gt 7200 ]; then
+                due=$(python3 scripts/rashifal_due.py media_output/pipeline_store.sqlite3 || true)
+                if [ -n "$due" ]; then
+                  echo "rashifal due: $due - starting daily-rashifal.yml"
+                  gh workflow run daily-rashifal.yml --ref "${{ github.ref_name }}" && rashifal_started=$SECONDS || true
+                fi
+              fi
             else
               echo "::warning::gaming-state missing - not posting without the posted-videos record"
             fi

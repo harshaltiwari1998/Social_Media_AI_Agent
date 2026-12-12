@@ -571,6 +571,13 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   sankranti date (`month_reading`, `sun_ingress`); post ids `custom:rashifal-week-<monday>` / `custom:rashifal-month-<YYYY-MM>`.
   Laptop tasks: **Rashifal Daily** 04:00 (today's + the monthly on the 1st) and **Rashifal Weekly** Sunday 18:30 (`--week next` = the coming Monday, or today when it IS Monday - the Sunday task ran late on Monday 7 Dec and was making the following week), both
   `.cache/rashifal_daily.py` (log `backend/logs/rashifal_daily.log`, run folder `run_rashifal`, merged into gaming-state).
+  **GitHub posts the rashifal too since 2026-12-13** (owner: "rashifal ka Github workflow bana do to us time pe chal jana
+  chahiye" - the laptop slept at 04:00: 9-11 Dec went up at 22:14 / 13:29 / 20:32 IST, 12 Dec not at all):
+  `scripts/rashifal_due.py <store>` lists what is not yet on BOTH the Facebook Page and its Instagram (daily + monthly from
+  05:30 IST, weekly from Sunday 20:00 and on Monday). `daily-rashifal.yml` (crons 05:35-10:35 IST + Sunday 20:10 / 22:10,
+  and the gta6-youtube chain starts it from any 30-min round when something is due, at most every 2 h) builds it with the
+  edge-tts voice (no GPU on CI), re-reads gaming-state right before posting, then `rashifal.py ... --auto`. The laptop task
+  keeps the owner's voice when it gets there first: it builds, merges + re-reads gaming-state, and posts only what is still due.
 - `scripts/youtube_playlists.py` - puts every upload made BY THIS PIPELINE (a record in the posting store) into its
   category playlist on both channels (Pokemon Fusions, Pokemon Evolutions, RDR2 Shorts / Story Highlights, Palworld
   Breeding / Guides, Aniimo, Deals, DML, Classic, New Games, Gaming History; movie slots + Safar / Explained on the
@@ -621,7 +628,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
 | 19:00 | `daily-gameplay.yml` - 1 long + 8 shorts of own-stream clips from `clips/*` branches (laptop renders + pushes) |
 | 20:15 | Laptop task **Pokemon Evolution Daily** (`scripts/evolution_job.cmd` -> `laptop_batch.py evo --evolution --max-shorts 3 --review`) - builds up to 3 evolution shorts right after the ZeroGPU quota reset, posts NOTHING, opens them in VLC (`evolution_review.py`; `review_cloud.py sync` runs first, so lines already posted from the phone page are not shown again; since 2026-12-02 only shorts built in the last 6 h open - owner: "VLC me kyu dikh raha he purane", `--all` opens every waiting line); log `backend/logs/evolution_laptop.log` |
 | 21:30 | Laptop task **Pokemon Fusion Daily (review)** (since 2026-12-10, owner: fusions back, 1 a day, after review) - `.cache/fusion_daily.py --count 1` through the one-at-a-time lock (so after the 20:15 evolution task): the next `fusion_pairs.json` pair with `"daily": true` (Infinite Fusion sprite + `aura`, 19 queued) -> 3D + aura art (`.cache/if_hd_lib.py`, Qwen-2.1 ZeroGPU Space), ONE Wan clip from the free ZeroGPU Space (HF credits empty since 17 Nov; `WAN_VIA_CREDITS=480p` uses credits), `run_fusion/review_queue.json` + `review_cloud.py push`; posts NOTHING. Cutout = `fusion_daily.cutout`: the larger alpha of rembg `isnet-anime` + `isnet-general-use` (isnet-anime alone cut Blastizard's leg away where it stood in the fire aura - owner 2026-12-11: "Leg nahi he"; general-use alone lost a wing), solid above 140, biggest piece, holes filled. Frame sheet `run_fusion/check/<pair>.jpg` (look for a second face / extra or MISSING limbs); `run_fusion/rejected.json` = pair ids the owner turned down; the new video opens in VLC (owner 2026-12-10: "mujhe VLC me dikhao"; `--no-vlc`), output goes to the log with `--log` (the task passes it); quota used up = next night. Instagram + gaming Facebook only (YouTube gaming = GTA 6); log `backend/logs/fusion_daily.log` |
-| 20:00 | `daily-rashifal.yml` - next day's 12 Hindi rashifal shorts, scheduled 06:00-06:55 IST on the AI Trend Poster FB Page |
+| 05:35-10:35 + Sun 20:10 / 22:10 | `daily-rashifal.yml` (since 2026-12-13) - posts the daily / monthly / weekly rashifal that `rashifal_due.py` lists as not yet up (edge-tts voice); also started by the gta6-youtube chain when one is due |
 | 21:00 | `daily-anipal.yml` 2nd half - 5 Aniimo + 3 Palworld guide + 2 breeding + 1 long (aniimo) |
 | 18:00 | Laptop task **Car Museum Daily (approved shorts)** - `.cache/carmuseum_post.py 2`: since 2026-12-04 2 of the 25 owner-approved Payana Museum shorts a day to CineAI YouTube + AI Trend Poster Instagram + Facebook (round 1, 16-23 Nov: 3 a day to gaming Instagram + Facebook) (light ~5 Mbps copies in `carmuseum_out/light`; 12 Mbps originals timed out in Instagram processing); does nothing once all are posted |
 | (DISABLED 2026-12-08 - Facebook GTA 6 posts from `gta6-youtube.yml` now) 19:30 | Laptop task **GTA 6 FB Daily (approved shorts)** - `.cache/gta6_fb_daily.cmd`: next 6 of the 41 GTA 6 launch shorts to the gaming Facebook Page (`gta6_post.py 1-41 facebook_gaming`, cap reached = waits for the next day, no skip marker), then `laptop_batch.py gta6 --merge-only`; log `backend/logs/gta6_fb.log` |
@@ -844,6 +851,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - Rashifal from GitHub when the laptop is late (`daily-rashifal.yml` + `scripts/rashifal_due.py`, started by the gta6-youtube chain too); the laptop task posts only what is still due; review #107-117 approved.
 - 2026-12-12 - Part 11 stream re-uploaded without the nude part (2:09:10-2:14:48, `gameplay_out/part11_clean/`); recordings of GTA 6 days 9 + 13-20 deleted by the owner.
 - 2026-12-11 - Fusion cutout: union of two rembg models (`fusion_daily.cutout`) - Blastizard (#107) had lost a leg; rebuilt and swapped on the review page.
 - 2026-12-10 - Pokemon fusions back, 1 a day for review (`.cache/fusion_daily.py`, task 21:30, 19 new Infinite Fusion pairs, free ZeroGPU Wan); Aniimo + Palworld back, 4 a day for review in the 05:00 task (Instagram only, cap 4).

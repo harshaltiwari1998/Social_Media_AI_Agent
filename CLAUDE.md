@@ -378,6 +378,16 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   Cuts found on the strip check go into `STRIP_CUTS` in the plan's `make_plan.py`: the shorts that contain them are held in
   `_review_holds.json`, and the long segments are split around them. `build` gives the pieces of a split segment one
   chapter. The old `_work/seg_*` files must be deleted first, because they are cached by index.
+  **Recordings of days 9, 13-20 deleted by the owner 2026-12-12** (all clips rendered; ~208 GB): their rendered clips in
+  `gameplay_out/<plan>/` are now the only local copy - a new cut is made in the rendered clip (Parts 5-10 can be re-downloaded).
+  **Part 11 stream (VGqnPUqBIYc, 11 Dec) showed nudity** (owner 2026-12-12): a nude woman + sexual subtitle at 2:14:05-09
+  and a thong close-up ~2:11:45, inside the porn-shoot mission (pool 2:09:10 - black screen - 2:14:48). The API cannot
+  blur or trim; the owner's Studio cut shrank the video to 5:44, so `gameplay_out/part11_clean/` re-uploads the owner's
+  download with 2:09:10-2:14:48 cut out (stream copy, keyframe at 8088.13; `upload.py`, same title / description / tags,
+  thumbnail = YouTube's 480 px copy upscaled; new video `KmXK_ondQ_Q`, 13 Dec 00:07, public). Whole-stream strict scan in `gameplay_out/part11_check/` (543 hits, all
+  opened): no other nudity; suggestive spots left in (Gil's office poster + sculptures, the night car-meet bikini party,
+  the furry van). Age restriction and the old video's privacy are set by the owner in Studio (not in the API).
+  Stream VODs are the owner's own uploads: check a new stream for nudity the same way when the owner asks.
   Running the render through the lock needs Git Bash by full path (`C:/Program Files/Git/bin/bash.exe`): a bare `bash` is
   WSL's and exits 1 at once.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`
@@ -834,6 +844,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-12 - Part 11 stream re-uploaded without the nude part (2:09:10-2:14:48, `gameplay_out/part11_clean/`); recordings of GTA 6 days 9 + 13-20 deleted by the owner.
 - 2026-12-11 - Fusion cutout: union of two rembg models (`fusion_daily.cutout`) - Blastizard (#107) had lost a leg; rebuilt and swapped on the review page.
 - 2026-12-10 - Pokemon fusions back, 1 a day for review (`.cache/fusion_daily.py`, task 21:30, 19 new Infinite Fusion pairs, free ZeroGPU Wan); Aniimo + Palworld back, 4 a day for review in the 05:00 task (Instagram only, cap 4).
 - 2026-12-10 - GTA 6 Parts 8-10 planned (`gta6_day18` / `day19` / `day20`: 400 shorts + 17 long), rendering, not posted.

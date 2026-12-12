@@ -14662,5 +14662,111 @@
       },
       "forms": true
     }
+  },
+  "deal-steam-deal-380520-80": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-380520-80.json",
+    "video": "F:\\AI AGENT\\run_deals_20261213\\videos\\short-654e0846.mp4",
+    "data": {
+      "id": "deal-steam-deal-380520-80",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "Worms WMD 80% OFF on Steam | Now Rs 449 | Steam Deal Dec 13",
+      "video_script": "Today's Steam Daily Deal is Worms W.M.D at 80 percent off, down from 2,249 rupees to just 449 rupees. Join the fight and command your worm warriors into battle in the iconic 2D arcade artillery shooter where serious strategy and silly weaponry decide who swims or sinks. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/327030/3c9070049ed6dd542d327727093a74a413e733c8/header.jpg?t=1795429618",
+          "label": "Worms W.M.D"
+        },
+        {
+          "image": "steam:380520:0",
+          "fact": "-80%  Rs 449",
+          "sub": "was Rs 2,249"
+        },
+        {
+          "image": "steam:380520:1",
+          "fact": "Action + Strategy",
+          "sub": "Team17 Digital Ltd"
+        },
+        {
+          "image": "steam:380520:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is Worms W.M.D at 80 percent off, down from 2,249 rupees to just 449 rupees.\nhttps://store.steampowered.com/app/380520\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 13 2026, 05:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Worms W.M.D",
+        "Worms W.M.D sale",
+        "Worms W.M.D price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-1374490-30": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1374490-30.json",
+    "video": "F:\\AI AGENT\\run_deals_20261213\\videos\\short-26502f21.mp4",
+    "data": {
+      "id": "deal-steam-deal-1374490-30",
+      "slot": "deals",
+      "badge": "STEAM WEEKEND DEAL",
+      "headline": "Steam deal",
+      "title": "RuneScape: Dragonwilds 30% OFF on Steam | Now Rs 1,190 | Steam Deal Dec 13",
+      "video_script": "Today's Steam Weekend Deal is RuneScape: Dragonwilds at 30 percent off, down from 1,700 rupees to just 1,190 rupees. On RuneScape's forgotten continent of Ashenfall, dragons have awoken. Gather, build, skill and craft in this co-operative survival adventure. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1374490/247639e2b2512f68a0f9b456145b1dd89020f5f4/header_alt_assets_5.jpg?t=1796724404",
+          "label": "RuneScape: Dragonwilds"
+        },
+        {
+          "image": "steam:1374490:0",
+          "fact": "-30%  Rs 1,190",
+          "sub": "was Rs 1,700"
+        },
+        {
+          "image": "steam:1374490:1",
+          "fact": "Action + Adventure + RPG",
+          "sub": "Jagex Ltd"
+        },
+        {
+          "image": "steam:1374490:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Weekend Deal is RuneScape: Dragonwilds at 30 percent off, down from 1,700 rupees to just 1,190 rupees.\nhttps://store.steampowered.com/app/1374490\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 13 2026, 05:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "RuneScape: Dragonwilds",
+        "RuneScape: Dragonwilds sale",
+        "RuneScape: Dragonwilds price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

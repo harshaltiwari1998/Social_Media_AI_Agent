@@ -388,6 +388,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   opened): no other nudity; suggestive spots left in (Gil's office poster + sculptures, the night car-meet bikini party,
   the furry van). Age restriction and the old video's privacy are set by the owner in Studio (not in the API).
   Stream VODs are the owner's own uploads: check a new stream for nudity the same way when the owner asks.
+  **GTA 6 "secret loot location" shorts** (owner 2026-12-13, reference + rules in `F:/AI AGENT/references/gta6_valuable_item_location/notes.md`): `gameplay_out/loot_shorts/loot_scan.py <frames> <out.json>` OCRs a recording's saved `_frames` for loot / safe / pickup / map text; a spec (`part11_spec.json`: beats = narration line + shots with source time, speed, crop centre, zoom, badges, place card, loot counter) is rendered by `build_loot.py <spec> [--calm]` (owner's voice via VC, 9:16 window of the top 878 rows - no game subtitles, facecam blurred - no game audio, synthesised SFX + NCS bed). First sample from Part 11 (alien bunker off Boundary Rd, jewelry safe code 4207 at Ocean Beach mall, Peacock Estates weapon wall), fast + calm cut, 65 s - waiting for the owner. Places / values only from the game's own text.
   Running the render through the lock needs Git Bash by full path (`C:/Program Files/Git/bin/bash.exe`): a bare `bash` is
   WSL's and exits 1 at once.
   **GTA VI logo** (owner 2026-11-23: "simple GTA 6 ke text ke jagah ek mast logo", picked design A of two): `gameplay_clips.gta6_logo`
@@ -851,6 +852,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - GTA 6 secret-loot shorts: `loot_scan.py` + `build_loot.py` in `gameplay_out/loot_shorts`, first Part 11 sample (fast + calm) for review.
 - 2026-12-13 - Fusion art keeps the sprite's limb count (Zapcuno had 3 legs); per-pair `art_note` + `cutout` in `fusion_pairs.json`; #124 rebuilt and swapped.
 - 2026-12-13 - Rashifal from GitHub when the laptop is late (`daily-rashifal.yml` + `scripts/rashifal_due.py`, started by the gta6-youtube chain too); the laptop task posts only what is still due; review #107-117 approved.
 - 2026-12-12 - Part 11 stream re-uploaded without the nude part (2:09:10-2:14:48, `gameplay_out/part11_clean/`); recordings of GTA 6 days 9 + 13-20 deleted by the owner.

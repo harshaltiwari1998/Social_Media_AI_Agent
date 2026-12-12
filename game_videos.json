@@ -14595,5 +14595,49 @@
   "palworld-guide-kikit-sandball-soccer-ground-defense-sakurajima": {
     "spec": "scripts/specs/games/palguide_211_kikit-sandball-soccer-ground-defense-sakurajima.json",
     "video": "F:\\AI AGENT\\run_anipal_20261212\\videos\\short-6fc17e80.mp4"
+  },
+  "poke-sobble": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "sobble",
+      "stages": [
+        "sobble",
+        "drizzile",
+        "inteleon"
+      ],
+      "type": "water",
+      "megas": [],
+      "gmax": "inteleon-gmax",
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_inteleon.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-aron": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "aron",
+      "stages": [
+        "aron",
+        "lairon",
+        "aggron"
+      ],
+      "type": "steel",
+      "megas": [
+        "aggron-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_aggron.png"
+      },
+      "forms": true
+    }
   }
 }

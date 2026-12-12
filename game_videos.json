@@ -14477,5 +14477,111 @@
   "palworld-guide-knocklem-steel-guardian-mode-mining-transport": {
     "spec": "scripts/specs/games/palguide_212_knocklem-steel-guardian-mode-mining-transport.json",
     "video": "F:\\AI AGENT\\run_anipal_20261211\\videos\\short-2f563703.mp4"
+  },
+  "deal-steam-deal-996580-90": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-996580-90.json",
+    "video": "F:\\AI AGENT\\run_deals_20261212\\videos\\short-ce27f781.mp4",
+    "data": {
+      "id": "deal-steam-deal-996580-90",
+      "slot": "deals",
+      "badge": "STEAM WEEKEND DEAL",
+      "headline": "Steam deal",
+      "title": "Spyro™ Reignited Trilogy 90% OFF on Steam | Now Rs 359 | Steam Deal Dec 12",
+      "video_script": "Today's Steam Weekend Deal is Spyro™ Reignited Trilogy at 90 percent off, down from 3,599 rupees to just 359 rupees. The deal ends on December 17. Same sick burns, same smoldering attitude, now all scaled up in stunning HD, Spyro is back in the Spyro™ Reignited Trilogy! Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+          "label": "Spyro™ Reignited Trilogy"
+        },
+        {
+          "image": "steam:996580:0",
+          "fact": "-90%  Rs 359",
+          "sub": "was Rs 3,599"
+        },
+        {
+          "image": "steam:996580:1",
+          "fact": "Action + Adventure",
+          "sub": "Toys for Bob, Iron Galaxy Studios"
+        },
+        {
+          "image": "steam:996580:2",
+          "fact": "Ends Dec 17",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Weekend Deal is Spyro™ Reignited Trilogy at 90 percent off, down from 3,599 rupees to just 359 rupees. The deal ends on December 17.\nhttps://store.steampowered.com/app/996580\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 12 2026, 13:18 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Spyro™ Reignited Trilogy",
+        "Spyro™ Reignited Trilogy sale",
+        "Spyro™ Reignited Trilogy price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-636480-60": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-636480-60.json",
+    "video": "F:\\AI AGENT\\run_deals_20261212\\videos\\short-bde6b7fd.mp4",
+    "data": {
+      "id": "deal-steam-deal-636480-60",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "Ravenfield 60% OFF on Steam | Now Rs 324 | Steam Deal Dec 12",
+      "video_script": "Today's Steam Daily Deal is Ravenfield at 60 percent off, down from 810 rupees to just 324 rupees. Fight upon the Ravenfield together with your Eagle allies! Take down those pesky Ravens using helicopters, tanks, guns, and active ragdoll physics! Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636480/header.jpg?t=1791381747",
+          "label": "Ravenfield"
+        },
+        {
+          "image": "steam:636480:0",
+          "fact": "-60%  Rs 324",
+          "sub": "was Rs 810"
+        },
+        {
+          "image": "steam:636480:1",
+          "fact": "Action + Indie + Early Access",
+          "sub": "SteelRaven7"
+        },
+        {
+          "image": "steam:636480:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is Ravenfield at 60 percent off, down from 810 rupees to just 324 rupees.\nhttps://store.steampowered.com/app/636480\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 12 2026, 13:18 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Ravenfield",
+        "Ravenfield sale",
+        "Ravenfield price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

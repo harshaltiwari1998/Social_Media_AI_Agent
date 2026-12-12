@@ -294,6 +294,8 @@
   "name": "Zapcuno",
   "if_sprite": "145.144",
   "aura": "yellow lightning and icy blue",
+  "art_note": "It is a BIRD like the sprite: a slim bird body standing on exactly two thin bird legs with orange talons, its orange beak, spiky yellow wings spread wide and a long blue ribbon tail; no arms, no thick reptile legs, nothing else under the body.",
+  "cutout": "anime",
   "daily": true
  },
  {

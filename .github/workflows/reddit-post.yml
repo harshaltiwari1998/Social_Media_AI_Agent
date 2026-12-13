@@ -1,0 +1,86 @@
+name: Post approved videos to Reddit
+
+# Owner 2026-12-13: videos the owner picked for Reddit are listed in review/reddit.json on main (review-queue numbers +
+# subreddit + title). This run uploads at most 1 of them (scripts/reddit_post.py): native Reddit video, the same
+# subreddit at most once a week. Does nothing until the REDDIT_* secrets exist. Never add a pull_request trigger.
+on:
+  push:
+    branches: [main]
+    paths: [review/reddit.json]
+  schedule:
+    - cron: "40 13 * * *"  # ~19:10 IST: the next listed post, one a day at most
+  workflow_dispatch:
+
+concurrency:
+  group: daily-gaming  # writes gaming-state like the other posting workflows
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check Reddit secrets
+        id: secrets
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+        run: |
+          if [ -z "$REDDIT_CLIENT_ID" ]; then echo "no Reddit secrets yet - nothing to do"; echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Restore posting state
+        if: steps.secrets.outputs.ok == 'true'
+        run: |
+          mkdir -p media_output
+          git fetch --depth 1 origin gaming-state || { echo "::error::gaming-state branch missing"; exit 1; }
+          for f in pipeline_store.sqlite3 palworld_videos.json game_videos.json; do
+            git show "origin/gaming-state:$f" > "media_output/$f" 2>/dev/null || rm -f "media_output/$f"
+          done
+
+      - uses: actions/setup-python@v6
+        if: steps.secrets.outputs.ok == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements-ci.txt
+
+      - name: Install dependencies
+        if: steps.secrets.outputs.ok == 'true'
+        run: pip install -r requirements-ci.txt praw==7.8.1
+
+      - name: Post to Reddit
+        if: steps.secrets.outputs.ok == 'true'
+        env:
+          REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+          REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          REDDIT_USERNAME: ${{ secrets.REDDIT_USERNAME }}
+          REDDIT_PASSWORD: ${{ secrets.REDDIT_PASSWORD }}
+          PYTHONUNBUFFERED: "1"
+        run: python scripts/reddit_post.py
+
+      - name: Save posting state
+        if: always() && steps.secrets.outputs.ok == 'true'
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3 4 5; do
+            git fetch --depth 1 origin gaming-state
+            state=$(mktemp -d)
+            git worktree add --detach "$state" FETCH_HEAD
+            python scripts/merge_state.py media_output "$state"
+            if (cd "$state" && git add -A && { git diff --cached --quiet || git commit -m "Update Reddit state ($(date -u +%F))"; } \
+                && git push origin HEAD:gaming-state); then
+              exit 0
+            fi
+            git worktree remove --force "$state"
+            sleep $((attempt * 15))
+          done
+          echo "::error::could not save posting state after 5 attempts"
+          exit 1

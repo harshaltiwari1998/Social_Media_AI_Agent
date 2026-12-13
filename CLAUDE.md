@@ -591,6 +591,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   **Quota**: the Google project has only ~10,000 units/day (resets 13:30 IST) for BOTH channels and all uploads; a
   playlist item costs 50, so each run adds max 8 (newest first). Never backfill in bulk - 160 adds on 2026-11-08
   used the whole day and the day's YouTube uploads failed (retried next day). Daily playlist creation is capped too.
+- `scripts/reddit_post.py` + `reddit-post.yml` (owner 2026-12-13: "Github me videos dal ek reddit me dalna"): posts
+  videos listed in `review/reddit.json` on main (`{"posts": [{"n": <review-queue number>, "subreddit", "title",
+  "flair_text"}]}`) as native Reddit videos (PRAW, installed only on CI): max 1 a run (push of the list + daily 19:10 IST),
+  the same subreddit at most once in 7 days, store platform `reddit`. Does nothing until the secrets `REDDIT_CLIENT_ID` /
+  `_SECRET` / `_USERNAME` / `_PASSWORD` exist (a "script" app of the channel's own NEW Reddit account - not the owner's
+  personal one). Reddit bans accounts that only post their own videos: 2-3 hand-picked posts a week, owner comments too.
 - `scripts/ops_report.py` - token check + weekly report. `scripts/meta_gaming_login.py` - sets up the
   gaming page token. `scripts/youtube_login.py` - YouTube OAuth.
 - `scripts/fal_video.py`, `motion_daily.py`, `lucario_*.py` - AI-motion experiments (Wan/Kling/Flow).
@@ -858,6 +864,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - Reddit posting workflow (`reddit_post.py`, `reddit-post.yml`, `review/reddit.json`), idle until the Reddit app secrets are added.
 - 2026-12-13 - Script rule HOOK -> VALUE -> SOLUTION -> CTA with per-channel target audiences (`references/reel_script_framework`); race comedy video also on gaming Instagram.
 - 2026-12-13 - Yu-Gi-Oh re-voice skips videos already on Instagram (batch 3 had been posting in the AI voice); run_ygo3's last 10 re-voiced.
 - 2026-12-13 - GTA 6 secret-loot shorts: `loot_scan.py` + `build_loot.py` in `gameplay_out/loot_shorts`, first Part 11 sample (fast + calm) for review.

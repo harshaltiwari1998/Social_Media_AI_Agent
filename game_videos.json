@@ -14768,5 +14768,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-tempestra-legendary-journey-december-18": {
+    "spec": "scripts/specs/games/aniimo_305_aniimo-tempestra-legendary-journey-december-18.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261213\\videos\\short-71d07b2c.mp4"
+  },
+  "aniimo-season-2-echoes-of-the-singing-sea": {
+    "spec": "scripts/specs/games/aniimo_304_aniimo-season-2-echoes-of-the-singing-sea.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261213\\videos\\short-57a62aae.mp4"
+  },
+  "palworld-guide-clovee-happy-clover-gathering-boost": {
+    "spec": "scripts/specs/games/palguide_213_clovee-happy-clover-gathering-boost.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261213\\videos\\short-3d6f30e7.mp4"
   }
 }

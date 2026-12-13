@@ -9024,5 +9024,48 @@
       "unique": false,
       "key": "Frostplume 5"
     }
+  },
+  "Whalaska 5": {
+    "spec": "scripts/specs/palworld_whalaska_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261213\\videos\\short-6d258c2c.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Whalaska",
+      "caption": "5 ways to breed Whalaska in Palworld 1.0: Celesdir + Frostplume, Dupin + Ghangler, Sekhmet + Dualith, Azurmane + Majex, Eidrolon + Helzephyr.",
+      "video_script": "Here are five ways to breed Whalaska in Palworld one point zero. Combo one: breed Celesdir with Frostplume on your Breeding Farm, then add a cake. Combo two: pair Dupin and Ghangler together, and you get the same egg. Combo three: Sekhmet plus Dualith works too, so use whichever Pals you have. Combo four: Azurmane with Majex is another easy option. Combo five: breed Eidrolon with Helzephyr on your Breeding Farm, then add a cake. Every egg hatches into Whalaska. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Celesdir",
+        "Frostplume"
+      ],
+      "combos": [
+        [
+          "Celesdir",
+          "Frostplume"
+        ],
+        [
+          "Dupin",
+          "Ghangler"
+        ],
+        [
+          "Sekhmet",
+          "Dualith"
+        ],
+        [
+          "Azurmane",
+          "Majex"
+        ],
+        [
+          "Eidrolon",
+          "Helzephyr"
+        ]
+      ],
+      "child": "Whalaska",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Whalaska 5"
+    }
   }
 }

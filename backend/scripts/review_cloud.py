@@ -356,6 +356,12 @@ def sync() -> None:
     done = {r[0] for r in c.execute("select distinct trend_id from posted_trends where post_id is not null "
                                     "and post_id not like 'hold:%'")}
     done -= {r[0] for r in c.execute("select distinct trend_id from posted_trends where post_id like 'hold:%'")}
+    # evolution lines: only a REAL post (or the owner's reject) ends the review - an approved line that waits for the
+    # 1-a-day Pokemon cap has nothing but youtube skip:yt-gta6-only, and dropping it made the 20:15 task rebuild
+    # Mareep / Rookidee / Bellsprout every night instead of new lines (2026-12-13)
+    evo_done = {r[0] for r in c.execute("select distinct trend_id from posted_trends where trend_id like "
+                                        "'custom:motion-poke-%' and post_id is not null and (post_id = 'skip:rejected'"
+                                        " or (post_id not like 'skip:%' and post_id not like 'hold:%'))")}
     c.close()
     for run in RUNS.glob("run_*"):
         q = run / "review_queue.json"
@@ -368,7 +374,7 @@ def sync() -> None:
         rp = run / "pokemon" / "review_pending.json"
         if rp.exists():
             ids = json.loads(rp.read_text(encoding="utf-8"))
-            keep = [i for i in ids if f"custom:motion-poke-{i}" not in done]
+            keep = [i for i in ids if f"custom:motion-poke-{i}" not in evo_done]
             if keep != ids:
                 rp.write_text(json.dumps(keep, indent=2) + "\n", encoding="utf-8")
                 print(run.name, "evolution dropped", sorted(set(ids) - set(keep)), flush=True)

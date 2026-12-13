@@ -864,6 +864,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - `review_cloud.py sync` keeps an approved evolution line in review_pending until it is really posted (the 1-a-day cap left only a YouTube skip, so the 20:15 task rebuilt Mareep / Rookidee / Bellsprout every night instead of new lines).
 - 2026-12-13 - Reddit posting workflow (`reddit_post.py`, `reddit-post.yml`, `review/reddit.json`), idle until the Reddit app secrets are added.
 - 2026-12-13 - Script rule HOOK -> VALUE -> SOLUTION -> CTA with per-channel target audiences (`references/reel_script_framework`); race comedy video also on gaming Instagram.
 - 2026-12-13 - Yu-Gi-Oh re-voice skips videos already on Instagram (batch 3 had been posting in the AI voice); run_ygo3's last 10 re-voiced.

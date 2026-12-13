@@ -1,0 +1,44 @@
+{
+  "id": "palworld-guide-amione-magical-twin-powers-watering-boost",
+  "slot": "palguide",
+  "order": 214,
+  "headline": "Amione Guide",
+  "title": "Amione | Magical Twin Powers Watering Boost | Palworld Guide",
+  "video_script": "Amione is a Water Pal added in Palworld one point zero. Its partner skill, Magical Twin Powers, raises the Watering work suitability of all other Pals at your base by one while Amione is there. It does not stack, so one Amione is enough. Amione also helps with Handiwork and Transporting. Will you put one on your farm? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Amione",
+      "label": "Amione"
+    },
+    {
+      "image": "steam:1623730:8",
+      "fact": "Magical Twin Powers",
+      "sub": "Watering plus one for other Pals"
+    },
+    {
+      "image": "steam:1623730:13",
+      "fact": "Does Not Stack",
+      "sub": "One Amione is enough"
+    },
+    {
+      "image": "steam:1623730:17",
+      "fact": "Handiwork Too",
+      "sub": "Also helps transport"
+    }
+  ],
+  "description": "Palworld 1.0 Amione guide: Water Pal, partner skill Magical Twin Powers (+1 Watering suitability for other base Pals, does not stack), also Handiwork and Transporting. Checked on Mobalytics, op.gg and the Palworld wiki on December 13, 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Amione",
+    "Palworld partner skills",
+    "Palworld watering Pals",
+    "Palworld base tips",
+    "Palworld 1.0",
+    "Palworld guide"
+  ],
+  "joke": "Amione waters the whole farm, and the Pals still ask who forgot the berries."
+}

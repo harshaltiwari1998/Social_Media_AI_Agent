@@ -1,0 +1,51 @@
+{
+  "id": "aniimo-erlath-bubbles-regen-support-build",
+  "slot": "aniimo",
+  "order": 308,
+  "headline": "Erlath build",
+  "title": "Erlath Build | Bubbles Regen Support | Aniimo Guide",
+  "video_script": "Erlath is a Water element support Aniimo that restores energy for your team. Its main skill, Bubbles, creates a bubble field. When teammates cast Water skills inside it, bubbles build up, and you can press the skill again to pop them. Bubble Blast is its second skill. Give it Spirited Feather and raise Regen first, then HP. Do you run a support in your team? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:16",
+      "label": "Erlath"
+    },
+    {
+      "image": "steam:4126040:17",
+      "fact": "Water Support",
+      "sub": "Regen for the team"
+    },
+    {
+      "image": "steam:4126040:18",
+      "fact": "Bubbles",
+      "sub": "Water skills fill the field"
+    },
+    {
+      "image": "steam:4126040:19",
+      "fact": "Spirited Feather",
+      "sub": "Best held item"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Regen Then HP",
+      "sub": "Stat priority"
+    }
+  ],
+  "description": "Aniimo Erlath build: Water support with Bubbles and Bubble Blast, Spirited Feather, Regen then HP. Checked on allthings.how and Aniimo build databases on December 13, 2026.",
+  "hashtags": [
+    "Aniimo",
+    "Erlath",
+    "AniimoBuild"
+  ],
+  "tags": [
+    "Aniimo Erlath",
+    "Erlath build",
+    "Aniimo support",
+    "Bubbles skill",
+    "Spirited Feather",
+    "Aniimo regen",
+    "Aniimo guide",
+    "Aniimo tips"
+  ],
+  "joke": "Erlath makes bubbles all day, and the team still pops them before lunch."
+}

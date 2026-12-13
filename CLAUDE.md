@@ -746,6 +746,10 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   without one get a line from the slot's pool; tributes and `movie_news` get none. The joke goes just before the
   closing question (`humor.insert`); fusion/evolution shorts say it over the last clip / a free closing still,
   rashifal after the tip, long videos in the last section.
+- **Script structure** (owner 2026-12-13, reference + per-channel audience lists in
+  `F:/AI AGENT/references/reel_script_framework/notes.md`): every new script answers ONE target-audience item (a searched
+  question, mistake, fear...) as HOOK (first 1.5 s) -> VALUE -> SOLUTION (steps on screen) -> ONE CTA chosen by the video's
+  goal: guides = save, funny = share, opinion / box office = comment, series = follow. The joke goes in VALUE, not instead of the CTA.
 - **Tags**: YouTube tags are filled up to the 500-character limit (`fill_tags` in `app/social/youtube.py`).
 - **Instagram cover**: Reels use `thumb_offset` 2000 ms (`INSTAGRAM_THUMB_OFFSET_MS`) - frame 0 is the
   black fade-in.
@@ -854,6 +858,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - Script rule HOOK -> VALUE -> SOLUTION -> CTA with per-channel target audiences (`references/reel_script_framework`); race comedy video also on gaming Instagram.
 - 2026-12-13 - Yu-Gi-Oh re-voice skips videos already on Instagram (batch 3 had been posting in the AI voice); run_ygo3's last 10 re-voiced.
 - 2026-12-13 - GTA 6 secret-loot shorts: `loot_scan.py` + `build_loot.py` in `gameplay_out/loot_shorts`, first Part 11 sample (fast + calm) for review.
 - 2026-12-13 - Fusion art keeps the sprite's limb count (Zapcuno had 3 legs); per-pair `art_note` + `cutout` in `fusion_pairs.json`; #124 rebuilt and swapped.

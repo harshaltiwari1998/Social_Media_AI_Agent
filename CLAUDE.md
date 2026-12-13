@@ -509,7 +509,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   Owner's voice on Yu-Gi-Oh (owner 2026-12-01: "har jagah me mera aavaj dalo"): every Yu-Gi-Oh video not on YouTube yet
   (run_ygo, run_ygo_gods_dl, run_ygo_gods) and batch 3 (run_ygo3) is re-rendered in place with the owner's voice by
   `.cache/ygo_revoice.py` (cinema_rebuild per video, pauses 04:40-06:40 / 20:05-21:30 for the other GPU voice tasks,
-  done ids in `<run>/_revoiced.txt`, log `backend/logs/ygo_revoice.log`). Everything built on the laptop already speaks
+  done ids in `<run>/_revoiced.txt`, log `backend/logs/ygo_revoice.log`). It skips videos already on Instagram since
+  2026-12-13: re-voicing posted ones used up the daily task's 40-min budget, so run_ygo3 #1-10 and run_ygo_gods went out
+  with the AI voice (owner: "Yugioh me mera aavaj lagao"); run_ygo3 #11-20 were re-voiced by hand that day. Everything built on the laptop already speaks
   in the owner's voice (`OWNER_VOICE=true`); only CI builds and videos made before 2026-11-24 have the AI voice.
 - Payana Museum shorts (owner's own phone videos of 14 Nov, `F:/AI AGENT/VID20261114*.mp4`): `.cache/carmuseum_specs.py` (25
   shorts, English text, original sound, facts from the museum boards / Wikipedia), `.cache/carmuseum_build.py`, approved by
@@ -852,6 +854,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-13 - Yu-Gi-Oh re-voice skips videos already on Instagram (batch 3 had been posting in the AI voice); run_ygo3's last 10 re-voiced.
 - 2026-12-13 - GTA 6 secret-loot shorts: `loot_scan.py` + `build_loot.py` in `gameplay_out/loot_shorts`, first Part 11 sample (fast + calm) for review.
 - 2026-12-13 - Fusion art keeps the sprite's limb count (Zapcuno had 3 legs); per-pair `art_note` + `cutout` in `fusion_pairs.json`; #124 rebuilt and swapped.
 - 2026-12-13 - Rashifal from GitHub when the laptop is late (`daily-rashifal.yml` + `scripts/rashifal_due.py`, started by the gta6-youtube chain too); the laptop task posts only what is still due; review #107-117 approved.

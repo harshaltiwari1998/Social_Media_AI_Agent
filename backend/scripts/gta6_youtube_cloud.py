@@ -161,7 +161,8 @@ def push(n: int, if_low: int | None = None) -> None:
             if size >= STEP:
                 flush(f"GTA 6 YouTube queue: +{added}")
                 size = 0
-    queue.sort(key=lambda q: (0 if q.get("v2") else 1, rank.get(q["tid"], len(rank))))  # v2 re-edits first
+    queue.sort(key=lambda q: (0 if q.get("front") else 1 if q.get("v2") else 2, q.get("front", 0),
+                              rank.get(q["tid"], len(rank))))  # owner-picked "front" shorts, then v2 re-edits
     if size or added or not queue_file.exists():
         flush(f"GTA 6 YouTube queue: +{added}")
     print(f"queued {added}, {len(queue)} in queue.json", flush=True)
@@ -683,12 +684,14 @@ def v2_sync() -> None:
         by_tid[tid] = entry
         changed += 1
         if size >= STEP:
-            queue.sort(key=lambda x: (0 if x.get("v2") else 1, order.get(x["tid"], 999)))
+            queue.sort(key=lambda x: (0 if x.get("front") else 1 if x.get("v2") else 2, x.get("front", 0),
+                                      order.get(x["tid"], 999)))
             flush("GTA 6 YouTube queue: v2 re-edits")
             size = 0
-    v2 = [x for x in queue if x.get("v2")]
+    front = sorted((x for x in queue if x.get("front")), key=lambda x: x["front"])  # added by `front` (owner picks)
+    v2 = [x for x in queue if x.get("v2") and not x.get("front")]
     v2.sort(key=lambda x: order.get(x["tid"], 999))
-    queue[:] = v2 + [x for x in queue if not x.get("v2")]
+    queue[:] = front + v2 + [x for x in queue if not x.get("v2") and not x.get("front")]
     flush("GTA 6 YouTube queue: v2 re-edits first")
     print(f"v2 sync: {changed} changes, {len(v2)} re-edited shorts at the front, {len(queue)} in queue.json", flush=True)
 

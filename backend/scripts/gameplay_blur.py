@@ -1,0 +1,130 @@
+"""Blurred patches for a gameplay cut plan (owner 2026-12-14 on GTA 6 day 21: "in sabko blurr kar do" - suggestive / gore /
+drug parts are blurred instead of cut, so the story stays whole).
+
+A plan's `"blur": [{"start", "end", "mode", "why"}]` lists source ranges. For each range this writes
+`gameplay_out/<plan>/_blur/b_<start>_<end>_<mode>.mp4` (1080p60, video only - the audio always comes from the recording):
+  mode "full"  - the whole frame blurred (bodies, blood, drug scenes, bed / pool / swimwear scenes)
+  mode "boxes" - only the body parts NudeNet finds (covered or exposed breasts / buttocks / genitalia, score >= 0.2) on the
+                 plan's saved 2 fps frames (`<plan>/_frames/fNNNNN.jpg`, t = (N-1)/2); a box is held 0.75 s before and
+                 after its frame and padded 35 %, so the 60 fps video between the samples stays covered.
+`gameplay_clips.render_short` / `render_segment` splice the patches into any clip that overlaps a range.
+Run: gameplay_blur.py <plan.json>   (build() also calls make() itself)."""
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import imageio_ffmpeg
+import numpy as np
+
+FF = imageio_ffmpeg.get_ffmpeg_exe()
+OUT = Path("F:/AI AGENT/gameplay_out")
+W, H, FPS = 1920, 1080, 60
+PARTS = {"FEMALE_BREAST_COVERED", "FEMALE_BREAST_EXPOSED", "BUTTOCKS_COVERED", "BUTTOCKS_EXPOSED",
+         "FEMALE_GENITALIA_COVERED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "ANUS_EXPOSED"}
+MIN_SCORE, HOLD, PAD = 0.2, 0.75, 0.35
+VENC = ["-c:v", "h264_nvenc", "-preset", "p5", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-maxrate", "40M",
+        "-pix_fmt", "yuv420p", "-g", "30"]
+
+
+def patch_path(plan: dict, b: dict) -> Path:
+    return OUT / plan["name"] / "_blur" / f"b_{b['start']}_{b['end']}_{b['mode']}.mp4"
+
+
+def _soft(img: np.ndarray) -> np.ndarray:
+    """Heavy blur: shrink 40x, grow back, smooth - nothing readable is left."""
+    import cv2
+    h, w = img.shape[:2]
+    small = cv2.resize(img, (max(2, w // 40), max(2, h // 40)), interpolation=cv2.INTER_AREA)
+    return cv2.GaussianBlur(cv2.resize(small, (w, h), interpolation=cv2.INTER_LINEAR), (0, 0), 6)
+
+
+def _boxes(plan: dict, start: float, end: float) -> list[tuple[float, list]]:
+    """(time, [x0, y0, x1, y1] in 1920x1080) for every NudeNet body-part hit on the saved frames of the range."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from app.media import safety
+    from PIL import Image
+    det = safety._detector()
+    frames = OUT / plan["name"] / "_frames"
+    out = []
+    for n in range(int((start - HOLD) * 2) + 1, int((end + HOLD) * 2) + 2):
+        f = frames / f"f{n:05d}.jpg"
+        if not f.exists():
+            continue
+        sx = W / Image.open(f).width
+        for d in det.detect(str(f)):
+            if d["class"] in PARTS and d["score"] >= MIN_SCORE:
+                x, y, w, h = (v * sx for v in d["box"])
+                px, py = w * PAD, h * PAD
+                out.append(((n - 1) / 2, [max(0, x - px), max(0, y - py), min(W, x + w + px), min(H, y + h + py)]))
+    return out
+
+
+def _make_one(plan: dict, b: dict, out: Path) -> None:
+    start, end, mode = b["start"], b["end"], b["mode"]
+    boxes = _boxes(plan, start, end) if mode == "boxes" else []
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = out.with_name(out.stem + ".part.mp4")
+    dec = subprocess.Popen([FF, "-v", "error", "-ss", str(start), "-t", str(end - start), "-i", plan["source"],
+                            "-vf", f"fps={FPS},scale={W}:{H}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
+                           stdout=subprocess.PIPE)
+    enc = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
+                            "-r", str(FPS), "-i", "-", *VENC, str(tmp)], stdin=subprocess.PIPE)
+    size, k, hit = W * H * 3, 0, 0
+    while True:
+        buf = dec.stdout.read(size)
+        if len(buf) < size:
+            break
+        img = np.frombuffer(buf, np.uint8).reshape(H, W, 3).copy()
+        t = start + k / FPS
+        if mode == "full":
+            img = _soft(img)
+        else:
+            for bt, (x0, y0, x1, y1) in boxes:
+                if abs(bt - t) <= HOLD:
+                    x0, y0, x1, y1 = int(x0), int(y0), int(x1), int(y1)
+                    if x1 - x0 > 4 and y1 - y0 > 4:
+                        img[y0:y1, x0:x1] = _soft(img[y0:y1, x0:x1])
+                        hit += 1
+        enc.stdin.write(img.tobytes())
+        k += 1
+    enc.stdin.close()
+    enc.wait()
+    dec.wait()
+    if enc.returncode or dec.returncode or not k:  # fewer frames only at the end of the recording
+        raise RuntimeError(f"blur patch {out.name}: {k} frames, encoder exit {enc.returncode}")
+    tmp.replace(out)
+    print(f"blur {out.name}: {k} frames" + (f", {len(boxes)} boxes, {hit} box draws" if mode == "boxes" else ""),
+          flush=True)
+
+
+def make(plan: dict) -> list[tuple[float, float, Path]]:
+    """Writes the missing patches; returns (start, end, patch) for every blur range of the plan."""
+    res = []
+    for b in plan.get("blur", []):
+        p = patch_path(plan, b)
+        if not p.exists():
+            _make_one(plan, b, p)
+        res.append((b["start"], b["end"], p))
+    return res
+
+
+def pieces(blurs: list, start: float, dur: float) -> list[tuple[str | None, float, float]]:
+    """Splits [start, start + dur] into (patch or None for the recording, seek inside that file, length)."""
+    out, t, end = [], start, start + dur
+    for bs, be, p in sorted(blurs):
+        if be <= t or bs >= end:
+            continue
+        if bs > t:
+            out.append((None, t, bs - t))
+            t = bs
+        e = min(be, end)
+        out.append((str(p), t - bs, e - t))
+        t = e
+    if t < end - 1e-6:
+        out.append((None, t, end - t))
+    return out
+
+
+if __name__ == "__main__":
+    make(json.loads(Path(sys.argv[1]).read_text(encoding="utf-8")))

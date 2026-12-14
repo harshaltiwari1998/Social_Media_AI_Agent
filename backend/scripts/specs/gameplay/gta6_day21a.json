@@ -22,90 +22,75 @@
  "shorts": [
   {
    "start": 235,
-   "dur": 51,
+   "dur": 50,
    "title": "Lucia Heads Out on Foot"
   },
   {
-   "start": 296,
-   "dur": 40,
+   "start": 297,
+   "dur": 39,
    "title": "Lucia Cuts Through the Yards"
   },
   {
    "start": 336,
-   "dur": 39,
+   "dur": 38,
    "title": "Lucia Jumps the Fence"
   },
   {
    "start": 475,
-   "dur": 23,
+   "dur": 22,
    "title": "Lucia Finds the Lowrider"
   },
   {
-   "start": 510,
-   "dur": 55,
+   "start": 511,
+   "dur": 54,
    "title": "Cash in the Lowrider Trunk"
   },
   {
    "start": 640,
-   "dur": 47,
+   "dur": 52,
    "title": "Lucia Takes the Muscle Car"
   },
   {
-   "start": 687,
-   "dur": 46,
+   "start": 692,
+   "dur": 53,
    "title": "Muscle Car Through Hamlet"
   },
   {
-   "start": 733,
-   "dur": 47,
+   "start": 745,
+   "dur": 53,
    "title": "Cops on Lucia's Tail"
   },
   {
-   "start": 780,
-   "dur": 35,
+   "start": 798,
+   "dur": 52,
    "title": "Spin Out on the Corner"
-  },
-  {
-   "start": 815,
-   "dur": 35,
-   "title": "Lucia Ditches the Car"
   }
  ],
  "longs": [
   {
    "title": "GTA 6 Lucia's Cash Run Through Hamlet",
-   "description": "Lucia crosses Hamlet on foot, takes the cash from a lowrider in the container yard and drives off with the cops behind her.",
+   "description": "Lucia crosses Hamlet on foot, takes the cash from a lowrider in the container yard and drives off with the cops behind her, into a street shootout.",
    "thumb_text": "GTA 6 - Cash Run",
    "segments": [
     {
      "start": 235,
-     "dur": 51,
+     "dur": 181,
      "label": "On Foot"
     },
     {
-     "start": 296,
-     "dur": 79,
-     "label": "Through the Yards"
-    },
-    {
-     "start": 475,
-     "dur": 23,
-     "label": "The Lowrider"
-    },
-    {
-     "start": 510,
-     "dur": 55,
-     "label": "The Cash"
+     "start": 428,
+     "dur": 137,
+     "label": "The Lowrider Cash"
     },
     {
      "start": 640,
-     "dur": 140,
+     "dur": 210,
      "label": "Muscle Car"
     },
     {
-     "start": 780,
-     "dur": 70,
-     "label": "The Crash"
+     "start": 850,
+     "dur": 74,
+     "label": "Street Shootout"
     }
    ]
   }
@@ -122,39 +107,9 @@
    "why": "maps, phone"
   },
   {
-   "start": 286,
-   "end": 296,
-   "why": "bent over by the fence"
-  },
-  {
-   "start": 375,
-   "end": 388,
-   "why": "climbing over a container, rear"
-  },
-  {
-   "start": 405,
-   "end": 416,
-   "why": "climbing the wall, rear"
-  },
-  {
    "start": 416,
    "end": 428,
    "why": "map"
-  },
-  {
-   "start": 428,
-   "end": 436,
-   "why": "chest-framed bandeau"
-  },
-  {
-   "start": 436,
-   "end": 475,
-   "why": "focus vision, bodies in the container yard"
-  },
-  {
-   "start": 498,
-   "end": 510,
-   "why": "body in blood by the lowrider"
   },
   {
    "start": 565,
@@ -165,11 +120,92 @@
    "start": 578,
    "end": 640,
    "why": "maps"
+  }
+ ],
+ "blur": [
+  {
+   "start": 285,
+   "end": 299.5,
+   "mode": "full",
+   "why": "bent over by the fence; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 314.5,
+   "end": 316.5,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 321.0,
+   "end": 324.5,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 332.5,
+   "end": 335.0,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 366.0,
+   "end": 389,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP); climbing over a container, rear"
+  },
+  {
+   "start": 398.0,
+   "end": 400.0,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 404,
+   "end": 416,
+   "mode": "full",
+   "why": "climbing the wall, rear; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 428,
+   "end": 475,
+   "mode": "full",
+   "why": "chest-framed bandeau, bodies in the container yard; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 477.5,
+   "end": 479.5,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 484.5,
+   "end": 491.0,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 497,
+   "end": 511,
+   "mode": "full",
+   "why": "body in blood by the lowrider; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 518.0,
+   "end": 520.0,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
    "start": 850,
    "end": 924,
-   "why": "street shootout, bodies on the road, chest-framed shots"
+   "mode": "full",
+   "why": "street shootout, bodies on the road, chest-framed shots; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 925.0,
+   "end": 927.0,
+   "mode": "full",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
   }
  ]
 }

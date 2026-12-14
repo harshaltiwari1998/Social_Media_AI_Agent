@@ -226,23 +226,41 @@ ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-pix_fmt", "yuv4
        "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-movflags", "+faststart"]
 
 
-def render_short(src: str, start: float, dur: float, overlay: Path, out: Path) -> None:
+def _vin(src: str, start: float, dur: float, blurs: list | None) -> tuple[list[str], str, str]:
+    """Video input of a clip: the recording itself, or - when the clip touches a blurred range (plan "blur",
+    gameplay_blur.py) - the recording and the blurred patches joined. Returns (extra inputs after input 0 = recording and
+    input 1 = overlay, filter prefix, video label). The audio always stays the recording's (input 0)."""
+    import gameplay_blur
+    parts = gameplay_blur.pieces(blurs or [], start, dur)
+    if all(f is None for f, _, _ in parts):
+        return [], "", "[0:v]"
+    args, pre = [], ""
+    for k, (f, ss, d) in enumerate(parts):
+        args += ["-ss", f"{ss:.3f}", "-t", f"{d:.3f}", "-i", f or src]
+        pre += f"[{k + 2}:v]fps=60,scale=1920:1080,setsar=1,format=yuv420p[p{k}];"
+    pre += "".join(f"[p{k}]" for k in range(len(parts))) + f"concat=n={len(parts)}:v=1:a=0[vin];"
+    return args, pre, "[vin]"
+
+
+def render_short(src: str, start: float, dur: float, overlay: Path, out: Path, blurs: list | None = None) -> None:
     """16:9 gameplay, zoomed so the action fills the middle, over a blurred copy of itself, title on top."""
     end = dur - 0.6
-    vf = ("[0:v]fps=30,split[a][b];"
+    extra, pre, v = _vin(src, start, dur, blurs)
+    vf = (pre + f"{v}fps=30,split[a][b];"
           "[a]scale=-2:1920,crop=1080:1920,boxblur=24:2,eq=brightness=-0.12[bg];"
           "[b]scale=-2:820,crop=1080:820[fg];"
           "[bg][fg]overlay=0:550[v1];[v1][1:v]overlay=0:0,"
           f"fade=t=in:st=0:d=0.3,fade=t=out:st={end}:d=0.6[v]")
-    _encode(["-ss", str(start), "-t", str(dur), "-i", src, "-i", str(overlay), "-filter_complex", vf,
+    _encode(["-ss", str(start), "-t", str(dur), "-i", src, "-i", str(overlay), *extra, "-filter_complex", vf,
           "-map", "[v]", "-map", "0:a", "-af", f"{AUDIO},afade=t=out:st={end}:d=0.6", *ENC], out)
 
 
-def render_segment(src: str, start: float, dur: float, overlay: Path, out: Path) -> None:
+def render_segment(src: str, start: float, dur: float, overlay: Path, out: Path, blurs: list | None = None) -> None:
     end = dur - 0.5
-    vf = (f"[0:v]fps=30,scale=1920:1080[g];[g][1:v]overlay=0:0:enable='lt(t,5)',"
+    extra, pre, v = _vin(src, start, dur, blurs)
+    vf = (pre + f"{v}fps=30,scale=1920:1080[g];[g][1:v]overlay=0:0:enable='lt(t,5)',"
           f"fade=t=in:st=0:d=0.5,fade=t=out:st={end}:d=0.5[v]")
-    _encode(["-ss", str(start), "-t", str(dur), "-i", src, "-i", str(overlay), "-filter_complex", vf,
+    _encode(["-ss", str(start), "-t", str(dur), "-i", src, "-i", str(overlay), *extra, "-filter_complex", vf,
           "-map", "[v]", "-map", "0:a", "-af", f"{AUDIO},afade=t=in:d=0.5,afade=t=out:st={end}:d=0.5", *ENC], out)
 
 
@@ -258,6 +276,10 @@ def build(plan: dict, only: str | None = None) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     # clips posted on every platform are deleted to free F: (owner 2026-11-26) - never render those again
     gone = set((dest / "deleted_posted.txt").read_text().split()) if (dest / "deleted_posted.txt").exists() else set()
+    blurs = None
+    if plan.get("blur"):  # owner 2026-12-14: suggestive / gore parts blurred instead of cut
+        import gameplay_blur
+        blurs = gameplay_blur.make(plan)
     if only in (None, "shorts"):
         for n, s in enumerate(plan.get("shorts", []), 1):
             out = dest / f"short_{n:02d}.mp4"
@@ -266,7 +288,7 @@ def build(plan: dict, only: str | None = None) -> Path:
             print(f"short {n:02d}: {s['title']}", flush=True)
             ov = work / f"short_{n:02d}.png"
             short_overlay(s["title"], game, ov)
-            render_short(src, s["start"], s.get("dur", 50), ov, out)
+            render_short(src, s["start"], s.get("dur", 50), ov, out, blurs)
     if only in (None, "longs"):
         for n, lv in enumerate(plan.get("longs", []), 1):
             out = dest / f"long_{n}.mp4"
@@ -279,7 +301,7 @@ def build(plan: dict, only: str | None = None) -> Path:
                 lower_third(seg["label"], ov)
                 part = work / f"seg_{n}_{k:02d}.mp4"
                 if not part.exists():
-                    render_segment(src, seg["start"], seg["dur"], ov, part)
+                    render_segment(src, seg["start"], seg["dur"], ov, part, blurs)
                 parts.append(part)
                 # a segment split around a cut keeps its label: one chapter for all its pieces
                 if not k or seg["label"] != lv["segments"][k - 1]["label"]:

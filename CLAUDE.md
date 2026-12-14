@@ -405,6 +405,16 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   opened: no exposed nudity. Cut lists in the `make_plan.py` docstrings (whole impound stealth 3655-4255 for crouched rear shots,
   the drug lab with women in underwear, the vape shop, the whale carcass, bed / pool / bikini scenes). Lucia's black bandeau top
   (worn almost all stream) is an `ask`. Not posted.
+  **Blur instead of cut** (owner 2026-12-14 on that cut list: "in sabko blurr kar do"): a plan's `"blur": [{start, end, mode, why}]`
+  ranges are blurred, not cut - `scripts/gameplay_blur.py` writes a whole-frame blurred 1080p60 patch per range
+  (`gameplay_out/<plan>/_blur/`, video only, NVENC) and `gameplay_clips._vin` splices the patches into every short / long segment
+  that touches one (audio stays the recording's). Only menus / maps / blank screens and bad SOUND (crude lines) are still cut.
+  Long videos run through the blurred parts; shorts stay out of the big hand-picked ranges (a fully blurred short is useless).
+  NudeNet boxes ("boxes" mode, blur only the body part) were tried and found nothing on clear clothed crouched rear shots, so
+  everything is whole-frame. Extra rear shots come from `gameplay_out/_tools/clip_scan.py` (zero-shot CLIP ViT-L/14 on the 2 fps
+  `_frames`, HF cache on F:) + `_tools/blurlist.py` (CLIP "rear" >= 0.45, 2-3 s each, may sit inside shorts); `clipsheet.py
+  <plan> --rear 0.45` makes the sheets to look at. CLIP calls a bandeau "swimwear", so only its rear label is used, and it misses
+  crouched shots in the dark - stealth stretches stay one long blur.
   Cuts found on the strip check go into `STRIP_CUTS` in the plan's `make_plan.py`: the shorts that contain them are held in
   `_review_holds.json`, and the long segments are split around them. `build` gives the pieces of a split segment one
   chapter. The old `_work/seg_*` files must be deleted first, because they are cached by index.
@@ -894,6 +904,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-15 - Gameplay cut plans can BLUR ranges instead of cutting them (`gameplay_blur.py`, plan `"blur"`, CLIP rear-shot scan `_tools/clip_scan.py`); GTA 6 day 21 replanned with blur (153 shorts + 8 long), rendering.
 - 2026-12-14 - GTA 6 day 21 planned (`gta6_day21a` / `day21b`: 157 shorts + 8 long), rendering, not posted; Rolycoly + Coalossal animated locally.
 - 2026-12-14 - Evolution shorts back to the November style the owner liked (Charizard / Tyranitar): Wan stages with type effects around a still Pokemon, swapping-silhouette evolutions, guard report-only.
 - 2026-12-14 - Evolution shorts: Wan stages checked by `wan_guard.py` (cut / retry / local fallback when the Pokemon changes) and evolutions drawn as a smooth outline morph, after studying 5 popular evolution videos (`references/pokemon_evolution`).

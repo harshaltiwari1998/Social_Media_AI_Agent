@@ -179,6 +179,13 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `.cache/review_replace.py "<run>" <trend_id> ...` swaps an entry's files on `review-queue` in place (same number). A
   rebuilt video that is already on the queue must be swapped like this, or CI posts the old one. Owner approved all 9
   rebuilt lines (#68-73, #91-93) on 2026-12-06; they go out 1 a day.
+  **No Wan on any evolution stage since 2026-12-14** (owner: "kabhi 2nd form ka evolution ka animation bakwas hota he to
+  kabhi 3rd form ka" - Wan gave Rolycoly a cat face and turned Coalossal into a grey rock golem): references studied in
+  `F:/AI AGENT/references/pokemon_evolution/notes.md` (5 popular evolution videos - none lets the design change). Every stage
+  is animated locally (`pokemon_daily.ALL_LOCAL` -> `idle_clip`), and `fal_video.evolve_clip` now MORPHS the glowing outline
+  of the old form into the new one (signed-distance blend, pulsing, then white; `"swap": true` = old flicker). A built line is
+  converted with `.cache/evo_local_forms.py <line> --morph` (old video `final.wan.mp4`). Cached `clip_NN` files are reused by
+  `build`, so move a half-built line's old clips aside first (Frigibax's are in `frigibax/_wan_old`).
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by
@@ -864,6 +871,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-14 - Evolution shorts: every stage animated locally (no Wan) and evolutions drawn as a smooth outline morph, after studying 5 popular evolution videos (`references/pokemon_evolution`); Rolycoly rebuilt.
 - 2026-12-14 - GTA 6 loot shorts: map ring + longer map shots, less zoom; 3 calm cuts approved and first in the GTA 6 queue (`front` entries, `.cache/gta6_front.py`).
 - 2026-12-14 - GTA 6 on the gaming Facebook Page at the YouTube / Instagram pace (1 short / 2 h, 1 long / 5 h; was 5 shorts + 1 long a day); framework sample shorts (`gameplay_out/loot_shorts/fw-*.json`).
 - 2026-12-13 - `review_cloud.py sync` keeps an approved evolution line in review_pending until it is really posted (the 1-a-day cap left only a YouTube skip, so the 20:15 task rebuilt Mareep / Rookidee / Bellsprout every night instead of new lines).

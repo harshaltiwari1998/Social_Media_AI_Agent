@@ -187,7 +187,59 @@ def evolve_clip(spec: dict, work: Path, out: Path) -> Path:
 
     lit, swap_end = 0.7, seconds - 0.55
 
+    # 2026-12-14 (owner: make evolutions like the big evolution videos - references/pokemon_evolution): the glowing
+    # silhouette of the old form MORPHS into the new one (signed-distance blend of the two outlines, pulsing back
+    # and forth like the games' swap, then settling on the new shape) instead of two outlines flickering.
+    # "swap": true keeps the old flicker.
+    if not spec.get("swap"):
+        from scipy.ndimage import distance_transform_edt
+
+        def sdf(k: int) -> np.ndarray:
+            art, pos = forms[k]
+            m = np.zeros((1920, 1080), bool)
+            a = np.asarray(art.getchannel("A")) > 127
+            x, y = pos
+            h, w = a.shape
+            ys, xs = slice(max(y, 0), min(y + h, 1920)), slice(max(x, 0), min(x + w, 1080))
+            m[ys, xs] = a[ys.start - y:ys.stop - y, xs.start - x:xs.stop - x]
+            return (distance_transform_edt(~m) - distance_transform_edt(m)).astype(np.float32)
+
+        sd = [sdf(0), sdf(1)]
+        morph_end = swap_end - 0.35  # hold the new outline a moment before the white
+
+        def ease(x: float) -> float:
+            x = min(max(x, 0.0), 1.0)
+            return x * x * (3 - 2 * x)
+
+        def morph_frame(t: float) -> np.ndarray:
+            if t < lit:
+                return frame_swap(t)
+            e = ease((t - lit) / max(0.1, morph_end - lit))
+            # pulse between the shapes, faster and smaller as it settles (the games' rhythm, but smooth)
+            p = min(max(e + 0.45 * np.sin(2 * np.pi * (1.2 * (t - lit) + 1.6 * (t - lit) ** 2)) * 4 * e * (1 - e), 0), 1)
+            s = (1 - p) * sd[0] + p * sd[1]
+            alpha = np.clip(0.5 - s / 2.0, 0, 1)  # 2 px soft edge
+            hue = ((t * 0.9) % 1.0) if spec.get("mega") else None
+            col = np.array((tint or (255, 255, 255)) if hue is None
+                           else tuple(int(c * 255) for c in colorsys.hsv_to_rgb(hue, 0.55, 1.0)), np.float32)
+            small = Image.fromarray((alpha[::4, ::4] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(10))
+            glow = np.asarray(small.resize((1080, 1920), Image.BILINEAR), np.float32) / 255.0
+            glow *= 0.85 + 0.15 * np.sin(t * 14)
+            im = np.asarray(base, np.float32)
+            im = im * (1 - glow[..., None]) + col * glow[..., None]
+            body = col if tint else np.array((255, 255, 255), np.float32)
+            im = im * (1 - alpha[..., None]) + body * alpha[..., None]
+            if t > swap_end:  # burn to white
+                k = min(1.0, (t - swap_end) / 0.45)
+                im = im * (1 - k) + 255 * k
+            return im.clip(0, 255).astype(np.uint8)
+
     def frame(t: float) -> np.ndarray:
+        if not spec.get("swap"):
+            return morph_frame(t)
+        return frame_swap(t)
+
+    def frame_swap(t: float) -> np.ndarray:
         im = base.copy()
         if t < lit:  # the old form starts to shine
             art, pos = forms[0]

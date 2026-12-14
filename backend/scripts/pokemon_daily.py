@@ -489,11 +489,17 @@ FAN_GMAX_ONE = ("Edit this picture of the Pokemon {name} into its GIGANTAMAX for
 # 2026-11-27 Serperior: Wan turned the yellow ring on its body into two legs (owner: no added arms / legs)
 # 2026-12-08 Weepinbell / Victreebel: Wan turned Weepinbell to face the camera on two thin legs and gave Victreebel legs
 LOCAL_ANIM = {"salamence", "salamence-mega", "hydreigon", "serperior", "weepinbell", "victreebel"}
+ALL_LOCAL = True  # 2026-12-14: no Wan on any evolution stage (see _local_anim)
 
 
 def _local_anim(who: str) -> str | None:
     """The Pokemon slug when this form is animated locally (LOCAL_ANIM, or a fan-made form of one), else None."""
     if who in LOCAL_ANIM:
+        return who
+    # 2026-12-14 owner: "kabhi 2nd form ka evolution ka animation bakwas hota he to kabhi 3rd form ka" - Wan turned
+    # Coalossal into a plain grey rock golem (fire + coal mound gone) and gave Rolycoly a cat face. The big evolution
+    # videos (references/pokemon_evolution) never let the design change, so EVERY stage is animated locally now.
+    if ALL_LOCAL and not who.endswith(".png"):
         return who
     # official G-Max art is a whole scene (Cinderace on a giant fireball, Inteleon on a tower): Wan turned Cinderace into
     # a horned hairy demon and Inteleon into a Godzilla with a toothy mouth (2026-12-04) - keep the art, animate locally

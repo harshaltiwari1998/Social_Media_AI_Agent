@@ -1,0 +1,46 @@
+{
+    "id": "dragon-jr-ntr-11-june-2027",
+    "category": "movies",
+    "slot": "movie_new",
+    "order": 79,
+    "expires": "2027-06-11",
+    "headline": "Dragon 11 June 2027",
+    "title": "Jr NTR Dragon Release 11 June 2027 | Movie News Hindi",
+    "video_script": "Jr NTR और Prashanth Neel की film Dragon 11 June 2027 को theatres में आने वाली है. Mythri Movie Makers के producer Ravi Shankar ने इस तारीख की पुष्टि की है, और देरी की अफवाहों को गलत बताया है. तारीख बदल भी सकती है. आप इंतज़ार कर रहे हो? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:N. T. Rama Rao Jr.",
+            "label": "Jr NTR ki nayi film Dragon"
+        },
+        {
+            "image": "wiki:N. T. Rama Rao Jr.",
+            "fact": "Release date",
+            "sub": "11 June 2027"
+        },
+        {
+            "image": "wiki:N. T. Rama Rao Jr.",
+            "fact": "Director",
+            "sub": "Prashanth Neel"
+        },
+        {
+            "image": "wiki:Mythri Movie Makers",
+            "fact": "Producer",
+            "sub": "Mythri Movie Makers"
+        }
+    ],
+    "description": "Jr NTR-Prashanth Neel film Dragon ki planned release 11 June 2027. Sources: Deccan Chronicle, Pinkvilla, Hollywood Reporter India.",
+    "hashtags": [
+        "JrNTR",
+        "Dragon",
+        "MovieNews"
+    ],
+    "tags": [
+        "Jr NTR",
+        "Dragon",
+        "Prashanth Neel",
+        "Mythri Movie Makers",
+        "Telugu",
+        "movie news Hindi"
+    ],
+    "joke": "June ki garmi mein bhi theatre ka AC sabse bada hero hota hai."
+}

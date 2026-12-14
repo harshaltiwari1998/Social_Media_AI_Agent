@@ -1,0 +1,45 @@
+{
+    "id": "wo-long-2-wings-of-ember-march-4",
+    "slot": "new",
+    "order": 84,
+    "expires": "2027-03-04",
+    "headline": "Wo Long 2 March 4",
+    "title": "Wo Long 2 Wings of Ember | Release March 4 | Gaming News",
+    "video_script": "Team Ninja and Koei Tecmo have set Wo Long 2, Wings of Ember, for March fourth, twenty twenty seven. It is the sequel to the action RPG Wo Long, Fallen Dynasty, and it is coming to PC, PlayStation 5, Xbox Series X and S, and Nintendo Switch 2. A limited time alpha demo ran on Xbox and PC earlier this autumn. Are you ready for another soulslike? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:4507990:1",
+            "label": "Wo Long 2 Wings of Ember"
+        },
+        {
+            "image": "steam:4507990:2",
+            "fact": "March 4, 2027",
+            "sub": "Release date"
+        },
+        {
+            "image": "steam:4507990:3",
+            "fact": "4 platforms",
+            "sub": "PC, PS5, Xbox, Switch 2"
+        },
+        {
+            "image": "wiki:Wo Long: Fallen Dynasty",
+            "fact": "Sequel",
+            "sub": "By Team Ninja"
+        }
+    ],
+    "description": "Wo Long 2: Wings of Ember launches March 4, 2027 on PC, PS5, Xbox Series X|S and Switch 2. Sources: Gematsu, Windows Central, Dexerto, RPG Site.",
+    "hashtags": [
+        "WoLong2",
+        "TeamNinja",
+        "Gaming"
+    ],
+    "tags": [
+        "Wo Long 2",
+        "Wings of Ember",
+        "Team Ninja",
+        "Koei Tecmo",
+        "soulslike",
+        "March 2027"
+    ],
+    "joke": "In a soulslike, dying is not a bug, it is the tutorial."
+}

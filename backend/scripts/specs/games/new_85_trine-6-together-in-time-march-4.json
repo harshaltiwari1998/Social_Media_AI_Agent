@@ -1,0 +1,45 @@
+{
+    "id": "trine-6-together-in-time-march-4",
+    "slot": "new",
+    "order": 85,
+    "expires": "2027-03-04",
+    "headline": "Trine 6 delayed to March 4",
+    "title": "Trine 6 Together in Time | Delayed to March 4 | Gaming News",
+    "video_script": "Trine 6, Together in Time, has been delayed to March fourth, twenty twenty seven. The puzzle platformer from Frozenbyte was first planned for September of this year. It is being published by Cooldown Games for PC, PlayStation 5, Xbox Series X and S, Nintendo Switch and Switch 2. Do you like co-op puzzle games? Comment below!",
+    "scenes": [
+        {
+            "image": "steam:2932260:1",
+            "label": "Trine 6 Together in Time"
+        },
+        {
+            "image": "steam:2932260:2",
+            "fact": "March 4, 2027",
+            "sub": "New release date"
+        },
+        {
+            "image": "steam:2932260:3",
+            "fact": "Delayed",
+            "sub": "From September 2026"
+        },
+        {
+            "image": "wiki:Trine 5: A Clockwork Conspiracy",
+            "fact": "Frozenbyte",
+            "sub": "Puzzle platformer series"
+        }
+    ],
+    "description": "Trine 6: Together in Time was delayed to March 4, 2027. Sources: Gematsu, Instant Gaming news.",
+    "hashtags": [
+        "Trine6",
+        "Frozenbyte",
+        "Gaming"
+    ],
+    "tags": [
+        "Trine 6",
+        "Together in Time",
+        "Frozenbyte",
+        "Cooldown Games",
+        "puzzle platformer",
+        "March 2027"
+    ],
+    "joke": "Three heroes, one puzzle, and somehow it is always my fault when we fall."
+}

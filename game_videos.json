@@ -14784,5 +14784,111 @@
   "dragon-jr-ntr-11-june-2027": {
     "spec": "scripts/specs/movies/movie_new_79_dragon-jr-ntr-11-june-2027.json",
     "video": "F:\\AI AGENT\\run_cine_20261214\\videos\\short-18a1fc3d.mp4"
+  },
+  "deal-steam-deal-681280-75": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-681280-75.json",
+    "video": "F:\\AI AGENT\\run_deals_20261214\\videos\\short-31648725.mp4",
+    "data": {
+      "id": "deal-steam-deal-681280-75",
+      "slot": "deals",
+      "badge": "STEAM DAILY DEAL",
+      "headline": "Steam deal",
+      "title": "Descenders 75% OFF on Steam | Now Rs 142 | Steam Deal Dec 14",
+      "video_script": "Today's Steam Daily Deal is Descenders at 75 percent off, down from 569 rupees to just 142 rupees. Descenders is extreme downhill freeriding for the modern era, with procedurally generated worlds, and where mistakes have real consequences. Will you lead your team to glory and become the next legendary Descender? Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/681280/header.jpg?t=1764690930",
+          "label": "Descenders"
+        },
+        {
+          "image": "steam:681280:0",
+          "fact": "-75%  Rs 142",
+          "sub": "was Rs 569"
+        },
+        {
+          "image": "steam:681280:1",
+          "fact": "Action + Racing + Sports",
+          "sub": "RageSquid"
+        },
+        {
+          "image": "steam:681280:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Daily Deal is Descenders at 75 percent off, down from 569 rupees to just 142 rupees.\nhttps://store.steampowered.com/app/681280\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 14 2026, 17:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Descenders",
+        "Descenders sale",
+        "Descenders price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5457060-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5457060-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261214\\videos\\short-1d751aad.mp4",
+    "data": {
+      "id": "deal-steam-deal-5457060-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Shogi2 40% OFF on Steam | Now Rs 221 | Steam Deal Dec 14",
+      "video_script": "Shogi2 is on sale on Steam at 40 percent off, down from 369 rupees to just 221 rupees. The deal ends on December 28. About 1,000 years after \"Shogi 1\", choose Mind Game or Brain Game. In Mind Game, can you tell which piece is which? Fuse pieces, use three skills, and draw a piece every turn. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5457060/2a9da345027306f78842b4500f6898fc1123e207/header.jpg?t=1797238944",
+          "label": "Shogi2"
+        },
+        {
+          "image": "steam:5457060:0",
+          "fact": "-40%  Rs 221",
+          "sub": "was Rs 369"
+        },
+        {
+          "image": "steam:5457060:1",
+          "fact": "Indie + Strategy",
+          "sub": "Hikaru Noda"
+        },
+        {
+          "image": "steam:5457060:2",
+          "fact": "Ends Dec 28",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Shogi2 is on sale on Steam at 40 percent off, down from 369 rupees to just 221 rupees. The deal ends on December 28.\nhttps://store.steampowered.com/app/5457060\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 14 2026, 17:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Shogi2",
+        "Shogi2 sale",
+        "Shogi2 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

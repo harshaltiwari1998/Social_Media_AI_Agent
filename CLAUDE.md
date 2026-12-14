@@ -194,6 +194,13 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   then white; `"swap": true` = old flicker). Built lines: `.cache/evo_guard_rebuild.py <line> [--morph] [--tag x]` (new
   storyboard, redraws changed clips, old video `final.<tag>.mp4`). `build` reuses cached `clip_NN` files - move a
   half-built line's old clips aside first (Frigibax's are in `frigibax/_wan_old`).
+  **November style again (owner 2026-12-14 on the Charizard Mega X/Y short of 4 Nov and the Tyranitar short of 14 Nov:
+  "wo mast he, waise hi bane chahiye")**: their frame sheets are in `references/pokemon_evolution/own_good/`. The Pokemon holds
+  its pose and the type effects move around it (flying rocks + dust for Larvitar, embers for Charmeleon), evolutions are the
+  swapping white silhouettes + white screen, Megas burst in rainbow light. So `ALL_LOCAL = False`, the stage prompts ask
+  for effects around a still Pokemon again (the "small natural movements" wording made Wan move and redraw the body),
+  evolve clips carry `"swap": true`, and `wan_guard` only writes its score (`"guard": "report"`, nothing cut - flying debris
+  fooled it). Megas / G-Max stay local (rainbow aura). Strip-check every Wan clip by eye; redo a broken one with seed 7919.
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by
@@ -879,6 +886,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-14 - Evolution shorts back to the November style the owner liked (Charizard / Tyranitar): Wan stages with type effects around a still Pokemon, swapping-silhouette evolutions, guard report-only.
 - 2026-12-14 - Evolution shorts: Wan stages checked by `wan_guard.py` (cut / retry / local fallback when the Pokemon changes) and evolutions drawn as a smooth outline morph, after studying 5 popular evolution videos (`references/pokemon_evolution`).
 - 2026-12-14 - GTA 6 loot shorts: map ring + longer map shots, less zoom; 3 calm cuts approved and first in the GTA 6 queue (`front` entries, `.cache/gta6_front.py`).
 - 2026-12-14 - GTA 6 on the gaming Facebook Page at the YouTube / Instagram pace (1 short / 2 h, 1 long / 5 h; was 5 shorts + 1 long a day); framework sample shorts (`gameplay_out/loot_shorts/fw-*.json`).

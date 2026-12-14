@@ -489,7 +489,7 @@ FAN_GMAX_ONE = ("Edit this picture of the Pokemon {name} into its GIGANTAMAX for
 # 2026-11-27 Serperior: Wan turned the yellow ring on its body into two legs (owner: no added arms / legs)
 # 2026-12-08 Weepinbell / Victreebel: Wan turned Weepinbell to face the camera on two thin legs and gave Victreebel legs
 LOCAL_ANIM = {"salamence", "salamence-mega", "hydreigon", "serperior", "weepinbell", "victreebel"}
-ALL_LOCAL = True  # 2026-12-14: no Wan on any stage - wan_guard missed Coalossal losing its fire and rejected good Carkol clips; the owner decides (guarded Wan when False)
+ALL_LOCAL = False  # True = no Wan on any stage. 2026-12-14 owner on the Charizard (4 Nov) + Tyranitar (14 Nov) shorts: "waise hi bane chahiye" - Wan stages in the November style
 
 
 def _local_anim(who: str) -> str | None:
@@ -714,12 +714,15 @@ def storyboard(entry: dict) -> dict:
     names = [_name(x) for x in s]
     bg, fx = BACKGROUND.get(t, "wiki:Meadow"), ENERGY.get(t, "white energy")
     face = "its mouth stays closed, its face, eyes and design keep exactly the same shape"
-    idle = (f"the creature looks around determined with small natural movements, {fx} float around it, {face}, "
+    # November style (owner 2026-12-14: the Charizard + Tyranitar shorts "mast he, waise hi bane chahiye"): the Pokemon
+    # holds its pose and the TYPE EFFECTS move around it (flying rocks, dust, embers, lightning). Asking for "small
+    # natural movements" made Wan move the body - and redraw it (Rolycoly's cat face, Mareep's second head).
+    idle = (f"the creature looks around determined, {fx} float and fly around it, {face}, "
             "anime style, smooth animation, camera slowly pushes in")
     # no "burst of white light": the drawn evolve clip already flashes white, and a second Wan flash smeared
     # Dragonite's face into a sketch before it opened a huge mouth (owner 2026-11-17: "chehera bekar he")
-    reveal = (f"the creature stands in place and looks around proudly with small natural movements, a few {fx} drift "
-              f"around it, {face}, anime style, smooth gentle animation, camera slowly pushes in")
+    reveal = (f"the creature stands in place and looks around proudly, {fx} swirl and fly around it, dust and energy "
+              f"fill the air, {face}, anime style, smooth animation")
     finale = f"the creature roars and unleashes a powerful attack of {fx}, epic low angle camera, anime style, dynamic motion"
     def wan(who, prompt, fade=0.0):
         slug = _local_anim(who)
@@ -734,10 +737,14 @@ def storyboard(entry: dict) -> dict:
         # 2026-12-14 owner: "animation hona per ... exact evolution hona" - the Wan clip is checked by wan_guard (cut where
         # the Pokemon changes, one more try, else this local animation)
         col = list(TYPE_TINT.get(_types(who)[-1], ((140, 190, 255), ""))[0])
-        return {"image": {"poke": who, "background": bg}, "shots": [[prompt, 5]], "guard": True,
+        # wan_guard only REPORTS here ("report": clip_NN.guard.json, nothing cut): flying debris of the November prompts
+        # makes it reject good clips - every clip is strip-checked by eye instead
+        return {"image": {"poke": who, "background": bg}, "shots": [[prompt, 5]], "guard": "report",
                 "fallback": {"idle": who, "background": bg, "seconds": 5, "color": col, "mode": "idle"},
                 **({"white_in": fade} if fade else {})}
-    evolve = lambda a, b, mega=False: {"evolve": [a, b], "background": bg, "seconds": 3.2, "mega": mega}  # noqa: E731
+    # "swap": the swapping white silhouettes of the November shorts (owner liked them), not the outline morph
+    evolve = lambda a, b, mega=False: {"evolve": [a, b], "background": bg, "seconds": 3.2, "mega": mega,  # noqa: E731
+                                       "swap": True}
     outro = (f"Who is your favourite {t.title()}-type Pokemon? Comment below!" if not forms
              else f"{'Primal, ' if entry.get('primal') else ''}{'Mega, ' if megas else ''}Dynamax or Gigantamax, "
                   "which form is your favourite? "

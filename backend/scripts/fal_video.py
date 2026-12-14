@@ -1239,6 +1239,10 @@ def guarded_wan(c: dict, img: Path, out: Path, work: Path) -> Path:
         r = wg.check(raw)
         tries.append({"try": k, "seed": seed, "duration": r["duration"], "good": r["good"]})
         print(f"  guard {raw.name}: good {r['good']:.2f} of {r['duration']:.2f} s", flush=True)
+        if c.get("guard") == "report":  # score only - the whole clip is used, checked by eye
+            shutil.copy(raw, out)
+            note.write_text(json.dumps({"used": f"try{k}", "report": True, "tries": tries}, indent=1), encoding="utf-8")
+            return out
         if r["good"] >= wg.GOOD_MIN_S:
             if r["good"] < r["duration"] - 0.05:
                 wg.trim(raw, r["good"], out)

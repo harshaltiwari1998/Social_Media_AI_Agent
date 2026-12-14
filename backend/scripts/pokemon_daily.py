@@ -488,7 +488,9 @@ FAN_GMAX_ONE = ("Edit this picture of the Pokemon {name} into its GIGANTAMAX for
 # tail into ghost legs. A slug here also covers its fan-made Mega / Gigantamax art (fan_<kind>_..._<slug>.png).
 # 2026-11-27 Serperior: Wan turned the yellow ring on its body into two legs (owner: no added arms / legs)
 # 2026-12-08 Weepinbell / Victreebel: Wan turned Weepinbell to face the camera on two thin legs and gave Victreebel legs
-LOCAL_ANIM = {"salamence", "salamence-mega", "hydreigon", "serperior", "weepinbell", "victreebel"}
+# Rolycoly + Coalossal (2026-12-14, November-style prompts too): Wan gave Rolycoly two eyes facing the camera and put out
+# Coalossal's fire in every try (grey rock golem); Carkol survives Wan
+LOCAL_ANIM = {"salamence", "salamence-mega", "hydreigon", "serperior", "weepinbell", "victreebel", "rolycoly", "coalossal"}
 ALL_LOCAL = False  # True = no Wan on any stage. 2026-12-14 owner on the Charizard (4 Nov) + Tyranitar (14 Nov) shorts: "waise hi bane chahiye" - Wan stages in the November style
 
 

@@ -14890,5 +14890,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-tubster-gale-guard-resting-whirlwind-build": {
+    "spec": "scripts/specs/games/aniimo_309_aniimo-tubster-gale-guard-resting-whirlwind-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261214\\videos\\short-102fee3a.mp4"
+  },
+  "aniimo-erlath-bubbles-regen-support-build": {
+    "spec": "scripts/specs/games/aniimo_308_aniimo-erlath-bubbles-regen-support-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261214\\videos\\short-009d8d7e.mp4"
+  },
+  "palworld-guide-katress-ignis-blazing-black-magic-kindling-boost": {
+    "spec": "scripts/specs/games/palguide_215_katress-ignis-blazing-black-magic-kindling-boost.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261214\\videos\\short-57aeb129.mp4"
   }
 }

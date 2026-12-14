@@ -9067,5 +9067,48 @@
       "unique": false,
       "key": "Whalaska 5"
     }
+  },
+  "Pierdon 5": {
+    "spec": "scripts/specs/palworld_pierdon_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261214\\videos\\short-78a78a5b.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Pierdon",
+      "caption": "5 ways to breed Pierdon in Palworld 1.0: Ghangler + Mammorest, Frostplume + Blazehowl, Celesdir + Vanwyrm, Relaxaurus + Helzephyr, Gildra + Ragnahawk.",
+      "video_script": "Here are five ways to breed Pierdon in Palworld one point zero. Combo one: breed Ghangler with Mammorest on your Breeding Farm, then add a cake. Combo two: pair Frostplume and Blazehowl together, and you get the same egg. Combo three: Celesdir plus Vanwyrm works too, so use whichever Pals you have. Combo four: Relaxaurus with Helzephyr is another easy option. Combo five: breed Gildra with Ragnahawk on your Breeding Farm, then add a cake. Every egg hatches into Pierdon. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Ghangler",
+        "Mammorest"
+      ],
+      "combos": [
+        [
+          "Ghangler",
+          "Mammorest"
+        ],
+        [
+          "Frostplume",
+          "Blazehowl"
+        ],
+        [
+          "Celesdir",
+          "Vanwyrm"
+        ],
+        [
+          "Relaxaurus",
+          "Helzephyr"
+        ],
+        [
+          "Gildra",
+          "Ragnahawk"
+        ]
+      ],
+      "child": "Pierdon",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Pierdon 5"
+    }
   }
 }

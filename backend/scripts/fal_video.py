@@ -1165,7 +1165,7 @@ def hf_token() -> str | None:
          if l.startswith("HF_TOKEN=") and l.split("=", 1)[1].strip()), None)
 
 
-def make_clip_wan(image: Path, shots: list, out: Path) -> Path:
+def make_clip_wan(image: Path, shots: list, out: Path, seed: int = 42) -> Path:
     """Free backend: one Wan 2.2 clip per shot (<= ~5 s each); every next shot starts from the previous clip's
     last frame so the motion stays continuous. Clips are joined into `out`."""
     if out.exists():
@@ -1190,7 +1190,7 @@ def make_clip_wan(image: Path, shots: list, out: Path) -> Path:
         if not part.exists():
             for attempt in range(3):
                 try:
-                    res = client.predict(handle_file(str(start)), prompt, 6, "", float(min(secs, 5)), 1, 1, 42, True,
+                    res = client.predict(handle_file(str(start)), prompt, 6, "", float(min(secs, 5)), 1, 1, seed, True,
                                          api_name="/generate_video")
                     break
                 except Exception as exc:  # ZeroGPU quota / queue errors
@@ -1211,6 +1211,46 @@ def make_clip_wan(image: Path, shots: list, out: Path) -> Path:
     lst = out.with_name(out.stem + "_list.txt")
     lst.write_text("".join(f"file '{p.as_posix()}'" + chr(10) for p in parts), encoding="utf-8")
     subprocess.run([ff, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)], check=True)
+    return out
+
+
+def guarded_wan(c: dict, img: Path, out: Path, work: Path) -> Path:
+    """A Wan clip that still shows the same Pokemon (owner 2026-12-14: "exact evolution hona" - no extra legs, no new
+    face). wan_guard scores the clip against its first frame (the official art): the clip is cut where the creature
+    starts to change; under GOOD_MIN_S left -> one more try with another seed -> else the local animation in
+    c["fallback"] (an idle_clip spec - the art can never change). The result is noted in clip_NN.guard.json."""
+    import shutil
+
+    try:
+        import wan_guard as wg
+    except ImportError:  # imported as scripts.fal_video
+        from scripts import wan_guard as wg
+
+    note = out.with_suffix(".guard.json")
+    if out.exists() and note.exists():
+        return out
+    tries = []
+    for k, seed in enumerate((42, 7919)):
+        raw = out.with_name(f"{out.stem}.try{k}.mp4")
+        if k == 0 and out.exists() and not raw.exists():
+            shutil.move(out, raw)  # built before the guard (2026-12-14): judge that clip first
+        if not raw.exists():
+            make_clip_wan(img, c["shots"], raw, seed=seed)
+        r = wg.check(raw)
+        tries.append({"try": k, "seed": seed, "duration": r["duration"], "good": r["good"]})
+        print(f"  guard {raw.name}: good {r['good']:.2f} of {r['duration']:.2f} s", flush=True)
+        if r["good"] >= wg.GOOD_MIN_S:
+            if r["good"] < r["duration"] - 0.05:
+                wg.trim(raw, r["good"], out)
+            else:
+                shutil.copy(raw, out)
+            note.write_text(json.dumps({"used": f"try{k}", "tries": tries}, indent=1), encoding="utf-8")
+            return out
+    if not c.get("fallback"):
+        raise RuntimeError(f"{out.name}: Wan changed the Pokemon in every try ({tries})")
+    idle_clip(c["fallback"], work, out)
+    note.write_text(json.dumps({"used": "local", "tries": tries}, indent=1), encoding="utf-8")
+    print(f"  guard {out.name}: Wan changed the Pokemon twice - local animation", flush=True)
     return out
 
 
@@ -1327,6 +1367,9 @@ def build(storyboard: Path, out_dir: Path) -> Path:
         img = scene_image(c["image"], out_dir / f"scene_{i:02d}.jpg", work)
         if backend == "flow":  # clips made by hand in Google Flow (Veo 3.1), dropped into out_dir/clips/
             clips.append(out_dir / "clips" / f"clip_{i:02d}.mp4")
+            continue
+        if backend == "wan" and c.get("guard"):  # evolution stages: the Pokemon must stay itself (wan_guard)
+            clips.append(guarded_wan(c, img, out_dir / f"clip_{i:02d}.mp4", work))
             continue
         maker = make_clip_wan if backend == "wan" else make_clip
         clips.append(maker(img, c["shots"], out_dir / f"clip_{i:02d}.mp4"))

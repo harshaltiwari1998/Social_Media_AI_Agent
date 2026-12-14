@@ -489,7 +489,7 @@ FAN_GMAX_ONE = ("Edit this picture of the Pokemon {name} into its GIGANTAMAX for
 # 2026-11-27 Serperior: Wan turned the yellow ring on its body into two legs (owner: no added arms / legs)
 # 2026-12-08 Weepinbell / Victreebel: Wan turned Weepinbell to face the camera on two thin legs and gave Victreebel legs
 LOCAL_ANIM = {"salamence", "salamence-mega", "hydreigon", "serperior", "weepinbell", "victreebel"}
-ALL_LOCAL = True  # 2026-12-14: no Wan on any evolution stage (see _local_anim)
+ALL_LOCAL = True  # 2026-12-14: no Wan on any stage - wan_guard missed Coalossal losing its fire and rejected good Carkol clips; the owner decides (guarded Wan when False)
 
 
 def _local_anim(who: str) -> str | None:
@@ -497,8 +497,8 @@ def _local_anim(who: str) -> str | None:
     if who in LOCAL_ANIM:
         return who
     # 2026-12-14 owner: "kabhi 2nd form ka evolution ka animation bakwas hota he to kabhi 3rd form ka" - Wan turned
-    # Coalossal into a plain grey rock golem (fire + coal mound gone) and gave Rolycoly a cat face. The big evolution
-    # videos (references/pokemon_evolution) never let the design change, so EVERY stage is animated locally now.
+    # Coalossal into a plain grey rock golem (fire + coal mound gone) and gave Rolycoly a cat face. ALL_LOCAL = every
+    # stage local (off: the owner wants real animation - Wan stages are checked by wan_guard instead).
     if ALL_LOCAL and not who.endswith(".png"):
         return who
     # official G-Max art is a whole scene (Cinderace on a giant fireball, Inteleon on a tower): Wan turned Cinderace into
@@ -731,7 +731,12 @@ def storyboard(entry: dict) -> dict:
                     "mode": "power" if (mega or who.endswith(("-gmax", "-primal")) or stem.startswith("fan_gmax"))
                     else "idle",
                     **({"white_in": fade} if fade else {})}
-        return {"image": {"poke": who, "background": bg}, "shots": [[prompt, 5]], **({"white_in": fade} if fade else {})}
+        # 2026-12-14 owner: "animation hona per ... exact evolution hona" - the Wan clip is checked by wan_guard (cut where
+        # the Pokemon changes, one more try, else this local animation)
+        col = list(TYPE_TINT.get(_types(who)[-1], ((140, 190, 255), ""))[0])
+        return {"image": {"poke": who, "background": bg}, "shots": [[prompt, 5]], "guard": True,
+                "fallback": {"idle": who, "background": bg, "seconds": 5, "color": col, "mode": "idle"},
+                **({"white_in": fade} if fade else {})}
     evolve = lambda a, b, mega=False: {"evolve": [a, b], "background": bg, "seconds": 3.2, "mega": mega}  # noqa: E731
     outro = (f"Who is your favourite {t.title()}-type Pokemon? Comment below!" if not forms
              else f"{'Primal, ' if entry.get('primal') else ''}{'Mega, ' if megas else ''}Dynamax or Gigantamax, "

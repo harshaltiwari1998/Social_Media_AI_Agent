@@ -434,12 +434,13 @@ def post_long() -> None:
 # bana do") ----------
 # Same files as YouTube (clips/gta6-youtube shorts, clips/gta6-youtube-long longs), same pace the laptop task kept:
 # Instagram 1 short every 2 h + 1 long video (<= 15 min, Reel limit) every 5 h (owner 2026-11-29: "same as youtube");
-# gaming Facebook 1 short every 4 h, at most 5 a day (IST) + 1 long video a day (owner 2026-11-26). Queue order (re-edited
+# gaming Facebook the same since 2026-12-14 (owner: "facebook pe bhi same kar do youtube and instagram jaise"; was 1 short
+# every 4 h, max 5 a day + 1 long a day since 2026-11-26). Queue order (re-edited
 # best-100 first, then story order; missions first for longs). The laptop no longer posts GTA 6 to Instagram / Facebook.
 SHORT_LIKES = ("gameplay:gta6_%:short%",)
 LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch1:%")
 IG_SHORT_GAP_H, IG_LONG_GAP_H = 2, 5
-FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONGS_DAY = 4, 5, 1
+FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 2, None, 5
 IG_CAP = 95  # Instagram allows 100 API posts in 24 h per account; 5 kept for the other gaming posts
 IG_TOO_LONG = "skip:ig-too-long"
 SLACK_H = 0.2  # a round that comes a few minutes early still counts as on time
@@ -567,13 +568,10 @@ def social() -> None:
               flush=True)
 
     def post_long(platform: str) -> None:
-        if platform == IG:
-            since = _hours_since(store, IG, LONG_LIKES)
-            if since < IG_LONG_GAP_H - SLACK_H:
-                print(f"{IG}: last GTA 6 long video {since:.1f} h ago - next after {IG_LONG_GAP_H} h", flush=True)
-                return
-        elif _today_ist(store, FB, LONG_LIKES) >= FB_LONGS_DAY:
-            print(f"{FB}: today's GTA 6 long video is up", flush=True)
+        gap = IG_LONG_GAP_H if platform == IG else FB_LONG_GAP_H
+        since = _hours_since(store, platform, LONG_LIKES)
+        if since < gap - SLACK_H:
+            print(f"{platform}: last GTA 6 long video {since:.1f} h ago - next after {gap} h", flush=True)
             return
         for q in longs:
             if not _open_on(store, q["tid"], platform):

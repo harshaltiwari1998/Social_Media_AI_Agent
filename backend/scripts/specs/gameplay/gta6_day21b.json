@@ -1,0 +1,1260 @@
+{
+ "name": "gta6_day21b",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-13 21-38-27.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Mia",
+  "Break the Bank",
+  "GTA 6 heist",
+  "Port Vice",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "13 Dec 2026 stream, main recording (2:49). Strict 2 fps NudeNet: all 571 hits looked at.",
+ "shorts": [
+  {
+   "start": 0,
+   "dur": 60,
+   "title": "Lucia After the Street Shootout"
+  },
+  {
+   "start": 60,
+   "dur": 60,
+   "title": "Lucia Loots the Police Cruiser"
+  },
+  {
+   "start": 120,
+   "dur": 60,
+   "title": "Lucia on the Run"
+  },
+  {
+   "start": 190,
+   "dur": 32,
+   "title": "Lucia Heads for the Scrapyard"
+  },
+  {
+   "start": 222,
+   "dur": 33,
+   "title": "Lucia at NOVA Auto"
+  },
+  {
+   "start": 335,
+   "dur": 45,
+   "title": "Lucia Drives to Meet Mia"
+  },
+  {
+   "start": 380,
+   "dur": 45,
+   "title": "Lucia Argues with a Truck Driver"
+  },
+  {
+   "start": 433,
+   "dur": 42,
+   "title": "The Laundromat Clue"
+  },
+  {
+   "start": 475,
+   "dur": 41,
+   "title": "Cops Spot Lucia"
+  },
+  {
+   "start": 516,
+   "dur": 42,
+   "title": "Lucia Starts Running"
+  },
+  {
+   "start": 592,
+   "dur": 21,
+   "title": "Foot Chase Through the Streets"
+  },
+  {
+   "start": 621,
+   "dur": 57,
+   "title": "Lucia Loses the Cops"
+  },
+  {
+   "start": 678,
+   "dur": 58,
+   "title": "Lucia Keeps Running"
+  },
+  {
+   "start": 745,
+   "dur": 42,
+   "title": "Mia Gets Grabbed"
+  },
+  {
+   "start": 787,
+   "dur": 41,
+   "title": "Lucia Tracks Mia Down"
+  },
+  {
+   "start": 828,
+   "dur": 42,
+   "title": "Lucia Storms the Yard"
+  },
+  {
+   "start": 910,
+   "dur": 48,
+   "title": "Lucia Frees Mia"
+  },
+  {
+   "start": 958,
+   "dur": 47,
+   "title": "Mia and Lucia Get Out"
+  },
+  {
+   "start": 1005,
+   "dur": 47,
+   "title": "Escape from the Yard"
+  },
+  {
+   "start": 1052,
+   "dur": 48,
+   "title": "Mia Is Safe"
+  },
+  {
+   "start": 1100,
+   "dur": 48,
+   "title": "Lowrider Ride with Mia and Terro"
+  },
+  {
+   "start": 1148,
+   "dur": 47,
+   "title": "Cruising with Terro"
+  },
+  {
+   "start": 1195,
+   "dur": 47,
+   "title": "Mia Talks on the Drive"
+  },
+  {
+   "start": 1242,
+   "dur": 48,
+   "title": "Pulling Up at Mia's House"
+  },
+  {
+   "start": 1290,
+   "dur": 22,
+   "title": "Mia's House Tour"
+  },
+  {
+   "start": 1342,
+   "dur": 34,
+   "title": "Inside Mia's House"
+  },
+  {
+   "start": 1389,
+   "dur": 57,
+   "title": "Trouble in the Backyard"
+  },
+  {
+   "start": 1488,
+   "dur": 43,
+   "title": "Viper Shows Up"
+  },
+  {
+   "start": 1604,
+   "dur": 41,
+   "title": "Backyard Shootout Starts"
+  },
+  {
+   "start": 1655,
+   "dur": 51,
+   "title": "Lucia Fights Off the Gang"
+  },
+  {
+   "start": 1706,
+   "dur": 52,
+   "title": "Terro Gets Hurt"
+  },
+  {
+   "start": 1834,
+   "dur": 33,
+   "title": "After the Shootout at Mia's"
+  },
+  {
+   "start": 2002,
+   "dur": 34,
+   "title": "Lucia Hits the Road Again"
+  },
+  {
+   "start": 2144,
+   "dur": 22,
+   "title": "Lucia Heads to the Beach"
+  },
+  {
+   "start": 2190,
+   "dur": 46,
+   "title": "Beach Stash Run"
+  },
+  {
+   "start": 2334,
+   "dur": 58,
+   "title": "Back from the Beach"
+  },
+  {
+   "start": 2392,
+   "dur": 58,
+   "title": "Lucia Walks the Racetrack"
+  },
+  {
+   "start": 2450,
+   "dur": 58,
+   "title": "Lucia Meets Randy"
+  },
+  {
+   "start": 2508,
+   "dur": 58,
+   "title": "Randy's First Job"
+  },
+  {
+   "start": 2575,
+   "dur": 52,
+   "title": "Stealing the SUV"
+  },
+  {
+   "start": 2627,
+   "dur": 52,
+   "title": "SUV Escape"
+  },
+  {
+   "start": 2679,
+   "dur": 53,
+   "title": "Drive to Leonida Auto Works"
+  },
+  {
+   "start": 2732,
+   "dur": 52,
+   "title": "SUV Delivered"
+  },
+  {
+   "start": 2784,
+   "dur": 52,
+   "title": "Randy Has Another Job"
+  },
+  {
+   "start": 2904,
+   "dur": 57,
+   "title": "Lucia Grabs the Tow Truck"
+  },
+  {
+   "start": 2961,
+   "dur": 58,
+   "title": "Towing the Race Car"
+  },
+  {
+   "start": 3019,
+   "dur": 57,
+   "title": "Revolt Number 27 on the Hook"
+  },
+  {
+   "start": 3084,
+   "dur": 22,
+   "title": "Tow Truck Through Traffic"
+  },
+  {
+   "start": 3114,
+   "dur": 31,
+   "title": "Tow Job Almost Done"
+  },
+  {
+   "start": 3145,
+   "dur": 31,
+   "title": "Randy's Tow Job Done"
+  },
+  {
+   "start": 3184,
+   "dur": 48,
+   "title": "Another Car for Randy"
+  },
+  {
+   "start": 3232,
+   "dur": 48,
+   "title": "Lucia Drives for Randy"
+  },
+  {
+   "start": 3280,
+   "dur": 48,
+   "title": "Randy's Last Car"
+  },
+  {
+   "start": 3328,
+   "dur": 48,
+   "title": "Randy's Car Jobs Wrapped Up"
+  },
+  {
+   "start": 3494,
+   "dur": 54,
+   "title": "Lucia's Orange Car"
+  },
+  {
+   "start": 3548,
+   "dur": 53,
+   "title": "Orange Car Cruise"
+  },
+  {
+   "start": 3601,
+   "dur": 54,
+   "title": "Lucia Heads for the Impound"
+  },
+  {
+   "start": 4255,
+   "dur": 50,
+   "title": "Lucia Escapes in a Police Car"
+  },
+  {
+   "start": 4305,
+   "dur": 50,
+   "title": "Night Dirt Bike Ride"
+  },
+  {
+   "start": 4355,
+   "dur": 50,
+   "title": "Dirt Bike Through the Dark"
+  },
+  {
+   "start": 4424,
+   "dur": 50,
+   "title": "Dirt Bike Off-Road"
+  },
+  {
+   "start": 4474,
+   "dur": 51,
+   "title": "Lucia Finds Bud's Truck"
+  },
+  {
+   "start": 4525,
+   "dur": 50,
+   "title": "Bud the Alien Guy"
+  },
+  {
+   "start": 4575,
+   "dur": 51,
+   "title": "Bud Talks Aliens"
+  },
+  {
+   "start": 4626,
+   "dur": 50,
+   "title": "Lucia and Bud"
+  },
+  {
+   "start": 4744,
+   "dur": 57,
+   "title": "Leaving Bud Behind"
+  },
+  {
+   "start": 4801,
+   "dur": 57,
+   "title": "Night Ride Back"
+  },
+  {
+   "start": 4858,
+   "dur": 58,
+   "title": "Dirt Bike Back to Town"
+  },
+  {
+   "start": 4916,
+   "dur": 57,
+   "title": "Lucia Rides Home"
+  },
+  {
+   "start": 4973,
+   "dur": 57,
+   "title": "Lucia Gets a New Job"
+  },
+  {
+   "start": 5176,
+   "dur": 56,
+   "title": "Boobie's Job"
+  },
+  {
+   "start": 5232,
+   "dur": 56,
+   "title": "Drive to Venture Apartments"
+  },
+  {
+   "start": 5288,
+   "dur": 56,
+   "title": "Lucia at Venture Apartments"
+  },
+  {
+   "start": 5344,
+   "dur": 56,
+   "title": "The Pickup for Boobie"
+  },
+  {
+   "start": 5400,
+   "dur": 56,
+   "title": "Something Is Wrong"
+  },
+  {
+   "start": 5624,
+   "dur": 52,
+   "title": "Shootout Breaks Out"
+  },
+  {
+   "start": 5744,
+   "dur": 51,
+   "title": "Fighting Out of the Apartments"
+  },
+  {
+   "start": 5805,
+   "dur": 35,
+   "title": "Lucia Shoots Her Way Out"
+  },
+  {
+   "start": 5840,
+   "dur": 36,
+   "title": "Escape from Venture Apartments"
+  },
+  {
+   "start": 5884,
+   "dur": 60,
+   "title": "Lucia Grabs the Truck"
+  },
+  {
+   "start": 5944,
+   "dur": 59,
+   "title": "Truck Escape"
+  },
+  {
+   "start": 6003,
+   "dur": 60,
+   "title": "Cops on the Truck"
+  },
+  {
+   "start": 6063,
+   "dur": 59,
+   "title": "Truck Chase Through Traffic"
+  },
+  {
+   "start": 6122,
+   "dur": 60,
+   "title": "Lucia Shakes the Cops"
+  },
+  {
+   "start": 6182,
+   "dur": 60,
+   "title": "Night Drive Through Vice City"
+  },
+  {
+   "start": 6242,
+   "dur": 59,
+   "title": "Late Night Cruise"
+  },
+  {
+   "start": 6301,
+   "dur": 60,
+   "title": "Rolling Up at Night"
+  },
+  {
+   "start": 6451,
+   "dur": 35,
+   "title": "Big H Storage Unit"
+  },
+  {
+   "start": 6696,
+   "dur": 45,
+   "title": "Night Drive to Raul"
+  },
+  {
+   "start": 6741,
+   "dur": 44,
+   "title": "Heading to the Planning Room"
+  },
+  {
+   "start": 6785,
+   "dur": 45,
+   "title": "Lucia Arrives for the Plan"
+  },
+  {
+   "start": 6830,
+   "dur": 48,
+   "title": "Raul's Planning Room"
+  },
+  {
+   "start": 6878,
+   "dur": 47,
+   "title": "Meet the Crew"
+  },
+  {
+   "start": 6925,
+   "dur": 47,
+   "title": "The Bank Job Plan"
+  },
+  {
+   "start": 6972,
+   "dur": 48,
+   "title": "Raul Lays Out the Heist"
+  },
+  {
+   "start": 7020,
+   "dur": 56,
+   "title": "Break the Bank Begins"
+  },
+  {
+   "start": 7076,
+   "dur": 57,
+   "title": "The Explosion Diversion"
+  },
+  {
+   "start": 7133,
+   "dur": 56,
+   "title": "Storming the Lobby"
+  },
+  {
+   "start": 7189,
+   "dur": 56,
+   "title": "Hostages in the Lobby"
+  },
+  {
+   "start": 7245,
+   "dur": 57,
+   "title": "Taking the Security Room"
+  },
+  {
+   "start": 7302,
+   "dur": 56,
+   "title": "Up to the Roof"
+  },
+  {
+   "start": 7358,
+   "dur": 56,
+   "title": "Roof Fight"
+  },
+  {
+   "start": 7414,
+   "dur": 57,
+   "title": "Drilling the Vault"
+  },
+  {
+   "start": 7471,
+   "dur": 56,
+   "title": "The Vault Failsafe"
+  },
+  {
+   "start": 7527,
+   "dur": 56,
+   "title": "Into the Deposit Boxes"
+  },
+  {
+   "start": 7583,
+   "dur": 57,
+   "title": "Looting the Boxes"
+  },
+  {
+   "start": 7640,
+   "dur": 56,
+   "title": "The Alarm Goes Off"
+  },
+  {
+   "start": 7719,
+   "dur": 60,
+   "title": "SWAT Arrives"
+  },
+  {
+   "start": 7779,
+   "dur": 59,
+   "title": "SWAT Fight in Red Light"
+  },
+  {
+   "start": 7838,
+   "dur": 60,
+   "title": "Holding Off SWAT"
+  },
+  {
+   "start": 7898,
+   "dur": 59,
+   "title": "Smoke Fills the Bank"
+  },
+  {
+   "start": 7957,
+   "dur": 60,
+   "title": "Fighting Through the Smoke"
+  },
+  {
+   "start": 8017,
+   "dur": 59,
+   "title": "Breaking Out"
+  },
+  {
+   "start": 8076,
+   "dur": 60,
+   "title": "Grabbing the Bus"
+  },
+  {
+   "start": 8144,
+   "dur": 58,
+   "title": "Bus Escape"
+  },
+  {
+   "start": 8202,
+   "dur": 57,
+   "title": "Cops Chase the Bus"
+  },
+  {
+   "start": 8259,
+   "dur": 58,
+   "title": "Bus Through Traffic"
+  },
+  {
+   "start": 8317,
+   "dur": 58,
+   "title": "Firing from the Bus"
+  },
+  {
+   "start": 8375,
+   "dur": 57,
+   "title": "Police Helicopter Above"
+  },
+  {
+   "start": 8432,
+   "dur": 58,
+   "title": "Bus Under Fire"
+  },
+  {
+   "start": 8490,
+   "dur": 58,
+   "title": "Holding On in the Bus"
+  },
+  {
+   "start": 8548,
+   "dur": 57,
+   "title": "Bus Smashes Through"
+  },
+  {
+   "start": 8605,
+   "dur": 58,
+   "title": "The Helicopter Closes In"
+  },
+  {
+   "start": 8663,
+   "dur": 58,
+   "title": "Helicopter Crash"
+  },
+  {
+   "start": 8721,
+   "dur": 57,
+   "title": "The Armored Truck"
+  },
+  {
+   "start": 8778,
+   "dur": 58,
+   "title": "Armored Truck Getaway"
+  },
+  {
+   "start": 8874,
+   "dur": 49,
+   "title": "Welcome to Port Vice"
+  },
+  {
+   "start": 8923,
+   "dur": 49,
+   "title": "Port Vice Arrival"
+  },
+  {
+   "start": 9044,
+   "dur": 56,
+   "title": "Lucia's Apartment"
+  },
+  {
+   "start": 9100,
+   "dur": 56,
+   "title": "The Payment Comes In"
+  },
+  {
+   "start": 9156,
+   "dur": 56,
+   "title": "Drive to the Y International"
+  },
+  {
+   "start": 9223,
+   "dur": 53,
+   "title": "Arriving at the Y International"
+  },
+  {
+   "start": 9276,
+   "dur": 52,
+   "title": "Lucia Meets Valentina"
+  },
+  {
+   "start": 9328,
+   "dur": 53,
+   "title": "Walking with Valentina"
+  },
+  {
+   "start": 9381,
+   "dur": 52,
+   "title": "Up to the Suite"
+  },
+  {
+   "start": 9433,
+   "dur": 53,
+   "title": "Inside the Suite"
+  },
+  {
+   "start": 9486,
+   "dur": 52,
+   "title": "The Suite Tour"
+  },
+  {
+   "start": 9538,
+   "dur": 53,
+   "title": "Out to the Balcony"
+  },
+  {
+   "start": 9629,
+   "dur": 27,
+   "title": "Balcony View of Port Vice"
+  },
+  {
+   "start": 9699,
+   "dur": 39,
+   "title": "Lucia Remembers Baby Tomas"
+  },
+  {
+   "start": 9738,
+   "dur": 38,
+   "title": "Flashback with Tomas"
+  },
+  {
+   "start": 9784,
+   "dur": 52,
+   "title": "Flashback Rideshare"
+  },
+  {
+   "start": 9836,
+   "dur": 52,
+   "title": "Rideshare Argument"
+  },
+  {
+   "start": 9888,
+   "dur": 51,
+   "title": "The Argument Gets Heated"
+  },
+  {
+   "start": 9939,
+   "dur": 52,
+   "title": "Lucia Snaps Back"
+  },
+  {
+   "start": 10014,
+   "dur": 38,
+   "title": "The Flashback Ends"
+  },
+  {
+   "start": 10052,
+   "dur": 39,
+   "title": "Before Chapter Four"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia Rescues Mia",
+   "description": "Lucia follows the clue from the laundromat, runs from the cops, finds Mia locked in a cage at the yard and gets her out, then a lowrider ride with Mia and Terro.",
+   "thumb_text": "GTA 6 - Rescuing Mia",
+   "segments": [
+    {
+     "start": 335,
+     "dur": 90,
+     "label": "Meet Mia"
+    },
+    {
+     "start": 433,
+     "dur": 125,
+     "label": "The Laundromat"
+    },
+    {
+     "start": 592,
+     "dur": 21,
+     "label": "Foot Chase"
+    },
+    {
+     "start": 621,
+     "dur": 115,
+     "label": "Losing the Cops"
+    },
+    {
+     "start": 745,
+     "dur": 125,
+     "label": "Mia Grabbed"
+    },
+    {
+     "start": 910,
+     "dur": 190,
+     "label": "Mia Freed"
+    },
+    {
+     "start": 1100,
+     "dur": 190,
+     "label": "Lowrider Ride"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Mia's House and the Backyard Shootout",
+   "description": "At Mia's house Viper's gang shows up in the backyard, the talk turns into a shootout and Terro gets hurt.",
+   "thumb_text": "GTA 6 - Backyard Shootout",
+   "segments": [
+    {
+     "start": 1290,
+     "dur": 22,
+     "label": "Mia's House"
+    },
+    {
+     "start": 1342,
+     "dur": 34,
+     "label": "Inside"
+    },
+    {
+     "start": 1389,
+     "dur": 57,
+     "label": "Trouble"
+    },
+    {
+     "start": 1488,
+     "dur": 43,
+     "label": "Viper"
+    },
+    {
+     "start": 1604,
+     "dur": 41,
+     "label": "Shootout"
+    },
+    {
+     "start": 1655,
+     "dur": 103,
+     "label": "Fighting Back"
+    },
+    {
+     "start": 1834,
+     "dur": 33,
+     "label": "Aftermath"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Randy's Car Jobs",
+   "description": "Lucia works for Randy: steals an SUV, delivers it to Leonida Auto Works and tows the Revolt number 27 race car.",
+   "thumb_text": "GTA 6 - Randy's Jobs",
+   "segments": [
+    {
+     "start": 2334,
+     "dur": 232,
+     "label": "Racetrack"
+    },
+    {
+     "start": 2575,
+     "dur": 261,
+     "label": "The SUV"
+    },
+    {
+     "start": 2904,
+     "dur": 172,
+     "label": "Tow Truck"
+    },
+    {
+     "start": 3084,
+     "dur": 22,
+     "label": "Traffic"
+    },
+    {
+     "start": 3114,
+     "dur": 62,
+     "label": "Tow Job"
+    },
+    {
+     "start": 3184,
+     "dur": 192,
+     "label": "More Cars"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Night Ride to Bud the Alien Guy",
+   "description": "Lucia escapes in a police car, rides a dirt bike through the night to Bud and his alien talk, and rides back.",
+   "thumb_text": "GTA 6 - Meeting Bud",
+   "segments": [
+    {
+     "start": 4255,
+     "dur": 150,
+     "label": "Police Car Escape"
+    },
+    {
+     "start": 4424,
+     "dur": 252,
+     "label": "Bud"
+    },
+    {
+     "start": 4744,
+     "dur": 286,
+     "label": "Ride Back"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Venture Apartments Shootout",
+   "description": "Boobie's pickup at Venture Apartments goes wrong: a shootout, the escape and a truck chase with the cops at night.",
+   "thumb_text": "GTA 6 - Venture Apartments",
+   "segments": [
+    {
+     "start": 5176,
+     "dur": 280,
+     "label": "Boobie's Job"
+    },
+    {
+     "start": 5624,
+     "dur": 52,
+     "label": "Shootout"
+    },
+    {
+     "start": 5744,
+     "dur": 51,
+     "label": "Fighting Out"
+    },
+    {
+     "start": 5805,
+     "dur": 71,
+     "label": "Escape"
+    },
+    {
+     "start": 5884,
+     "dur": 477,
+     "label": "Truck Chase"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Break the Bank - The Full Heist",
+   "description": "Raul's crew plans the bank job, then the full heist: the diversion, the lobby, the security room, the roof, the vault, SWAT in red light, the bus escape, the helicopter crash and the armored truck.",
+   "thumb_text": "GTA 6 - Break the Bank",
+   "segments": [
+    {
+     "start": 6830,
+     "dur": 190,
+     "label": "The Plan"
+    },
+    {
+     "start": 7020,
+     "dur": 676,
+     "label": "The Heist"
+    },
+    {
+     "start": 7719,
+     "dur": 417,
+     "label": "SWAT"
+    },
+    {
+     "start": 8144,
+     "dur": 692,
+     "label": "Bus Escape"
+    }
+   ]
+  },
+  {
+   "title": "GTA 6 Welcome to Port Vice - Lucia's Flashback",
+   "description": "After the heist: Port Vice, the payment, the Y International hotel with Valentina and Lucia's flashback with baby Tomas.",
+   "thumb_text": "GTA 6 - Port Vice",
+   "segments": [
+    {
+     "start": 8874,
+     "dur": 98,
+     "label": "Port Vice"
+    },
+    {
+     "start": 9044,
+     "dur": 168,
+     "label": "The Payment"
+    },
+    {
+     "start": 9223,
+     "dur": 368,
+     "label": "Y International"
+    },
+    {
+     "start": 9629,
+     "dur": 27,
+     "label": "Balcony"
+    },
+    {
+     "start": 9699,
+     "dur": 77,
+     "label": "Tomas"
+    },
+    {
+     "start": 9784,
+     "dur": 207,
+     "label": "Rideshare"
+    },
+    {
+     "start": 10014,
+     "dur": 77,
+     "label": "Flashback Ends"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 180,
+   "end": 190,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 255,
+   "end": 335,
+   "why": "crouched / bent-over rear shot in the scrapyard"
+  },
+  {
+   "start": 425,
+   "end": 433,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 558,
+   "end": 566,
+   "why": "crouched / bent-over rear shot"
+  },
+  {
+   "start": 574,
+   "end": 592,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 613,
+   "end": 621,
+   "why": "crouched / bent-over rear shot"
+  },
+  {
+   "start": 736,
+   "end": 745,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 870,
+   "end": 910,
+   "why": "Lucia lying down + Mia in the cage, chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1312,
+   "end": 1342,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1376,
+   "end": 1389,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1446,
+   "end": 1455,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1463,
+   "end": 1488,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1531,
+   "end": 1545,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1561,
+   "end": 1604,
+   "why": "gang woman in a tank top, close"
+  },
+  {
+   "start": 1645,
+   "end": 1655,
+   "why": "bodies / blood"
+  },
+  {
+   "start": 1758,
+   "end": 1834,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1867,
+   "end": 1912,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 1916,
+   "end": 2002,
+   "why": "pause menu, chest-framed bandeau / low-cut top on the bench call"
+  },
+  {
+   "start": 2036,
+   "end": 2144,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 2166,
+   "end": 2190,
+   "why": "menu / map / blank, chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 2236,
+   "end": 2334,
+   "why": "beached whale carcass with blood"
+  },
+  {
+   "start": 2566,
+   "end": 2575,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 2836,
+   "end": 2904,
+   "why": "crouched / bent-over rear shot at the cars"
+  },
+  {
+   "start": 3076,
+   "end": 3084,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 3106,
+   "end": 3114,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 3176,
+   "end": 3184,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 3376,
+   "end": 3494,
+   "why": "phone, maps, heist menu"
+  },
+  {
+   "start": 3655,
+   "end": 4255,
+   "why": "impound stealth - many crouched rear shots"
+  },
+  {
+   "start": 4405,
+   "end": 4424,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 4676,
+   "end": 4744,
+   "why": "Bud's crude line"
+  },
+  {
+   "start": 5030,
+   "end": 5176,
+   "why": "Boobie's apartment, chest-framed bandeau / low-cut top, menu"
+  },
+  {
+   "start": 5456,
+   "end": 5624,
+   "why": "drug lab with women in underwear"
+  },
+  {
+   "start": 5676,
+   "end": 5744,
+   "why": "bodies / blood"
+  },
+  {
+   "start": 5795,
+   "end": 5805,
+   "why": "pink stage"
+  },
+  {
+   "start": 5876,
+   "end": 5884,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 6361,
+   "end": 6424,
+   "why": "pink neon club entrance"
+  },
+  {
+   "start": 6436,
+   "end": 6451,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 6486,
+   "end": 6684,
+   "why": "vape / smoke shop, weed decor, NARCOTICS map tooltip"
+  },
+  {
+   "start": 6688,
+   "end": 6696,
+   "why": "crouched / bent-over rear shot"
+  },
+  {
+   "start": 7696,
+   "end": 7719,
+   "why": "rooftop body + blood"
+  },
+  {
+   "start": 8136,
+   "end": 8144,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 8836,
+   "end": 8874,
+   "why": "bloody injured man in the bus"
+  },
+  {
+   "start": 8972,
+   "end": 9003,
+   "why": "chest-framed bandeau / low-cut top in the cafe"
+  },
+  {
+   "start": 9022,
+   "end": 9044,
+   "why": "chest-framed bandeau / low-cut top, menu"
+  },
+  {
+   "start": 9212,
+   "end": 9223,
+   "why": "chest-framed bandeau / low-cut top"
+  },
+  {
+   "start": 9591,
+   "end": 9629,
+   "why": "hotel pool"
+  },
+  {
+   "start": 9656,
+   "end": 9699,
+   "why": "camisole bed flashback"
+  },
+  {
+   "start": 9776,
+   "end": 9784,
+   "why": "menu / map / blank"
+  },
+  {
+   "start": 9991,
+   "end": 10014,
+   "why": "bikini passenger"
+  },
+  {
+   "start": 10091,
+   "end": 10170,
+   "why": "bed scenes, save menu"
+  }
+ ]
+}

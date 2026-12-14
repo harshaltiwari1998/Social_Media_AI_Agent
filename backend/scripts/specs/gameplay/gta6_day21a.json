@@ -1,0 +1,175 @@
+{
+ "name": "gta6_day21a",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-13 21-22-59.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "Lucia",
+  "Vice City",
+  "Leonida",
+  "Hamlet",
+  "GTA 6 story",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "13 Dec 2026 stream, first recording (15 min). Strict 2 fps NudeNet: every hit looked at.",
+ "shorts": [
+  {
+   "start": 235,
+   "dur": 51,
+   "title": "Lucia Heads Out on Foot"
+  },
+  {
+   "start": 296,
+   "dur": 40,
+   "title": "Lucia Cuts Through the Yards"
+  },
+  {
+   "start": 336,
+   "dur": 39,
+   "title": "Lucia Jumps the Fence"
+  },
+  {
+   "start": 475,
+   "dur": 23,
+   "title": "Lucia Finds the Lowrider"
+  },
+  {
+   "start": 510,
+   "dur": 55,
+   "title": "Cash in the Lowrider Trunk"
+  },
+  {
+   "start": 640,
+   "dur": 47,
+   "title": "Lucia Takes the Muscle Car"
+  },
+  {
+   "start": 687,
+   "dur": 46,
+   "title": "Muscle Car Through Hamlet"
+  },
+  {
+   "start": 733,
+   "dur": 47,
+   "title": "Cops on Lucia's Tail"
+  },
+  {
+   "start": 780,
+   "dur": 35,
+   "title": "Spin Out on the Corner"
+  },
+  {
+   "start": 815,
+   "dur": 35,
+   "title": "Lucia Ditches the Car"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia's Cash Run Through Hamlet",
+   "description": "Lucia crosses Hamlet on foot, takes the cash from a lowrider in the container yard and drives off with the cops behind her.",
+   "thumb_text": "GTA 6 - Cash Run",
+   "segments": [
+    {
+     "start": 235,
+     "dur": 51,
+     "label": "On Foot"
+    },
+    {
+     "start": 296,
+     "dur": 79,
+     "label": "Through the Yards"
+    },
+    {
+     "start": 475,
+     "dur": 23,
+     "label": "The Lowrider"
+    },
+    {
+     "start": 510,
+     "dur": 55,
+     "label": "The Cash"
+    },
+    {
+     "start": 640,
+     "dur": 140,
+     "label": "Muscle Car"
+    },
+    {
+     "start": 780,
+     "dur": 70,
+     "label": "The Crash"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 186,
+   "why": "parked car, facecam only"
+  },
+  {
+   "start": 186,
+   "end": 235,
+   "why": "maps, phone"
+  },
+  {
+   "start": 286,
+   "end": 296,
+   "why": "bent over by the fence"
+  },
+  {
+   "start": 375,
+   "end": 388,
+   "why": "climbing over a container, rear"
+  },
+  {
+   "start": 405,
+   "end": 416,
+   "why": "climbing the wall, rear"
+  },
+  {
+   "start": 416,
+   "end": 428,
+   "why": "map"
+  },
+  {
+   "start": 428,
+   "end": 436,
+   "why": "chest-framed bandeau"
+  },
+  {
+   "start": 436,
+   "end": 475,
+   "why": "focus vision, bodies in the container yard"
+  },
+  {
+   "start": 498,
+   "end": 510,
+   "why": "body in blood by the lowrider"
+  },
+  {
+   "start": 565,
+   "end": 578,
+   "why": "weapon wheel"
+  },
+  {
+   "start": 578,
+   "end": 640,
+   "why": "maps"
+  },
+  {
+   "start": 850,
+   "end": 924,
+   "why": "street shootout, bodies on the road, chest-framed shots"
+  }
+ ]
+}

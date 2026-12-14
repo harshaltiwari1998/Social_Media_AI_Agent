@@ -201,6 +201,8 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   for effects around a still Pokemon again (the "small natural movements" wording made Wan move and redraw the body),
   evolve clips carry `"swap": true`, and `wan_guard` only writes its score (`"guard": "report"`, nothing cut - flying debris
   fooled it). Megas / G-Max stay local (rainbow aura). Strip-check every Wan clip by eye; redo a broken one with seed 7919.
+  Rolycoly test of this style: Wan gave Rolycoly two eyes facing the camera and put out Coalossal's fire (Carkol was fine),
+  so `rolycoly` + `coalossal` are in `LOCAL_ANIM`; rebuilt `run_evo/pokemon/rolycoly/final.mp4` (older tries `final.<tag>.mp4`).
 - `inbox/<pokemon1>+<pokemon2>[=<name>].mp4` - Pokemon fusion reveal clips the owner makes in the Gemini app
   (prompts: `F:/AI AGENT/pokemon_fusion_prompts.md`) and uploads on the GitHub website; names from
   `backend/scripts/specs/fusion_pairs.json`. The same pairs (with a `"look"` per pair) are also made automatically by
@@ -397,6 +399,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   hit opened: no exposed nudity in any of the three (day 18 has men in briefs / a thong - Halifax, cut). Cut lists are in each
   `make_plan.py` docstring (drug lines and map tooltips, the Real Dimez strip-club night, Tyrone's Kitty Litter synthetics,
   rear / chest close-ups, bodies). Rendered through the one-at-a-time lock; NOT posted - waiting for the owner's review.
+  GTA 6 day 21 (owner 2026-12-14, the 13 Dec stream in two recordings): `gta6_day21a` (`2026-12-13 21-22-59.mp4`, 15 min) = 10
+  shorts + 1 long, `gta6_day21b` (`2026-12-13 21-38-27.mp4`, 2:49 - Meet Mia, Mia's house, Randy's car jobs, Bud, Venture
+  Apartments, the "Break the Bank" heist, Port Vice + the Tomas flashback) = 147 shorts + 7 long. All 44 + 571 strict-scan hits
+  opened: no exposed nudity. Cut lists in the `make_plan.py` docstrings (whole impound stealth 3655-4255 for crouched rear shots,
+  the drug lab with women in underwear, the vape shop, the whale carcass, bed / pool / bikini scenes). Lucia's black bandeau top
+  (worn almost all stream) is an `ask`. Not posted.
   Cuts found on the strip check go into `STRIP_CUTS` in the plan's `make_plan.py`: the shorts that contain them are held in
   `_review_holds.json`, and the long segments are split around them. `build` gives the pieces of a split segment one
   chapter. The old `_work/seg_*` files must be deleted first, because they are cached by index.
@@ -886,6 +894,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-14 - GTA 6 day 21 planned (`gta6_day21a` / `day21b`: 157 shorts + 8 long), rendering, not posted; Rolycoly + Coalossal animated locally.
 - 2026-12-14 - Evolution shorts back to the November style the owner liked (Charizard / Tyranitar): Wan stages with type effects around a still Pokemon, swapping-silhouette evolutions, guard report-only.
 - 2026-12-14 - Evolution shorts: Wan stages checked by `wan_guard.py` (cut / retry / local fallback when the Pokemon changes) and evolutions drawn as a smooth outline morph, after studying 5 popular evolution videos (`references/pokemon_evolution`).
 - 2026-12-14 - GTA 6 loot shorts: map ring + longer map shots, less zoom; 3 calm cuts approved and first in the GTA 6 queue (`front` entries, `.cache/gta6_front.py`).

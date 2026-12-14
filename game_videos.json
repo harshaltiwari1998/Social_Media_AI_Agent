@@ -14780,5 +14780,9 @@
   "palworld-guide-clovee-happy-clover-gathering-boost": {
     "spec": "scripts/specs/games/palguide_213_clovee-happy-clover-gathering-boost.json",
     "video": "F:\\AI AGENT\\run_anipal_20261213\\videos\\short-3d6f30e7.mp4"
+  },
+  "dragon-jr-ntr-11-june-2027": {
+    "spec": "scripts/specs/movies/movie_new_79_dragon-jr-ntr-11-june-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261214\\videos\\short-18a1fc3d.mp4"
   }
 }

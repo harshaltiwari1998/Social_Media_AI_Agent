@@ -423,6 +423,14 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   opened: no exposed nudity. Cut lists in the `make_plan.py` docstrings (whole impound stealth 3655-4255 for crouched rear shots,
   the drug lab with women in underwear, the vape shop, the whale carcass, bed / pool / bikini scenes). Lucia's black bandeau top
   (worn almost all stream) is an `ask`. Not posted.
+  GTA 6 day 22 (owner 2026-12-16: "maine abhi ek stream kiya he to download kar lena"): `gta6_day22` = the Chapter 4 Part 1
+  YouTube stream (hFnWp4rabTc, 15 Dec, 2:51, yt-dlp 1080p60; starts where day 21b ended) = 112 shorts + 9 long. Every sheet
+  (`check/sheet_notes.md`) and all 233 strict hits opened: no exposed nudity. Subtitles of the WHOLE recording OCR'd before
+  planning (`gta6_day22/subs_all.py` -> `check/subs_all_flags.txt`; subs_scan.py only reads planned ranges) and the flight's
+  objective line too ("Deliver the cocaine to the buyers" 3293-3299 cut). Cut: the synthetics lab with the "Cook" prompt,
+  the bikers' fryer threat, an addict knifed in a blood pool, sexual / anti-gay / "kill yourself" / drug lines
+  (`SOUND_CUTS`); the plan now trims a short around a sound cut instead of holding it and splits long segments around
+  every cut by itself (`minus`). Lucia's bandeau / leopard-shorts stretches and the bodies are region-blurred. Not posted.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -938,6 +946,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-16 - GTA 6 day 22 (Chapter 4 Part 1 stream) planned: 112 shorts + 9 long, rendering, not posted.
 - 2026-12-16 - Disk cleanup (owner "yes"): every GTA 6 `_work` video piece, `_old*` / `_v1` folder, the Part 11 download and the race source deleted (~158 GB, F: 54 -> 212 GB free); Kyoquaza fusion art approved after `open_holes` cutout fix.
 - 2026-12-15 - Pokemon fusion shorts in the reference "Ep" style (`.cache/fusion_ep.py`); Zekroudon sample approved by the owner as a style.
 - 2026-12-15 - Fusion Daily task builds the Ep style (`fusion_ep.py daily`, `specs/fusion_ep_pairs.json`, art check before Wan); Zekroudon approved for Instagram + gaming Facebook (#146); 3-fusion long mode.

@@ -406,12 +406,19 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   the drug lab with women in underwear, the vape shop, the whale carcass, bed / pool / bikini scenes). Lucia's black bandeau top
   (worn almost all stream) is an `ask`. Not posted.
   **Blur instead of cut** (owner 2026-12-14 on that cut list: "in sabko blurr kar do"): a plan's `"blur": [{start, end, mode, why}]`
-  ranges are blurred, not cut - `scripts/gameplay_blur.py` writes a whole-frame blurred 1080p60 patch per range
+  ranges are blurred, not cut - `scripts/gameplay_blur.py` writes a blurred 1080p60 patch per range
   (`gameplay_out/<plan>/_blur/`, video only, NVENC) and `gameplay_clips._vin` splices the patches into every short / long segment
   that touches one (audio stays the recording's). Only menus / maps / blank screens and bad SOUND (crude lines) are still cut.
   Long videos run through the blurred parts; shorts stay out of the big hand-picked ranges (a fully blurred short is useless).
-  NudeNet boxes ("boxes" mode, blur only the body part) were tried and found nothing on clear clothed crouched rear shots, so
-  everything is whole-frame. Extra rear shots come from `gameplay_out/_tools/clip_scan.py` (zero-shot CLIP ViT-L/14 on the 2 fps
+  **Only that part of the picture** (owner 2026-12-15 on a whole-frame sample: "pura screen nahi hona chahiye only that
+  perticular section"; the owner also said this much game blood may show): mode `"region"` - OWLv2 zero-shot boxes
+  (`google/owlv2-base-patch16-ensemble`, GPU, batch 2 - batch 8 spilled out of the 4 GB and ran 6x slower; the processor's own
+  CPU resize took ~3 s a frame, so frames are padded + resized on the GPU) on the 2 fps `_frames`, cached in
+  `<plan>/check/owl.json`. Suggestive ranges blur the chest-to-thigh band of every close person (box >= 22 % of the frame high,
+  head and feet stay visible), swimwear ranges (pool / bikini / underwear) every person whole however small, gore ranges dead
+  bodies / blood pools / carcasses; the owner's facecam is skipped; boxes held 0.75 s. `_tools/blurlist.py` gives every range
+  `region` except `FULL_WORDS` (drug lab, smoke shop decor, strip-club stage / entrance - the place itself is the problem).
+  NudeNet boxes ("boxes" mode) found nothing on clothed crouched rear shots. Extra rear shots come from `gameplay_out/_tools/clip_scan.py` (zero-shot CLIP ViT-L/14 on the 2 fps
   `_frames`, HF cache on F:) + `_tools/blurlist.py` (CLIP "rear" >= 0.45, 2-3 s each, may sit inside shorts); `clipsheet.py
   <plan> --rear 0.45` makes the sheets to look at. CLIP calls a bandeau "swimwear", so only its rear label is used, and it misses
   crouched shots in the dark - stealth stretches stay one long blur.
@@ -904,6 +911,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-15 - Gameplay blur only covers the person / body / blood (`"region"` mode, OWLv2 boxes) instead of the whole frame; GTA 6 day 21 re-rendered with it. Frigibax evolution: a frame cache left empty by a crash is made again (`fal_video._clip_frames`). 31 NudeNet-held GTA 6 clips (false alarms) cleared; days 8-17 subtitle flags read (slur / crude-line shorts + longs held in `_review_holds.json`).
 - 2026-12-15 - Gameplay cut plans can BLUR ranges instead of cutting them (`gameplay_blur.py`, plan `"blur"`, CLIP rear-shot scan `_tools/clip_scan.py`); GTA 6 day 21 replanned with blur (153 shorts + 8 long), rendering.
 - 2026-12-14 - GTA 6 day 21 planned (`gta6_day21a` / `day21b`: 157 shorts + 8 long), rendering, not posted; Rolycoly + Coalossal animated locally.
 - 2026-12-14 - Evolution shorts back to the November style the owner liked (Charizard / Tyranitar): Wan stages with type effects around a still Pokemon, swapping-silhouette evolutions, guard report-only.

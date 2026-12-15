@@ -1317,11 +1317,17 @@ def _clip_frames(path: Path, work: Path) -> np.memmap:
     import imageio_ffmpeg
 
     raw = work / (path.stem + ".rgb")
+    # a cache left empty by a crashed run, or older than a redrawn clip, is made again (Frigibax failed on an empty
+    # clip_03.rgb from 8 Dec every night)
+    if raw.exists() and (raw.stat().st_size < W * H * 3 or raw.stat().st_mtime < path.stat().st_mtime):
+        raw.unlink()
     if not raw.exists():
-        with raw.open("wb") as f:
+        tmp = raw.with_suffix(".rgb.part")
+        with tmp.open("wb") as f:
             subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(path), "-an", "-vf",
                             f"minterpolate=fps={FPS}:mi_mode=blend,scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}",
                             "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=f, check=True)
+        tmp.replace(raw)
     n = raw.stat().st_size // (W * H * 3)
     return np.memmap(raw, dtype=np.uint8, mode="r", shape=(n, H, W, 3))
 

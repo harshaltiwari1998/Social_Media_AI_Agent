@@ -4,6 +4,14 @@ drug parts are blurred instead of cut, so the story stays whole).
 A plan's `"blur": [{"start", "end", "mode", "why"}]` lists source ranges. For each range this writes
 `gameplay_out/<plan>/_blur/b_<start>_<end>_<mode>.mp4` (1080p60, video only - the audio always comes from the recording):
   mode "full"  - the whole frame blurred (bodies, blood, drug scenes, bed / pool / swimwear scenes)
+  mode "region" - only part of the picture (owner 2026-12-15: "pura screen nahi hona chahiye, only that particular section"):
+                 OWLv2 (zero-shot boxes, google/owlv2-base-patch16-ensemble on the GPU) looks at the plan's saved 2 fps
+                 frames. Suggestive ranges (rear / chest / swimwear / bed words in "why") blur the body of every CLOSE
+                 person (box >= 22 % of the frame high): the band from 15 % to 85 % of the box, the whole box when the
+                 person lies down; swimwear ranges (pool / bikini / underwear) blur every person whole, however small. Gore ranges (blood / body / carcass) blur dead bodies, blood pools and carcasses.
+                 Boxes on the owner's facecam (bottom right) are skipped; each box is held 0.75 s around its frame and
+                 padded, so the 60 fps video between the samples stays covered. Detections cached in
+                 <plan>/check/owl.json (frame number -> boxes).
   mode "boxes" - only the body parts NudeNet finds (covered or exposed breasts / buttocks / genitalia, score >= 0.2) on the
                  plan's saved 2 fps frames (`<plan>/_frames/fNNNNN.jpg`, t = (N-1)/2); a box is held 0.75 s before and
                  after its frame and padded 35 %, so the 60 fps video between the samples stays covered.
@@ -23,6 +31,14 @@ W, H, FPS = 1920, 1080, 60
 PARTS = {"FEMALE_BREAST_COVERED", "FEMALE_BREAST_EXPOSED", "BUTTOCKS_COVERED", "BUTTOCKS_EXPOSED",
          "FEMALE_GENITALIA_COVERED", "FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "ANUS_EXPOSED"}
 MIN_SCORE, HOLD, PAD = 0.2, 0.75, 0.35
+OWL = "google/owlv2-base-patch16-ensemble"
+OWL_Q = ["a person", "a dead body lying on the ground", "a pool of blood", "a dead animal carcass"]
+BODY_WORDS = ("rear", "crouch", "bent", "climb", "chest", "bandeau", "low-cut", "tank top", "underwear", "pool", "bikini",
+              "camisole", "bed", "lying", "white screen", "swim")
+SWIM_WORDS = ("pool", "bikini", "swim", "underwear")
+GORE_WORDS = ("blood", "body", "bodies", "carcass")
+FACECAM = (0.655, 0.68, 0.865, 1.0)  # x0, y0, x1, y1 as parts of the frame
+_owl = None
 VENC = ["-c:v", "h264_nvenc", "-preset", "p5", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-maxrate", "40M",
         "-pix_fmt", "yuv420p", "-g", "30"]
 
@@ -60,9 +76,97 @@ def _boxes(plan: dict, start: float, end: float) -> list[tuple[float, list]]:
     return out
 
 
+def _owl_detect(plan: dict, nums: list[int]) -> dict:
+    """{frame number: [[label, score, x0, y0, x1, y1 as parts of the frame], ...]} for the saved frames, cached."""
+    global _owl
+    import os
+    cache = OUT / plan["name"] / "check" / "owl.json"
+    done = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
+    todo = [n for n in nums if str(n) not in done and (OUT / plan["name"] / "_frames" / f"f{n:05d}.jpg").exists()]
+    if todo:
+        os.environ.setdefault("HF_HOME", r"F:\AI AGENT\universal-ai-agent\backend\.cache\huggingface")
+        import torch
+        from PIL import Image
+        from transformers import Owlv2ForObjectDetection, Owlv2Processor
+        if _owl is None:
+            _owl = (Owlv2Processor.from_pretrained(OWL),
+                    Owlv2ForObjectDetection.from_pretrained(OWL, torch_dtype=torch.float16).cuda().eval())
+        proc, model = _owl
+        import torch.nn.functional as F
+        mean = torch.tensor(proc.image_processor.image_mean, device="cuda").view(1, 3, 1, 1)
+        std = torch.tensor(proc.image_processor.image_std, device="cuda").view(1, 3, 1, 1)
+        side = proc.image_processor.size["height"]
+        for i in range(0, len(todo), 2):  # batch 2: 4 GB RTX 3050, batch 8 spilled into shared memory (6x slower)
+            chunk = todo[i:i + 2]
+            ims = [Image.open(OUT / plan["name"] / "_frames" / f"f{n:05d}.jpg").convert("RGB") for n in chunk]
+            # the processor's own resize runs on the CPU (~3 s a frame): pad to a grey square + resize on the GPU instead
+            px = torch.stack([torch.from_numpy(np.array(im)).permute(2, 0, 1) for im in ims]).cuda().float() / 255
+            _, _, ih, iw = px.shape
+            sq = torch.full((len(ims), 3, max(ih, iw), max(ih, iw)), 0.5, device="cuda")
+            sq[:, :, :ih, :iw] = px
+            sq = F.interpolate(sq, size=(side, side), mode="bilinear", align_corners=False, antialias=True)
+            inp = proc(text=[OWL_Q] * len(ims), return_tensors="pt").to("cuda")
+            inp["pixel_values"] = ((sq - mean) / std).half()
+            with torch.no_grad():
+                o = model(**inp)
+            sizes = torch.tensor([[max(im.size)] * 2 for im in ims]).cuda()  # OWLv2 pads to a square
+            for n, im, r in zip(chunk, ims, proc.post_process_object_detection(o, threshold=0.12, target_sizes=sizes)):
+                w, h = im.size
+                done[str(n)] = [[int(l), round(float(sc), 3), round(bx[0] / w, 4), round(bx[1] / h, 4),
+                                 round(bx[2] / w, 4), round(bx[3] / h, 4)]
+                                for bx, sc, l in zip(r["boxes"].tolist(), r["scores"].tolist(), r["labels"].tolist())]
+            if i % 200 == 0:
+                cache.parent.mkdir(parents=True, exist_ok=True)
+                cache.write_text(json.dumps(done), encoding="utf-8")
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(done), encoding="utf-8")
+    return done
+
+
+def _on_facecam(x0, y0, x1, y1) -> bool:
+    fx0, fy0, fx1, fy1 = FACECAM
+    iw, ih = max(0, min(x1, fx1) - max(x0, fx0)), max(0, min(y1, fy1) - max(y0, fy0))
+    return iw * ih >= 0.5 * max(1e-6, (x1 - x0) * (y1 - y0))
+
+
+def region_boxes(plan: dict, start: float, end: float, why: str) -> list[tuple[float, list]]:
+    """(time, [x0, y0, x1, y1] in 1920x1080) to blur in a "region" range."""
+    w = why.lower()
+    body, gore = any(k in w for k in BODY_WORDS), any(k in w for k in GORE_WORDS)
+    swim = any(k in w for k in SWIM_WORDS)
+    if not body and not gore:
+        body = True
+    nums = list(range(max(1, int((start - HOLD) * 2) + 1), int((end + HOLD) * 2) + 2))
+    det = _owl_detect(plan, nums)
+    out = []
+    for n in nums:
+        for l, sc, x0, y0, x1, y1 in det.get(str(n), []):
+            if _on_facecam(x0, y0, x1, y1):
+                continue
+            bw, bh = x1 - x0, y1 - y0
+            lying = bw * W > 1.3 * bh * H
+            if l == 0 and sc >= 0.15 and swim:  # swimwear: every person, however small (aerial pool shots)
+                r = [x0 - 0.15 * bw, y0 - 0.1 * bh, x1 + 0.15 * bw, y1 + 0.1 * bh]
+            elif l == 0 and sc >= 0.17 and body and bh >= 0.22:
+                if lying:
+                    r = [x0 - 0.1 * bw, y0 - 0.1 * bh, x1 + 0.1 * bw, y1 + 0.1 * bh]
+                else:
+                    r = [x0 - 0.12 * bw, y0 + 0.15 * bh, x1 + 0.12 * bw, y0 + 0.85 * bh]
+            elif gore and ((l in (1, 2, 3) and sc >= 0.15) or (l == 0 and sc >= 0.17 and lying)):
+                r = [x0 - 0.3 * bw, y0 - 0.3 * bh, x1 + 0.3 * bw, y1 + 0.3 * bh]
+            else:
+                continue
+            out.append(((n - 1) / 2, [max(0, r[0] * W), max(0, r[1] * H), min(W, r[2] * W), min(H, r[3] * H)]))
+    return out
+
+
 def _make_one(plan: dict, b: dict, out: Path) -> None:
     start, end, mode = b["start"], b["end"], b["mode"]
-    boxes = _boxes(plan, start, end) if mode == "boxes" else []
+    boxes = (_boxes(plan, start, end) if mode == "boxes"
+             else region_boxes(plan, start, end, b.get("why", "")) if mode == "region" else [])
+    by_half = {}
+    for bt, bx in boxes:
+        by_half.setdefault(int(round(bt * 2)), []).append((bt, bx))
     out.parent.mkdir(parents=True, exist_ok=True)
     tmp = out.with_name(out.stem + ".part.mp4")
     dec = subprocess.Popen([FF, "-v", "error", "-ss", str(start), "-t", str(end - start), "-i", plan["source"],
@@ -80,12 +184,13 @@ def _make_one(plan: dict, b: dict, out: Path) -> None:
         if mode == "full":
             img = _soft(img)
         else:
-            for bt, (x0, y0, x1, y1) in boxes:
-                if abs(bt - t) <= HOLD:
-                    x0, y0, x1, y1 = int(x0), int(y0), int(x1), int(y1)
-                    if x1 - x0 > 4 and y1 - y0 > 4:
-                        img[y0:y1, x0:x1] = _soft(img[y0:y1, x0:x1])
-                        hit += 1
+            near = [bx for h2 in range(int((t - HOLD) * 2), int((t + HOLD) * 2) + 2) for bt, bx in by_half.get(h2, [])
+                    if abs(bt - t) <= HOLD]
+            for x0, y0, x1, y1 in near:
+                x0, y0, x1, y1 = int(x0), int(y0), int(x1), int(y1)
+                if x1 - x0 > 4 and y1 - y0 > 4:
+                    img[y0:y1, x0:x1] = _soft(img[y0:y1, x0:x1])
+                    hit += 1
         enc.stdin.write(img.tobytes())
         k += 1
     enc.stdin.close()
@@ -94,7 +199,7 @@ def _make_one(plan: dict, b: dict, out: Path) -> None:
     if enc.returncode or dec.returncode or not k:  # fewer frames only at the end of the recording
         raise RuntimeError(f"blur patch {out.name}: {k} frames, encoder exit {enc.returncode}")
     tmp.replace(out)
-    print(f"blur {out.name}: {k} frames" + (f", {len(boxes)} boxes, {hit} box draws" if mode == "boxes" else ""),
+    print(f"blur {out.name}: {k} frames" + (f", {len(boxes)} boxes, {hit} box draws" if mode != "full" else ""),
           flush=True)
 
 

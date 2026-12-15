@@ -15020,5 +15020,28 @@
   "palworld-guide-amione-magical-twin-powers-watering-boost": {
     "spec": "scripts/specs/games/palguide_214_amione-magical-twin-powers-watering-boost.json",
     "video": "F:\\AI AGENT\\run_anipal_20261215\\videos\\short-0b1afb2a.mp4"
+  },
+  "poke-mareep": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "mareep",
+      "stages": [
+        "mareep",
+        "flaaffy",
+        "ampharos"
+      ],
+      "type": "electric",
+      "megas": [
+        "ampharos-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_ampharos.png"
+      },
+      "forms": true
+    }
   }
 }

@@ -1,0 +1,44 @@
+{
+  "id": "palworld-guide-anubis-handiwork-mining-ground-attack",
+  "slot": "palguide",
+  "order": 216,
+  "headline": "Anubis Guide",
+  "title": "Anubis Guide | Handiwork 6 and Mining 6 | Palworld Guide",
+  "video_script": "Anubis is a Ground Pal and one of the best base workers in Palworld one point zero. It has Handiwork level six, Mining level six and Transporting level four. Its partner skill, Guardian of the Desert, changes your attack type to Ground and raises Attack by thirty to fifty percent. Wild Anubis on the Palpagos Islands are around level sixty eight to seventy two, so bring a strong team. Is Anubis on your base? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Anubis",
+      "label": "Anubis Guide"
+    },
+    {
+      "image": "pal:Anubis",
+      "fact": "Handiwork 6, Mining 6",
+      "sub": "Transporting 4"
+    },
+    {
+      "image": "steam:1623730:9",
+      "fact": "Guardian of the Desert",
+      "sub": "Ground attack +30 to 50%"
+    },
+    {
+      "image": "pal:Anubis",
+      "fact": "Wild Lv 68 to 72",
+      "sub": "Palpagos Islands"
+    }
+  ],
+  "description": "Palworld 1.0 Anubis guide: Handiwork 6, Mining 6, Transporting 4, the Guardian of the Desert partner skill, and wild levels 68 to 72 on the Palpagos Islands.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Anubis",
+    "Anubis guide",
+    "Palworld work Pals",
+    "Palworld 1.0",
+    "Palworld handiwork",
+    "Palworld mining",
+    "Palworld guide"
+  ]
+}

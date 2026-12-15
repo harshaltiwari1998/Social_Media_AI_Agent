@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-flutternym-wind-of-rejuvenation-healer",
+  "slot": "aniimo",
+  "order": 312,
+  "headline": "Flutternym Healer",
+  "title": "Flutternym Healer | Wind of Rejuvenation Team Heal | Aniimo Guide",
+  "video_script": "Flutternym is an early healer that grows into Gracewing. Its skill, Wind of Rejuvenation, creates a warm wind that heals your whole team for nine percent of its max health over eight seconds. Gracewing keeps the same skill, so the habit carries over when it evolves. Put Flutternym in the back, cast the wind before a big fight, then swap to your damage dealer. Do you carry a healer? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:2",
+      "label": "Flutternym Healer"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Wind of Rejuvenation",
+      "sub": "Heals the whole team"
+    },
+    {
+      "image": "steam:4126040:4",
+      "fact": "9% max HP",
+      "sub": "Over 8 seconds"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Evolves to Gracewing",
+      "sub": "Keeps the same skill"
+    },
+    {
+      "image": "steam:4126040:6",
+      "fact": "Cast before the fight",
+      "sub": "Then swap to your damage dealer"
+    }
+  ],
+  "description": "Aniimo Flutternym healer guide: Wind of Rejuvenation heals the whole team for 9 percent of max HP over 8 seconds, and Gracewing keeps it after evolving.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo Flutternym",
+    "Gracewing",
+    "Aniimo healer",
+    "Aniimo tips",
+    "Wind Aniimo",
+    "Pawprint Studio"
+  ]
+}

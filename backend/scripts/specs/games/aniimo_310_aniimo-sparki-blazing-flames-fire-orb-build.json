@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-sparki-blazing-flames-fire-orb-build",
+  "slot": "aniimo",
+  "order": 310,
+  "headline": "Sparki Build",
+  "title": "Sparki Build | Blazing Flames Fire Orb | Aniimo Guide",
+  "video_script": "Sparki is a Fire Aniimo that evolves into Flamerion. Its trait, Blazing Flames, keeps twenty stacks of Fire Debuff on it at all times. Fire Orb is an explosive fireball you aim by holding the button, and it adds three more stacks. Trick Fire Ring adds four stacks and hits harder the farther away the target is. Sparki has ninety eight Regen but only sixty nine health, so keep your distance. Do you run Sparki? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:2",
+      "label": "Sparki Build"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Blazing Flames",
+      "sub": "20 Fire Debuff stacks"
+    },
+    {
+      "image": "steam:4126040:4",
+      "fact": "Fire Orb",
+      "sub": "Aimed fireball, 3 stacks"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Trick Fire Ring",
+      "sub": "4 stacks, hits far targets harder"
+    },
+    {
+      "image": "steam:4126040:6",
+      "fact": "Regen 98",
+      "sub": "HP only 69, stay back"
+    }
+  ],
+  "description": "Aniimo Sparki build: its Blazing Flames trait keeps 20 Fire Debuff stacks on it, Fire Orb adds 3 and Trick Fire Ring adds 4. Sparki evolves into Flamerion.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo Sparki",
+    "Sparki build",
+    "Flamerion",
+    "Fire Aniimo",
+    "Aniimo tips",
+    "Pawprint Studio"
+  ]
+}

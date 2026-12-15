@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-bolty-power-sustain-crit-build",
+  "slot": "aniimo",
+  "order": 313,
+  "headline": "Bolty Build",
+  "title": "Bolty Build | Power Sustain Crit Shield | Aniimo Guide",
+  "video_script": "Bolty is a Lightning Breaker with eighty seven Break that lives in the Blitzwood. Its trait, Power Sustain, rewards crits. After your skills land six critical hits, Bolty becomes Overcharged, gains a shield, and all its skills cost less energy for six seconds. Thunder Tail gives extra crit rate, so spam it, and High-Voltage Dash closes the gap. Bolty can evolve into Blazen. Do you like Bolty? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:2",
+      "label": "Bolty Build"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Power Sustain",
+      "sub": "6 crit hits, Overcharged"
+    },
+    {
+      "image": "steam:4126040:4",
+      "fact": "Shield + cheaper skills",
+      "sub": "Lasts 6 seconds"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Thunder Tail",
+      "sub": "Extra crit rate"
+    },
+    {
+      "image": "steam:4126040:6",
+      "fact": "Evolves to Blazen",
+      "sub": "Lightning Breaker"
+    }
+  ],
+  "description": "Aniimo Bolty build: Power Sustain turns six critical skill hits into an Overcharged state with a shield and cheaper skills. Bolty evolves into Blazen.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo Bolty",
+    "Bolty build",
+    "Blazen",
+    "Lightning Aniimo",
+    "Aniimo tips",
+    "Pawprint Studio"
+  ]
+}

@@ -14902,5 +14902,111 @@
   "palworld-guide-katress-ignis-blazing-black-magic-kindling-boost": {
     "spec": "scripts/specs/games/palguide_215_katress-ignis-blazing-black-magic-kindling-boost.json",
     "video": "F:\\AI AGENT\\run_anipal_20261214\\videos\\short-57aeb129.mp4"
+  },
+  "deal-steam-deal-3808690-35": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-3808690-35.json",
+    "video": "F:\\AI AGENT\\run_deals_20261215\\videos\\short-bdc33986.mp4",
+    "data": {
+      "id": "deal-steam-deal-3808690-35",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "Pathogenic 35% OFF on Steam | Now Rs 324 | Steam Deal Dec 15",
+      "video_script": "Today's Steam Midweek Deal is Pathogenic at 35 percent off, down from 499 rupees to just 324 rupees. You are a disease. Infect the human body as a lone pathogen in this cellular roguelike shooter. Collect organelles to evolve your parasite in a microscopic arms race against your host's immune system. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3808690/55509545c6dcd4ef2dad86427c64200a9f8fc938/header_alt_assets_2.jpg?t=1797267879",
+          "label": "Pathogenic"
+        },
+        {
+          "image": "steam:3808690:0",
+          "fact": "-35%  Rs 324",
+          "sub": "was Rs 499"
+        },
+        {
+          "image": "steam:3808690:1",
+          "fact": "Action + Indie + RPG",
+          "sub": "Aberrant Labs"
+        },
+        {
+          "image": "steam:3808690:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is Pathogenic at 35 percent off, down from 499 rupees to just 324 rupees.\nhttps://store.steampowered.com/app/3808690\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 15 2026, 05:34 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Pathogenic",
+        "Pathogenic sale",
+        "Pathogenic price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-3450310-20": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-3450310-20.json",
+    "video": "F:\\AI AGENT\\run_deals_20261215\\videos\\short-3b511007.mp4",
+    "data": {
+      "id": "deal-steam-deal-3450310-20",
+      "slot": "deals",
+      "badge": "STEAM MIDWEEK DEAL",
+      "headline": "Steam deal",
+      "title": "Europa Universalis V 20% OFF on Steam | Now Rs 3,031 | Steam Deal Dec 15",
+      "video_script": "Today's Steam Midweek Deal is Europa Universalis V at 20 percent off, down from 3,789 rupees to just 3,031 rupees. Use war, trade or diplomacy to satisfy your grandest ambitions and dominate five centuries of history in the newest version of Europa Universalis, Paradox Interactive's flagship historical grand strategy game. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3450310/354f37699b5d508e6586acede289dc16bc3da041/header_alt_assets_5.jpg?t=1797267688",
+          "label": "Europa Universalis V"
+        },
+        {
+          "image": "steam:3450310:0",
+          "fact": "-20%  Rs 3,031",
+          "sub": "was Rs 3,789"
+        },
+        {
+          "image": "steam:3450310:1",
+          "fact": "Strategy",
+          "sub": "Paradox Tinto"
+        },
+        {
+          "image": "steam:3450310:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Today's Steam Midweek Deal is Europa Universalis V at 20 percent off, down from 3,789 rupees to just 3,031 rupees.\nhttps://store.steampowered.com/app/3450310\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 15 2026, 05:34 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Europa Universalis V",
+        "Europa Universalis V sale",
+        "Europa Universalis V price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

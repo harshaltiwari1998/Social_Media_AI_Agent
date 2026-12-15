@@ -9110,5 +9110,48 @@
       "unique": false,
       "key": "Pierdon 5"
     }
+  },
+  "Omascul 5": {
+    "spec": "scripts/specs/palworld_omascul_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261215\\videos\\short-e373a617.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Omascul",
+      "caption": "5 ways to breed Omascul in Palworld 1.0: Skutlass + Frostplume, Nyafia + Braloha, Sekhmet + Leafan, Dupin + Smokie, Whalaska + Felbat.",
+      "video_script": "Here are five ways to breed Omascul in Palworld one point zero. Combo one: breed Skutlass with Frostplume on your Breeding Farm, then add a cake. Combo two: pair Nyafia and Braloha together, and you get the same egg. Combo three: Sekhmet plus Leafan works too, so use whichever Pals you have. Combo four: Dupin with Smokie is another easy option. Combo five: breed Whalaska with Felbat on your Breeding Farm, then add a cake. Every egg hatches into Omascul. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Skutlass",
+        "Frostplume"
+      ],
+      "combos": [
+        [
+          "Skutlass",
+          "Frostplume"
+        ],
+        [
+          "Nyafia",
+          "Braloha"
+        ],
+        [
+          "Sekhmet",
+          "Leafan"
+        ],
+        [
+          "Dupin",
+          "Smokie"
+        ],
+        [
+          "Whalaska",
+          "Felbat"
+        ]
+      ],
+      "child": "Omascul",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Omascul 5"
+    }
   }
 }

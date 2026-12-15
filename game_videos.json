@@ -15008,5 +15008,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-pawney-shadow-cut-weakening-slam-build": {
+    "spec": "scripts/specs/games/aniimo_307_aniimo-pawney-shadow-cut-weakening-slam-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261215\\videos\\short-ec3fe5cd.mp4"
+  },
+  "aniimo-ignitis-dark-soul-scythe-dance-build": {
+    "spec": "scripts/specs/games/aniimo_306_aniimo-ignitis-dark-soul-scythe-dance-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261215\\videos\\short-01e7aaa3.mp4"
+  },
+  "palworld-guide-amione-magical-twin-powers-watering-boost": {
+    "spec": "scripts/specs/games/palguide_214_amione-magical-twin-powers-watering-boost.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261215\\videos\\short-0b1afb2a.mp4"
   }
 }

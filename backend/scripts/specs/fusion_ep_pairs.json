@@ -1,0 +1,128 @@
+[
+ {
+  "id": "zekrom+groudon", "a": "zekrom", "b": "groudon", "A": "Zekrom", "B": "Groudon", "name": "Zekroudon",
+  "colors": [[60, 150, 255], [255, 90, 30]],
+  "note_a": "Zekrom is completely jet BLACK with dark grey details, red eyes and a black wing on each side - never white or grey.",
+  "note_b": "Groudon is red with black line markings, a grey-white belly and white spikes.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Zekrom (black) and Groudon (red). Body: Groudon's huge bulky hunched titan body with thick heavy legs and big clawed arms; its armour is jet black like Zekrom but keeps Groudon's RED armour plates with black line markings on the shoulders, arms, thighs and back, and Groudon's row of big WHITE spikes on the arms, back and tail; glowing orange magma cracks between the plates. Head: Zekrom's black dragon head with red eyes and its long black head crest, with Groudon's red jaw plates. Back: Zekrom's two big black wings. Tail: Zekrom's huge turbine-shaped tail glowing electric blue. ONE head with exactly two eyes, two arms, two legs, two wings and one tail.",
+  "land": "A volcanic wasteland at night under dark storm clouds, rivers of glowing lava, cracked black rock ground, blue lightning in the sky, embers in the air, epic cinematic photo, no creatures, no people, no text",
+  "parts": "wings and glowing blue turbine tail",
+  "stage_fx": "its tail glows electric blue and orange magma pulses in the cracks of its armour",
+  "land_fx": ["Lava glows and flows on the ground, smoke and embers drift past, blue lightning flashes far away in the dark sky.",
+              "Lava bubbles and glows brighter, embers rise, distant blue lightning flickers in the clouds."],
+  "lines": [
+   "What happens if Zekrom, the black thunder dragon, and Groudon, the titan said to have raised the continents, fuse into one?",
+   "When Zekrom and Groudon fuse together,",
+   "they become Zekroudon, a living volcano with a thunderstorm trapped inside its chest.",
+   "Its black armor is cracked with glowing magma, and its tail spins like a turbine to charge up lightning.",
+   "One step shakes the ground, and one roar splits the sky with thunder. Weather apps hate this one.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-zekrom+groudon"
+ },
+ {
+  "id": "kyogre+rayquaza", "a": "kyogre", "b": "rayquaza", "A": "Kyogre", "B": "Rayquaza", "name": "Kyoquaza",
+  "colors": [[40, 120, 255], [60, 220, 90]],
+  "note_a": "Kyogre is deep blue with glowing red line markings, a white belly and huge flat fins - no legs.",
+  "note_b": "Rayquaza is a very long green serpent dragon with yellow ring markings, black line patterns, small clawed arms and no legs.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Kyogre (blue) and Rayquaza (green). Body: Rayquaza's very long serpentine dragon body coiling in the air, but in Kyogre's deep blue colour with Kyogre's glowing red line markings and a white belly; Rayquaza's yellow ring markings along the body. Head: Rayquaza's dragon head with its long jaw fins and horn-like crests, in blue with Kyogre's red markings and yellow eyes. Kyogre's two huge flat fins on the upper body like wings, and Kyogre's big tail fins at the end of the tail. Rayquaza's two small clawed arms. ONE head with exactly two eyes, two small arms, no legs, one tail.",
+  "land": "A raging ocean at night under a huge black storm, giant waves, heavy rain, lightning in the clouds, epic cinematic photo, no creatures, no people, no text",
+  "parts": "fins and long tail",
+  "stage_fx": "the red lines on its body glow brighter and water mist swirls around it",
+  "land_fx": ["Giant waves roll and crash below it, rain pours, lightning flashes far away in the black clouds.",
+              "The storm grows, waves rise higher, rain and sea spray fly past, distant lightning flickers."],
+  "lines": [
+   "What happens if Kyogre, the giant said to have expanded the seas, and Rayquaza, the dragon that lives high in the ozone layer, fuse into one?",
+   "When Kyogre and Rayquaza fuse together,",
+   "they become Kyoquaza, a sky serpent that brings the ocean with it wherever it flies.",
+   "Its long blue body glows with Kyogre's red lines, and its giant fins cut through the storm like wings.",
+   "Where it flies, rain falls and the sea rises behind it. An umbrella will not help you here.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-kyogre+rayquaza"
+ },
+ {
+  "id": "mewtwo+darkrai", "a": "mewtwo", "b": "darkrai", "A": "Mewtwo", "B": "Darkrai", "name": "Mewkrai",
+  "colors": [[170, 90, 255], [40, 230, 255]],
+  "note_a": "Mewtwo is pale grey-white with a purple belly and a long purple tail, a tube from the back of its head to its neck.",
+  "note_b": "Darkrai is a black ghostly creature with a ragged black smoky cloak, a white smoke-like collar around its head and a red spike on its neck.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Mewtwo and Darkrai. Body: Mewtwo's tall slim humanoid body with its long purple tail, three-fingered hands and two legs, in pale grey with Mewtwo's purple belly; Darkrai's ragged black smoky cloak flowing from the shoulders and legs; Darkrai's red spike on the chest. Head: Mewtwo's feline head with the tube from the back of its head to its neck, surrounded by Darkrai's white flame-like smoke collar. ONE head with exactly two glowing blue eyes, two arms, two legs, one tail.",
+  "land": "A dark ruined city at night under a purple sky with a huge full moon, purple mist, broken buildings, floating debris, epic cinematic photo, no creatures, no people, no text",
+  "parts": "smoky black cloak and long purple tail",
+  "stage_fx": "a purple psychic glow pulses around its hands and black smoke drifts from its cloak",
+  "land_fx": ["Purple mist drifts through the ruined city, pieces of debris float in the air, the moon glows behind it.",
+              "Debris floats higher and slowly turns, purple light pulses in the mist, the moon glows."],
+  "lines": [
+   "What happens if Mewtwo, the Pokemon made from Mew's genes, and Darkrai, the master of nightmares, fuse into one?",
+   "When Mewtwo and Darkrai fuse together,",
+   "they become Mewkrai, a psychic phantom that can bend your mind and your dreams at the same time.",
+   "Its pale body is wrapped in Darkrai's black smoky cloak, and its glowing eyes shine through a white mane of shadow.",
+   "When it raises its hand, a whole city falls into a deep sleep. Good luck finishing your homework.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-mewtwo+darkrai"
+ },
+ {
+  "id": "lugia+kyogre", "a": "lugia", "b": "kyogre", "A": "Lugia", "B": "Kyogre", "name": "Lugiogre",
+  "colors": [[230, 240, 255], [40, 120, 255]],
+  "note_a": "Lugia is silver-white with blue-grey plates on its back and eyes, big hand-like wings and a long tail.",
+  "note_b": "Kyogre is deep blue with glowing red line markings, a white belly and huge flat fins - no legs.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Lugia and Kyogre. Body: Lugia's big bird-like body with its long neck, two big hand-like wings and long tail, coloured in Kyogre's deep blue with a white belly and Kyogre's glowing red line markings along the wings and body; Kyogre's big flat fin shapes at the wing tips and tail end. Head: Lugia's head with its pointed snout and the plates around its eyes, in blue with red markings. ONE head with exactly two eyes, two wings, two legs, one tail.",
+  "land": "A deep underwater sea cave lit by blue light rays from above, glowing coral, bubbles, epic cinematic photo, no creatures, no people, no text",
+  "parts": "two wings and long tail",
+  "stage_fx": "the red lines on its wings glow and water mist swirls around it",
+  "land_fx": ["Blue light rays shift slowly from above, bubbles rise past it, the coral glows softly.",
+              "Bubbles rise faster, the light rays shimmer brighter, small fish swim far behind it."],
+  "lines": [
+   "What happens if Lugia, the guardian of the seas, and Kyogre, the giant said to have expanded the seas, fuse into one?",
+   "When Lugia and Kyogre fuse together,",
+   "they become Lugiogre, the king of the deep ocean.",
+   "Its silver wings turned deep blue, and glowing red lines run along them like rivers of energy.",
+   "One beat of its wings can stir up a whirlpool big enough to swallow an island. Swimming lessons recommended.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-lugia+kyogre"
+ },
+ {
+  "id": "reshiram+ho-oh", "a": "reshiram", "b": "ho-oh", "A": "Reshiram", "B": "Ho-Oh", "name": "Reshi-Oh",
+  "colors": [[255, 255, 255], [255, 150, 30]],
+  "note_a": "Reshiram is pure white and fluffy with blue eyes, big white feathered wings and a round turbine-like tail.",
+  "note_b": "Ho-Oh is a big phoenix bird with red, gold and green rainbow feathers, a golden head crest and two legs.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Reshiram and Ho-Oh. Body: Reshiram's white fluffy dragon body with two legs and its round turbine-like tail, with Ho-Oh's red, gold and green rainbow feathers on the two big wings, the tail end and the chest. Head: Reshiram's dragon head with its long white mane, Ho-Oh's golden crest on top and blue eyes. ONE head with exactly two eyes, two wings, two arms, two legs, one tail.",
+  "land": "A sky above golden clouds at sunrise, rays of sunlight, a faint rainbow, epic cinematic photo, no creatures, no people, no text",
+  "parts": "rainbow wings and round tail",
+  "stage_fx": "its tail glows with white fire and rainbow sparks rise from its wings",
+  "land_fx": ["Golden clouds drift below it, sun rays shift, warm sparks float in the air.",
+              "The clouds glow brighter, a faint rainbow shimmers behind it, sparks drift past."],
+  "lines": [
+   "What happens if Reshiram, the white dragon of truth, and Ho-Oh, the rainbow Pokemon, fuse into one?",
+   "When Reshiram and Ho-Oh fuse together,",
+   "they become Reshi-Oh, a sacred phoenix dragon wrapped in white fire.",
+   "Its snow-white body carries Ho-Oh's rainbow feathers, and its tail burns with a holy white flame.",
+   "When it flies at sunrise, the whole sky turns to gold. Sunglasses are strongly advised.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-reshiram+ho-oh"
+ },
+ {
+  "id": "zacian+lucario", "a": "zacian", "b": "lucario", "A": "Zacian", "B": "Lucario", "name": "Zacario",
+  "colors": [[80, 170, 255], [60, 110, 255]],
+  "note_a": "Zacian is a blue wolf with a red mane-like collar and golden eyes, standing on four legs.",
+  "note_b": "Lucario is blue and black with a cream chest, two black appendages hanging from the back of its head, a spike on each paw and one on the chest, standing on two legs.",
+  "fuse": "ONE single new legendary creature that is a 50/50 fusion of Zacian and Lucario. Body: Zacian's four-legged blue wolf body with its red mane, Lucario's cream chest fur and black paws with a white spike on each front paw and one on the chest. Head: Zacian's wolf head with golden eyes and Lucario's two black appendages hanging from the back of the head. ONE head with exactly two eyes, four legs, one tail.",
+  "land": "An ancient ruined stone temple in a misty forest at dusk, broken pillars, blue light beams, epic cinematic photo, no creatures, no people, no text",
+  "parts": "red mane and the appendages on its head",
+  "stage_fx": "a blue aura burns around its paws and the spikes on its paws glow",
+  "land_fx": ["Mist drifts between the broken pillars, blue light beams shift, leaves float down.",
+              "The blue aura around it grows, mist swirls, leaves blow past in the wind."],
+  "lines": [
+   "What happens if Zacian, the legendary hero wolf, and Lucario, the Pokemon that can sense aura, fuse into one?",
+   "When Zacian and Lucario fuse together,",
+   "they become Zacario, a warrior wolf that can feel every move before it happens.",
+   "Its blue fur is lined with Lucario's black aura markings, and the spikes on its paws glow with power.",
+   "It can sense an enemy from miles away, so hide and seek is not an option.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-zacian+lucario"
+ }
+]

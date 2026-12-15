@@ -423,7 +423,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
-  `gameplay_out/_review_holds.json` stays off (`review_blocked`). They are NOT in `gta6_hourly.SHORTS` - `gta6_relogo.py`
+  `gameplay_out/_review_holds.json` stays off (`review_blocked`). The numbered `ask` clips were split the same day (owner "haan" to Claude's advice): violence without blood
+  (stun gun, car jacking, NPC on the ground - 20 clips) moved to `_cleared` and post; suggestive framing / sex-joke subtitles
+  (15 keys) moved to `hold` for good (the 16 Nov strike is active until ~mid-Feb 2027). Plain outfit walking shots (`_outfit`) post. They are NOT in `gta6_hourly.SHORTS` - `gta6_relogo.py`
   reads that list and would re-render them from (deleted) recordings without the blur.
   **Blur instead of cut** (owner 2026-12-14 on that cut list: "in sabko blurr kar do"): a plan's `"blur": [{start, end, mode, why}]`
   ranges are blurred, not cut - `scripts/gameplay_blur.py` writes a blurred 1080p60 patch per range
@@ -936,6 +938,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 - 2026-12-15 - Pokemon fusion shorts in the reference "Ep" style (`.cache/fusion_ep.py`); Zekroudon sample approved by the owner as a style.
 - 2026-12-15 - Fusion Daily task builds the Ep style (`fusion_ep.py daily`, `specs/fusion_ep_pairs.json`, art check before Wan); Zekroudon approved for Instagram + gaming Facebook (#146); 3-fusion long mode.
 - 2026-12-15 - GTA 6 days 8-21 go on the posting queue after the older plans (owner approved; `hold` / `ask` clips stay off).
+- 2026-12-15 - GTA 6 `ask` clips split: 20 no-blood violence clips cleared to post, 15 suggestive / sex-subtitle clips held for good.
 - 2026-12-15 - Gameplay blur only covers the person / body / blood (`"region"` mode, OWLv2 boxes) instead of the whole frame; GTA 6 day 21 re-rendered with it. Frigibax evolution: a frame cache left empty by a crash is made again (`fal_video._clip_frames`). the owner's facecam stays sharp inside a blur; 43 NudeNet-held GTA 6 clips (false alarms) cleared (day 7 short 24 + long 4 stay held: strip-club map tooltip); days 8-17 subtitle flags read (slur / crude-line shorts + longs held in `_review_holds.json`).
 - 2026-12-15 - Gameplay cut plans can BLUR ranges instead of cutting them (`gameplay_blur.py`, plan `"blur"`, CLIP rear-shot scan `_tools/clip_scan.py`); GTA 6 day 21 replanned with blur (153 shorts + 8 long), rendering.
 - 2026-12-14 - GTA 6 day 21 planned (`gta6_day21a` / `day21b`: 157 shorts + 8 long), rendering, not posted; Rolycoly + Coalossal animated locally.

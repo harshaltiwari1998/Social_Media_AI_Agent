@@ -416,7 +416,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   CPU resize took ~3 s a frame, so frames are padded + resized on the GPU) on the 2 fps `_frames`, cached in
   `<plan>/check/owl.json`. Suggestive ranges blur the chest-to-thigh band of every close person (box >= 22 % of the frame high,
   head and feet stay visible), swimwear ranges (pool / bikini / underwear) every person whole however small, gore ranges dead
-  bodies / blood pools / carcasses; the owner's facecam is skipped; boxes held 0.75 s. `_tools/blurlist.py` gives every range
+  bodies / blood pools / carcasses; the owner's facecam is skipped, and where a blur still reaches the corner (and in `full`
+  mode) the owner's cut-out is pasted back sharp (`_cam_mask`: u2net_human_seg per saved frame, cached in
+  `<plan>/check/facecam/`); boxes held 0.75 s. `_tools/blurlist.py` gives every range
   `region` except `FULL_WORDS` (drug lab, smoke shop decor, strip-club stage / entrance - the place itself is the problem).
   NudeNet boxes ("boxes" mode) found nothing on clothed crouched rear shots. Extra rear shots come from `gameplay_out/_tools/clip_scan.py` (zero-shot CLIP ViT-L/14 on the 2 fps
   `_frames`, HF cache on F:) + `_tools/blurlist.py` (CLIP "rear" >= 0.45, 2-3 s each, may sit inside shorts); `clipsheet.py
@@ -911,7 +913,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
-- 2026-12-15 - Gameplay blur only covers the person / body / blood (`"region"` mode, OWLv2 boxes) instead of the whole frame; GTA 6 day 21 re-rendered with it. Frigibax evolution: a frame cache left empty by a crash is made again (`fal_video._clip_frames`). 31 NudeNet-held GTA 6 clips (false alarms) cleared; days 8-17 subtitle flags read (slur / crude-line shorts + longs held in `_review_holds.json`).
+- 2026-12-15 - Gameplay blur only covers the person / body / blood (`"region"` mode, OWLv2 boxes) instead of the whole frame; GTA 6 day 21 re-rendered with it. Frigibax evolution: a frame cache left empty by a crash is made again (`fal_video._clip_frames`). the owner's facecam stays sharp inside a blur; 43 NudeNet-held GTA 6 clips (false alarms) cleared (day 7 short 24 + long 4 stay held: strip-club map tooltip); days 8-17 subtitle flags read (slur / crude-line shorts + longs held in `_review_holds.json`).
 - 2026-12-15 - Gameplay cut plans can BLUR ranges instead of cutting them (`gameplay_blur.py`, plan `"blur"`, CLIP rear-shot scan `_tools/clip_scan.py`); GTA 6 day 21 replanned with blur (153 shorts + 8 long), rendering.
 - 2026-12-14 - GTA 6 day 21 planned (`gta6_day21a` / `day21b`: 157 shorts + 8 long), rendering, not posted; Rolycoly + Coalossal animated locally.
 - 2026-12-14 - Evolution shorts back to the November style the owner liked (Charizard / Tyranitar): Wan stages with type effects around a still Pokemon, swapping-silhouette evolutions, guard report-only.

@@ -9,7 +9,9 @@ A plan's `"blur": [{"start", "end", "mode", "why"}]` lists source ranges. For ea
                  frames. Suggestive ranges (rear / chest / swimwear / bed words in "why") blur the body of every CLOSE
                  person (box >= 22 % of the frame high): the band from 15 % to 85 % of the box, the whole box when the
                  person lies down; swimwear ranges (pool / bikini / underwear) blur every person whole, however small. Gore ranges (blood / body / carcass) blur dead bodies, blood pools and carcasses.
-                 Boxes on the owner's facecam (bottom right) are skipped; each box is held 0.75 s around its frame and
+                 Boxes on the owner's facecam (bottom right) are skipped, and where a blur still reaches the corner (and
+                 in "full" mode) the owner's cut-out is pasted back sharp (u2net_human_seg mask per saved frame,
+                 `_cam_mask`, cached in <plan>/check/facecam/); each box is held 0.75 s around its frame and
                  padded, so the 60 fps video between the samples stays covered. Detections cached in
                  <plan>/check/owl.json (frame number -> boxes).
   mode "boxes" - only the body parts NudeNet finds (covered or exposed breasts / buttocks / genitalia, score >= 0.2) on the
@@ -38,7 +40,9 @@ BODY_WORDS = ("rear", "crouch", "bent", "climb", "chest", "bandeau", "low-cut", 
 SWIM_WORDS = ("pool", "bikini", "swim", "underwear")
 GORE_WORDS = ("blood", "body", "bodies", "carcass")
 FACECAM = (0.655, 0.68, 0.865, 1.0)  # x0, y0, x1, y1 as parts of the frame
+CAM_CROP = (0.64, 0.64, 0.88, 1.0)  # where the owner's cut-out may reach (head above FACECAM)
 _owl = None
+_seg = None
 VENC = ["-c:v", "h264_nvenc", "-preset", "p5", "-rc", "vbr", "-cq", "18", "-b:v", "0", "-maxrate", "40M",
         "-pix_fmt", "yuv420p", "-g", "30"]
 
@@ -123,6 +127,54 @@ def _owl_detect(plan: dict, nums: list[int]) -> dict:
     return done
 
 
+def _cam_mask(plan: dict, n: int) -> np.ndarray | None:
+    """Mask (H x W bool, 1080p) of the owner's facecam cut-out on saved frame n: u2net_human_seg on the corner, only the
+    piece that touches the bottom edge (the owner, not a game character), shrunk 8 px so no game pixels come back.
+    Cached as <plan>/check/facecam/fNNNNN.png."""
+    global _seg
+    import cv2
+    cache = OUT / plan["name"] / "check" / "facecam" / f"f{n:05d}.png"
+    x0, y0, x1, y1 = int(CAM_CROP[0] * W), int(CAM_CROP[1] * H), int(CAM_CROP[2] * W), int(CAM_CROP[3] * H)
+    if cache.exists():
+        m = cv2.imread(str(cache), cv2.IMREAD_GRAYSCALE)
+    else:
+        src = OUT / plan["name"] / "_frames" / f"f{n:05d}.jpg"
+        if not src.exists():
+            return None
+        import os
+        os.environ.setdefault("U2NET_HOME", str(Path(__file__).resolve().parents[1] / ".cache" / "u2net"))
+        from PIL import Image
+        from rembg import new_session, remove
+        if _seg is None:
+            _seg = new_session("u2net_human_seg")
+        im = Image.open(src).convert("RGB").resize((W, H), Image.BICUBIC).crop((x0, y0, x1, y1))
+        a = (np.array(remove(im, session=_seg, only_mask=True)) >= 128).astype(np.uint8)
+        k, lab, st, _ = cv2.connectedComponentsWithStats(a, 8)
+        keep = [i for i in range(1, k) if st[i, cv2.CC_STAT_TOP] + st[i, cv2.CC_STAT_HEIGHT] >= a.shape[0] - 2]
+        keep = max(keep, key=lambda i: st[i, cv2.CC_STAT_AREA]) if keep else None
+        m = ((lab == keep) * 255).astype(np.uint8) if keep is not None else np.zeros_like(a)
+        m = cv2.erode(m, np.ones((17, 17), np.uint8))
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cv2.imwrite(str(cache), m)
+    full = np.zeros((H, W), bool)
+    full[y0:y1, x0:x1] = m[: y1 - y0, : x1 - x0] > 127
+    return full
+
+
+def _hits_cam(box) -> bool:
+    x0, y0, x1, y1 = box
+    return x1 > CAM_CROP[0] * W and x0 < CAM_CROP[2] * W and y1 > CAM_CROP[1] * H
+
+
+def touches_cam(plan: dict, b: dict) -> bool:
+    """True when a blur range can reach the facecam (then its patch keeps the owner unblurred)."""
+    if b["mode"] == "full":
+        return True
+    boxes = _boxes(plan, b["start"], b["end"]) if b["mode"] == "boxes" else region_boxes(plan, b["start"], b["end"],
+                                                                                         b.get("why", ""))
+    return any(_hits_cam(bx) for _, bx in boxes)
+
+
 def _on_facecam(x0, y0, x1, y1) -> bool:
     fx0, fy0, fx1, fy1 = FACECAM
     iw, ih = max(0, min(x1, fx1) - max(x0, fx0)), max(0, min(y1, fy1) - max(y0, fy0))
@@ -174,14 +226,16 @@ def _make_one(plan: dict, b: dict, out: Path) -> None:
                            stdout=subprocess.PIPE)
     enc = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
                             "-r", str(FPS), "-i", "-", *VENC, str(tmp)], stdin=subprocess.PIPE)
-    size, k, hit = W * H * 3, 0, 0
+    size, k, hit, masks = W * H * 3, 0, 0, {}
     while True:
         buf = dec.stdout.read(size)
         if len(buf) < size:
             break
         img = np.frombuffer(buf, np.uint8).reshape(H, W, 3).copy()
         t = start + k / FPS
+        orig, cam = None, mode == "full"
         if mode == "full":
+            orig = img.copy()
             img = _soft(img)
         else:
             near = [bx for h2 in range(int((t - HOLD) * 2), int((t + HOLD) * 2) + 2) for bt, bx in by_half.get(h2, [])
@@ -189,8 +243,16 @@ def _make_one(plan: dict, b: dict, out: Path) -> None:
             for x0, y0, x1, y1 in near:
                 x0, y0, x1, y1 = int(x0), int(y0), int(x1), int(y1)
                 if x1 - x0 > 4 and y1 - y0 > 4:
+                    if orig is None and _hits_cam((x0, y0, x1, y1)):
+                        orig, cam = img.copy(), True
                     img[y0:y1, x0:x1] = _soft(img[y0:y1, x0:x1])
                     hit += 1
+        if cam:  # the owner's facecam stays sharp (owner 2026-12-15: blur only that part)
+            n = int(round(t * 2)) + 1
+            if n not in masks:
+                masks[n] = _cam_mask(plan, n)
+            if masks[n] is not None:
+                img[masks[n]] = orig[masks[n]]
         enc.stdin.write(img.tobytes())
         k += 1
     enc.stdin.close()

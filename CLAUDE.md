@@ -232,6 +232,14 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   the Qwen art; one-off fusions on request still work. Since 2026-12-10 one Infinite-Fusion-style fusion a day goes to the review page from the
   laptop task "Pokemon Fusion Daily (review)" (`.cache/fusion_daily.py`), not from `pokemon_daily.py`. Older-style clips in a pair's cache are thrown away
   (style-2/3 fused art is kept; shared `fusion-<a>+<b>` record).
+- **Fusion "Ep" style** (owner 2026-12-15 dropped a reference reel - Imaginations Untold "Pokemon Fusion Ep 31" - and said
+  "waise hi bana ke dikhao"; sample Zekrom + Groudon = Zekroudon: "mast he bhai"): `.cache/fusion_ep.py art` draws a white
+  circular studio stage, a themed landscape, both parents as 3D renders of the official art (per-parent colour notes - the
+  first Zekrom came out white) and the fusion (Qwen-2.1 Space), then the art sheet is checked; `video` = owner voice, Wan
+  ZeroGPU clips (parents on the stage, fusion on the stage, fusion in the landscape x2), a local energy tornado + white flash,
+  "POKEMON FUSION" header, yellow karaoke captions, NCS bed. Run folder `F:/AI AGENT/run_fusion/ep/<pair>/`, notes in
+  `references/pokemon_fusion_ep31/notes.md`. Wan prompts keep the creature still ("roars with its mouth open" + "lightning
+  crashes around it" redrew its face and dropped the wings and tail). Not posted yet.
 - Pokemon fusion art since 2026-11-09 (owner: "ek ke upar ek mat karo, bilkul fused lagna chahiye"): text-only
   `fal-ai/qwen-image` through HF credits - NO parent pictures (with them the edit models pasted one Pokemon's parts on
   the other; Sceptile + Salamence came out as two creatures). Prompt = seamless 50/50 blend + the pair's `fuse` text,
@@ -918,6 +926,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-15 - Pokemon fusion shorts in the reference "Ep" style (`.cache/fusion_ep.py`); Zekroudon sample approved by the owner as a style.
 - 2026-12-15 - GTA 6 days 8-21 go on the posting queue after the older plans (owner approved; `hold` / `ask` clips stay off).
 - 2026-12-15 - Gameplay blur only covers the person / body / blood (`"region"` mode, OWLv2 boxes) instead of the whole frame; GTA 6 day 21 re-rendered with it. Frigibax evolution: a frame cache left empty by a crash is made again (`fal_video._clip_frames`). the owner's facecam stays sharp inside a blur; 43 NudeNet-held GTA 6 clips (false alarms) cleared (day 7 short 24 + long 4 stay held: strip-club map tooltip); days 8-17 subtitle flags read (slur / crude-line shorts + longs held in `_review_holds.json`).
 - 2026-12-15 - Gameplay cut plans can BLUR ranges instead of cutting them (`gameplay_blur.py`, plan `"blur"`, CLIP rear-shot scan `_tools/clip_scan.py`); GTA 6 day 21 replanned with blur (153 shorts + 8 long), rendering.

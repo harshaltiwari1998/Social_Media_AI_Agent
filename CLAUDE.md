@@ -247,6 +247,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   looked at `art_sheet.jpg`), puts it in `run_fusion/review_queue.json` + `review_cloud.py push`, then draws the NEXT pair's
   art and stops - so a pair never animates before its art is checked. `fusion_ep.py long a+b,c+d,e+f` joins three built
   pairs into one video (hook over the parents' teasers, each fusion's lines + clips, one CTA).
+  Cutouts: `fusion_daily.cutout` fills every enclosed hole, so Kyoquaza's coiled body and Kyogre's fins kept a solid white
+  patch (2026-12-16); `fusion_ep.open_holes` re-opens big parts of the exact flat background colour with no shading (std < 3)
+  - rembg itself had filled the coil, so its verdict is not used. A white belly / fin tip stays.
 - Pokemon fusion art since 2026-11-09 (owner: "ek ke upar ek mat karo, bilkul fused lagna chahiye"): text-only
   `fal-ai/qwen-image` through HF credits - NO parent pictures (with them the edit models pasted one Pokemon's parts on
   the other; Sceptile + Salamence came out as two creatures). Prompt = seamless 50/50 blend + the pair's `fuse` text,
@@ -935,6 +938,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-16 - Disk cleanup (owner "yes"): every GTA 6 `_work` video piece, `_old*` / `_v1` folder, the Part 11 download and the race source deleted (~158 GB, F: 54 -> 212 GB free); Kyoquaza fusion art approved after `open_holes` cutout fix.
 - 2026-12-15 - Pokemon fusion shorts in the reference "Ep" style (`.cache/fusion_ep.py`); Zekroudon sample approved by the owner as a style.
 - 2026-12-15 - Fusion Daily task builds the Ep style (`fusion_ep.py daily`, `specs/fusion_ep_pairs.json`, art check before Wan); Zekroudon approved for Instagram + gaming Facebook (#146); 3-fusion long mode.
 - 2026-12-15 - GTA 6 days 8-21 go on the posting queue after the older plans (owner approved; `hold` / `ask` clips stay off).

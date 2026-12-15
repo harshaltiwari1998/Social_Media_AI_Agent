@@ -38,6 +38,33 @@ RAW = "https://raw.githubusercontent.com/harshaltiwari1998/Social_Media_AI_Agent
 STEP = 300 * 1024 * 1024
 PLANS = ROOT / "scripts" / "specs" / "gameplay"
 STORY_FIRST = [("gta6_launch", range(1, 42)), ("gta6_day2", range(1, 21))]
+# GTA 6 days 8-21 (owner 2026-12-15: "nudity nahi he to jane do" - every recording sheet, strict-scan hit and clip strip
+# was checked), queued after the older plans. NOT in gta6_hourly.SHORTS: gta6_relogo.py reads that list and would
+# re-render these from their recordings (most are deleted, and it would drop the blur patches) - they already carry the
+# official logo. Clips listed under "hold" or "ask" in gameplay_out/_review_holds.json never go on the queue.
+LATER = ["gta6_day8", "gta6_day8b", "gta6_day9", "gta6_day10", "gta6_day11", "gta6_day12", "gta6_day13", "gta6_day14",
+         "gta6_day15", "gta6_day16", "gta6_day17", "gta6_day18", "gta6_day19", "gta6_day20", "gta6_day21a",
+         "gta6_day21b"]
+
+
+def later_shorts() -> list[tuple[str, range]]:
+    return [(name, range(1, len(json.loads((PLANS / f"{name}.json").read_text(encoding="utf-8"))["shorts"]) + 1))
+            for name in LATER]
+
+
+def review_blocked(name: str, kind: str, k: int) -> bool:
+    """True when a clip (kind "short" / "long", number k) is under "hold" or "ask" in _review_holds.json; keys are
+    "short_05", "short_11..16", "long_2" or a bare short number."""
+    import re
+    f = REPO.parent / "gameplay_out" / "_review_holds.json"
+    holds = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    entry = holds.get(name, {})
+    for sec in ("hold", "ask"):
+        for key in entry.get(sec, {}) if isinstance(entry, dict) else {}:
+            m = re.fullmatch(r"(?:(short|long)_)?(\d+)(?:\.\.(\d+))?", key)
+            if m and (m[1] or "short") == kind and int(m[2]) <= k <= int(m[3] or m[2]):
+                return True
+    return False
 # owner 2026-11-27: "1 short every 2 hours and 1 long every 5 hours" (was 10 shorts + 1 mission every 4 h, 25-26 Nov)
 PER_4H = 1  # shorts per batch
 GAP_H = 2  # hours between two short batches (counted from the last short of the batch)
@@ -73,7 +100,7 @@ def push(n: int, if_low: int | None = None) -> None:
 
     src = (ROOT / ".cache" / "gta6_hourly.py").read_text(encoding="utf-8")
     shorts = eval(src.split("SHORTS = ", 1)[1].split("\nLONG_PLANS", 1)[0])  # noqa: S307 - our own file, same order
-    shorts = STORY_FIRST + shorts  # YouTube in story order: the launch stream and day 2 first (like YT_ORDER)
+    shorts = STORY_FIRST + shorts + later_shorts()  # YouTube in story order: launch + day 2 first (like YT_ORDER)
     rank = {f"gameplay:{name}:short{k:02d}": i for i, (name, k) in
             enumerate((name, k) for name, nums in shorts for k in nums)}
     held = json.loads((run / "hourly_held.json").read_text()) if (run / "hourly_held.json").exists() else []
@@ -147,6 +174,8 @@ def push(n: int, if_low: int | None = None) -> None:
             if f"{k:02d}" not in with_logo and not gc.has_official_logo(video):
                 continue
             if tid in held and tid not in cleared:
+                continue
+            if review_blocked(name, "short", k):
                 continue
             if tid not in cleared and safety.scan_video(video):
                 print(f"{tid}: NudeNet hit - left out", flush=True)
@@ -289,11 +318,11 @@ def push_long(n: int, if_low: int) -> None:
     ms = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else {"replaces": [], "missions": []}
     cands = [(m["tid"], Path(m["file"]), Path(m["thumb"]), m["title"], m["text"], m["tags"], f"ch1_mission{m['n']:02d}")
              for m in ms["missions"]]
-    for name in LONG_ORDER:
+    for name in LONG_ORDER + LATER:
         plan = json.loads((PLANS / f"{name}.json").read_text(encoding="utf-8"))
         for k, lv in enumerate(plan.get("longs", []), 1):
             tid = f"gameplay:{name}:long{k:02d}"
-            if tid in ms["replaces"]:
+            if tid in ms["replaces"] or review_blocked(name, "long", k):
                 continue
             title, text = _long_text(plan, k, lv, out / name)
             cands.append((tid, out / name / f"long_{k}.mp4", out / name / f"long_{k}_thumb.jpg", title, text,

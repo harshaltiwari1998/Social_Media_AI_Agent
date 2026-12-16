@@ -15149,5 +15149,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-bolty-power-sustain-crit-build": {
+    "spec": "scripts/specs/games/aniimo_313_aniimo-bolty-power-sustain-crit-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261216\\videos\\short-3b9954c1.mp4"
+  },
+  "aniimo-flutternym-wind-of-rejuvenation-healer": {
+    "spec": "scripts/specs/games/aniimo_312_aniimo-flutternym-wind-of-rejuvenation-healer.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261216\\videos\\short-cdc9fc99.mp4"
+  },
+  "palworld-guide-chillet-cooling-ice-dragon-mount": {
+    "spec": "scripts/specs/games/palguide_217_palworld-guide-chillet-cooling-ice-dragon-mount.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261216\\videos\\short-5b045012.mp4"
   }
 }

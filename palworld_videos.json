@@ -9153,5 +9153,48 @@
       "unique": false,
       "key": "Omascul 5"
     }
+  },
+  "Palumba 5": {
+    "spec": "scripts/specs/palworld_palumba_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261216\\videos\\short-9bb961a5.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Palumba",
+      "caption": "5 ways to breed Palumba in Palworld 1.0: Moldron + Tarantriss, Reptyro + Skutlass, Wumpo + Vanwyrm, Prunelia + Relaxaurus, Dualith + Foxcicle.",
+      "video_script": "Here are five ways to breed Palumba in Palworld one point zero. Combo one: breed Moldron with Tarantriss on your Breeding Farm, then add a cake. Combo two: pair Reptyro and Skutlass together, and you get the same egg. Combo three: Wumpo plus Vanwyrm works too, so use whichever Pals you have. Combo four: Prunelia with Relaxaurus is another easy option. Combo five: breed Dualith with Foxcicle on your Breeding Farm, then add a cake. Every egg hatches into Palumba. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Moldron",
+        "Tarantriss"
+      ],
+      "combos": [
+        [
+          "Moldron",
+          "Tarantriss"
+        ],
+        [
+          "Reptyro",
+          "Skutlass"
+        ],
+        [
+          "Wumpo",
+          "Vanwyrm"
+        ],
+        [
+          "Prunelia",
+          "Relaxaurus"
+        ],
+        [
+          "Dualith",
+          "Foxcicle"
+        ]
+      ],
+      "child": "Palumba",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Palumba 5"
+    }
   }
 }

@@ -563,13 +563,13 @@
    "title": "Escape in the Bison"
   },
   {
-   "start": 9596,
-   "dur": 60,
+   "start": 9610,
+   "dur": 53,
    "title": "Orange Coupe Run"
   },
   {
-   "start": 9656,
-   "dur": 60,
+   "start": 9663,
+   "dur": 53,
    "title": "Coupe to Leonida Auto Works"
   },
   {
@@ -967,7 +967,12 @@
     },
     {
      "start": 9596,
-     "dur": 120,
+     "dur": 6,
+     "label": "Leonida Auto Works"
+    },
+    {
+     "start": 9610,
+     "dur": 106,
      "label": "Leonida Auto Works"
     },
     {
@@ -1330,6 +1335,11 @@
    "why": "white glare"
   },
   {
+   "start": 9602,
+   "end": 9610,
+   "why": "map + blank (strip check)"
+  },
+  {
    "start": 9716,
    "end": 9776,
    "why": "garage sell menu, maps"
@@ -1483,10 +1493,10 @@
    "why": "crouched / bent-over / close rear shot on the beach and the boardwalk; crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
-   "start": 6726.5,
-   "end": 6728.5,
+   "start": 6712,
+   "end": 6734,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
    "start": 7030,
@@ -1496,33 +1506,27 @@
   },
   {
    "start": 7407,
-   "end": 7413.5,
+   "end": 7430,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check)"
   },
   {
-   "start": 7462.5,
-   "end": 7465.0,
+   "start": 7455,
+   "end": 7478,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 7473.5,
-   "end": 7475.5,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
    "start": 7506,
-   "end": 7510.0,
+   "end": 7516,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check)"
   },
   {
-   "start": 7590,
+   "start": 7576,
    "end": 7616,
    "mode": "region",
-   "why": "crouched / bent-over / close rear shot; crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / close rear shot; crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
    "start": 7666,
@@ -1537,28 +1541,10 @@
    "why": "crouched / bent-over / close rear shot in the villa garden; crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
-   "start": 8112.5,
-   "end": 8115.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8123.0,
-   "end": 8125.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8128.5,
-   "end": 8130.5,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8133.0,
+   "start": 8104,
    "end": 8136,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
    "start": 8158.0,
@@ -1567,10 +1553,10 @@
    "why": "crouched / bent-over / climbing rear shot (CLIP)"
   },
   {
-   "start": 8183.5,
-   "end": 8185.5,
+   "start": 8176,
+   "end": 8196,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check)"
   },
   {
    "start": 8300,
@@ -1586,63 +1572,21 @@
   },
   {
    "start": 8736,
-   "end": 8830,
+   "end": 8877,
    "mode": "region",
-   "why": "crouched / bent-over / close rear shot, blood in the pawn shop; crouched / bent-over / climbing rear shot (CLIP)"
+   "why": "crouched / bent-over / close rear shot, blood in the pawn shop; crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / close rear shot, bodies / blood in the Guardia hideout"
   },
   {
-   "start": 8831.0,
-   "end": 8833.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8838.5,
-   "end": 8840.5,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8844.0,
-   "end": 8849.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8900.5,
-   "end": 8902.5,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8906.5,
-   "end": 8912.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8915.0,
-   "end": 8919.5,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8922.5,
-   "end": 8928.0,
-   "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP)"
-  },
-  {
-   "start": 8933.0,
+   "start": 8881,
    "end": 9069,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP); crouched / bent-over / close rear shot, bodies / blood in the Guardia hideout"
+   "why": "crouched / bent-over / close rear shot, blood in the pawn shop; crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / close rear shot, bodies / blood in the Guardia hideout"
   },
   {
    "start": 9075,
    "end": 9206,
    "mode": "region",
-   "why": "crouched / bent-over / climbing rear shot (CLIP); crouched / bent-over / close rear shot, bodies / blood in the Guardia hideout"
+   "why": "crouched / bent-over / close rear shot, blood in the pawn shop; crouched / bent-over / climbing rear shot (CLIP); Lucia close in leopard shorts / short shorts (strip check); crouched / bent-over / close rear shot, bodies / blood in the Guardia hideout"
   },
   {
    "start": 9216,
@@ -1661,6 +1605,18 @@
    "end": 9586,
    "mode": "region",
    "why": "crouched / bent-over / climbing rear shot (CLIP); bodies / blood"
+  },
+  {
+   "start": 9610,
+   "end": 9632,
+   "mode": "region",
+   "why": "Lucia close in leopard shorts / short shorts (strip check)"
+  },
+  {
+   "start": 9712,
+   "end": 9716,
+   "mode": "region",
+   "why": "Lucia close in leopard shorts / short shorts (strip check)"
   },
   {
    "start": 9896,

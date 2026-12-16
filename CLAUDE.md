@@ -431,6 +431,10 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   the bikers' fryer threat, an addict knifed in a blood pool, sexual / anti-gay / "kill yourself" / drug lines
   (`SOUND_CUTS`); the plan now trims a short around a sound cut instead of holding it and splits long segments around
   every cut by itself (`minus`). Lucia's bandeau / leopard-shorts stretches and the bodies are region-blurred. Not posted.
+  The strip check of the first render found close shots of Lucia WALKING / STANDING in leopard shorts that had no blur (the
+  CLIP rear scan only catches crouched / bent-over shots): they are now `SHORT_BLUR` region ranges in `make_plan.py` (shorts
+  may sit in them), and 12 shorts + longs 7-9 were re-rendered (old files in `gta6_day22/_old_lucia/`). Strip-check every
+  stretch where she walks close to the camera, not only the CLIP hits.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -946,7 +950,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
-- 2026-12-16 - GTA 6 day 22 (Chapter 4 Part 1 stream) planned: 112 shorts + 9 long, rendering, not posted.
+- 2026-12-16 - GTA 6 day 22 (Chapter 4 Part 1 stream): 112 shorts + 9 long rendered and strip-checked (missed Lucia close shots blurred, 14 clips re-rendered), not posted.
 - 2026-12-16 - Disk cleanup (owner "yes"): every GTA 6 `_work` video piece, `_old*` / `_v1` folder, the Part 11 download and the race source deleted (~158 GB, F: 54 -> 212 GB free); Kyoquaza fusion art approved after `open_holes` cutout fix.
 - 2026-12-15 - Pokemon fusion shorts in the reference "Ep" style (`.cache/fusion_ep.py`); Zekroudon sample approved by the owner as a style.
 - 2026-12-15 - Fusion Daily task builds the Ep style (`fusion_ep.py daily`, `specs/fusion_ep_pairs.json`, art check before Wan); Zekroudon approved for Instagram + gaming Facebook (#146); 3-fusion long mode.

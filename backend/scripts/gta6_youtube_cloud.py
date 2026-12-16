@@ -282,7 +282,7 @@ def _long_done(dbs: list[Path], platform: str) -> set[str]:
             c = sqlite3.connect(db)
             done |= {r[0] for r in c.execute(
                 "select trend_id from posted_trends where platform=? and (trend_id like 'gameplay:gta6_%:long%' "
-                "or trend_id like 'gameplay:gta6_ch1:%') and post_id is not null and post_id != '' and post_id not like 'hold:%' "
+                "or trend_id like 'gameplay:gta6_ch_:%') and post_id is not null and post_id != '' and post_id not like 'hold:%' "
                 f"and (post_id not like 'skip:%'{skip_ok})", (platform,))}
             c.close()
     return done
@@ -318,6 +318,20 @@ def push_long(n: int, if_low: int) -> None:
     ms = json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else {"replaces": [], "missions": []}
     cands = [(m["tid"], Path(m["file"]), Path(m["thumb"]), m["title"], m["text"], m["tags"], f"ch1_mission{m['n']:02d}")
              for m in ms["missions"]]
+    # Chapter 2, 3 ... missions (gameplay_out/gta6_chapters/missions.py, owner 2026-12-16) - only once the owner
+    # approved that chapter ("approved": true in its missions.json); they replace the plan long videos they are made of.
+    # A mission whose plan long video is already up on a platform ("same_as") counts as done there.
+    for mf2 in sorted((out / "gta6_chapters").glob("ch*/missions.json")):
+        m2 = json.loads(mf2.read_text(encoding="utf-8"))
+        if not m2.get("approved"):
+            continue
+        ms["replaces"] = ms["replaces"] + m2["replaces"]
+        for m in m2["missions"]:
+            for p in keep:
+                if m.get("same_as") in done[p]:
+                    done[p].add(m["tid"])
+            cands.append((m["tid"], Path(m["file"]), Path(m["thumb"]), m["title"], m["text"], m["tags"],
+                          f"ch{m2['chapter']}_mission{m['n']:02d}"))
     for name in LONG_ORDER + LATER:
         plan = json.loads((PLANS / f"{name}.json").read_text(encoding="utf-8"))
         for k, lv in enumerate(plan.get("longs", []), 1):
@@ -427,7 +441,7 @@ def post_long() -> None:
     recent = c.execute("select count(*) from posted_trends where platform='youtube' and trend_id like 'gameplay:gta6_%:long%' "
                        "and post_id is not null and post_id not like 'hold:%' and post_id not like 'skip:%' "
                        "and posted_at > ?", (since,)).fetchone()[0]
-    last_m = c.execute("select max(posted_at) from posted_trends where platform='youtube' and (trend_id like 'gameplay:gta6_ch1:%' "
+    last_m = c.execute("select max(posted_at) from posted_trends where platform='youtube' and (trend_id like 'gameplay:gta6_ch_:%' "
                        "or trend_id like 'gameplay:gta6_%:long%') "
                        "and post_id is not null and post_id not like 'hold:%' and post_id not like 'skip:%'").fetchone()[0]
     c.close()
@@ -468,7 +482,7 @@ def post_long() -> None:
 # every 4 h, max 5 a day + 1 long a day since 2026-11-26). Queue order (re-edited
 # best-100 first, then story order; missions first for longs). The laptop no longer posts GTA 6 to Instagram / Facebook.
 SHORT_LIKES = ("gameplay:gta6_%:short%",)
-LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch1:%")
+LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch_:%")
 IG_SHORT_GAP_H, IG_LONG_GAP_H = 2, 5
 FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 2, None, 5
 IG_CAP = 95  # Instagram allows 100 API posts in 24 h per account; 5 kept for the other gaming posts

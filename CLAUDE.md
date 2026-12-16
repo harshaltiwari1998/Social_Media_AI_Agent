@@ -544,6 +544,18 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   pieces: the EDL segment is split in `edl_story.json` (old copy `edl_story.before_cut_2026-12-06.json`) and the new pieces
   are trimmed from the old piece file with the same key scheme, then `missions.py --only N` + `edit_full.py story`.
   Check `hourly_held.json` for mission ids now and then - a held long video never posts by itself.
+  **Chapter 2 + 3 missions and Full Story** (owner 2026-12-16: "jo chapter 1 pura video tha waisa chapter 2 ka bhi karna phir
+  chapter 3 phir continue", picked "Mission videos" + "Full Story"): `gameplay_out/gta6_chapters/missions.py <ch> [--only N]
+  [--story]` joins each plan's rendered long videos (recordings of days 6-20 are gone) into one video per mission with a title
+  card -> `ch<N>/mission_MM.mp4` + thumb + `missions.json`; `--story` concat-copies them into `story[_partK].mp4` (parts
+  under 11.5 h) + `story.json`. Chapter 2 = days 7-10 (16 missions + 19.8 GB story), Chapter 3 = days 11-21b (43 missions +
+  story in 2 parts, 45 + 7 GB; day11 long 3 and day12 long 1 left out for content). Chapter 4 starts with day 22. The
+  long-video queue (`gta6_youtube_cloud.py push-long`) takes a chapter's missions only once its `missions.json` has
+  `"approved": true` (ids `gameplay:gta6_ch<N>:missionMM`). Not approved / not posted yet; the Full Story files are for the
+  owner to copy to the phone (too big for the GitHub queue). Rendering: long videos with blur patches (day 21+) carry
+  another colour tag inside the patches, so ffmpeg rebuilt the filter graph there and trim restarted - renders stalled or
+  lost video (mission 38: 7:20 video under 11:15 audio). `render` passes `-reinit_filter 0` on the inputs; check video vs
+  audio length of every new mission (`-map 0:v -c copy -f null -`).
   **Full Chapter 1 videos to YouTube** (owner 2026-12-06 chose "All 4"): the 31-min edit (`gta6_launch/chapter1`, English
   SRT added as captions), Highlights, Story (4:48 h, 22 GB) and Free Roam (3:46 h) are too big for the GitHub queue, so the
   laptop uploads them itself: `.cache/gta6_full_upload.py` (resumable 64 MB chunks that pick up after network errors, one
@@ -952,6 +964,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-17 - GTA 6 Chapter 2 + 3 mission videos (16 + 43) and Full Story files (`gameplay_out/gta6_chapters/missions.py`, `-reinit_filter 0` for blur-patched longs); push-long takes a chapter only when its missions.json is approved. 3 GTA 6 loot samples from days 21b/22 built (card, Little Cuba Hind, police car trunk).
 - 2026-12-16 - Every Pokemon fusion in the Zekroudon "Ep" style from now on (owner: "jaise Zekroudon bana ... waisa hi bana na abhi se sabka"); the approved old 3D + aura fusions (Blastizard #107, Zapcuno #124, Gyaradonite #131, Tyrizard #139) are held in `review/approved.json` `"hold"`.
 - 2026-12-16 - Evolution shorts on hold (owner): the 20:15 evolution task is disabled and `review/approved.json` `"hold"` keeps approved evolutions unposted, so the daily Pokemon slot goes to the fusions (Blastizard, Zapcuno, Zekroudon).
 - 2026-12-16 - GTA 6 day 22 (Chapter 4 Part 1 stream): 112 shorts + 9 long rendered and strip-checked (missed Lucia close shots blurred, 14 clips re-rendered), not posted.

@@ -952,6 +952,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-16 - Every Pokemon fusion in the Zekroudon "Ep" style from now on (owner: "jaise Zekroudon bana ... waisa hi bana na abhi se sabka"); the approved old 3D + aura fusions (Blastizard #107, Zapcuno #124, Gyaradonite #131, Tyrizard #139) are held in `review/approved.json` `"hold"`.
 - 2026-12-16 - Evolution shorts on hold (owner): the 20:15 evolution task is disabled and `review/approved.json` `"hold"` keeps approved evolutions unposted, so the daily Pokemon slot goes to the fusions (Blastizard, Zapcuno, Zekroudon).
 - 2026-12-16 - GTA 6 day 22 (Chapter 4 Part 1 stream): 112 shorts + 9 long rendered and strip-checked (missed Lucia close shots blurred, 14 clips re-rendered), not posted.
 - 2026-12-16 - Disk cleanup (owner "yes"): every GTA 6 `_work` video piece, `_old*` / `_v1` folder, the Part 11 download and the race source deleted (~158 GB, F: 54 -> 212 GB free); Kyoquaza fusion art approved after `open_holes` cutout fix.

@@ -15161,5 +15161,49 @@
   "palworld-guide-chillet-cooling-ice-dragon-mount": {
     "spec": "scripts/specs/games/palguide_217_palworld-guide-chillet-cooling-ice-dragon-mount.json",
     "video": "F:\\AI AGENT\\run_anipal_20261216\\videos\\short-5b045012.mp4"
+  },
+  "poke-rookidee": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "rookidee",
+      "stages": [
+        "rookidee",
+        "corvisquire",
+        "corviknight"
+      ],
+      "type": "flying",
+      "megas": [],
+      "gmax": "corviknight-gmax",
+      "primal": null,
+      "fan": {
+        "mega": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_mega_v3_corviknight.png"
+      },
+      "forms": true
+    }
+  },
+  "poke-bellsprout": {
+    "kind": "motion",
+    "spec": "backend/scripts/specs/pokemon_queue.json",
+    "video": "",
+    "data": {
+      "id": "bellsprout",
+      "stages": [
+        "bellsprout",
+        "weepinbell",
+        "victreebel"
+      ],
+      "type": "grass",
+      "megas": [
+        "victreebel-mega"
+      ],
+      "gmax": null,
+      "primal": null,
+      "fan": {
+        "gmax": "F:\\AI AGENT\\run_evo\\pokemon\\art\\fan_gmax_v3_victreebel.png"
+      },
+      "forms": true
+    }
   }
 }

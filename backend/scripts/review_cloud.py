@@ -301,8 +301,14 @@ def post() -> None:
             if not dj.store.already_posted(q["trend_id"], name):
                 dj.store.record_post(q["trend_id"], name, "skip:rejected", False)
         print(f"#{q['n']} rejected", flush=True)
+    # owner 2026-12-16: "abhi ke liye evolution ko hold pe rakho and fusion ka kaam pe rakho" - approved videos whose
+    # trend id starts with a "hold" prefix stay unposted (and keep the Pokemon slot free) until the prefix is removed
+    held = tuple(ok.get("hold", []))
     for q in [q for q in pick(ok.get("approve", [])) if q]:
         tid, cat = q["trend_id"], q.get("category", "gaming")
+        if held and tid.startswith(held):
+            print(f"#{q['n']} {tid}: on hold (approved.json \"hold\") - not posted", flush=True)
+            continue
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long" else poster.targets(cat, q.get("platforms")))
         dj.store.clear_hold(tid)  # hold:review markers (strike-time YouTube holds too) - the owner said yes now
         open_ = [t for t in targets if not dj.store.already_posted(tid, t)]

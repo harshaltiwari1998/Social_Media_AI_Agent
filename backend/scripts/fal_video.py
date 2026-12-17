@@ -1212,8 +1212,12 @@ def make_clip_wan(image: Path, shots: list, out: Path, seed: int = 42) -> Path:
     lst.write_text("".join(f"file '{p.as_posix()}'" + chr(10) for p in parts), encoding="utf-8")
     # 2026-12-18: a credits clip (31 fps, timebase 1/31) joined by stream copy to a ZeroGPU clip (32 fps, 1/32000) gave a
     # 2:53 h file whose frame dump filled the disk - re-encode the join at one frame rate
-    subprocess.run([ff, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", "fps=32",
-                    "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", "-an", str(out)], check=True)
+    # and part0 itself had broken time stamps, so each part is re-timed from its frame count before the join
+    ins = [x for p in parts for x in ("-i", str(p))]
+    fc = "".join(f"[{i}:v]setpts=N/FRAME_RATE/TB,fps=32[v{i}];" for i in range(len(parts)))
+    fc += "".join(f"[v{i}]" for i in range(len(parts))) + f"concat=n={len(parts)}:v=1:a=0[o]"
+    subprocess.run([ff, "-v", "error", "-y", *ins, "-filter_complex", fc, "-map", "[o]",
+                    "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", str(out)], check=True)
     return out
 
 

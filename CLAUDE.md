@@ -254,6 +254,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   "mujhe art dikhaya karo pahile"): the parent renders had given Kyogre, Rayquaza and Darkrai legs (the render prompt said
   "powerful standing pose"; it now keeps the artwork's kind of pose and never adds legs) and Mewkrai had 4 legs. Claude counts
   legs / arms / fins / tails of EACH parent render and the fusion against the official art, then shows the sheet to the owner.
+  Every pair's notes carry the body plan (counts) of each parent. Layout: the two parents stand apart on the stage (`on_stage`
+  items take a max width - wide Kyogre had run over Rayquaza and off the frame), the s1 Wan prompt keeps mouths closed and the
+  faces / eye colours unchanged (Wan gave Kyogre a toothed jaw and Darkrai two eyes), and the closing CTA shows only Ep-style
+  fusions (`cta_pictures`). The four older 3D + aura fusions (Blastizard, Zapcuno, Gyaranite, Tyrizard) are remade in this
+  style (owner 2026-12-17: "haan") as pairs in `fusion_ep_pairs.json`; their old review entries (#107, #124, #131, #139) stay
+  held and are swapped in place once the owner has seen the new art and videos.
 - Pokemon fusion art since 2026-11-09 (owner: "ek ke upar ek mat karo, bilkul fused lagna chahiye"): text-only
   `fal-ai/qwen-image` through HF credits - NO parent pictures (with them the edit models pasted one Pokemon's parts on
   the other; Sceptile + Salamence came out as two creatures). Prompt = seamless 50/50 blend + the pair's `fuse` text,
@@ -438,7 +444,8 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   The strip check of the first render found close shots of Lucia WALKING / STANDING in leopard shorts that had no blur (the
   CLIP rear scan only catches crouched / bent-over shots): they are now `SHORT_BLUR` region ranges in `make_plan.py` (shorts
   may sit in them), and 12 shorts + longs 7-9 were re-rendered (old files in `gta6_day22/_old_lucia/`). Strip-check every
-  stretch where she walks close to the camera, not only the CLIP hits.
+  stretch where she walks close to the camera, not only the CLIP hits. Owner 2026-12-17 ("haan"): day 22 is on the posting
+  queue after days 8-21 (`gta6_youtube_cloud.LATER`).
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -555,7 +562,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   under 11.5 h) + `story.json`. Chapter 2 = days 7-10 (16 missions + 19.8 GB story), Chapter 3 = days 11-21b (43 missions +
   story in 2 parts, 45 + 7 GB; day11 long 3 and day12 long 1 left out for content). Chapter 4 starts with day 22. The
   long-video queue (`gta6_youtube_cloud.py push-long`) takes a chapter's missions only once its `missions.json` has
-  `"approved": true` (ids `gameplay:gta6_ch<N>:missionMM`). Not approved / not posted yet; the Full Story files are for the
+  `"approved": true` (ids `gameplay:gta6_ch<N>:missionMM`). Chapter 2 + 3 approved by the owner 2026-12-17 ("haan"); the Full Story files are for the
   owner to copy to the phone (too big for the GitHub queue). Rendering: long videos with blur patches (day 21+) carry
   another colour tag inside the patches, so ffmpeg rebuilt the filter graph there and trim restarted - renders stalled or
   lost video (mission 38: 7:20 video under 11:15 audio). `render` passes `-reinit_filter 0` on the inputs; check video vs
@@ -968,6 +975,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-17 - GTA 6 Chapter 2 + 3 missions approved for the long queue, day 22 on the posting queue; old 3D + aura fusions remade as Ep pairs; Ep layout keeps the parents apart, CTA shows Ep fusions only; loot short bodies blurred with a 10 fps OWL pass (`loot_shorts/cruiser_patch2.py`).
 - 2026-12-17 - Fusion Ep art: no legs added to legless Pokemon (render prompt + notes); every art sheet goes to the owner before `--art-ok`; Kyoquaza (#153) parents + Mewkrai redrawn.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 mission videos (16 + 43) and Full Story files (`gameplay_out/gta6_chapters/missions.py`, `-reinit_filter 0` for blur-patched longs); push-long takes a chapter only when its missions.json is approved. 3 GTA 6 loot samples from days 21b/22 built (card, Little Cuba Hind, police car trunk).
 - 2026-12-16 - Every Pokemon fusion in the Zekroudon "Ep" style from now on (owner: "jaise Zekroudon bana ... waisa hi bana na abhi se sabka"); the approved old 3D + aura fusions (Blastizard #107, Zapcuno #124, Gyaradonite #131, Tyrizard #139) are held in `review/approved.json` `"hold"`.

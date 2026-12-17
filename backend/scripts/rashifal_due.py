@@ -55,6 +55,10 @@ def due(db: Path, now: datetime, any_time: bool = False, weekly_only: bool = Fal
 
 
 if __name__ == "__main__":
+    # Owner 2026-12-17: "rashifal band kar do" - rashifal stopped: nothing is due, so daily-rashifal.yml and the
+    # gta6-youtube chain make and post nothing. Delete scripts/rashifal_off to start it again.
+    if Path(__file__).with_name("rashifal_off").exists():
+        sys.exit(0)
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if not args:
         sys.exit(__doc__)

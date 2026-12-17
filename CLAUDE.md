@@ -665,6 +665,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   checked as rendered (592 shorts + 41 long in `gameplay_out/<plan>/`): `gameplay_daily.rendered(plan)` lets a
   fully rendered plan be pushed / posted without its recording. The rendered clips are now the only copy -
   never delete a `gameplay_out/<plan>` folder before its plan is fully posted (the streams can be re-downloaded).
+- **RASHIFAL STOPPED 2026-12-17** (owner: "rashifal band kar do"): laptop tasks Rashifal Daily + Weekly disabled, and `backend/scripts/rashifal_off` makes `rashifal_due.py` list nothing, so `daily-rashifal.yml` and the gta6-youtube chain post nothing. To restart: delete that file and enable the two tasks.
 - `scripts/rashifal.py` - Hindi daily rashifal (owner request Nov 2026; main FB Page "AI Trend Poster" only, no new
   channel). Since 2026-11-11 ONE video a day with all 12 rashis (~3.5 min: intro card with the 12 symbols, ~13 s per
   rashi, chapters in the description, post id `custom:rashifal-<date>-all`); `--separate` = the old 12 shorts. Each
@@ -986,6 +987,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-17 - Rashifal stopped (owner): laptop tasks disabled, `scripts/rashifal_off` switch in `rashifal_due.py`.
 - 2026-12-17 - Fusion art drawn with FLUX.2 [dev] through HF credits (`fusion_ep.flux2_draw`), true-blend `fuse` texts with mixed body plans; Blastizard / Gyaranite / Tyrizard redrawn; review page shows only waiting items, #132-160 approved.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 missions approved for the long queue, day 22 on the posting queue; old 3D + aura fusions remade as Ep pairs; Ep layout keeps the parents apart, CTA shows Ep fusions only; loot short bodies blurred with a 10 fps OWL pass (`loot_shorts/cruiser_patch2.py`).
 - 2026-12-17 - Fusion Ep art: no legs added to legless Pokemon (render prompt + notes); every art sheet goes to the owner before `--art-ok`; Kyoquaza (#153) parents + Mewkrai redrawn.

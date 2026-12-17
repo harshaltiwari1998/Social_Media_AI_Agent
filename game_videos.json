@@ -15323,5 +15323,25 @@
   "palworld-guide-anubis-handiwork-mining-ground-attack": {
     "spec": "scripts/specs/games/palguide_216_palworld-guide-anubis-handiwork-mining-ground-attack.json",
     "video": "F:\\AI AGENT\\run_anipal_20261217\\videos\\short-876a0495.mp4"
+  },
+  "the-beekeeper-2-15-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_86_the-beekeeper-2-15-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-e96ab53e.mp4"
+  },
+  "hero-ki-horrorine-5-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_85_hero-ki-horrorine-5-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-eb4cb070.mp4"
+  },
+  "ice-age-boiling-point-5-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_84_ice-age-boiling-point-5-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-ebecb99f.mp4"
+  },
+  "hanuman-ansh-box-office-worldwide": {
+    "spec": "scripts/specs/movies/movie_review_69_hanuman-ansh-box-office-worldwide.json",
+    "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-29ea8b9e.mp4"
+  },
+  "border-2-485-crore-worldwide": {
+    "spec": "scripts/specs/movies/movie_review_68_border-2-485-crore-worldwide.json",
+    "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-13d60ede.mp4"
   }
 }

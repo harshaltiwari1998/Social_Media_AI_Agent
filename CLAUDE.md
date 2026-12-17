@@ -806,6 +806,10 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   `post_reviewed.py approve`, rejected ones get `skip:rejected`, evolution shorts also get their `game_videos.json`
   record; every 6 h it retries failed uploads). On the laptop, `review_cloud.py sync` drops what CI handled from the
   local review queues before anything is approved there. The branch is public: push only finished, checked videos.
+  **Approve / Decline buttons** (owner 2026-12-17): the private review page (claude.ai artifact, built by
+  `F:/AI AGENT/review_page/_tools/build_buttons.py` from `review_page/items.json`) saves each tap in the artifact's db
+  (`decisions/<key>`, `n<num>` = video, `art-<pair>` = fusion art, decline carries a note). Claude reads them with ArtifactData:
+  approve -> `review/approved.json`, decline -> remake with the note and show it again; handled docs get `done: true`.
   **Hold by prefix** (owner 2026-12-16, evolutions on hold so the 1-a-day Pokemon slot goes to fusions): `"hold": ["custom:motion-poke-"]`
   in `review/approved.json` keeps approved videos with that trend-id prefix unposted until the prefix is removed.
   **1 Pokemon short a day on YouTube** (owner 2026-11-28: "pokemon ke abhi 1 hi dalna ek din me youtube HarryBeast Gaming

@@ -250,6 +250,10 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   Cutouts: `fusion_daily.cutout` fills every enclosed hole, so Kyoquaza's coiled body and Kyogre's fins kept a solid white
   patch (2026-12-16); `fusion_ep.open_holes` re-opens big parts of the exact flat background colour with no shading (std < 3)
   - rembg itself had filled the coil, so its verdict is not used. A white belly / fin tip stays.
+  **The owner sees every art sheet before `--art-ok`** (owner 2026-12-17: "kyogre and rayquaza ka per nahi hote he" +
+  "mujhe art dikhaya karo pahile"): the parent renders had given Kyogre, Rayquaza and Darkrai legs (the render prompt said
+  "powerful standing pose"; it now keeps the artwork's kind of pose and never adds legs) and Mewkrai had 4 legs. Claude counts
+  legs / arms / fins / tails of EACH parent render and the fusion against the official art, then shows the sheet to the owner.
 - Pokemon fusion art since 2026-11-09 (owner: "ek ke upar ek mat karo, bilkul fused lagna chahiye"): text-only
   `fal-ai/qwen-image` through HF credits - NO parent pictures (with them the edit models pasted one Pokemon's parts on
   the other; Sceptile + Salamence came out as two creatures). Prompt = seamless 50/50 blend + the pair's `fuse` text,
@@ -964,6 +968,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-17 - Fusion Ep art: no legs added to legless Pokemon (render prompt + notes); every art sheet goes to the owner before `--art-ok`; Kyoquaza (#153) parents + Mewkrai redrawn.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 mission videos (16 + 43) and Full Story files (`gameplay_out/gta6_chapters/missions.py`, `-reinit_filter 0` for blur-patched longs); push-long takes a chapter only when its missions.json is approved. 3 GTA 6 loot samples from days 21b/22 built (card, Little Cuba Hind, police car trunk).
 - 2026-12-16 - Every Pokemon fusion in the Zekroudon "Ep" style from now on (owner: "jaise Zekroudon bana ... waisa hi bana na abhi se sabka"); the approved old 3D + aura fusions (Blastizard #107, Zapcuno #124, Gyaradonite #131, Tyrizard #139) are held in `review/approved.json` `"hold"`.
 - 2026-12-16 - Evolution shorts on hold (owner): the 20:15 evolution task is disabled and `review/approved.json` `"hold"` keeps approved evolutions unposted, so the daily Pokemon slot goes to the fusions (Blastizard, Zapcuno, Zekroudon).

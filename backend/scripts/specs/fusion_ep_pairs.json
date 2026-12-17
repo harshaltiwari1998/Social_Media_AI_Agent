@@ -286,5 +286,97 @@
   "Which two Pokemon should I fuse next? Tell me in the comments."
  ],
  "music": "fusionep-tyranitar+charizard"
-}
+},
+ {
+  "id": "pikachu+charizard", "a": "pikachu", "b": "charizard", "A": "Pikachu", "B": "Charizard", "name": "Pikazard",
+  "colors": [[255, 220, 40], [255, 120, 30]],
+  "note_a": "Pikachu is a small yellow mouse with long black-tipped ears, red round cheeks, brown stripes on its back and a lightning-bolt shaped tail. Body plan: two short arms, two legs, one tail, no wings.",
+  "note_b": "Charizard is orange with a cream belly, teal inner wings, two horns on the head and a flame burning on the tip of its tail. Body plan: two arms, two legs, two wings, one tail.",
+  "fuse": "ONE single new creature that is a TRUE 50/50 blend of Pikachu (small yellow electric mouse) and Charizard (orange fire dragon) - NOT one Pokemon with the other's parts stuck on: every part of the body mixes BOTH parents. Body plan (both stand on two legs): a dragon-mouse standing on two legs with two arms, two wings and one tail. Build halfway between Pikachu's round cute body and Charizard's tall dragon body: a sturdy young dragon, rounder and cuter than Charizard. Colours mixed: Pikachu's bright yellow over most of the body fading into Charizard's orange on the arms, legs and back, Charizard's cream belly, Pikachu's brown stripes across the back, the wings yellow outside with Charizard's teal inside. Tail: ONE tail shaped like Pikachu's lightning bolt, yellow and orange, with Charizard's flame burning on its tip. Head: a mix - Charizard's dragon snout made shorter and rounder, Pikachu's long black-tipped ears standing up behind Charizard's two small horns, Pikachu's round red cheeks with small sparks, black eyes, mouth closed. ONE head with exactly two eyes, exactly two arms, exactly two legs, two wings, one tail.",
+  "land": "A rocky canyon under a dark storm sky at dusk, lightning bolts in the clouds, glowing lava cracks in the ground, epic cinematic photo, no creatures, no people, no text",
+  "parts": "wings, ears and the flame on its tail",
+  "stage_fx": "small yellow sparks crackle on its red cheeks and the flame on its tail flickers",
+  "land_fx": [
+   "Lightning flashes in the storm clouds, embers drift up from the lava cracks, dust blows past.",
+   "Sparks jump around its cheeks, the tail flame flickers, lightning flashes far away."
+  ],
+  "lines": [
+   "What happens if Pikachu, the most famous electric mouse, and Charizard, the fire dragon, fuse into one?",
+   "When Pikachu and Charizard fuse together,",
+   "they become Pikazard, a little dragon full of fire and thunder.",
+   "It has Pikachu's ears and red cheeks, Charizard's wings, and a lightning bolt tail with a flame on the tip.",
+   "One Thunderbolt and one Flamethrower, so your Pokemon is cooked and charged at the same time.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-pikachu+charizard"
+ },
+ {
+  "id": "gengar+garchomp", "a": "gengar", "b": "garchomp", "A": "Gengar", "B": "Garchomp", "name": "Gengchomp",
+  "colors": [[150, 70, 220], [60, 80, 200]],
+  "note_a": "Gengar is a round purple ghost with spikes on its back and head, red eyes and a wide grin. Body plan: two short arms, two short legs, one small stubby tail, no wings.",
+  "note_b": "Garchomp is a dark blue land-shark dragon with a red belly, a fin on its back, a jet-shaped head with yellow spots and big blade fins on its arms. Body plan: two arms (each with a blade fin and claws), two legs, one tail, no wings.",
+  "fuse": "ONE single new creature that is a TRUE 50/50 blend of Gengar (round purple ghost) and Garchomp (dark blue land shark dragon) - NOT one Pokemon with the other's parts stuck on: every part of the body mixes BOTH parents. Body plan (both stand on two legs): a ghost shark dragon standing on two legs with two arms and one tail, NO wings. Build halfway: Garchomp's tall strong body made a bit rounder and stockier like Gengar. Colours mixed: Gengar's purple over the body blending into Garchomp's dark blue on the arms, legs and tail, Garchomp's red belly, Gengar's spikes along the back next to Garchomp's back fin. Arms: Garchomp's big blade fins on both arms, coloured purple and dark blue, with claws. Tail: ONE tail, Garchomp's shark tail in purple and blue. Head: a mix - Garchomp's jet-shaped shark head made rounder with Gengar's spikes on top, Gengar's glowing red eyes, a closed mouth with a sly smirk. A faint purple ghost mist around its feet. ONE head with exactly two eyes, exactly two arms, exactly two legs, one tail, no wings.",
+  "land": "A haunted desert canyon at night under a full moon, purple fog between the rocks, glowing purple will-o-wisps, epic cinematic photo, no creatures, no people, no text",
+  "parts": "arm blades, back fin and the spikes on its head",
+  "stage_fx": "purple ghost mist swirls around its feet and its red eyes glow",
+  "land_fx": [
+   "Purple fog rolls between the rocks, will-o-wisps float, sand blows past in the wind.",
+   "The ghost mist around it thickens, the will-o-wisps circle, the moon glows behind the clouds."
+  ],
+  "lines": [
+   "What happens if Gengar, the shadow ghost, and Garchomp, the land shark dragon, fuse into one?",
+   "When Gengar and Garchomp fuse together,",
+   "they become Gengchomp, a ghost shark that hunts in the dark.",
+   "It keeps Garchomp's blade fins and shark tail, with Gengar's purple body, spikes and glowing red eyes.",
+   "It can swim through the ground and walk through walls, so no door can keep it out.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-gengar+garchomp"
+ },
+ {
+  "id": "greninja+umbreon", "a": "greninja", "b": "umbreon", "A": "Greninja", "B": "Umbreon", "name": "Umbrenja",
+  "colors": [[60, 120, 255], [255, 210, 60]],
+  "note_a": "Greninja is a dark blue ninja frog with a cream face, a long pink tongue wrapped around its neck like a scarf, red eyes and a slim body in a crouched ninja pose. Body plan: two arms, two legs, no tail, no wings.",
+  "note_b": "Umbreon is a black fox-cat with long pointed ears, red eyes and glowing yellow rings on its ears, forehead, legs and tail. Body plan: four legs, one bushy tail, no arms, no wings.",
+  "fuse": "ONE single new creature that is a TRUE 50/50 blend of Greninja (dark blue ninja frog on two legs) and Umbreon (black fox-cat on four legs) - NOT one Pokemon with the other's parts stuck on: every part of the body mixes BOTH parents. Body plan (a biped mixed with a four-legged animal): a slim shadow ninja standing on two legs with two arms like Greninja, with Umbreon's one bushy tail, no wings. Build halfway: Greninja's lean ninja body with Umbreon's sleek fur. Colours mixed: Umbreon's black fur over the body with Greninja's dark blue on the arms and legs, Umbreon's glowing yellow rings on the forearms, thighs and tail, Greninja's cream patch on the face. Neck: Greninja's long tongue scarf wrapped around the neck, coloured deep purple. Tail: ONE bushy Umbreon tail with a yellow ring. Head: a mix - Greninja's ninja face shape with Umbreon's long pointed ears with yellow rings and Umbreon's yellow ring on the forehead, red eyes, mouth closed. ONE head with exactly two eyes, exactly two arms, exactly two legs, one tail, no wings.",
+  "land": "A bamboo forest at night under a huge full moon, mist between the bamboo, a small stream with glowing water, Japanese style, epic cinematic photo, no creatures, no people, no text",
+  "parts": "long ears, tongue scarf and its tail",
+  "stage_fx": "the yellow rings on its body pulse with light and a thin mist curls around it",
+  "land_fx": [
+   "Mist drifts between the bamboo, leaves fall, the moonlight shimmers on the stream.",
+   "The yellow rings on its body glow brighter, bamboo leaves swirl past, mist moves over the water."
+  ],
+  "lines": [
+   "What happens if Greninja, the ninja frog, and Umbreon, the moonlight Pokemon, fuse into one?",
+   "When Greninja and Umbreon fuse together,",
+   "they become Umbrenja, a shadow ninja that only comes out under the moon.",
+   "It has Umbreon's black fur, long ears and glowing yellow rings, with Greninja's ninja body and tongue scarf.",
+   "When its rings glow you can see it coming, so this ninja is not very good at hiding.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-greninja+umbreon"
+ },
+ {
+  "id": "hoopa+alakazam", "a": "hoopa", "b": "alakazam", "A": "Hoopa", "B": "Alakazam", "name": "Hoopakazam",
+  "colors": [[255, 200, 60], [200, 90, 255]],
+  "note_a": "Hoopa (Confined form) is a small floating purple and pink genie imp with a round head, two curled horns each with a golden ring, a golden ring on each arm and a big grin. It has NO legs - its lower body is a small rounded point that floats in the air. Body plan: two arms, no legs, no wings, no separate tail.",
+  "note_b": "Alakazam is a yellow-brown humanoid fox with a long drooping moustache, brown armour-like chest and shoulders, and a silver spoon in each hand. Body plan: two arms, two thin legs, no tail, no wings.",
+  "fuse": "ONE single new legendary creature that is a TRUE 50/50 blend of Hoopa (small floating genie with golden rings) and Alakazam (yellow psychic fox holding two spoons) - NOT one Pokemon with the other's parts stuck on: every part of the body mixes BOTH parents. Body plan (Hoopa has no legs): a floating genie with NO legs - the lower body is Hoopa's rounded floating point, like a genie coming out of a lamp - with two arms. Build halfway: taller and slimmer than Hoopa, smaller than Alakazam. Colours mixed: Alakazam's golden yellow and brown over the body with Hoopa's purple and pink on the chest, the belly and the floating lower body, Alakazam's brown armour plates on the shoulders. Arms: two arms, each with Hoopa's golden ring around the wrist, each hand holding one of Alakazam's silver spoons. Head: a mix - Alakazam's fox face with its long drooping moustache and pointed ears, Hoopa's two curled horns each wearing a golden ring, green eyes, mouth closed with a sly smile. Three small golden rings float around it. ONE head with exactly two eyes, exactly two arms, NO legs, no wings, two spoons.",
+  "land": "A desert of golden sand dunes at sunset with ancient floating stone ruins and glowing golden portal rings in the sky, epic cinematic photo, no creatures, no people, no text",
+  "parts": "horns with golden rings, moustache and both spoons",
+  "stage_fx": "the golden rings around it slowly spin and its spoons glow with psychic light",
+  "land_fx": [
+   "Sand blows over the dunes, the golden portal rings in the sky slowly turn, dust sparkles in the sunset light.",
+   "The rings around it spin faster and glow, sand swirls below it, the floating ruins drift slowly."
+  ],
+  "lines": [
+   "What happens if Hoopa, the genie that opens portals with its rings, and Alakazam, the genius psychic Pokemon, fuse into one?",
+   "When Hoopa and Alakazam fuse together,",
+   "they become Hoopakazam, a floating genie with an IQ of five thousand.",
+   "It has Alakazam's moustache and silver spoons, with Hoopa's horns, golden rings and floating genie body.",
+   "It can open a portal anywhere, but it still bends spoons for fun.",
+   "Which two Pokemon should I fuse next? Tell me in the comments."
+  ],
+  "music": "fusionep-hoopa+alakazam"
+ }
 ]

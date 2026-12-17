@@ -1210,7 +1210,10 @@ def make_clip_wan(image: Path, shots: list, out: Path, seed: int = 42) -> Path:
         start = last
     lst = out.with_name(out.stem + "_list.txt")
     lst.write_text("".join(f"file '{p.as_posix()}'" + chr(10) for p in parts), encoding="utf-8")
-    subprocess.run([ff, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)], check=True)
+    # 2026-12-18: a credits clip (31 fps, timebase 1/31) joined by stream copy to a ZeroGPU clip (32 fps, 1/32000) gave a
+    # 2:53 h file whose frame dump filled the disk - re-encode the join at one frame rate
+    subprocess.run([ff, "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-vf", "fps=32",
+                    "-c:v", "libx264", "-crf", "14", "-preset", "fast", "-pix_fmt", "yuv420p", "-an", str(out)], check=True)
     return out
 
 

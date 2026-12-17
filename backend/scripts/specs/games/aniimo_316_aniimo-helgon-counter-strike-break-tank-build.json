@@ -1,0 +1,44 @@
+{
+  "id": "aniimo-helgon-counter-strike-break-tank-build",
+  "slot": "aniimo",
+  "order": 316,
+  "headline": "Helgon Build",
+  "title": "Helgon Build | Counter Strike Break Boost | Aniimo Guide",
+  "video_script": "Helgon is a Wind Break unit with one hundred two Break and strong defense. Its trait, Counter Strike, raises Break efficiency by twenty five percent for ten seconds after it gets attacked. So let it take a hit, then use your skills to smash enemy shields. To evolve it, raise Helmwhelp to level forty eight, open thirty chests, and use a Gust Stone. Do you run Helgon? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:8",
+      "label": "Helgon Build"
+    },
+    {
+      "image": "steam:4126040:30",
+      "fact": "Break 102",
+      "sub": "Wind Break unit"
+    },
+    {
+      "image": "steam:4126040:17",
+      "fact": "Counter Strike",
+      "sub": "+25% Break for 10s"
+    },
+    {
+      "image": "steam:4126040:9",
+      "fact": "Helmwhelp Level 48",
+      "sub": "Open 30 chests"
+    }
+  ],
+  "description": "Helgon build guide for Aniimo: a Wind Break unit with Break 102 whose Counter Strike trait adds 25 percent Break efficiency for 10 seconds after being hit. Evolve Helmwhelp at level 48 with 30 chests opened and a Gust Stone.",
+  "hashtags": [
+    "Aniimo",
+    "Helgon",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo tips",
+    "Helgon build",
+    "Helmwhelp evolution",
+    "Aniimo break",
+    "Pawprint Studio"
+  ]
+}

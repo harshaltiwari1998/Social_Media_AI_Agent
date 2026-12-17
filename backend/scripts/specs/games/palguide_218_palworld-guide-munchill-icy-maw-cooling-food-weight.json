@@ -1,0 +1,44 @@
+{
+  "id": "palworld-guide-munchill-icy-maw-cooling-food-weight",
+  "slot": "palguide",
+  "order": 218,
+  "headline": "Munchill Guide",
+  "title": "Munchill Guide | Icy Maw Food Weight and Cooling | Palworld Guide",
+  "video_script": "Munchill is an Ice and Water Pal that works as a walking fridge. At your base it has Cooling level three, Watering level two and Transporting level one. Its partner skill, Icy Maw, lowers the weight of food and ingredients you carry and slows food spoilage while it is in your party. In Palworld one point zero, wild Munchill on the Palpagos Islands are around level ten to thirty five. Do you carry Munchill? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Munchill",
+      "label": "Munchill Guide"
+    },
+    {
+      "image": "pal:Munchill",
+      "fact": "Ice + Water",
+      "sub": "Walking fridge Pal"
+    },
+    {
+      "image": "steam:1623730:9",
+      "fact": "Icy Maw",
+      "sub": "Lighter food, slower spoilage"
+    },
+    {
+      "image": "pal:Munchill",
+      "fact": "Cooling 3, Watering 2",
+      "sub": "Wild Lv 10 to 35"
+    }
+  ],
+  "description": "Palworld 1.0 Munchill guide: Cooling 3, Watering 2 and Transporting 1 at your base, Icy Maw lowers food weight and spoilage, wild levels 10 to 35.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Munchill",
+    "Munchill guide",
+    "Palworld cooling",
+    "Palworld 1.0",
+    "Palworld partner skill",
+    "Palworld guide",
+    "Ice Water Pal"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "aniimo-bailite-cannon-mode-devastation-cannon-build",
+  "slot": "aniimo",
+  "order": 317,
+  "headline": "Bailite Build",
+  "title": "Bailite Build | Cannon Mode and Devastation Cannon | Aniimo Guide",
+  "video_script": "Bailite is the final form of Cozite, and it is an Earth cannon. Cozite evolves at level fifty one. Cannon Mode lowers its chassis, and basic attacks become area cannon fire that uses EP. Then Devastation Cannon smashes the ground and leaves energy in the crater that keeps damaging enemies. Grass and Water enemies hurt it most. Do you use Bailite? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:8",
+      "label": "Bailite Build"
+    },
+    {
+      "image": "steam:4126040:30",
+      "fact": "Cannon Mode",
+      "sub": "Basic attacks become cannon fire"
+    },
+    {
+      "image": "steam:4126040:17",
+      "fact": "Devastation Cannon",
+      "sub": "Crater keeps damaging"
+    },
+    {
+      "image": "steam:4126040:9",
+      "fact": "Cozite Level 51",
+      "sub": "Weak to Grass and Water"
+    }
+  ],
+  "description": "Bailite build guide for Aniimo: Cozite evolves at level 51 into an Earth cannon. Cannon Mode turns basic attacks into area cannon fire, and Devastation Cannon leaves damaging energy in the crater.",
+  "hashtags": [
+    "Aniimo",
+    "Bailite",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo tips",
+    "Bailite build",
+    "Cozite evolution",
+    "Aniimo earth",
+    "Pawprint Studio"
+  ]
+}

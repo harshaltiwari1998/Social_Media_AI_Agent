@@ -1,0 +1,44 @@
+{
+  "id": "aniimo-royalby-queens-protection-regen-support",
+  "slot": "aniimo",
+  "order": 315,
+  "headline": "Royalby Build",
+  "title": "Royalby Build | Queen's Protection EP Refill | Aniimo Guide",
+  "video_script": "Royalby is a Wind support with one hundred fifteen Regen, her best stat. Her trait, Queen's Protection, gives back four EP each time she casts a skill, and two more when her own skill damages a target. That means she can keep casting while the team stays healthy. Watch out for Lightning and Light enemies, because she takes extra damage from both. Would you run Royalby? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:8",
+      "label": "Royalby Build"
+    },
+    {
+      "image": "steam:4126040:30",
+      "fact": "Regen 115",
+      "sub": "Her best stat"
+    },
+    {
+      "image": "steam:4126040:17",
+      "fact": "Queen's Protection",
+      "sub": "+4 EP per cast"
+    },
+    {
+      "image": "steam:4126040:9",
+      "fact": "Weak to Lightning",
+      "sub": "And Light enemies"
+    }
+  ],
+  "description": "Royalby build guide for Aniimo: a Wind Regen support whose Queen's Protection trait restores 4 EP per skill cast and 2 EP when it damages a target. Weak to Lightning and Light.",
+  "hashtags": [
+    "Aniimo",
+    "Royalby",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo tips",
+    "Royalby build",
+    "Aniimo support",
+    "Aniimo wind",
+    "Pawprint Studio"
+  ]
+}

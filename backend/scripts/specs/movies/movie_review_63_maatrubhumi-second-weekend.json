@@ -1,0 +1,45 @@
+{
+    "id": "maatrubhumi-second-weekend",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 63,
+    "expires": "2027-01-07",
+    "headline": "Maatrubhumi dusra weekend",
+    "title": "Maatrubhumi Second Weekend Box Office Salman Khan | Movie Box Office Hindi",
+    "video_script": "Salman Khan की film Maatrubhumi के दूसरे weekend में कमाई काफी गिरी. Pinkvilla और Glamsham के मुताबिक शनिवार को करीब 1 करोड़ 20 लाख और रविवार को करीब 1 करोड़ 25 लाख रुपये आए, यानी weekend करीब 3 करोड़ 25 लाख रुपये रहा. India.com का figure थोड़ा ज़्यादा, 3 करोड़ 55 लाख है. 10 दिन में total करीब 31 से 33 करोड़ रुपये net है. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Maatrubhumi: May War Rest in Peace",
+            "label": "Maatrubhumi - dusra weekend"
+        },
+        {
+            "image": "wiki:Maatrubhumi: May War Rest in Peace",
+            "fact": "Weekend - lagbhag 3.25 crore",
+            "sub": "Pinkvilla, Glamsham"
+        },
+        {
+            "image": "wiki:Maatrubhumi: May War Rest in Peace",
+            "fact": "10 din - 31 se 33 crore",
+            "sub": "India net estimates"
+        },
+        {
+            "image": "wiki:Salman Khan",
+            "fact": "Salman Khan",
+            "sub": "Lead role"
+        }
+    ],
+    "description": "Maatrubhumi ke dusre weekend ki kamai lagbhag 3.25 se 3.55 crore, 10 din ka total lagbhag 31-33 crore net. Sources: Pinkvilla, Glamsham, India.com.",
+    "hashtags": [
+        "Maatrubhumi",
+        "SalmanKhan",
+        "BoxOffice"
+    ],
+    "tags": [
+        "Maatrubhumi",
+        "Salman Khan",
+        "box office",
+        "second weekend",
+        "movie review Hindi"
+    ],
+    "joke": "Box office का weekend चला जाता है, पर Monday हमेशा समय पर आता है."
+}

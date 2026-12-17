@@ -1,0 +1,46 @@
+{
+    "id": "eetha-12-days-box-office",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 61,
+    "expires": "2027-01-07",
+    "headline": "Eetha 12 din 97 crore",
+    "title": "Eetha Box Office Day 12 Shraddha Kapoor | Movie Box Office Hindi",
+    "video_script": "Shraddha Kapoor की film Eetha 4 December 2026 को release हुई थी. Sacnilk के मुताबिक 12 दिन में film ने India में करीब 97 करोड़ 75 लाख रुपये net कमाए, और worldwide gross करीब 129 करोड़ 24 लाख रुपये है. दूसरे weekend में film करीब 32 करोड़ 50 लाख रुपये के साथ नंबर एक रही. ये tracker estimates हैं. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Eetha",
+            "label": "Eetha - box office"
+        },
+        {
+            "image": "wiki:Eetha",
+            "fact": "12 din - lagbhag 97.75 crore",
+            "sub": "India net, Sacnilk"
+        },
+        {
+            "image": "wiki:Eetha",
+            "fact": "Worldwide - lagbhag 129 crore",
+            "sub": "Gross, 12 din"
+        },
+        {
+            "image": "wiki:Shraddha Kapoor",
+            "fact": "Shraddha Kapoor",
+            "sub": "Lead role"
+        }
+    ],
+    "description": "Eetha ne 12 din mein India mein lagbhag 97.75 crore net kamaye (15 December 2026), worldwide gross lagbhag 129.24 crore. Sources: Sacnilk, India.com.",
+    "hashtags": [
+        "Eetha",
+        "ShraddhaKapoor",
+        "BoxOffice"
+    ],
+    "tags": [
+        "Eetha",
+        "Shraddha Kapoor",
+        "box office",
+        "Sacnilk",
+        "Laxman Utekar",
+        "movie review Hindi"
+    ],
+    "joke": "Box office के आंकड़े बढ़ते जाते हैं, बस मेरी screen time का हिसाब नहीं रखता."
+}

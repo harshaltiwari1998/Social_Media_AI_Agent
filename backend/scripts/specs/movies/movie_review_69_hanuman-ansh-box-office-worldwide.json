@@ -1,0 +1,45 @@
+{
+    "id": "hanuman-ansh-box-office-worldwide",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 69,
+    "expires": "2027-01-07",
+    "headline": "Hanuman Ansh 450 crore",
+    "title": "Hanuman Ansh Box Office Worldwide Collection | Movie Box Office Hindi",
+    "video_script": "Hanuman Ansh का worldwide gross अब तक करीब 440 से 455 करोड़ रुपये के बीच है. Sacnilk के मुताबिक 1 December तक worldwide gross करीब 453 करोड़ 50 लाख रुपये रहा, जबकि Bollywood Hungama इसे करीब 442 करोड़ 66 लाख रुपये बताता है. दोनों के India net figures अलग हैं, इसलिए estimates समझिए. आपने देखी? Comment करो!",
+    "scenes": [
+        {
+            "image": "wiki:Hanuman Ansh",
+            "label": "Hanuman Ansh - box office"
+        },
+        {
+            "image": "wiki:Hanuman Ansh",
+            "fact": "Worldwide - 440 se 455 crore",
+            "sub": "Gross, estimates"
+        },
+        {
+            "image": "wiki:Hanuman Ansh",
+            "fact": "Sacnilk - lagbhag 453 crore",
+            "sub": "1 December 2026"
+        },
+        {
+            "image": "wiki:Hanuman Ansh",
+            "fact": "Bollywood Hungama - lagbhag 443 crore",
+            "sub": "Gross"
+        }
+    ],
+    "description": "Hanuman Ansh ka worldwide gross lagbhag 440-455 crore, trackers ke figures alag hain. Sources: Sacnilk, Bollywood Hungama.",
+    "hashtags": [
+        "HanumanAnsh",
+        "BoxOffice",
+        "MovieNews"
+    ],
+    "tags": [
+        "Hanuman Ansh",
+        "box office",
+        "worldwide gross",
+        "Sacnilk",
+        "movie review Hindi"
+    ],
+    "joke": "दो trackers के दो आंकड़े, पर दोनों में popcorn वही महंगा."
+}

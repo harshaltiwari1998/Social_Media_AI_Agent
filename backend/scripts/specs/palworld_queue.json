@@ -8390,5 +8390,36 @@
         "Lapure"
       ]
     ]
+  },
+  {
+    "parents": [
+      "Aegidron",
+      "Ghangler"
+    ],
+    "child": "Anubis",
+    "unique": false,
+    "combos": [
+      [
+        "Aegidron",
+        "Ghangler"
+      ],
+      [
+        "Azurmane",
+        "Dupin"
+      ],
+      [
+        "Blazamut",
+        "Dualith"
+      ],
+      [
+        "Gildane",
+        "Ophydia"
+      ],
+      [
+        "Flaracle",
+        "Roujay"
+      ]
+    ],
+    "key": "Anubis 5"
   }
 ]

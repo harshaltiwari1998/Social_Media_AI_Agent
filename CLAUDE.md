@@ -254,6 +254,8 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   colours of both over the whole body, shell / armour / wings grown out of it, mixed head); the body plan follows both parents
   (both with arms + legs -> arms + legs; a limbless parent -> its body type stays, e.g. Gyaranite = floating sea-dragon with
   Dragonite's 2 arms and no legs; two birds -> 2 legs, no arms). Owner kept the first Zapcuno art ("mast he").
+  Pairs may use ANY stage or a Mega form (owner 2026-12-18: "1st ya 2nd ya mega bhi le sakte ho"), not only final forms /
+  legendaries - mix them in when writing new pairs (Hoopakazam, Pikazard, Gengchomp, Umbrenja added that day).
   Cutouts: `fusion_daily.cutout` fills every enclosed hole, so Kyoquaza's coiled body and Kyogre's fins kept a solid white
   patch (2026-12-16); `fusion_ep.open_holes` re-opens big parts of the exact flat background colour with no shading (std < 3)
   - rembg itself had filled the coil, so its verdict is not used. A white belly / fin tip stays.
@@ -987,6 +989,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - Review page Approve / Decline handled (#107 #124 #131 #139 #161-168 approved, old-fusion holds lifted); 4 new fusion pairs; fusion pairs may use any stage or a Mega; `fal_video` joins Wan parts re-timed by frame count (a 31 + 32 fps join made a 2:53 h clip that filled the disk).
 - 2026-12-17 - Rashifal stopped (owner): laptop tasks disabled, `scripts/rashifal_off` switch in `rashifal_due.py`.
 - 2026-12-17 - Fusion art drawn with FLUX.2 [dev] through HF credits (`fusion_ep.flux2_draw`), true-blend `fuse` texts with mixed body plans; Blastizard / Gyaranite / Tyrizard redrawn; review page shows only waiting items, #132-160 approved.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 missions approved for the long queue, day 22 on the posting queue; old 3D + aura fusions remade as Ep pairs; Ep layout keeps the parents apart, CTA shows Ep fusions only; loot short bodies blurred with a 10 fps OWL pass (`loot_shorts/cruiser_patch2.py`).

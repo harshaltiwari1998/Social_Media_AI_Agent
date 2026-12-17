@@ -247,6 +247,13 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   looked at `art_sheet.jpg`), puts it in `run_fusion/review_queue.json` + `review_cloud.py push`, then draws the NEXT pair's
   art and stops - so a pair never animates before its art is checked. `fusion_ep.py long a+b,c+d,e+f` joins three built
   pairs into one video (hook over the parents' teasers, each fusion's lines + clips, one CTA).
+  **Fused art = FLUX.2 [dev] since 2026-12-17** (owner: "charizard ki body he aur per se dusre pokemon ki body ka laga diya" +
+  "ek mast model use karo"): `fusion_ep.flux2_draw` (HF Inference Providers, fal-ai `flux-2/edit`, both official arts as
+  references, HF credits - owner added $10; the Qwen Space is only the fallback). Tested against Qwen-Image-Edit-2511 (flat 2D,
+  legs on a serpent) and the Qwen-2.1 Space (patchwork, two heads). Every `fuse` text asks for a TRUE 50/50 blend (build halfway,
+  colours of both over the whole body, shell / armour / wings grown out of it, mixed head); the body plan follows both parents
+  (both with arms + legs -> arms + legs; a limbless parent -> its body type stays, e.g. Gyaranite = floating sea-dragon with
+  Dragonite's 2 arms and no legs; two birds -> 2 legs, no arms). Owner kept the first Zapcuno art ("mast he").
   Cutouts: `fusion_daily.cutout` fills every enclosed hole, so Kyoquaza's coiled body and Kyogre's fins kept a solid white
   patch (2026-12-16); `fusion_ep.open_holes` re-opens big parts of the exact flat background colour with no shading (std < 3)
   - rembg itself had filled the coil, so its verdict is not used. A white belly / fin tip stays.
@@ -975,6 +982,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-17 - Fusion art drawn with FLUX.2 [dev] through HF credits (`fusion_ep.flux2_draw`), true-blend `fuse` texts with mixed body plans; Blastizard / Gyaranite / Tyrizard redrawn; review page shows only waiting items, #132-160 approved.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 missions approved for the long queue, day 22 on the posting queue; old 3D + aura fusions remade as Ep pairs; Ep layout keeps the parents apart, CTA shows Ep fusions only; loot short bodies blurred with a 10 fps OWL pass (`loot_shorts/cruiser_patch2.py`).
 - 2026-12-17 - Fusion Ep art: no legs added to legless Pokemon (render prompt + notes); every art sheet goes to the owner before `--art-ok`; Kyoquaza (#153) parents + Mewkrai redrawn.
 - 2026-12-17 - GTA 6 Chapter 2 + 3 mission videos (16 + 43) and Full Story files (`gameplay_out/gta6_chapters/missions.py`, `-reinit_filter 0` for blur-patched longs); push-long takes a chapter only when its missions.json is approved. 3 GTA 6 loot samples from days 21b/22 built (card, Little Cuba Hind, police car trunk).

@@ -15311,5 +15311,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-squashel-raging-fire-pinecone-build": {
+    "spec": "scripts/specs/games/aniimo_311_aniimo-squashel-raging-fire-pinecone-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261217\\videos\\short-39c373d5.mp4"
+  },
+  "aniimo-sparki-blazing-flames-fire-orb-build": {
+    "spec": "scripts/specs/games/aniimo_310_aniimo-sparki-blazing-flames-fire-orb-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261217\\videos\\short-2c6755aa.mp4"
+  },
+  "palworld-guide-anubis-handiwork-mining-ground-attack": {
+    "spec": "scripts/specs/games/palguide_216_palworld-guide-anubis-handiwork-mining-ground-attack.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261217\\videos\\short-876a0495.mp4"
   }
 }

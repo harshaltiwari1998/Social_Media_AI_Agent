@@ -9196,5 +9196,48 @@
       "unique": false,
       "key": "Palumba 5"
     }
+  },
+  "Starryon 5": {
+    "spec": "scripts/specs/palworld_starryon_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261217\\videos\\short-a651b0bd.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Starryon",
+      "caption": "5 ways to breed Starryon in Palworld 1.0: Digtoise + Moldron, Skutlass + Ghangler, Nyafia + Ragnahawk, Celesdir + Tarantriss, Splatterina + Shroomer.",
+      "video_script": "Here are five ways to breed Starryon in Palworld one point zero. Combo one: breed Digtoise with Moldron on your Breeding Farm, then add a cake. Combo two: pair Skutlass and Ghangler together, and you get the same egg. Combo three: Nyafia plus Ragnahawk works too, so use whichever Pals you have. Combo four: Celesdir with Tarantriss is another easy option. Combo five: breed Splatterina with Shroomer on your Breeding Farm, then add a cake. Every egg hatches into Starryon. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Digtoise",
+        "Moldron"
+      ],
+      "combos": [
+        [
+          "Digtoise",
+          "Moldron"
+        ],
+        [
+          "Skutlass",
+          "Ghangler"
+        ],
+        [
+          "Nyafia",
+          "Ragnahawk"
+        ],
+        [
+          "Celesdir",
+          "Tarantriss"
+        ],
+        [
+          "Splatterina",
+          "Shroomer"
+        ]
+      ],
+      "child": "Starryon",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Starryon 5"
+    }
   }
 }

@@ -5329,5 +5329,31 @@
   ],
   "preview": "previews/164.mp4",
   "added": "2026-12-17 22:52"
+ },
+ {
+  "n": 165,
+  "trend_id": "custom:movie-border-2-485-crore-worldwide",
+  "kind": "short",
+  "text": "Border 2 Box Office Worldwide Sunny Deol | Movie Box Office Hindi\n\nBorder 2 ka worldwide gross lagbhag 482 se 485 crore, India net lagbhag 359.88 crore. Sources: Koimoi, SSBCrack.\n\n#Border2 #SunnyDeol #BoxOffice #Movies #MovieNews #Bollywood #Shorts",
+  "tags": [
+   "Border 2",
+   "Sunny Deol",
+   "worldwide box office",
+   "Republic Day",
+   "movie review Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_20261217",
+  "files": [
+   "videos/165.mp4.part00",
+   "videos/165.mp4.part01"
+  ],
+  "light": [
+   "videos/165.light.mp4"
+  ],
+  "preview": "previews/165.mp4",
+  "added": "2026-12-17 22:55"
  }
 ]

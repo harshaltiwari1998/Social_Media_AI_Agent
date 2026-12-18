@@ -488,8 +488,9 @@ FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 2, None, 5
 # Owner 2026-12-18 ("FACEBOOK me kuch bhi views nahi aa rahe"): 157 videos in 3 weeks got 109 views in all (Page status
 # clean, Recommendations active). Now: 2 Reels a day at fixed evening slots (IST), only the best clips (owner-picked
 # "front" + best-100 re-edits with their hook), a hook + question caption, Reels API, no long videos on Facebook.
-FB_SLOTS_IST = ((19, 0), (21, 30))
-FB_LAST_IST = (23, 30)  # a missed slot is not posted after this
+# owner 2026-12-18: "7 baje baad kuch bhi nahi ... subha 10 ke pahile kuch bhi upload mat karna" - Facebook only 10:00-19:00 IST
+FB_SLOTS_IST = ((13, 0), (18, 0))
+FB_LAST_IST = (18, 55)  # a missed slot is not posted after this (a round started 18:55 still ends before 19:00)
 FB_LONGS = False
 
 

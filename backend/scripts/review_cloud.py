@@ -238,7 +238,16 @@ def _yt_poke_today(store) -> int:
     return _posted_today(store, "youtube", POKE)
 
 
+def _fb_closed(platform: str) -> bool:
+    """owner 2026-12-18: nothing goes to Facebook before 10:00 or after 19:00 IST - it waits for a later run."""
+    from datetime import datetime, timedelta, timezone
+    h = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).hour
+    return platform.startswith("facebook") and not (10 <= h < 19)
+
+
 def _capped(store, tid: str, platform: str) -> bool:
+    if _fb_closed(platform):
+        return True
     return any(tid.startswith(pre) and platform in plats and _posted_today(store, platform, pre) >= cap
                for pre, plats, cap in DAILY_CAPS)
 
@@ -316,7 +325,7 @@ def post() -> None:
         full = [t for t in open_ if _capped(dj.store, tid, t)]
         if full:  # stays open there: a later run (every 6 h) posts it on another day
             open_ = [t for t in open_ if t not in full]
-            print(f"#{q['n']} {tid}: today's limit reached on {', '.join(full)} - waits for another day", flush=True)
+            print(f"#{q['n']} {tid}: today's limit reached / Facebook closed (10-19 IST only) on {', '.join(full)} - waits for a later run", flush=True)
         if not open_:
             continue
         targets = open_

@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-skill-drain",
+  "slot": "yugioh",
+  "order": 85,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Skill Drain",
+  "title": "Skill Drain Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "One trap that switches off every monster effect on the field. This is Skill Drain. What is it? It is a Continuous Trap Card that costs one thousand Life Points to activate. What does it do? While it stays face-up, the effects of all face-up monsters on the field are negated. Monsters can still activate their effects, but those effects do nothing while they are on the field. One thousand Life Points to make every monster boring. Worth it. How do you use it? It hits your own monsters too, so play it with strong monsters that do not need their effects, like Normal Monsters, or with effects that work from the hand or the Graveyard. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
+      "label": "Skill Drain"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/82732705.jpg",
+      "fact": "Trap",
+      "sub": "Continuous",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/82732705.jpg",
+      "fact": "What it does",
+      "sub": "Negates all monsters on the field",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/82732705.jpg",
+      "fact": "How to use it",
+      "sub": "Build around it",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Skill Drain explained: While it stays face-up, the effects of all face-up monsters on the field are negated. Monsters can still activate their effects, but those effects do nothing while they are on the field. How to use it: It hits your own monsters too, so play it with strong monsters that do not need their effects, like Normal Monsters, or with effects that work from the hand or the Graveyard. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "SkillDrain",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Skill Drain",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

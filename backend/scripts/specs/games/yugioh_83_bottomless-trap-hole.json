@@ -1,0 +1,58 @@
+{
+  "id": "yugioh-bottomless-trap-hole",
+  "slot": "yugioh",
+  "order": 83,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Bottomless Trap Hole",
+  "title": "Bottomless Trap Hole Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "This trap does not just destroy a monster. It removes it from the game. This is Bottomless Trap Hole. What is it? It is a Normal Trap Card. What does it do? When your opponent Summons a monster with fifteen hundred or more attack, destroy that monster and banish it. A hole so deep, the monster never comes back. How do you use it? Set it and wait. Unlike the old Trap Hole it also works on Special Summons, so it hits Fusion, Synchro and Xyz monsters too. And because the monster is banished, it cannot be revived from the Graveyard. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/29401950.jpg",
+      "label": "Bottomless Trap Hole"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/29401950.jpg",
+      "fact": "Trap",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/29401950.jpg",
+      "fact": "What it does",
+      "sub": "Destroys + banishes a big summon",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/29401950.jpg",
+      "fact": "How to use it",
+      "sub": "Works on Special Summons too",
+      "cue": "How do you use it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/4206964.jpg",
+      "fact": "Trap Hole",
+      "sub": "Its older cousin",
+      "cue": "Trap Hole"
+    }
+  ],
+  "description": "Bottomless Trap Hole explained: When your opponent Summons a monster with fifteen hundred or more attack, destroy that monster and banish it. How to use it: Set it and wait. Unlike the old Trap Hole it also works on Special Summons, so it hits Fusion, Synchro and Xyz monsters too. And because the monster is banished, it cannot be revived from the Graveyard. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "BottomlessTrapHole",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Bottomless Trap Hole",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG",
+    "Trap Hole"
+  ],
+  "joke": ""
+}

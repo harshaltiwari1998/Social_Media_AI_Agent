@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-triple-tactics-talent",
+  "slot": "yugioh",
+  "order": 92,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Triple Tactics Talent",
+  "title": "Triple Tactics Talent Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "If your opponent uses a hand trap on your turn, this spell makes them pay. This is Triple Tactics Talent. What is it? It is a Normal Spell Card. What does it do? If your opponent activated a monster effect during your Main Phase this turn, choose one: draw two cards, take control of one of their monsters until the End Phase, or look at their hand and shuffle one card from it into the Deck. You can only activate one per turn. Three talents, and every one of them is annoying. How do you use it? Hold it until your opponent stops your combo with a hand trap, then draw two cards to keep going, or steal their best monster for the turn. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/25311006.jpg",
+      "label": "Triple Tactics Talent"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/25311006.jpg",
+      "fact": "Spell",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/25311006.jpg",
+      "fact": "What it does",
+      "sub": "Punishes their monster effect",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/25311006.jpg",
+      "fact": "How to use it",
+      "sub": "Use it after their hand trap",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Triple Tactics Talent explained: If your opponent activated a monster effect during your Main Phase this turn, choose one: draw two cards, take control of one of their monsters until the End Phase, or look at their hand and shuffle one card from it into the Deck. You can only activate one per turn. How to use it: Hold it until your opponent stops your combo with a hand trap, then draw two cards to keep going, or steal their best monster for the turn. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "TripleTacticsTalent",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Triple Tactics Talent",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

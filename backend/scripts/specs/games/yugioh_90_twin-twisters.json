@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-twin-twisters",
+  "slot": "yugioh",
+  "order": 90,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Twin Twisters",
+  "title": "Twin Twisters Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Two face-down cards gone, even on your opponent's turn. This is Twin Twisters. What is it? It is a Quick-Play Spell Card. What does it do? Discard one card, then target up to two Spells or Traps on the field and destroy them. One card in, two cards out. Good trade. How do you use it? Because it is a Quick-Play Spell, you can Set it and use it on your opponent's turn. Discard a card that is useful in the Graveyard, so the cost even helps you. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/43898403.jpg",
+      "label": "Twin Twisters"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/43898403.jpg",
+      "fact": "Spell",
+      "sub": "Quick-Play",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/43898403.jpg",
+      "fact": "What it does",
+      "sub": "Discard 1: destroy 2 Spells / Traps",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/43898403.jpg",
+      "fact": "How to use it",
+      "sub": "Make the discard useful",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Twin Twisters explained: Discard one card, then target up to two Spells or Traps on the field and destroy them. How to use it: Because it is a Quick-Play Spell, you can Set it and use it on your opponent's turn. Discard a card that is useful in the Graveyard, so the cost even helps you. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "TwinTwisters",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Twin Twisters",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

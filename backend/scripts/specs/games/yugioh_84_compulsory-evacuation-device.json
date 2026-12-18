@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-compulsory-evacuation-device",
+  "slot": "yugioh",
+  "order": 84,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Compulsory Evacuation Device",
+  "title": "Compulsory Evacuation Device Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Send your opponent's boss monster right back where it came from. This is Compulsory Evacuation Device. What is it? It is a Normal Trap Card. What does it do? Target one monster on the field and return it to the hand. Evacuation complete. Please leave the field in an orderly manner. How do you use it? Use it on a Fusion, Synchro, Xyz or Link monster. Those go back to the Extra Deck instead of the hand, so your opponent loses the whole combo they used to summon it. You can also use it on your own monster to save it from removal. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/94192409.jpg",
+      "label": "Compulsory Evacuation Device"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/94192409.jpg",
+      "fact": "Trap",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/94192409.jpg",
+      "fact": "What it does",
+      "sub": "Returns 1 monster",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/94192409.jpg",
+      "fact": "How to use it",
+      "sub": "Best on Extra Deck monsters",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Compulsory Evacuation Device explained: Target one monster on the field and return it to the hand. How to use it: Use it on a Fusion, Synchro, Xyz or Link monster. Those go back to the Extra Deck instead of the hand, so your opponent loses the whole combo they used to summon it. You can also use it on your own monster to save it from removal. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "CompulsoryEvacuationDevice",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Compulsory Evacuation Device",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

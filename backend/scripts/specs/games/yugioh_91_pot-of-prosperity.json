@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-pot-of-prosperity",
+  "slot": "yugioh",
+  "order": 91,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Pot of Prosperity",
+  "title": "Pot of Prosperity Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Dig six cards deep and pick the exact card you need. This is Pot of Prosperity. What is it? It is a Normal Spell Card. What does it do? Banish three or six cards from your Extra Deck face-down. Then look at that many cards from the top of your Deck, add one of them to your hand and put the rest on the bottom. For the rest of that turn, damage your opponent takes is halved, and you cannot draw cards by card effects that turn. Prosperity means six choices and still picking the wrong one. How do you use it? Play it in a deck with spare Extra Deck cards, and banish six to see as many cards as you can. Use it early in the turn, because damage is halved after it resolves. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/84211599.jpg",
+      "label": "Pot of Prosperity"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/84211599.jpg",
+      "fact": "Spell",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/84211599.jpg",
+      "fact": "What it does",
+      "sub": "Banish 3 or 6: pick 1 of 3 or 6",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/84211599.jpg",
+      "fact": "How to use it",
+      "sub": "Banish 6, find your starter",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Pot of Prosperity explained: Banish three or six cards from your Extra Deck face-down. Then look at that many cards from the top of your Deck, add one of them to your hand and put the rest on the bottom. For the rest of that turn, damage your opponent takes is halved, and you cannot draw cards by card effects that turn. How to use it: Play it in a deck with spare Extra Deck cards, and banish six to see as many cards as you can. Use it early in the turn, because damage is halved after it resolves. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "PotofProsperity",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Pot of Prosperity",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

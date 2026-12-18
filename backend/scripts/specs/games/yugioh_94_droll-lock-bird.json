@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-droll-lock-bird",
+  "slot": "yugioh",
+  "order": 94,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Droll & Lock Bird",
+  "title": "Droll & Lock Bird Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "After your opponent's first search, nobody gets to search again. This is Droll & Lock Bird. What is it? It is a Level one WIND Spellcaster with zero attack and zero defense. What does it do? If a card is added from the Main Deck to your opponent's hand, except during the Draw Phase, send this card from your hand to the Graveyard. For the rest of that turn, neither player can add cards from the Main Deck to the hand. A tiny bird that locks the whole library. How do you use it? Wait for your opponent's first search, then use it. Decks that search again and again lose most of their combo. It stops you too for that turn, so use it on your opponent's turn. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/94145021.jpg",
+      "label": "Droll & Lock Bird"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/94145021.jpg",
+      "fact": "0 ATK / 0 DEF",
+      "sub": "Level 1 WIND Spellcaster",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/94145021.jpg",
+      "fact": "What it does",
+      "sub": "Hand trap: stops all searches",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/94145021.jpg",
+      "fact": "How to use it",
+      "sub": "Stop their second search",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Droll & Lock Bird explained: If a card is added from the Main Deck to your opponent's hand, except during the Draw Phase, send this card from your hand to the Graveyard. For the rest of that turn, neither player can add cards from the Main Deck to the hand. How to use it: Wait for your opponent's first search, then use it. Decks that search again and again lose most of their combo. It stops you too for that turn, so use it on your opponent's turn. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "DrollLockBird",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Droll & Lock Bird",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

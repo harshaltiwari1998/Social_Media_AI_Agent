@@ -633,6 +633,10 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `.cache/cinema_rebuild.py <run folder> [n,...]`. Specs 1-62 got their cues from `.cache/yugioh_cues.py` (card name /
   section question / "Number N" found in the script, `OVERRIDES` for the odd ones) and were re-rendered in run_ygo,
   run_ygo_gods, run_ygo_gods_dl before their held YouTube uploads (their Instagram posts were already out of sync).
+  Batch 4 (owner 2026-12-18: "haan banao yugioh ke videos" - the drip had run out): orders 83-102 by
+  `.cache/yugioh_batch4_write.py` - 15 card explainers (5 Traps, 5 Spells, 5 Monsters) + 4 Duel Links deck guides (HEROs,
+  Snake-Eye, Rescue-ACE, Odd-Eyes; newest King of Games lists 17-18 Dec) + the Duel Links Meta tier list of 18 Dec; data in
+  `F:/AI AGENT/tmp/ygo4`. Scripts follow HOOK -> VALUE (joke inside) -> SOLUTION -> save CTA. Built in `run_ygo4`.
   NCS background music on Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO COPYRIGHT SONGS
   lagao"): `cinema_video.build_video` mixes the spec's NCS track under the narration (`ncs_music.wants` = ids starting
   `yugioh`, `"music": false` turns it off; `ncs_music.bed_file`) and `game_videos.post_text_and_tags` adds the NCS credit -
@@ -1008,6 +1012,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - Yu-Gi-Oh batch 4 (orders 83-102: 15 cards, 4 Duel Links decks, December tier list) written and building in `run_ygo4`.
 - 2026-12-18 - Yu-Gi-Oh videos carry NCS background music + credit (`ncs_music.wants` / `bed_file`, cinema_video).
 - 2026-12-18 - Facebook posts only 10:00-19:00 IST on both Pages (owner): GTA 6 Reels at 13:00 + 18:00, review posts and the rashifal (`rashifal.post_auto`, if restarted) wait for the window.
 - 2026-12-18 - Gaming Facebook: GTA 6 as 2 Reels a day (first planned 19:00 + 21:30 IST, best clips, Reels API, hook caption), no long videos there.

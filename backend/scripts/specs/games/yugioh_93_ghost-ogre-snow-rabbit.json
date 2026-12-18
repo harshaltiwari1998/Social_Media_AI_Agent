@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-ghost-ogre-snow-rabbit",
+  "slot": "yugioh",
+  "order": 93,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Ghost Ogre & Snow Rabbit",
+  "title": "Ghost Ogre & Snow Rabbit Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "A hand trap that destroys your opponent's monster the moment it uses its effect. This is Ghost Ogre & Snow Rabbit. What is it? It is a Level three LIGHT Psychic Tuner with zero attack and eighteen hundred defense. What does it do? When a monster on the field activates its effect, or a face-up Spell or Trap already on the field activates its effect, send this card from your hand or field to the Graveyard and destroy that card. You can use it once per turn. It looks like a cute rabbit. It is not a cute rabbit. How do you use it? Keep it in your hand and use it on your opponent's key monster or Field Spell. The effect still resolves, but the card is gone, so it cannot be used again. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/59438930.jpg",
+      "label": "Ghost Ogre & Snow Rabbit"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/59438930.jpg",
+      "fact": "0 ATK / 1800 DEF",
+      "sub": "Level 3 LIGHT Psychic",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/59438930.jpg",
+      "fact": "What it does",
+      "sub": "Hand trap: destroys a card on the field",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/59438930.jpg",
+      "fact": "How to use it",
+      "sub": "Destroy their engine",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Ghost Ogre & Snow Rabbit explained: When a monster on the field activates its effect, or a face-up Spell or Trap already on the field activates its effect, send this card from your hand or field to the Graveyard and destroy that card. You can use it once per turn. How to use it: Keep it in your hand and use it on your opponent's key monster or Field Spell. The effect still resolves, but the card is gone, so it cannot be used again. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "GhostOgreSnowRabbit",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Ghost Ogre & Snow Rabbit",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

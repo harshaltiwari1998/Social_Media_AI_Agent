@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-lightning-storm",
+  "slot": "yugioh",
+  "order": 89,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Lightning Storm",
+  "title": "Lightning Storm Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Going second against a full board? This spell wipes half of it. This is Lightning Storm. What is it? It is a Normal Spell Card. What does it do? If you control no face-up cards, choose one: destroy all Attack Position monsters your opponent controls, or destroy all Spells and Traps your opponent controls. You can only activate one Lightning Storm per turn. Forecast for your opponent: heavy lightning, no umbrella. How do you use it? Play it at the start of your turn while your field is still empty. Look at what hurts you more, their attackers or their face-down cards, and wipe that side. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/14532163.jpg",
+      "label": "Lightning Storm"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/14532163.jpg",
+      "fact": "Spell",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/14532163.jpg",
+      "fact": "What it does",
+      "sub": "Their monsters OR their backrow",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/14532163.jpg",
+      "fact": "How to use it",
+      "sub": "Use it with an empty field",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Lightning Storm explained: If you control no face-up cards, choose one: destroy all Attack Position monsters your opponent controls, or destroy all Spells and Traps your opponent controls. You can only activate one Lightning Storm per turn. How to use it: Play it at the start of your turn while your field is still empty. Look at what hurts you more, their attackers or their face-down cards, and wipe that side. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "LightningStorm",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Lightning Storm",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

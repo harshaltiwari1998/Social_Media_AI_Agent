@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-evenly-matched",
+  "slot": "yugioh",
+  "order": 86,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Evenly Matched",
+  "title": "Evenly Matched Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Your opponent built a huge board? Make them throw most of it away. This is Evenly Matched. What is it? It is a Normal Trap Card, and you can even activate it from your hand. What does it do? At the end of the Battle Phase, if your opponent controls more cards than you, they must banish cards from their field face-down until they control the same number as you. If you control no cards, you can activate it straight from your hand. Fair is fair. You get one card, I get one card. How do you use it? It is best when you go second. Your opponent sets up a big board, you have an empty field, and at the end of your Battle Phase you activate it from your hand. Your opponent chooses what to keep, but everything else is gone, face-down. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/15693423.jpg",
+      "label": "Evenly Matched"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/15693423.jpg",
+      "fact": "Trap",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/15693423.jpg",
+      "fact": "What it does",
+      "sub": "Evens out the field",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/15693423.jpg",
+      "fact": "How to use it",
+      "sub": "Going second? Use it from hand",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Evenly Matched explained: At the end of the Battle Phase, if your opponent controls more cards than you, they must banish cards from their field face-down until they control the same number as you. If you control no cards, you can activate it straight from your hand. How to use it: It is best when you go second. Your opponent sets up a big board, you have an empty field, and at the end of your Battle Phase you activate it from your hand. Your opponent chooses what to keep, but everything else is gone, face-down. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "EvenlyMatched",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Evenly Matched",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

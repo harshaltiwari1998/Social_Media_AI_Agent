@@ -1,0 +1,58 @@
+{
+  "id": "yugioh-harpies-feather-duster",
+  "slot": "yugioh",
+  "order": 88,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Harpie's Feather Duster",
+  "title": "Harpie's Feather Duster Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "Clear every one of your opponent's Spells and Traps, and keep all of yours. This is Harpie's Feather Duster. What is it? It is a Normal Spell Card. What does it do? Destroy all Spell and Trap Cards your opponent controls. Spring cleaning, but only on your opponent's side. How do you use it? Play it before you attack, so their face-down traps are gone when you go in. It is like Heavy Storm, but only your opponent's cards are hit. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
+      "label": "Harpie's Feather Duster"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/18144507.jpg",
+      "fact": "Spell",
+      "sub": "Normal",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/18144507.jpg",
+      "fact": "What it does",
+      "sub": "Destroys THEIR Spells / Traps",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/18144507.jpg",
+      "fact": "How to use it",
+      "sub": "One-sided backrow clear",
+      "cue": "How do you use it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/19613556.jpg",
+      "fact": "Heavy Storm",
+      "sub": "Hits both sides",
+      "cue": "Heavy Storm"
+    }
+  ],
+  "description": "Harpie's Feather Duster explained: Destroy all Spell and Trap Cards your opponent controls. How to use it: Play it before you attack, so their face-down traps are gone when you go in. It is like Heavy Storm, but only your opponent's cards are hit. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "HarpiesFeatherDuster",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Harpie's Feather Duster",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG",
+    "Heavy Storm"
+  ],
+  "joke": ""
+}

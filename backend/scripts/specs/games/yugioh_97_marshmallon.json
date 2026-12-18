@@ -1,0 +1,51 @@
+{
+  "id": "yugioh-marshmallon",
+  "slot": "yugioh",
+  "order": 97,
+  "style": "cinema",
+  "tts_voice": "en-US-GuyNeural",
+  "footage": false,
+  "headline": "Marshmallon",
+  "title": "Marshmallon Explained | What It Does and How to Use It | Yu-Gi-Oh",
+  "video_script": "A monster that cannot be destroyed in battle and hurts whoever attacks it. This is Marshmallon. What is it? It is a Level three LIGHT Fairy with three hundred attack. What does it do? It cannot be destroyed by battle. And if it was face-down when it was attacked, the attacking player takes one thousand damage after damage calculation. Soft, squishy, and somehow unbeatable. How do you use it? Set it face-down as a wall. The first attack on it costs your opponent one thousand Life Points, and it keeps blocking after that. Card effects can still destroy it. Save this video for your next duel!",
+  "scenes": [
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/31305911.jpg",
+      "label": "Marshmallon"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/31305911.jpg",
+      "fact": "300 ATK / 500 DEF",
+      "sub": "Level 3 LIGHT Fairy",
+      "cue": "What is it?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards_cropped/31305911.jpg",
+      "fact": "What it does",
+      "sub": "Can't die in battle + 1000 damage",
+      "cue": "What does it do?"
+    },
+    {
+      "image": "url:https://images.ygoprodeck.com/images/cards/31305911.jpg",
+      "fact": "How to use it",
+      "sub": "Set it face-down",
+      "cue": "How do you use it?"
+    }
+  ],
+  "description": "Marshmallon explained: It cannot be destroyed by battle. And if it was face-down when it was attacked, the attacking player takes one thousand damage after damage calculation. How to use it: Set it face-down as a wall. The first attack on it costs your opponent one thousand Life Points, and it keeps blocking after that. Card effects can still destroy it. Card text: YGOPRODeck (official card text). Card art (c) Kazuki Takahashi / Konami - fan explainer.",
+  "hashtags": [
+    "YuGiOh",
+    "Marshmallon",
+    "YuGiOhCards"
+  ],
+  "tags": [
+    "Marshmallon",
+    "Yu-Gi-Oh",
+    "Yu-Gi-Oh explained",
+    "Yu-Gi-Oh cards",
+    "Duel Monsters",
+    "Master Duel",
+    "Yu-Gi-Oh TCG"
+  ],
+  "joke": ""
+}

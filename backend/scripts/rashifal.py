@@ -545,9 +545,16 @@ def post_auto(item: dict, trend: str) -> bool:
     if hits:
         print(f"NudeNet hits {[round(h['t']) for h in hits][:10]} - not posted, needs a human look", flush=True)
         return False
+    from datetime import datetime as _dt, timedelta as _td, timezone as _tz
+    ist_h = (_dt.now(_tz.utc) + _td(hours=5, minutes=30)).hour
     ok = True
     for platform in ("facebook", "instagram"):
         if store.already_posted(trend, platform):
+            continue
+        if platform == "facebook" and not (10 <= ist_h < 19):
+            # owner 2026-12-18: nothing on the Facebook Pages before 10:00 or after 19:00 IST - stays due for a later run
+            print("facebook: outside 10:00-19:00 IST - waits for a later run", flush=True)
+            ok = False
             continue
         r = _POSTERS[platform].post_video(item["video"], item["text"])
         store.record_post(trend, platform, r.post_id, r.dry_run)

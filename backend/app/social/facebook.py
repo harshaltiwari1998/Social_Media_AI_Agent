@@ -93,6 +93,43 @@ class FacebookPoster(SocialPoster):
                               url=f"https://facebook.com/{video_id}")
         return self._to_result(r)
 
+    def post_reel(self, video_path: str, caption: str) -> PostResult:
+        """Publish a vertical 3-90 s video as a Page REEL (Reels API: start -> rupload -> finish). Owner 2026-12-18:
+        GTA 6 shorts sent through /videos got ~0 views; the Reels API marks them as Reels for Reels distribution.
+        Falls back to the normal video upload when the Reels API refuses."""
+        return self._publish(video_path, caption, self._post_reel)
+
+    def _post_reel(self, video_path: str, caption: str) -> PostResult:
+        url = f"{_GRAPH_API}/{self.page_id}/video_reels"
+        r = httpx.post(url, data={"upload_phase": "start", "access_token": self.token}, timeout=60.0)
+        start = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
+        vid = start.get("video_id")
+        if not vid:
+            print(f"reels start refused ({str(start)[:200]}) - normal video upload", flush=True)
+            return self._post_video(video_path, caption)
+        data = Path(video_path).read_bytes()
+        up = httpx.post(start.get("upload_url") or f"https://rupload.facebook.com/video-upload/v19.0/{vid}",
+                        headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(len(data))},
+                        content=data, timeout=900.0)
+        if not up.is_success:
+            return PostResult(platform=self.platform, success=False, dry_run=False,
+                              error=f"reel upload HTTP {up.status_code}: {up.text[:300]}")
+        fin = httpx.post(url, data={"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+                                    "description": caption, "access_token": self.token}, timeout=120.0)
+        try:
+            ok = fin.is_success and fin.json().get("success")
+        except ValueError:
+            ok = False
+        if not ok:
+            return PostResult(platform=self.platform, success=False, dry_run=False,
+                              error=f"reel finish HTTP {fin.status_code}: {fin.text[:300]}")
+        try:  # owner 2026-12-18: category Gaming (best effort - the Reels API takes no category at finish)
+            httpx.post(f"{_GRAPH_API}/{vid}", data={"content_category": "GAMING", "access_token": self.token}, timeout=30.0)
+        except Exception:  # noqa: BLE001
+            pass
+        return PostResult(platform=self.platform, success=True, dry_run=False, post_id=vid,
+                          url=f"https://facebook.com/reel/{vid}")
+
     def verify_post(self, post_id: str) -> bool:
         try:
             response = httpx.get(

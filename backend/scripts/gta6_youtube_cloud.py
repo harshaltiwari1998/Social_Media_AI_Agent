@@ -485,6 +485,48 @@ SHORT_LIKES = ("gameplay:gta6_%:short%",)
 LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch_:%")
 IG_SHORT_GAP_H, IG_LONG_GAP_H = 2, 5
 FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 2, None, 5
+# Owner 2026-12-18 ("FACEBOOK me kuch bhi views nahi aa rahe"): 157 videos in 3 weeks got 109 views in all (Page status
+# clean, Recommendations active). Now: 2 Reels a day at fixed evening slots (IST), only the best clips (owner-picked
+# "front" + best-100 re-edits with their hook), a hook + question caption, Reels API, no long videos on Facebook.
+FB_SLOTS_IST = ((19, 0), (21, 30))
+FB_LAST_IST = (23, 30)  # a missed slot is not posted after this
+FB_LONGS = False
+
+
+def _fb_due(store) -> bool:
+    ist = datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)
+    now = (ist.hour, ist.minute)
+    due = sum(1 for s in FB_SLOTS_IST if now >= (s[0], max(s[1] - 5, 0)))
+    if not due or now > FB_LAST_IST:
+        print(f"facebook: next GTA 6 Reel at {FB_SLOTS_IST[0][0]}:{FB_SLOTS_IST[0][1]:02d} IST", flush=True)
+        return False
+    if _today_ist(store, FB, SHORT_LIKES) >= due:
+        print(f"facebook: {due} GTA 6 Reel(s) due today - already posted", flush=True)
+        return False
+    if _hours_since(store, FB, SHORT_LIKES) < 2 - SLACK_H:
+        print("facebook: last GTA 6 Reel under 2 h ago - next slot", flush=True)
+        return False
+    return True
+
+
+def _fb_hooks() -> dict[str, str]:
+    f = PLANS / "gta6_best100.json"
+    return {f"gameplay:{b['plan']}:short{b['n']:02d}": b.get("hook", "") for b in
+            (json.loads(f.read_text(encoding="utf-8")) if f.exists() else [])}
+
+
+FB_ASK = ("Would you have done the same? Tell me in the comments 👇", "What would you do here? Comment below 👇",
+          "Rate this moment from 1 to 10 in the comments 👇", "Did you see that coming? Tell me below 👇")
+
+
+def _fb_caption(q: dict, hooks: dict[str, str]) -> str:
+    """Hook first, the clip's title, one question, 4 hashtags - no 'full stream on the channel' line (sends people away)."""
+    title = q["caption"].split("\n", 1)[0].split(" | ")[0].strip()
+    hook = hooks.get(q["tid"], "").strip().rstrip(".!").capitalize()
+    name = title if "GTA 6" in title else f"{title} - GTA 6"
+    head = f"{hook}! 😳\n{name}" if hook else f"{name} 😳"
+    ask = FB_ASK[sum(map(ord, q["tid"])) % len(FB_ASK)]
+    return f"{head}\n\n{ask}\n\n#GTA6 #GTAVI #GTA6Gameplay #Gaming"
 IG_CAP = 95  # Instagram allows 100 API posts in 24 h per account; 5 kept for the other gaming posts
 IG_TOO_LONG = "skip:ig-too-long"
 SLACK_H = 0.2  # a round that comes a few minutes early still counts as on time
@@ -597,7 +639,11 @@ def social() -> None:
         if day_cap is not None and _today_ist(store, platform, SHORT_LIKES) >= day_cap:
             print(f"{platform}: {day_cap} GTA 6 shorts today (IST) - done for the day", flush=True)
             return
-        q = next((q for q in shorts if _open_on(store, q["tid"], platform)), None)
+        pool = shorts
+        if platform == FB:  # only the best clips: owner-picked "front" shorts + best-100 re-edits (hook known)
+            hooks = _fb_hooks()
+            pool = [q for q in shorts if q.get("front") or q.get("v2") or q["tid"] in hooks] or shorts
+        q = next((q for q in pool if _open_on(store, q["tid"], platform)), None)
         if q is None:
             print(f"::warning::{platform}: no GTA 6 short left on {BRANCH} - push more from the laptop", flush=True)
             return
@@ -606,7 +652,7 @@ def social() -> None:
             if platform == IG:
                 res = ig.post_video(str(_ig_copy(video, False)), q["caption"][:2100], tags=q["tags"])
             else:
-                res = fb.post_video(str(video), q["caption"])
+                res = fb.post_reel(str(video), _fb_caption(q, hooks))
         store.record_post(q["tid"], platform, res.post_id, res.dry_run)
         print(f"{q['tid']} {platform}: {'ok ' + str(res.post_id) if res.success else 'FAILED ' + str(res.error)[:200]}",
               flush=True)
@@ -643,8 +689,8 @@ def social() -> None:
 
     for name, step in [("instagram short", lambda: ig_ok and post_short(IG, IG_SHORT_GAP_H, None)),
                        ("instagram long", lambda: ig_ok and post_long(IG)),
-                       ("facebook short", lambda: post_short(FB, FB_SHORT_GAP_H, FB_SHORTS_DAY)),
-                       ("facebook long", lambda: post_long(FB))]:
+                       ("facebook short", lambda: _fb_due(store) and post_short(FB, 0, None)),
+                       ("facebook long", lambda: FB_LONGS and post_long(FB))]:
         try:
             step()
         except Exception as e:  # noqa: BLE001 - one platform failing must not stop the others

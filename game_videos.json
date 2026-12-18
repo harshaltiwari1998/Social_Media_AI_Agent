@@ -15481,5 +15481,17 @@
   "palworld-guide-carnibora-entangling-tongue-planting-six": {
     "spec": "scripts/specs/games/palguide_219_palworld-guide-carnibora-entangling-tongue-planting-six.json",
     "video": "F:\\AI AGENT\\run_anipal_20261218\\videos\\short-e563ae77.mp4"
+  },
+  "yugioh-dl-tier-list-december-2026": {
+    "spec": "scripts/specs/games/yugioh_102_dl-tier-list-december.json",
+    "video": "F:\\AI AGENT\\run_ygo4\\videos\\short-9b273c2e.mp4"
+  },
+  "yugioh-dl-deck-odd-eyes": {
+    "spec": "scripts/specs/games/yugioh_101_dl-deck-odd-eyes.json",
+    "video": "F:\\AI AGENT\\run_ygo4\\videos\\short-16891b2a.mp4"
+  },
+  "yugioh-dl-deck-snake-eye": {
+    "spec": "scripts/specs/games/yugioh_99_dl-deck-snake-eye.json",
+    "video": "F:\\AI AGENT\\run_ygo4\\videos\\short-3e8dd819.mp4"
   }
 }

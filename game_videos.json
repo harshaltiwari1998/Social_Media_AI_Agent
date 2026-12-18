@@ -15469,5 +15469,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-bailite-cannon-mode-devastation-cannon-build": {
+    "spec": "scripts/specs/games/aniimo_317_aniimo-bailite-cannon-mode-devastation-cannon-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261218\\videos\\short-47886c31.mp4"
+  },
+  "aniimo-helgon-counter-strike-break-tank-build": {
+    "spec": "scripts/specs/games/aniimo_316_aniimo-helgon-counter-strike-break-tank-build.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261218\\videos\\short-cbb7214a.mp4"
+  },
+  "palworld-guide-carnibora-entangling-tongue-planting-six": {
+    "spec": "scripts/specs/games/palguide_219_palworld-guide-carnibora-entangling-tongue-planting-six.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261218\\videos\\short-e563ae77.mp4"
   }
 }

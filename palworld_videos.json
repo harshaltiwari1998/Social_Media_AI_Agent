@@ -9239,5 +9239,48 @@
       "unique": false,
       "key": "Starryon 5"
     }
+  },
+  "Anubis 5": {
+    "spec": "scripts/specs/palworld_anubis_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261218\\videos\\short-bc438608.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Anubis",
+      "caption": "5 ways to breed Anubis in Palworld 1.0: Aegidron + Ghangler, Azurmane + Dupin, Blazamut + Dualith, Gildane + Ophydia, Flaracle + Roujay.",
+      "video_script": "Here are five ways to breed Anubis in Palworld one point zero. Combo one: breed Aegidron with Ghangler on your Breeding Farm, then add a cake. Combo two: pair Azurmane and Dupin together, and you get the same egg. Combo three: Blazamut plus Dualith works too, so use whichever Pals you have. Combo four: Gildane with Ophydia is another easy option. Combo five: breed Flaracle with Roujay on your Breeding Farm, then add a cake. Every egg hatches into Anubis. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Aegidron",
+        "Ghangler"
+      ],
+      "combos": [
+        [
+          "Aegidron",
+          "Ghangler"
+        ],
+        [
+          "Azurmane",
+          "Dupin"
+        ],
+        [
+          "Blazamut",
+          "Dualith"
+        ],
+        [
+          "Gildane",
+          "Ophydia"
+        ],
+        [
+          "Flaracle",
+          "Roujay"
+        ]
+      ],
+      "child": "Anubis",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Anubis 5"
+    }
   }
 }

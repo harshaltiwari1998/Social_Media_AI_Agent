@@ -986,7 +986,12 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   post, keeps anything with a hold / failed / rejected row, checks YouTube (both channels) + Instagram (both accounts) and
   deletes the rest (a posted evolution line = its whole folder) - 38 videos, 2.1 GB on 2026-11-26.
   2026-12-02 (owner: "jitne shorts upload ho gaye he saare channels me ... delete kar do"): 89 GTA 6 clips (16.9 GB) +
-  20 run-folder videos (movies, deals, rashifal, 4 Yu-Gi-Oh; 1.4 GB). Kept: anything private / held / not on YouTube yet
+  20 run-folder videos (movies, deals, rashifal, 4 Yu-Gi-Oh; 1.4 GB).
+  2026-12-18 (owner: "konse GTA 6 ke clips upload ho chuke he sab me ... delete kar do"): the gaming Facebook Page takes every
+  GTA 6 clip again, so `inventory.py` now needs `facebook_gaming` for GTA 6 too (`--no-fb` = old rule). A clip that is on YouTube
+  + Instagram and only waits for Facebook may still go when it sits on `clips/gta6-youtube` (CI posts Facebook from the branch;
+  `push` never drops entries) - long videos waiting for Facebook stay, because `push-long` rebuilds its branch from local files.
+  121 shorts deleted (7.1 GB): 4 on all three, 117 on the branch for Facebook; day3b short 68 (private on YouTube) kept. Kept: anything private / held / not on YouTube yet
   (Yu-Gi-Oh YouTube queue, 8 YouTube-held evolution shorts, day3b short 68 is PRIVATE on YouTube) and the Chapter 1 mission
   videos (the gaming Facebook Page still takes 1 a day). `gta6_hourly.py --facebook` only posts shorts still on disk, so
   deleted shorts never reach Facebook. Kept: Yu-Gi-Oh (82 YouTube
@@ -998,6 +1003,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - 121 posted GTA 6 shorts deleted (YouTube + Instagram checked, Facebook done or on the GitHub branch); 3-fusion long video (#184) and Hoopakazam (#183) on the review page.
 - 2026-12-18 - Wan clips only through the free ZeroGPU Space again (owner, after the $10 HF credits went in 2 days: 48 paid 480p Wan clips ~$9.6 + ~35 FLUX.2 draws); never set `WAN_VIA_CREDITS` without asking, credits are kept for fusion art.
 - 2026-12-18 - GTA 6 days 14b, 23a-c and 24 (Ch4 Part 2) clipped: 158 shorts + 12 long, rendered and strip-checked, recordings deleted, not posted; day 25 skipped (nudity).
 - 2026-12-18 - Review page Approve / Decline handled (#107 #124 #131 #139 #161-168 approved, old-fusion holds lifted); 4 new fusion pairs; fusion pairs may use any stage or a Mega; `fal_video` joins Wan parts re-timed by frame count (a 31 + 32 fps join made a 2:53 h clip that filled the disk).

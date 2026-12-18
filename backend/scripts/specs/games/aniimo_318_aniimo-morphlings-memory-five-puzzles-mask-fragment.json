@@ -1,0 +1,45 @@
+{
+  "id": "aniimo-morphlings-memory-five-puzzles-mask-fragment",
+  "slot": "aniimo",
+  "order": 318,
+  "headline": "Morphling's Memory",
+  "title": "Morphling's Memory | Spot the Fake and Get Rewards | Aniimo Guide",
+  "video_script": "There are five Morphling's Memory puzzles in Aniimo. Touch the stone tablet and you enter an arena full of the same Aniimo, with one fake hiding among them. Use your ranged skill on the odd one to turn it into a Mask Fragment. The fake Bulbly does not glow like the others, and the fake Pomegg walks instead of rolling. Each puzzle pays twenty five Glimmer, ten thousand Credits and four Growth Flowers. Did you find all five? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:8",
+      "label": "Morphling's Memory"
+    },
+    {
+      "image": "steam:4126040:30",
+      "fact": "Five Puzzles",
+      "sub": "Spot the one fake Aniimo"
+    },
+    {
+      "image": "steam:4126040:17",
+      "fact": "Use Your Ranged Skill",
+      "sub": "The fake becomes a Mask Fragment"
+    },
+    {
+      "image": "steam:4126040:9",
+      "fact": "25 Glimmer, 10,000 Credits",
+      "sub": "Plus 4 Growth Flowers each"
+    }
+  ],
+  "description": "Aniimo Morphling's Memory guide: five stone tablet puzzles, spot the one fake Aniimo and tag it with your ranged skill to get a Mask Fragment. Each puzzle gives 25 Glimmer, 10,000 Credits and 4 Growth Flowers. Fake Bulbly does not glow, fake Pomegg walks instead of rolling.",
+  "hashtags": [
+    "Aniimo",
+    "MorphlingsMemory",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo tips",
+    "Morphling's Memory",
+    "Aniimo Mask Fragment",
+    "Aniimo puzzles",
+    "Aniimo Glimmer",
+    "Pawprint Studio"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+ "name": "gta6_day23b",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-16 23-12-43.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "GTA 6 Chapter 4",
+  "Jason",
+  "Lucia",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "GTA 6 missions",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Recording of 16 Dec 2026 23:12 (11 min). Strict 2 fps NudeNet: all 8 hits looked at, no nudity. Close / crouched shots blurred.",
+ "shorts": [
+  {
+   "start": 66,
+   "dur": 30,
+   "title": "Lucia's Night Drive"
+  },
+  {
+   "start": 106,
+   "dur": 40,
+   "title": "Lucia Walks to Payday Loans"
+  },
+  {
+   "start": 156,
+   "dur": 45,
+   "title": "Inside Payday Loans"
+  },
+  {
+   "start": 201,
+   "dur": 45,
+   "title": "Robbing Payday Loans"
+  },
+  {
+   "start": 256,
+   "dur": 60,
+   "title": "Lucia Walks Off with the Bag"
+  },
+  {
+   "start": 352,
+   "dur": 41,
+   "title": "Stashing the Bag"
+  },
+  {
+   "start": 393,
+   "dur": 42,
+   "title": "Walking to Ernesto's Pawn"
+  },
+  {
+   "start": 435,
+   "dur": 41,
+   "title": "Breaking into the Pawn Shop"
+  },
+  {
+   "start": 500,
+   "dur": 42,
+   "title": "Robbing Ernesto's Pawn"
+  },
+  {
+   "start": 542,
+   "dur": 42,
+   "title": "Grabbing the Jewelry"
+  },
+  {
+   "start": 584,
+   "dur": 43,
+   "title": "Emptying the Display Cases"
+  },
+  {
+   "start": 627,
+   "dur": 42,
+   "title": "Leaving the Pawn Shop"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia Robs Payday Loans and Ernesto's Pawn",
+   "description": "Lucia drives through the night, robs a Payday Loans store, walks home with the bag and robs Ernesto's Pawn.",
+   "thumb_text": "GTA 6 - Two Robberies",
+   "segments": [
+    {
+     "start": 66,
+     "dur": 30,
+     "label": "Robberies"
+    },
+    {
+     "start": 106,
+     "dur": 40,
+     "label": "Robberies"
+    },
+    {
+     "start": 156,
+     "dur": 90,
+     "label": "Robberies"
+    },
+    {
+     "start": 256,
+     "dur": 60,
+     "label": "Robberies"
+    },
+    {
+     "start": 352,
+     "dur": 124,
+     "label": "Robberies"
+    },
+    {
+     "start": 500,
+     "dur": 169,
+     "label": "Robberies"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 52,
+   "why": "maps"
+  },
+  {
+   "start": 56,
+   "end": 66,
+   "why": "phone"
+  },
+  {
+   "start": 96,
+   "end": 106,
+   "why": "ride app"
+  },
+  {
+   "start": 146,
+   "end": 156,
+   "why": "ATM menu"
+  },
+  {
+   "start": 246,
+   "end": 256,
+   "why": "map"
+  },
+  {
+   "start": 316,
+   "end": 352,
+   "why": "PTT YounginS: slurs and swearing (n-word)"
+  },
+  {
+   "start": 476,
+   "end": 500,
+   "why": "maps"
+  }
+ ],
+ "blur": [
+  {
+   "start": 111.0,
+   "end": 113.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 132.5,
+   "end": 134.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 137.5,
+   "end": 146,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 156,
+   "end": 246,
+   "mode": "region",
+   "why": "Lucia close in a striped dress; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 262.5,
+   "end": 264.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 300.5,
+   "end": 302.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 312.5,
+   "end": 316,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 359.5,
+   "end": 361.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 380,
+   "end": 476,
+   "mode": "region",
+   "why": "Lucia close in a mesh top + skirt; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 500,
+   "end": 615,
+   "mode": "region",
+   "why": "Lucia crouched in the pawn shop; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 626.5,
+   "end": 629.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 635.5,
+   "end": 638.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 650.0,
+   "end": 654.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  }
+ ]
+}

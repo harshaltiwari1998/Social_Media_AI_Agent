@@ -1,0 +1,169 @@
+{
+ "name": "gta6_day23a",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-16 22-42-15.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "GTA 6 Chapter 4",
+  "Jason",
+  "Lucia",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "GTA 6 missions",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Recording of 16 Dec 2026 22:42 (14 min). Strict 2 fps NudeNet: all 6 hits looked at, no nudity. Raid blurred (rear shots, bodies).",
+ "shorts": [
+  {
+   "start": 768,
+   "dur": 48,
+   "title": "Lucia Escapes the Warehouse"
+  },
+  {
+   "start": 836,
+   "dur": 21,
+   "title": "Night Walk in Little Cuba"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia Raids the Guardia Warehouse",
+   "description": "Lucia sneaks into the Guardia Brothers' warehouse at night, cracks the safe, fights her way through and walks out into Little Cuba with the bag.",
+   "thumb_text": "GTA 6 - Guardia Warehouse",
+   "segments": [
+    {
+     "start": 18,
+     "dur": 358,
+     "label": "The Raid"
+    },
+    {
+     "start": 386,
+     "dur": 150,
+     "label": "The Raid"
+    },
+    {
+     "start": 568,
+     "dur": 158,
+     "label": "The Raid"
+    },
+    {
+     "start": 736,
+     "dur": 20,
+     "label": "The Raid"
+    },
+    {
+     "start": 768,
+     "dur": 48,
+     "label": "The Raid"
+    },
+    {
+     "start": 836,
+     "dur": 21,
+     "label": "The Raid"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 18,
+   "why": "pause menu, map"
+  },
+  {
+   "start": 376,
+   "end": 386,
+   "why": "weapon wheel"
+  },
+  {
+   "start": 536,
+   "end": 568,
+   "why": "pause menu"
+  },
+  {
+   "start": 726,
+   "end": 736,
+   "why": "weapon menu"
+  },
+  {
+   "start": 756,
+   "end": 768,
+   "why": "weapon menu"
+  },
+  {
+   "start": 816,
+   "end": 836,
+   "why": "phone"
+  }
+ ],
+ "blur": [
+  {
+   "start": 18,
+   "end": 376,
+   "mode": "region",
+   "why": "crouched / bent-over / close rear shot, bodies / blood - the Guardia warehouse raid; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 386,
+   "end": 536,
+   "mode": "region",
+   "why": "crouched / bent-over / close rear shot, bodies / blood - the Guardia warehouse raid; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 568,
+   "end": 726,
+   "mode": "region",
+   "why": "crouched / bent-over / close rear shot, bodies / blood - the Guardia warehouse raid; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 750.0,
+   "end": 752.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 773.0,
+   "end": 777.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 779.5,
+   "end": 793.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 796.5,
+   "end": 798.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 814.0,
+   "end": 816,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 837.0,
+   "end": 841.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 852.5,
+   "end": 854.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  }
+ ]
+}

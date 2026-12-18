@@ -1,0 +1,175 @@
+{
+ "name": "gta6_day14b",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-11-29 12-51-55.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "GTA 6 Chapter 4",
+  "Jason",
+  "Lucia",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "GTA 6 missions",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Recording of 29 Nov 2026 12:51 (13 min). Strict 2 fps NudeNet: all 38 hits looked at, no nudity. Bed scene cut.",
+ "shorts": [
+  {
+   "start": 8,
+   "dur": 54,
+   "title": "GTA 6 Dream Sequence"
+  },
+  {
+   "start": 62,
+   "dur": 54,
+   "title": "The White Room"
+  },
+  {
+   "start": 126,
+   "dur": 50,
+   "title": "Through the Black Portal"
+  },
+  {
+   "start": 176,
+   "dur": 50,
+   "title": "The Glowing Eggs"
+  },
+  {
+   "start": 226,
+   "dur": 50,
+   "title": "Walking in the Dark"
+  },
+  {
+   "start": 276,
+   "dur": 50,
+   "title": "The Egg Field"
+  },
+  {
+   "start": 336,
+   "dur": 51,
+   "title": "Back Through the Portal"
+  },
+  {
+   "start": 387,
+   "dur": 51,
+   "title": "The Golden Light"
+  },
+  {
+   "start": 438,
+   "dur": 51,
+   "title": "Stepping into the Sun"
+  },
+  {
+   "start": 489,
+   "dur": 51,
+   "title": "Leonida from Above"
+  },
+  {
+   "start": 540,
+   "dur": 57,
+   "title": "The Control Room"
+  },
+  {
+   "start": 597,
+   "dur": 58,
+   "title": "Through the Vault Door"
+  },
+  {
+   "start": 655,
+   "dur": 57,
+   "title": "The Floating Door"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 The Strange Dream Sequence",
+   "description": "A dream in GTA 6: a white room, black portals, a dark field of glowing eggs, a control room and a floating door.",
+   "thumb_text": "GTA 6 - The Dream",
+   "segments": [
+    {
+     "start": 8,
+     "dur": 108,
+     "label": "The Dream"
+    },
+    {
+     "start": 126,
+     "dur": 200,
+     "label": "The Dream"
+    },
+    {
+     "start": 336,
+     "dur": 376,
+     "label": "The Dream"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 8,
+   "why": "pause menu"
+  },
+  {
+   "start": 116,
+   "end": 126,
+   "why": "black"
+  },
+  {
+   "start": 326,
+   "end": 336,
+   "why": "black"
+  },
+  {
+   "start": 712,
+   "end": 772,
+   "why": "bed scene, shirtless Jason"
+  }
+ ],
+ "blur": [
+  {
+   "start": 242.0,
+   "end": 244.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 250.5,
+   "end": 252.5,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 263.5,
+   "end": 266.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 299.0,
+   "end": 301.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 463.0,
+   "end": 466.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 675.0,
+   "end": 677.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  }
+ ]
+}

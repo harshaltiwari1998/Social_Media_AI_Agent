@@ -1,0 +1,250 @@
+{
+ "name": "gta6_day23c",
+ "source": "F:/AI AGENT/VIDEOS GAMING/2026-12-16 23-26-04.mp4",
+ "game": "GTA 6",
+ "title_tag": "GTA 6",
+ "post_line": "GTA 6 gameplay from my live stream - full stream on the channel.",
+ "tags": [
+  "GTA 6",
+  "GTA VI",
+  "Grand Theft Auto VI",
+  "GTA 6 gameplay",
+  "GTA 6 Chapter 4",
+  "Jason",
+  "Lucia",
+  "Vice City",
+  "Leonida",
+  "GTA 6 story",
+  "GTA 6 missions",
+  "Rockstar Games",
+  "Gaming",
+  "HarryBeast"
+ ],
+ "note": "Recording of 16 Dec 2026 23:26 (25 min). Strict 2 fps NudeNet: all 13 hits looked at, no nudity. Fights blurred (bodies, rear shots).",
+ "shorts": [
+  {
+   "start": 40,
+   "dur": 46,
+   "title": "Shayna Calls Lucia"
+  },
+  {
+   "start": 216,
+   "dur": 40,
+   "title": "Freeway Run in the Orange Car"
+  },
+  {
+   "start": 256,
+   "dur": 40,
+   "title": "Orange Car on the Highway"
+  },
+  {
+   "start": 296,
+   "dur": 40,
+   "title": "Lucia Swaps Cars"
+  },
+  {
+   "start": 346,
+   "dur": 53,
+   "title": "Off-Road in the Muscle Car"
+  },
+  {
+   "start": 399,
+   "dur": 54,
+   "title": "Dirt Roads to the Coast"
+  },
+  {
+   "start": 453,
+   "dur": 53,
+   "title": "Muscle Car Through the Swamp"
+  },
+  {
+   "start": 516,
+   "dur": 42,
+   "title": "Lucia Walks to the Shore"
+  },
+  {
+   "start": 558,
+   "dur": 42,
+   "title": "Finding the Kayak"
+  },
+  {
+   "start": 600,
+   "dur": 46,
+   "title": "Lucia Kayaks Out"
+  },
+  {
+   "start": 646,
+   "dur": 47,
+   "title": "Paddling Across the Bay"
+  },
+  {
+   "start": 693,
+   "dur": 47,
+   "title": "Kayak in Open Water"
+  },
+  {
+   "start": 740,
+   "dur": 46,
+   "title": "Reaching the Fishing Boat"
+  },
+  {
+   "start": 806,
+   "dur": 30,
+   "title": "Boat to the Island"
+  },
+  {
+   "start": 1290,
+   "dur": 40,
+   "title": "Jason on the Dock"
+  },
+  {
+   "start": 1380,
+   "dur": 46,
+   "title": "Taking Off in the Sea Sparrow"
+  },
+  {
+   "start": 1436,
+   "dur": 30,
+   "title": "Helicopter over the Swamp"
+  }
+ ],
+ "longs": [
+  {
+   "title": "GTA 6 Lucia and the Kingfishers' Island",
+   "description": "Lucia drives out of the city, kayaks to a fishing boat, fights the Kingfishers on their island, meets Jason at the dock house and flies out in a Sea Sparrow.",
+   "thumb_text": "GTA 6 - Kingfishers' Island",
+   "segments": [
+    {
+     "start": 40,
+     "dur": 46,
+     "label": "The Island"
+    },
+    {
+     "start": 216,
+     "dur": 120,
+     "label": "The Island"
+    },
+    {
+     "start": 346,
+     "dur": 160,
+     "label": "The Island"
+    },
+    {
+     "start": 516,
+     "dur": 270,
+     "label": "The Island"
+    },
+    {
+     "start": 806,
+     "dur": 30,
+     "label": "The Island"
+    },
+    {
+     "start": 846,
+     "dur": 340,
+     "label": "The Island"
+    },
+    {
+     "start": 1196,
+     "dur": 230,
+     "label": "The Island"
+    },
+    {
+     "start": 1436,
+     "dur": 30,
+     "label": "The Island"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "start": 0,
+   "end": 40,
+   "why": "maps: Kitty Litter lab"
+  },
+  {
+   "start": 86,
+   "end": 196,
+   "why": "objective: search for the synthetics lab Tyrone is looking for"
+  },
+  {
+   "start": 196,
+   "end": 216,
+   "why": "maps"
+  },
+  {
+   "start": 336,
+   "end": 346,
+   "why": "map"
+  },
+  {
+   "start": 506,
+   "end": 516,
+   "why": "map"
+  },
+  {
+   "start": 786,
+   "end": 806,
+   "why": "magazine close-up"
+  },
+  {
+   "start": 836,
+   "end": 846,
+   "why": "weapon wheel"
+  },
+  {
+   "start": 1186,
+   "end": 1196,
+   "why": "map"
+  },
+  {
+   "start": 1426,
+   "end": 1436,
+   "why": "map"
+  },
+  {
+   "start": 1466,
+   "end": 1478,
+   "why": "console menu, end"
+  }
+ ],
+ "blur": [
+  {
+   "start": 529.0,
+   "end": 534.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 573.5,
+   "end": 576.0,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 835.0,
+   "end": 836,
+   "mode": "region",
+   "why": "crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 846,
+   "end": 1186,
+   "mode": "region",
+   "why": "crouched / bent-over / close rear shot, bodies / blood - the Kingfishers' island; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 1196,
+   "end": 1290,
+   "mode": "region",
+   "why": "bodies / blood; crouched / bent-over / climbing rear shot (CLIP)"
+  },
+  {
+   "start": 1330,
+   "end": 1380,
+   "mode": "region",
+   "why": "bodies / blood at the dock house; crouched / bent-over / climbing rear shot (CLIP)"
+  }
+ ]
+}

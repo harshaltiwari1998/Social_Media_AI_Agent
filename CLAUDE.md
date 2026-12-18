@@ -455,6 +455,15 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   may sit in them), and 12 shorts + longs 7-9 were re-rendered (old files in `gta6_day22/_old_lucia/`). Strip-check every
   stretch where she walks close to the camera, not only the CLIP hits. Owner 2026-12-17 ("haan"): day 22 is on the posting
   queue after days 8-21 (`gta6_youtube_cloud.LATER`).
+  GTA 6 days 14b / 23 / 24 (owner 2026-12-18: "GTA 6 ke clips banao ... renderng bhi start kar dena aur jo ho gaya he ...
+  delete kar do"): `gta6_day14b` (`2026-11-29 12-51-55.mp4`, the white-room dream sequence) = 13 shorts + 1 long; `gta6_day23a`
+  / `23b` / `23c` (the three 16 Dec recordings: Guardia warehouse raid, Payday Loans + pawn shop, Kingfishers island) = 2 + 1,
+  12 + 1, 17 + 1; `gta6_day24` (Chapter 4 Part 2 stream DWUE5314y0U: RV park raid, Sahara packages, Status Auto, Y Hotel
+  apartment, meditation, AudaCity, Windsor job, Pete's flight, Yago + the Guardia brothers) = 114 shorts + 8 long. Every
+  sheet, every strict hit and the whole-file subtitle OCR read; cut lists in each `make_plan.py` docstring (cocaine / narcotics
+  map text, synthetics lab, Kitty Claps photoshoot, slur and sexual lines as `SOUND_CUTS`). All rendered + strip-checked;
+  the five recordings were deleted after `gameplay_daily.rendered` said done. NOT posted - waiting for the owner.
+  **Day 25 (`2026-12-18 00-50-16.mp4`) is not clipped**: a naked man at 0:10-0:14 and a nude woman at 1:25-1:29.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -989,6 +998,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - GTA 6 days 14b, 23a-c and 24 (Ch4 Part 2) clipped: 158 shorts + 12 long, rendered and strip-checked, recordings deleted, not posted; day 25 skipped (nudity).
 - 2026-12-18 - Review page Approve / Decline handled (#107 #124 #131 #139 #161-168 approved, old-fusion holds lifted); 4 new fusion pairs; fusion pairs may use any stage or a Mega; `fal_video` joins Wan parts re-timed by frame count (a 31 + 32 fps join made a 2:53 h clip that filled the disk).
 - 2026-12-17 - Rashifal stopped (owner): laptop tasks disabled, `scripts/rashifal_off` switch in `rashifal_due.py`.
 - 2026-12-17 - Fusion art drawn with FLUX.2 [dev] through HF credits (`fusion_ep.flux2_draw`), true-blend `fuse` texts with mixed body plans; Blastizard / Gyaranite / Tyrizard redrawn; review page shows only waiting items, #132-160 approved.

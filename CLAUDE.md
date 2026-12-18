@@ -633,6 +633,11 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `.cache/cinema_rebuild.py <run folder> [n,...]`. Specs 1-62 got their cues from `.cache/yugioh_cues.py` (card name /
   section question / "Number N" found in the script, `OVERRIDES` for the odd ones) and were re-rendered in run_ygo,
   run_ygo_gods, run_ygo_gods_dl before their held YouTube uploads (their Instagram posts were already out of sync).
+  NCS background music on Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO COPYRIGHT SONGS
+  lagao"): `cinema_video.build_video` mixes the spec's NCS track under the narration (`ncs_music.wants` = ids starting
+  `yugioh`, `"music": false` turns it off; `ncs_music.bed_file`) and `game_videos.post_text_and_tags` adds the NCS credit -
+  laptop only (CI has no mp3s, then neither music nor credit). All 82 built videos were already on Instagram except
+  run_ygo3 `dl-deck-stardust-synchron`, which got the music remuxed in (old file `.nomusic.mp4`) and the credit in its caption.
   Owner's voice on Yu-Gi-Oh (owner 2026-12-01: "har jagah me mera aavaj dalo"): every Yu-Gi-Oh video not on YouTube yet
   (run_ygo, run_ygo_gods_dl, run_ygo_gods) and batch 3 (run_ygo3) is re-rendered in place with the owner's voice by
   `.cache/ygo_revoice.py` (cinema_rebuild per video, pauses 04:40-06:40 / 20:05-21:30 for the other GPU voice tasks,
@@ -1003,6 +1008,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - Yu-Gi-Oh videos carry NCS background music + credit (`ncs_music.wants` / `bed_file`, cinema_video).
 - 2026-12-18 - Facebook posts only 10:00-19:00 IST on both Pages (owner): GTA 6 Reels at 13:00 + 18:00, review posts and the rashifal (`rashifal.post_auto`, if restarted) wait for the window.
 - 2026-12-18 - Gaming Facebook: GTA 6 as 2 Reels a day (first planned 19:00 + 21:30 IST, best clips, Reels API, hook caption), no long videos there.
 - 2026-12-18 - 121 posted GTA 6 shorts deleted (YouTube + Instagram checked, Facebook done or on the GitHub branch); 3-fusion long video (#184) and Hoopakazam (#183) on the review page.

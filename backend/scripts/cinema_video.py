@@ -257,7 +257,13 @@ def build_video(spec_path: Path) -> dict:
         renderer = _Renderer(scenes, gv.badge_for(spec), title, spec["headline"],
                              vg._build_subtitle_chunks(words, get_font("bold", 76)), duration, starts)
         out = out_dir / f"short-{work}.mp4"
-        VideoClip(renderer, duration=duration).set_audio(vg._build_audio(audio_path, duration)).write_videofile(
+        audio = vg._build_audio(audio_path, duration)
+        from scripts import ncs_music
+        if ncs_music.wants(spec):  # NCS background music (Yu-Gi-Oh, owner 2026-12-18)
+            bed = out_dir / f"narration-{work}.music.wav"
+            if ncs_music.bed_file(audio_path, bed, duration, spec["id"]):
+                audio = AudioFileClip(str(bed)).set_duration(duration)
+        VideoClip(renderer, duration=duration).set_audio(audio).write_videofile(
             str(out), fps=FPS, codec="libx264", audio_codec="aac", audio_bitrate="192k", preset="medium",
             ffmpeg_params=["-crf", "19", "-pix_fmt", "yuv420p", "-movflags", "+faststart"], threads=4, logger=None)
     except Exception as exc:  # noqa: BLE001

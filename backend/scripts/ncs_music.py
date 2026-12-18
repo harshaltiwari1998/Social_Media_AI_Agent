@@ -22,6 +22,37 @@ def track_for(key: str) -> dict:
     return TRACKS[int(hashlib.md5(key.encode()).hexdigest(), 16) % len(TRACKS)]
 
 
+def available(key: str) -> bool:
+    return (NCS_DIR / f"{track_for(key)['slug']}.mp3").exists()
+
+
+def wants(spec: dict) -> bool:
+    """Spec videos that carry an NCS bed: Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO
+    COPYRIGHT SONGS lagao"). `"music": false` in a spec turns it off."""
+    return spec.get("music", True) is not False and str(spec.get("id", "")).startswith("yugioh")
+
+
+def bed_file(narration: Path, out_wav: Path, duration: float, key: str) -> bool:
+    """Narration file -> WAV of `duration` s with the key's track under it (ducked under the whole narration, louder in
+    the closing tail). False (nothing written) when the track is not on this machine."""
+    if not available(key):
+        return False
+    import wave
+    from scripts import lucario_stone_video as sv
+    sr = 44100
+    voice = sv._decode(narration, sr)
+    n = max(len(voice), int(duration * sr))
+    mix = np.zeros((n, 2), dtype=np.float32)
+    mix[:len(voice)] = voice
+    mix, used = add_bed(mix, sr, [(0.0, len(voice) / sr)], key)
+    if not used:
+        return False
+    pcm = (np.clip(mix, -1, 1) * 32767).astype("<i2")
+    with wave.open(str(out_wav), "wb") as w:
+        w.setnchannels(2), w.setsampwidth(2), w.setframerate(sr), w.writeframes(pcm.tobytes())
+    return True
+
+
 def credit(key: str) -> str:
     t = track_for(key)
     return (f"Music: {t['name']} [NCS Release]\nMusic provided by NoCopyrightSounds\n"

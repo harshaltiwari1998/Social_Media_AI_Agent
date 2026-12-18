@@ -15343,5 +15343,25 @@
   "border-2-485-crore-worldwide": {
     "spec": "scripts/specs/movies/movie_review_68_border-2-485-crore-worldwide.json",
     "video": "F:\\AI AGENT\\run_cine_20261217\\videos\\short-13d60ede.mp4"
+  },
+  "jumanji-open-world-31-december-2026": {
+    "spec": "scripts/specs/movies/movie_new_83_jumanji-open-world-31-december-2026.json",
+    "video": "F:\\AI AGENT\\run_cine_20261218\\videos\\short-e9de1ba6.mp4"
+  },
+  "silaa-5-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_82_silaa-5-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261218\\videos\\short-40c49bfe.mp4"
+  },
+  "hitman-ek-andekhi-love-story-19-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_81_hitman-ek-andekhi-love-story-19-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261218\\videos\\short-7a3ca9f0.mp4"
+  },
+  "jailer-2-830-crore-worldwide": {
+    "spec": "scripts/specs/movies/movie_review_67_jailer-2-830-crore-worldwide.json",
+    "video": "F:\\AI AGENT\\run_cine_20261218\\videos\\short-414ef19c.mp4"
+  },
+  "dhurandhar-the-revenge-1852-crore": {
+    "spec": "scripts/specs/movies/movie_review_66_dhurandhar-the-revenge-1852-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261218\\videos\\short-fd26d468.mp4"
   }
 }

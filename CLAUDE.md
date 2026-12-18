@@ -998,6 +998,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-18 - Wan clips only through the free ZeroGPU Space again (owner, after the $10 HF credits went in 2 days: 48 paid 480p Wan clips ~$9.6 + ~35 FLUX.2 draws); never set `WAN_VIA_CREDITS` without asking, credits are kept for fusion art.
 - 2026-12-18 - GTA 6 days 14b, 23a-c and 24 (Ch4 Part 2) clipped: 158 shorts + 12 long, rendered and strip-checked, recordings deleted, not posted; day 25 skipped (nudity).
 - 2026-12-18 - Review page Approve / Decline handled (#107 #124 #131 #139 #161-168 approved, old-fusion holds lifted); 4 new fusion pairs; fusion pairs may use any stage or a Mega; `fal_video` joins Wan parts re-timed by frame count (a 31 + 32 fps join made a 2:53 h clip that filled the disk).
 - 2026-12-17 - Rashifal stopped (owner): laptop tasks disabled, `scripts/rashifal_off` switch in `rashifal_due.py`.

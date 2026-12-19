@@ -15557,5 +15557,17 @@
   "yugioh-bottomless-trap-hole": {
     "spec": "scripts/specs/games/yugioh_83_bottomless-trap-hole.json",
     "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-9153d096.mp4"
+  },
+  "raftaar-26-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_80_raftaar-26-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261220\\videos\\short-0f1e40ba.mp4"
+  },
+  "idupu-kayitham-opening-weekend": {
+    "spec": "scripts/specs/movies/movie_review_65_idupu-kayitham-opening-weekend.json",
+    "video": "F:\\AI AGENT\\run_cine_20261220\\videos\\short-811a3904.mp4"
+  },
+  "vrushakarma-10-days-47-crore": {
+    "spec": "scripts/specs/movies/movie_review_64_vrushakarma-10-days-47-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261220\\videos\\short-bc35dd51.mp4"
   }
 }

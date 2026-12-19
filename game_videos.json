@@ -15493,5 +15493,13 @@
   "yugioh-dl-deck-snake-eye": {
     "spec": "scripts/specs/games/yugioh_99_dl-deck-snake-eye.json",
     "video": "F:\\AI AGENT\\run_ygo4\\videos\\short-3e8dd819.mp4"
+  },
+  "yugioh-dl-deck-heros": {
+    "spec": "scripts/specs/games/yugioh_98_dl-deck-heros.json",
+    "video": "F:\\AI AGENT\\run_ygo4b\\videos\\short-48ed9b28.mp4"
+  },
+  "yugioh-marshmallon": {
+    "spec": "scripts/specs/games/yugioh_97_marshmallon.json",
+    "video": "F:\\AI AGENT\\run_ygo4b\\videos\\short-a2134758.mp4"
   }
 }

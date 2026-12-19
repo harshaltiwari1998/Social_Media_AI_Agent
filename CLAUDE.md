@@ -1012,6 +1012,8 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-19 - HarryBeast long videos ~0 views (December missions avg 3, the owner's Hindi streams ~40, the Hindi race rage video 1,520). Owner: keep the mission / chapter uploads, ADD Hindi best-moments videos. `gta6_youtube_cloud.yt_long_meta` makes YouTube long titles hook-first + "(Hindi)" with a hook / comment question in the description and Hindi tags; new mission thumbnails (`gameplay_out/gta6_chapters/thumbs_v2.py <ch> cands` -> pick frames by eye -> `make n:k,...`; never a map, "wasted" screen or rear close-up); best-moments step 1 `gameplay_out/best_moments/prep.py <plan>` (Demucs voice + whisper, GPU, through the lock); YouTube token has `yt-analytics.readonly`.
+- 2026-12-19 - Yu-Gi-Oh batch 4: run folders `run_ygo4*` post only ids Claude frame-checked (`_checked.txt`, `ygo_post.py`); the ygo4b build stopped when the laptop went off, rest rebuilding as `ygo4c`.
 - 2026-12-18 - Yu-Gi-Oh batch 4 (orders 83-102: 15 cards, 4 Duel Links decks, December tier list) written and building in `run_ygo4`.
 - 2026-12-18 - Yu-Gi-Oh videos carry NCS background music + credit (`ncs_music.wants` / `bed_file`, cinema_video).
 - 2026-12-18 - Facebook posts only 10:00-19:00 IST on both Pages (owner): GTA 6 Reels at 13:00 + 18:00, review posts and the rashifal (`rashifal.post_auto`, if restarted) wait for the window.

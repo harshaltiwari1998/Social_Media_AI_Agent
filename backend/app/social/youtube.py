@@ -12,6 +12,7 @@ _SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
     "https://www.googleapis.com/auth/youtube",  # playlists (scripts/youtube_playlists.py), added 2026-11-08
+    "https://www.googleapis.com/auth/yt-analytics.readonly",  # views / CTR / retention reports, added 2026-12-19
 ]
 
 

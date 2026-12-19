@@ -425,6 +425,38 @@ def push_long(n: int, if_low: int) -> None:
     print(f"{len(queue)} long videos on {LONG_BRANCH}", flush=True)
 
 
+# Owner 2026-12-19 ("aap dekho ki acche se upload ho and views aaye"): December mission videos averaged 3 views while
+# the owner's Hindi streams averaged ~40 and the Hindi race rage video 1,520 - the audience is Hindi, and the old titles
+# started with "GTA 6 Chapter 3 Mission 21 - ...". YouTube long videos now lead with what happens, say Hindi, and the
+# description opens with a hook and ends with a comment question.
+import re as _re
+
+
+def yt_long_meta(title: str, text: str, tags: list[str]) -> tuple[str, str, list[str]]:
+    m = _re.match(r"^GTA 6 Chapter (\d+) Mission (\d+) - (.+)$", title)
+    if m:
+        ch, n, name = m.groups()
+        name = name.replace(".", "")  # no "." in titles (owner rule)
+        new = f"{name} | GTA 6 Chapter {ch} Mission {n} (Hindi)"
+        if len(new) > 100:
+            new = f"{name} | GTA 6 Ch {ch} Mission {n} (Hindi)"
+        extra = [f"GTA 6 Chapter {ch} Mission {n}", f"GTA 6 Chapter {ch} Hindi"]
+    elif title.startswith("GTA 6 ") and "|" not in title:
+        name = title[6:].replace(".", "")
+        new = f"{name} | GTA 6 Hindi Gameplay"
+        extra = []
+    else:
+        return title, text, tags
+    if len(new) > 100:
+        return title, text, tags
+    head = (f"{name} - GTA 6 Hindi gameplay. HarryBeast plays GTA 6 live with Hindi commentary and facecam - "
+            "every mission, in story order.\n\n")
+    tail = ("\n\nIs mission ka sabse mast moment kaunsa tha? Comment me batao 👇\n"
+            "Subscribe for the full GTA 6 story in Hindi, chapter by chapter.")
+    hindi = ["GTA 6 Hindi", "GTA 6 Hindi gameplay", "GTA 6 gameplay Hindi", "GTA 6 walkthrough Hindi"]
+    return new, head + text + tail, list(dict.fromkeys(hindi + extra + list(tags)))
+
+
 def post_long() -> None:
     import httpx
 
@@ -465,8 +497,8 @@ def post_long() -> None:
         if q.get("thumb"):
             thumb = Path(tmp) / "thumb.jpg"
             thumb.write_bytes(httpx.get(f"{RAW_LONG}/{q['thumb']}", timeout=60, follow_redirects=True).content)
-        res = _POSTERS["youtube"].post_long_video(str(video), q["title"], q["text"], q["tags"],
-                                                  str(thumb) if thumb else None)
+        title, text, tags = yt_long_meta(q["title"], q["text"], q["tags"])
+        res = _POSTERS["youtube"].post_long_video(str(video), title, text, tags, str(thumb) if thumb else None)
     if not res.success and ("uploadLimitExceeded" in str(res.error) or "quota" in str(res.error).lower()):
         print("YouTube upload limit / quota - the long video goes next run", flush=True)
         return

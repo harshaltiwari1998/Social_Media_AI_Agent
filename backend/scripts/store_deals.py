@@ -25,6 +25,7 @@ from __future__ import annotations
 import html
 import json
 import math
+import os
 import re
 import sys
 from datetime import datetime, timedelta, timezone
@@ -46,7 +47,10 @@ _EPIC_IMAGE_TYPES = ("OfferImageWide", "DieselStoreFrontWide", "featuredMedia", 
 # Front-page spotlights that are offers on one game, not a sale event.
 _SPOTLIGHT_GAME_TAGS = {"WEEKEND DEAL": "Weekend Deal", "MIDWEEK DEAL": "Midweek Deal", "DAILY DEAL": "Daily Deal"}
 MIN_DEAL_PERCENT = 30  # a 10% "deal" isn't worth a video
-MAX_CANDIDATES = 40
+# Big sales (Steam Winter Sale, owner 2026-12-18: "videos banao bhar kar"): most top sellers are mature / gore and get
+# dropped, so DEALS_SEARCH_PAGES=4 looks at the top 200 discounted sellers instead of 50.
+SEARCH_PAGES = max(1, int(os.environ.get("DEALS_SEARCH_PAGES", "1")))
+MAX_CANDIDATES = 40 * SEARCH_PAGES
 BUDGET_PAISE = 50000  # "under Rs 500"
 LONG_DEALS = 10
 MIN_LONG_GAMES = 5
@@ -298,13 +302,15 @@ def _steam_candidates() -> tuple[dict[int, dict], list[str], int]:
             for item in section.get("items") or []:
                 if item.get("discounted"):
                     add(item["id"], None, item.get("discount_expiration"))
-    try:  # top-selling discounted games - many more than the front page shows
-        search = _get_json(STEAM_SEARCH, {"specials": 1, "filter": "topsellers", "json": 1, "count": 50, "cc": "in", "l": "english"})
+    for start in range(0, 50 * SEARCH_PAGES, 50):  # top-selling discounted games - many more than the front page shows
+        try:
+            search = _get_json(STEAM_SEARCH, {"specials": 1, "filter": "topsellers", "json": 1, "start": start, "count": 50,
+                                              "cc": "in", "l": "english"})
+        except (httpx.HTTPError, ValueError):
+            break
         for item in search.get("items") or []:
             if app := re.search(r"/apps/(\d+)/", item.get("logo") or ""):
                 add(int(app.group(1)))
-    except (httpx.HTTPError, ValueError):
-        pass
     return dict(list(found.items())[:MAX_CANDIDATES]), list(dict.fromkeys(events)), franchise_sales
 
 

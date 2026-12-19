@@ -15501,5 +15501,21 @@
   "yugioh-marshmallon": {
     "spec": "scripts/specs/games/yugioh_97_marshmallon.json",
     "video": "F:\\AI AGENT\\run_ygo4b\\videos\\short-a2134758.mp4"
+  },
+  "yugioh-witch-of-the-black-forest": {
+    "spec": "scripts/specs/games/yugioh_96_witch-of-the-black-forest.json",
+    "video": "F:\\AI AGENT\\run_ygo4c\\videos\\short-cb68ffce.mp4"
+  },
+  "yugioh-lava-golem": {
+    "spec": "scripts/specs/games/yugioh_95_lava-golem.json",
+    "video": "F:\\AI AGENT\\run_ygo4c\\videos\\short-c9c25a1e.mp4"
+  },
+  "yugioh-droll-lock-bird": {
+    "spec": "scripts/specs/games/yugioh_94_droll-lock-bird.json",
+    "video": "F:\\AI AGENT\\run_ygo4c\\videos\\short-4b90738e.mp4"
+  },
+  "yugioh-ghost-ogre-snow-rabbit": {
+    "spec": "scripts/specs/games/yugioh_93_ghost-ogre-snow-rabbit.json",
+    "video": "F:\\AI AGENT\\run_ygo4c\\videos\\short-e12cc39a.mp4"
   }
 }

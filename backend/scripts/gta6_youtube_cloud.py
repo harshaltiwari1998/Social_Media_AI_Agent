@@ -42,9 +42,9 @@ STORY_FIRST = [("gta6_launch", range(1, 42)), ("gta6_day2", range(1, 21))]
 # was checked), queued after the older plans. NOT in gta6_hourly.SHORTS: gta6_relogo.py reads that list and would
 # re-render these from their recordings (most are deleted, and it would drop the blur patches) - they already carry the
 # official logo. Clips listed under "hold" or "ask" in gameplay_out/_review_holds.json never go on the queue.
-LATER = ["gta6_day8", "gta6_day8b", "gta6_day9", "gta6_day10", "gta6_day11", "gta6_day12", "gta6_day13", "gta6_day14",
+LATER = ["gta6_day8", "gta6_day8b", "gta6_day9", "gta6_day10", "gta6_day11", "gta6_day12", "gta6_day13", "gta6_day14", "gta6_day14b",
          "gta6_day15", "gta6_day16", "gta6_day17", "gta6_day18", "gta6_day19", "gta6_day20", "gta6_day21a",
-         "gta6_day21b", "gta6_day22"]
+         "gta6_day21b", "gta6_day22", "gta6_day23a", "gta6_day23b", "gta6_day23c", "gta6_day24"]
 
 
 def later_shorts() -> list[tuple[str, range]]:

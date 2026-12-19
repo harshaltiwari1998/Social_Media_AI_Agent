@@ -462,8 +462,9 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   apartment, meditation, AudaCity, Windsor job, Pete's flight, Yago + the Guardia brothers) = 114 shorts + 8 long. Every
   sheet, every strict hit and the whole-file subtitle OCR read; cut lists in each `make_plan.py` docstring (cocaine / narcotics
   map text, synthetics lab, Kitty Claps photoshoot, slur and sexual lines as `SOUND_CUTS`). All rendered + strip-checked;
-  the five recordings were deleted after `gameplay_daily.rendered` said done. NOT posted - waiting for the owner.
-  **Day 25 (`2026-12-18 00-50-16.mp4`) is not clipped**: a naked man at 0:10-0:14 and a nude woman at 1:25-1:29.
+  the five recordings were deleted after `gameplay_daily.rendered` said done. Owner 2026-12-19 ("haan kar"): on the
+  posting queue (`LATER`, day 14b after day 14, days 23a-24 after day 22).
+  **Day 25 (`2026-12-18 00-50-16.mp4`) is not clipped**: a naked man at 0:10-0:14 and a nude woman at 1:25-1:29. Recording deleted 2026-12-19 (owner).
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1012,6 +1013,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-19 - GTA 6 days 14b, 23a-c and 24 on the posting queue (owner); day 25 recording deleted (nudity, not clipped); 7 duplicate shorts set private and same-title streams renamed (Part 12, Day 1-3; list `gameplay_out/_cleanup/yt_dupes_2026-12-19.json`).
 - 2026-12-19 - HarryBeast long videos ~0 views (December missions avg 3, the owner's Hindi streams ~40, the Hindi race rage video 1,520). Owner: keep the mission / chapter uploads, ADD Hindi best-moments videos. `gta6_youtube_cloud.yt_long_meta` makes YouTube long titles hook-first + "(Hindi)" with a hook / comment question in the description and Hindi tags; new mission thumbnails (`gameplay_out/gta6_chapters/thumbs_v2.py <ch> cands` -> pick frames by eye -> `make n:k,...`; never a map, "wasted" screen or rear close-up); best-moments step 1 `gameplay_out/best_moments/prep.py <plan>` (Demucs voice + whisper, GPU, through the lock); YouTube token has `yt-analytics.readonly`.
 - 2026-12-19 - Yu-Gi-Oh batch 4: run folders `run_ygo4*` post only ids Claude frame-checked (`_checked.txt`, `ygo_post.py`); the ygo4b build stopped when the laptop went off, rest rebuilding as `ygo4c`.
 - 2026-12-18 - Yu-Gi-Oh batch 4 (orders 83-102: 15 cards, 4 Duel Links decks, December tier list) written and building in `run_ygo4`.

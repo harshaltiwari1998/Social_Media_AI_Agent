@@ -15517,5 +15517,45 @@
   "yugioh-ghost-ogre-snow-rabbit": {
     "spec": "scripts/specs/games/yugioh_93_ghost-ogre-snow-rabbit.json",
     "video": "F:\\AI AGENT\\run_ygo4c\\videos\\short-e12cc39a.mp4"
+  },
+  "yugioh-triple-tactics-talent": {
+    "spec": "scripts/specs/games/yugioh_92_triple-tactics-talent.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-b78cb939.mp4"
+  },
+  "yugioh-pot-of-prosperity": {
+    "spec": "scripts/specs/games/yugioh_91_pot-of-prosperity.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-8f86e55c.mp4"
+  },
+  "yugioh-twin-twisters": {
+    "spec": "scripts/specs/games/yugioh_90_twin-twisters.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-021051f3.mp4"
+  },
+  "yugioh-lightning-storm": {
+    "spec": "scripts/specs/games/yugioh_89_lightning-storm.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-6fc05509.mp4"
+  },
+  "yugioh-harpies-feather-duster": {
+    "spec": "scripts/specs/games/yugioh_88_harpies-feather-duster.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-7eb454db.mp4"
+  },
+  "yugioh-waboku": {
+    "spec": "scripts/specs/games/yugioh_87_waboku.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-1413a087.mp4"
+  },
+  "yugioh-evenly-matched": {
+    "spec": "scripts/specs/games/yugioh_86_evenly-matched.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-d3204111.mp4"
+  },
+  "yugioh-skill-drain": {
+    "spec": "scripts/specs/games/yugioh_85_skill-drain.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-af8809a2.mp4"
+  },
+  "yugioh-compulsory-evacuation-device": {
+    "spec": "scripts/specs/games/yugioh_84_compulsory-evacuation-device.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-95a0e249.mp4"
+  },
+  "yugioh-bottomless-trap-hole": {
+    "spec": "scripts/specs/games/yugioh_83_bottomless-trap-hole.json",
+    "video": "F:\\AI AGENT\\run_ygo4d\\videos\\short-9153d096.mp4"
   }
 }

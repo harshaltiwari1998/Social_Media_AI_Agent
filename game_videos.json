@@ -15569,5 +15569,111 @@
   "vrushakarma-10-days-47-crore": {
     "spec": "scripts/specs/movies/movie_review_64_vrushakarma-10-days-47-crore.json",
     "video": "F:\\AI AGENT\\run_cine_20261220\\videos\\short-bc35dd51.mp4"
+  },
+  "deal-steam-deal-1426210-80": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1426210-80.json",
+    "video": "F:\\AI AGENT\\run_deals_20261220\\videos\\short-6bdded0f.mp4",
+    "data": {
+      "id": "deal-steam-deal-1426210-80",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "It Takes Two 80% OFF on Steam | Now Rs 439 | Steam Deal Dec 20",
+      "video_script": "It Takes Two is on sale on Steam at 80 percent off, down from 2,199 rupees to just 439 rupees. Embark on the craziest journey of your life in It Takes Two. Invite a friend to join for free with Friend’s Pass and work together across a huge variety of gleefully disruptive gameplay challenges. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header.jpg?t=1796999535",
+          "label": "It Takes Two"
+        },
+        {
+          "image": "steam:1426210:0",
+          "fact": "-80%  Rs 439",
+          "sub": "was Rs 2,199"
+        },
+        {
+          "image": "steam:1426210:1",
+          "fact": "Action + Adventure",
+          "sub": "Hazelight Studios"
+        },
+        {
+          "image": "steam:1426210:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "It Takes Two is on sale on Steam at 80 percent off, down from 2,199 rupees to just 439 rupees.\nhttps://store.steampowered.com/app/1426210\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 20 2026, 05:12 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "It Takes Two",
+        "It Takes Two sale",
+        "It Takes Two price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5671300-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5671300-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261220\\videos\\short-80d47499.mp4",
+    "data": {
+      "id": "deal-steam-deal-5671300-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Meme City Mayhem 40% OFF on Steam | Now Rs 43 | Steam Deal Dec 20",
+      "video_script": "Meme City Mayhem is on sale on Steam at 40 percent off, down from 72 rupees to just 43 rupees. The deal ends on January 2. Meme City Mayhem is a chaotic action game where you can explore a colorful city, steal cars, earn money and cause hilarious mayhem. Jump behind the wheel and let chaos take over! Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5671300/c1d579430722891c9c0e4476545110a8450d4d3f/header.jpg?t=1797667581",
+          "label": "Meme City Mayhem"
+        },
+        {
+          "image": "steam:5671300:0",
+          "fact": "-40%  Rs 43",
+          "sub": "was Rs 72"
+        },
+        {
+          "image": "steam:5671300:1",
+          "fact": "Action + Adventure + Casual",
+          "sub": "hutm4nn"
+        },
+        {
+          "image": "steam:5671300:2",
+          "fact": "Ends Jan 2",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Meme City Mayhem is on sale on Steam at 40 percent off, down from 72 rupees to just 43 rupees. The deal ends on January 2.\nhttps://store.steampowered.com/app/5671300\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 20 2026, 05:12 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Meme City Mayhem",
+        "Meme City Mayhem sale",
+        "Meme City Mayhem price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

@@ -1006,6 +1006,12 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   videos (the gaming Facebook Page still takes 1 a day). `gta6_hourly.py --facebook` only posts shorts still on disk, so
   deleted shorts never reach Facebook. Kept: Yu-Gi-Oh (82 YouTube
   holds, 35 not on Instagram), `run_evo/pokemon/scyther` (6.6 GB, never posted).
+  2026-12-20 (owner "aap karo", F: had 31 GB free, now 158): deleted the Full Chapter 1 render pieces (`gta6_chapter1_full/_pieces`,
+  48.6 GB - `edit_full.py` cannot rebuild Story / Highlights / Free Roam any more), the `_blur` + `_work` folders of days 21a-23c,
+  the race comedy video's big media (`gta6_race_1212`, posted), the Part 11 re-upload source (`part11_clean`), Chapter 1 missions
+  1-6 + 8-25 (each checked public + processed on YouTube; mission 7 kept - not on Instagram yet) and the `_frames` of days 2-20
+  (subs_scan / clip_scan / OWL need them - those plans can no longer be re-scanned). Day 24 + 26 files, Ch2/Ch3 missions and the
+  owner's `VIDEOS GAMING/chapter 3 story_part1/part2.mp4` (owner: never delete) stay.
 - No working paid image/video model (Pollinations empty, Gemini Veo/image need billing).
 - Instagram API cannot change the cover of already-posted Reels.
 - Twitter trend source has no token (skipped).
@@ -1013,6 +1019,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-20 - Disk cleanup (owner): Full Chapter 1 pieces, days 21-23 blur/work, race + Part 11 sources, 24 posted Chapter 1 missions, days 2-20 `_frames` deleted (~127 GB).
 - 2026-12-19 - GTA 6 days 14b, 23a-c and 24 on the posting queue (owner); day 25 recording deleted (nudity, not clipped); 7 duplicate shorts set private and same-title streams renamed (Part 12, Day 1-3; list `gameplay_out/_cleanup/yt_dupes_2026-12-19.json`).
 - 2026-12-19 - HarryBeast long videos ~0 views (December missions avg 3, the owner's Hindi streams ~40, the Hindi race rage video 1,520). Owner: keep the mission / chapter uploads, ADD Hindi best-moments videos. `gta6_youtube_cloud.yt_long_meta` makes YouTube long titles hook-first + "(Hindi)" with a hook / comment question in the description and Hindi tags; new mission thumbnails (`gameplay_out/gta6_chapters/thumbs_v2.py <ch> cands` -> pick frames by eye -> `make n:k,...`; never a map, "wasted" screen or rear close-up); best-moments step 1 `gameplay_out/best_moments/prep.py <plan>` (Demucs voice + whisper, GPU, through the lock); YouTube token has `yt-analytics.readonly`.
 - 2026-12-19 - Yu-Gi-Oh batch 4: run folders `run_ygo4*` post only ids Claude frame-checked (`_checked.txt`, `ygo_post.py`); the ygo4b build stopped when the laptop went off, rest rebuilding as `ygo4c`.

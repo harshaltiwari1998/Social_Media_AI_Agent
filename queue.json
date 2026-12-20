@@ -6387,5 +6387,39 @@
   ],
   "preview": "previews/193.mp4",
   "added": "2026-12-20 05:51"
+ },
+ {
+  "n": 194,
+  "trend_id": "custom:movie-avengers-doomsday-facts",
+  "kind": "short",
+  "text": "Avengers Doomsday Facts in Hindi - Robert Downey Jr Doctor Doom Budget Box Office | Movie News Hindi\n\nAvengers: Doomsday ke 7 facts - Robert Downey Jr. Doctor Doom bane, Russo brothers, Avengers + Fantastic Four + X-Men, $400-500 million budget, $533 million box office (18 Dec 2026 tak), Rotten Tomatoes 40%, agla part Secret Wars 17 December 2027. Koi spoiler nahi. Source: Wikipedia (Box Office Mojo, Rotten Tomatoes), checked 20 Dec 2026.\n\n#AvengersDoomsday #DoctorDoom #RobertDowneyJr #Marvel #MovieNews #Movies #Bollywood #Shorts",
+  "tags": [
+   "Avengers Doomsday",
+   "Avengers Doomsday Hindi",
+   "Doctor Doom",
+   "Robert Downey Jr",
+   "Avengers Doomsday box office",
+   "Avengers Doomsday review",
+   "Marvel",
+   "MCU",
+   "Russo brothers",
+   "Avengers Secret Wars",
+   "movie news Hindi"
+  ],
+  "category": "movies",
+  "platforms": null,
+  "safety": [],
+  "source": "run_cine_avengers",
+  "files": [
+   "videos/194.mp4.part00",
+   "videos/194.mp4.part01",
+   "videos/194.mp4.part02",
+   "videos/194.mp4.part03"
+  ],
+  "light": [
+   "videos/194.light.mp4"
+  ],
+  "preview": "previews/194.mp4",
+  "added": "2026-12-20 16:37"
  }
 ]

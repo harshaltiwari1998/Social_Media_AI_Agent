@@ -9282,5 +9282,48 @@
       "unique": false,
       "key": "Anubis 5"
     }
+  },
+  "Nyafia 5": {
+    "spec": "scripts/specs/palworld_nyafia_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261220\\videos\\short-50cb6e78.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Nyafia",
+      "caption": "5 ways to breed Nyafia in Palworld 1.0: Braloha + Incineram, Prunelia + Pierdon, Flaracle + Loupmoon, Sootseer + Shroomer, Bastigor + Finsider.",
+      "video_script": "Here are five ways to breed Nyafia in Palworld one point zero. Combo one: breed Braloha with Incineram on your Breeding Farm, then add a cake. Combo two: pair Prunelia and Pierdon together, and you get the same egg. Combo three: Flaracle plus Loupmoon works too, so use whichever Pals you have. Combo four: Sootseer with Shroomer is another easy option. Combo five: breed Bastigor with Finsider on your Breeding Farm, then add a cake. Every egg hatches into Nyafia. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Braloha",
+        "Incineram"
+      ],
+      "combos": [
+        [
+          "Braloha",
+          "Incineram"
+        ],
+        [
+          "Prunelia",
+          "Pierdon"
+        ],
+        [
+          "Flaracle",
+          "Loupmoon"
+        ],
+        [
+          "Sootseer",
+          "Shroomer"
+        ],
+        [
+          "Bastigor",
+          "Finsider"
+        ]
+      ],
+      "child": "Nyafia",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Nyafia 5"
+    }
   }
 }

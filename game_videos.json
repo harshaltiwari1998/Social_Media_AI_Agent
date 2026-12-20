@@ -15675,5 +15675,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-how-to-get-ekrim": {
+    "spec": "scripts/specs/games/aniimo_319_aniimo-how-to-get-ekrim.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261220\\videos\\short-bbc22b9f.mp4"
+  },
+  "aniimo-morphlings-memory-five-puzzles-mask-fragment": {
+    "spec": "scripts/specs/games/aniimo_318_aniimo-morphlings-memory-five-puzzles-mask-fragment.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261220\\videos\\short-a44ac500.mp4"
+  },
+  "palworld-guide-neptilius-sentinel-great-sea-glacial-core-alpha": {
+    "spec": "scripts/specs/games/palguide_220_neptilius-sentinel-great-sea-glacial-core-alpha.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261220\\videos\\short-db32b3f4.mp4"
   }
 }

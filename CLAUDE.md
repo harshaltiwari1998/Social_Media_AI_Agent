@@ -465,6 +465,18 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   the five recordings were deleted after `gameplay_daily.rendered` said done. Owner 2026-12-19 ("haan kar"): on the
   posting queue (`LATER`, day 14b after day 14, days 23a-24 after day 22).
   **Day 25 (`2026-12-18 00-50-16.mp4`) is not clipped**: a naked man at 0:10-0:14 and a nude woman at 1:25-1:29. Recording deleted 2026-12-19 (owner).
+  GTA 6 day 26 (owner 2026-12-20: "naya stream kiya he ... shorts and long videos banao ... location, mission, and looting ke bhi"):
+  `gta6_day26` = the Chapter 4 Part 3 stream (PrOZvu6YOy4, 19 Dec, 2:00, yt-dlp) = 115 shorts + 7 long (AudaCity dirt-bike trial,
+  Shorefront bank job, Yasmani's Gold Blammer necklace hunt, cafe + Y Hotel apartment, Lucia's escape + Raul's yacht, Ajax Gym +
+  Kordell, Raul's plan + Randy's garage). All 305 strict hits opened: no exposed nudity. Cut: Kitty Litter lab, Felix's crack
+  factory, the Cecilia mansion / webcam rooms, Yasmani's VAPE & SMOKE SHOP (cannabis poster + bongs, like day 24), the gym changing
+  room (the OWL region blur MISSED a woman in a towel and Lucia in a sports bra - a long-video strip check at 3 s steps found it) and
+  the tanning salon; map frames at short ends found on the strip check are taken out as `SOUND_CUTS` entries (the plan trims the
+  short around them). Renders whose numbering shifted were renamed, not re-rendered (old files in `gta6_day26/_old_smoke/`). Not posted.
+  Loot short `gameplay_out/loot_shorts/loot-d26-blammer.json` (Gold Blammer, $15,000 from Yasmani, Vice City Gun & Pawn back room;
+  `day26_loot.json` = OCR hits) - built, waiting for the owner. Day 26 has no collectible-card short: Lucia only examined the card on
+  the Y Hotel shelf (no value shown). Part 4 (qVbMqPWdvwA, 20 Dec, 2:41) = `gta6_day27`, downloaded by `gameplay_out/_dl_part4_wait.sh`
+  once YouTube leaves post_live processing (a download during post_live skips 403 fragments and gives a broken file).
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1027,6 +1039,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-21 - GTA 6 day 26 (Chapter 4 Part 3) clipped: 115 shorts + 7 long, strip-checked (smoke shop, changing room, tanning salon cut), not posted; Gold Blammer loot short built.
 - 2026-12-20 - Avengers: Doomsday Hindi facts short (#194) with AI hero clips, NCS music, faster voice (cinema `fx` / `video` / `voice_speed` / `music`); GTA 6 Chapter 3 story as ONE 9:58 h file (`VIDEOS GAMING/chapter 3 story.mp4`, `gameplay_out/gta6_chapters/ch3/story10/make.py`: drive / walk / repeated car-job sections + mission 26 cut, NVENC re-encode - a copy concat left a 2-frame flicker at every join).
 - 2026-12-20 - Disk cleanup (owner): Full Chapter 1 pieces, days 21-23 blur/work, race + Part 11 sources, 24 posted Chapter 1 missions, days 2-20 `_frames` deleted (~127 GB).
 - 2026-12-19 - GTA 6 days 14b, 23a-c and 24 on the posting queue (owner); day 25 recording deleted (nudity, not clipped); 7 duplicate shorts set private and same-title streams renamed (Part 12, Day 1-3; list `gameplay_out/_cleanup/yt_dupes_2026-12-19.json`).

@@ -449,7 +449,8 @@ def post_text_and_tags(spec: dict) -> tuple[str, list[str]]:
     extra = [h for h in _DEFAULT_HASHTAGS[category_of(spec)] if h not in spec.get("hashtags", [])]
     hashtags = " ".join(f"#{h}" for h in [*spec.get("hashtags", []), *extra, "Shorts"])
     from scripts import ncs_music
-    music = (f"\n\n{ncs_music.credit(spec['id'])}" if ncs_music.wants(spec) and ncs_music.available(spec["id"]) else "")
+    key = ncs_music.key_of(spec)
+    music = (f"\n\n{ncs_music.credit(key)}" if ncs_music.wants(spec) and ncs_music.available(key) else "")
     return f"{spec['title']}\n\n{spec['description']}{music}\n\n{hashtags}", list(spec.get("tags", []))
 
 

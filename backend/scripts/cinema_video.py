@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import subprocess
 import logging
 import sys
 import time
@@ -35,6 +36,7 @@ HERO_CY = 800  # its vertical centre
 TEXT_Y = 1385  # top of the fact text
 SUB_Y = 1765
 HOOK_SECONDS = 1.7
+GLITCH = False  # RGB split + shake on cuts in the action look
 
 
 def _rounded(img: Image.Image, radius: int, border: int) -> Image.Image:
@@ -49,15 +51,29 @@ def _rounded(img: Image.Image, radius: int, border: int) -> Image.Image:
 
 
 class _Scene:
-    def __init__(self, img: Image.Image, big: str | None, small: str | None, index: int) -> None:
-        bg = ImageOps.fit(img, (W, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(26))
+    def __init__(self, img: Image.Image, big: str | None, small: str | None, index: int, fx: bool = False,
+                 video: str | None = None) -> None:
+        self.fx = fx
+        # "video": a local clip played full screen behind the fact text (owner 2026-12-20: "jab us hero ke bare me
+        # batao tab clip ka cut dal do" - our own AI-drawn + Wan-animated scenes, never film footage)
+        self.video = None
+        if video:
+            from moviepy.editor import VideoFileClip
+            self.video = VideoFileClip(video, audio=False)  # "fx": "action" in the spec (owner 2026-12-20 on the Avengers short: "koi animation nahi he")
+        bw, bh = (int(W * 1.14), int(H * 1.14)) if fx else (W, H)
+        bg = ImageOps.fit(img, (bw, bh), Image.LANCZOS).filter(ImageFilter.GaussianBlur(26))
         bg = ImageEnhance.Brightness(ImageEnhance.Color(bg).enhance(1.25)).enhance(0.42)
         band = Image.new("L", (W, H), 0)  # dark band behind the text, fading upward
         d = ImageDraw.Draw(band)
         for y in range(1180, H):
             d.line([(0, y), (W, y)], fill=int(min(1.0, (y - 1180) / 260) * 215))
+        if fx:
+            band = band.resize((bw, bh), Image.BILINEAR)
         bg.paste((0, 0, 0), (0, 0), band)
         self.bg = bg
+        if self.video is not None:
+            self.band = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            self.band.putalpha(band.resize((W, H), Image.BILINEAR) if band.size != (W, H) else band)
         blocks = []
         if big:
             f = get_font("bold", 100)
@@ -90,6 +106,10 @@ class _Scene:
 
     def frame(self, t: float, seconds: float) -> Image.Image:
         """t = seconds since this scene started."""
+        if self.video is not None:
+            return self._frame_video(t, seconds)
+        if self.fx:
+            return self._frame_fx(t, seconds)
         frame = self.bg.copy()
         zoom = (1 / 1.1) * (1 + 0.1 * vg._ease(t / max(seconds, 0.1)))  # 1.0 -> 1.1 of the shown size
         slide = (1 - vg._ease(t / 0.38)) * self.side * 900
@@ -106,6 +126,61 @@ class _Scene:
                     text = text.copy()
                     text.putalpha(text.getchannel("A").point(lambda v: int(v * p)))
                 frame.paste(text, (0, self.text_y + int((1 - p) * 70)), text)
+        return frame
+
+    def _frame_video(self, t: float, seconds: float) -> Image.Image:
+        """Full-screen clip (forward, then backward if the scene is longer), slow push-in, text over a dark band."""
+        d = self.video.duration - 0.05
+        k = t % (2 * d)
+        vt = k if k < d else 2 * d - k
+        img = ImageOps.fit(Image.fromarray(self.video.get_frame(vt)), (W, H), Image.LANCZOS)
+        z = 1 + 0.06 * vg._ease(t / max(seconds, 0.1))
+        if z > 1.001:
+            cw, ch = int(W / z), int(H / z)
+            top = int((H - ch) * 0.3)  # keep more of the top (raised hammers, skies)
+            img = img.crop(((W - cw) // 2, top, (W - cw) // 2 + cw, top + ch)).resize((W, H), Image.BILINEAR)
+        frame = img.convert("RGB")
+        frame.paste(self.band, (0, 0), self.band)
+        if self.text is not None:
+            p = (t - 0.18) / 0.3
+            if p > 0:
+                text = self.text
+                sc = 1 + 0.35 * max(0.0, 1 - p) ** 2 if p < 1 else 1.0
+                a = min(1.0, p * 1.6)
+                if sc > 1.001 or a < 1:
+                    text = text.resize((int(text.width * sc), int(text.height * sc)), Image.BILINEAR)
+                    text.putalpha(text.getchannel("A").point(lambda v: int(v * a)))
+                frame.paste(text, ((W - text.width) // 2, self.text_y - (text.height - self.text.height) // 2), text)
+        return frame
+
+    def _frame_fx(self, t: float, seconds: float) -> Image.Image:
+        """Action look: drifting background, the picture punches in with a small overshoot, then floats and tilts;
+        the fact text pops in with a bounce."""
+        u = vg._ease(t / max(seconds, 0.1))
+        ox = int((self.bg.width - W) * (0.5 + 0.5 * self.side * (u - 0.5)))
+        oy = int((self.bg.height - H) * (0.35 + 0.3 * u))
+        frame = self.bg.crop((ox, oy, ox + W, oy + H))
+        punch = 1 + 0.22 * max(0.0, 1 - t / 0.22) ** 2 - 0.05 * np.sin(min(t / 0.5, 1) * np.pi)  # 1.22 -> 0.95 -> 1
+        zoom = (1 / 1.1) * (1 + 0.1 * u) * punch
+        hero = self.hero.resize((int(self.hero.width * zoom), int(self.hero.height * zoom)), Image.BILINEAR)
+        angle = 1.6 * np.sin(2 * np.pi * t / 3.1) * self.side + 7 * max(0.0, 1 - t / 0.25) * self.side
+        hero = hero.rotate(angle, resample=Image.BICUBIC, expand=True)
+        slide = (1 - vg._ease(t / 0.22)) * self.side * 420
+        bob = 12 * np.sin(2 * np.pi * t / 2.3)
+        x, y = (W - hero.width) // 2 + int(slide), HERO_CY - hero.height // 2 + int(bob)
+        sh = self.shadow.resize((hero.width + 110, hero.height + 110), Image.BILINEAR)
+        frame.paste(sh, (x - 55, y - 40), sh)
+        frame.paste(hero, (x, y), hero)
+        if self.text is not None:
+            p = (t - 0.18) / 0.3
+            if p > 0:
+                text = self.text
+                sc = 1 + 0.35 * max(0.0, 1 - p) ** 2 if p < 1 else 1.0  # 1.35 -> 1 bounce
+                a = min(1.0, p * 1.6)
+                if sc > 1.001 or a < 1:
+                    text = text.resize((int(text.width * sc), int(text.height * sc)), Image.BILINEAR)
+                    text.putalpha(text.getchannel("A").point(lambda v: int(v * a)))
+                frame.paste(text, ((W - text.width) // 2, self.text_y - (text.height - self.text.height) // 2), text)
         return frame
 
 
@@ -157,7 +232,11 @@ def scene_starts(cues: list[str | None], words, duration: float) -> list[float]:
 
 class _Renderer:
     def __init__(self, scenes: list[_Scene], badge: str, title: str, hook: str, chunks, duration: float,
-                 starts: list[float] | None = None) -> None:
+                 starts: list[float] | None = None, fx: bool = False) -> None:
+        self.fx = fx
+        er = np.random.default_rng(11)
+        self.embers = (er.uniform(0, W // 2, 70), er.uniform(0, H // 2, 70), er.uniform(25, 90, 70) / 2,
+                       er.uniform(-12, 12, 70), er.uniform(2.0, 4.6, 70), er.uniform(0, 6.28, 70))
         self.scenes, self.chunks, self.duration = scenes, chunks, duration
         self.starts = starts or [duration * k / len(scenes) for k in range(len(scenes))]
         self.lengths = [b - a for a, b in zip(self.starts, self.starts[1:] + [duration])]
@@ -215,14 +294,37 @@ class _Renderer:
         draw.rectangle([0, H - 12, W, H], fill=(40, 40, 40))
         draw.rectangle([0, H - 12, int(W * min(t / self.duration, 1.0)), H], fill=ACCENT)
         a = np.asarray(frame, dtype=np.float32) * self.vignette + self.grain[int(t * FPS) % 4]
+        if self.fx:
+            a = self._fx(a, t, local, index)
         flash = max(0.0, 1 - local / 0.16) if index else max(0.0, 1 - abs(t - HOOK_SECONDS) / 0.12)
         if flash > 0:  # white flash on every cut and when the hook leaves
-            a += (255 - a) * 0.75 * flash
+            a += (255 - a) * (0.35 if self.fx else 0.75) * flash
         if t < 0.3:
             a *= t / 0.3
         elif t > self.duration - 0.5:
             a *= max(0.0, (self.duration - t) / 0.5)
         return np.clip(a, 0, 255).astype(np.uint8)
+
+    def _fx(self, a: np.ndarray, t: float, local: float, index: int) -> np.ndarray:
+        """Rising glowing embers, and on every cut a short RGB-split glitch + camera shake."""
+        x0, y0, vy, vx, r, ph = self.embers
+        layer = Image.new("L", (W // 2, H // 2), 0)
+        d = ImageDraw.Draw(layer)
+        ys = (y0 - vy * t) % (H // 2)
+        xs = (x0 + vx * t + 8 * np.sin(t * 1.3 + ph)) % (W // 2)
+        for x, y, rr, p in zip(xs, ys, r, ph):
+            d.ellipse([x - rr, y - rr, x + rr, y + rr], fill=int(150 + 100 * np.sin(t * 3 + p) ** 2))
+        glow = np.asarray(layer.filter(ImageFilter.GaussianBlur(2.2)).resize((W, H), Image.BILINEAR), dtype=np.float32)[..., None] / 255
+        a = a + glow * np.array([255, 120, 30], dtype=np.float32) * 0.9
+        if GLITCH and index and local < 0.2:  # off: owner 2026-12-20 "camera shake aur wo nahi"
+            k = 1 - local / 0.2
+            s = int(26 * k)
+            if s:
+                a[..., 0] = np.roll(a[..., 0], s, axis=1)
+                a[..., 2] = np.roll(a[..., 2], -s, axis=1)
+            rng = np.random.default_rng(int(t * 1000))
+            a = np.roll(a, (int(rng.integers(-14, 15) * k), int(rng.integers(-14, 15) * k)), axis=(0, 1))
+        return a
 
 
 def build_video(spec_path: Path) -> dict:
@@ -245,23 +347,33 @@ def build_video(spec_path: Path) -> dict:
             if attempt == 3:
                 return {"video": {"success": False, "error": f"narration synthesis failed: {exc}", "data": None}}
             time.sleep(5 * (attempt + 1))
+    speed = float(spec.get("voice_speed") or 1.0)
+    if speed != 1.0 and words:  # faster narration, same pitch (owner 2026-12-20 on the Avengers short: "thoda slow lag raha he")
+        import imageio_ffmpeg
+        fast = audio_path.with_suffix(".fast" + audio_path.suffix)
+        subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(audio_path),
+                        "-filter:a", f"atempo={speed}", "-b:a", "192k", str(fast)], check=True)
+        fast.replace(audio_path)
+        words = [type(w)(w.text, w.start / speed, w.end / speed) for w in words]
     try:
         narration = AudioFileClip(str(audio_path)).duration
         duration = narration + vg._TAIL
         if not words:
             words = vg._even_word_timings(script, narration)
-        scenes = [_Scene(gv.fetch_image(s["image"]), s.get("fact") or s.get("label"), s.get("sub"), i)
+        fx = spec.get("fx") == "action"
+        scenes = [_Scene(Image.open(s["still"]).convert("RGB") if s.get("still") else gv.fetch_image(s["image"]),
+                         s.get("fact") or s.get("label"), s.get("sub"), i, fx, s.get("video"))
                   for i, s in enumerate(spec["scenes"])]
         title = spec["scenes"][0].get("label") or spec["headline"].split(":")[0]
         starts = scene_starts([s.get("cue") for s in spec["scenes"]], words, duration)
         renderer = _Renderer(scenes, gv.badge_for(spec), title, spec["headline"],
-                             vg._build_subtitle_chunks(words, get_font("bold", 76)), duration, starts)
+                             vg._build_subtitle_chunks(words, get_font("bold", 76)), duration, starts, fx)
         out = out_dir / f"short-{work}.mp4"
         audio = vg._build_audio(audio_path, duration)
         from scripts import ncs_music
         if ncs_music.wants(spec):  # NCS background music (Yu-Gi-Oh, owner 2026-12-18)
             bed = out_dir / f"narration-{work}.music.wav"
-            if ncs_music.bed_file(audio_path, bed, duration, spec["id"]):
+            if ncs_music.bed_file(audio_path, bed, duration, ncs_music.key_of(spec)):
                 audio = AudioFileClip(str(bed)).set_duration(duration)
         VideoClip(renderer, duration=duration).set_audio(audio).write_videofile(
             str(out), fps=FPS, codec="libx264", audio_codec="aac", audio_bitrate="192k", preset="medium",

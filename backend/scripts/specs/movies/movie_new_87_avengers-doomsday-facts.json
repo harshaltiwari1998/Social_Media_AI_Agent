@@ -6,17 +6,27 @@
     "expires": "2027-01-20",
     "headline": "Avengers: Doomsday - Iron Man ab villain",
     "title": "Avengers Doomsday Facts in Hindi - Robert Downey Jr Doctor Doom Budget Box Office | Movie News Hindi",
-    "video_script": "Iron Man वाला actor अब Avengers का सबसे बड़ा दुश्मन बन गया है! Avengers: Doomsday में Robert Downey Jr. बने हैं Doctor Doom. और Marvel के boss Kevin Feige साफ कहते हैं, ये Tony Stark नहीं है. Film Endgame वाले Russo brothers ने बनाई है. इसमें Avengers, Fantastic Four और X-Men एक साथ लड़ते हैं. Chris Evans और Chris Hemsworth भी वापस आए हैं, और Hugh Jackman भी. Budget है 400 से 500 million dollar, यानी अब तक की सबसे महंगी films में से एक. December 2026 में release हुई और शुरुआती दिनों में ही 533 million dollar कमा लिए. पर critics को film पसंद नहीं आई, Rotten Tomatoes पर सिर्फ 40 percent. हाँ, Downey की acting की सबने तारीफ की. अगला part, Avengers: Secret Wars, 17 December 2027 को आएगा. आपने Doomsday देखी? Doom बने Downey कैसे लगे, comment में बताओ!",
+    "video_script": "Iron Man अब Avengers का सबसे बड़ा villain बन गया है! Avengers: Doomsday में Robert Downey Jr. बने हैं Doctor Doom. पर Marvel के boss Kevin Feige कहते हैं, ये Tony Stark नहीं है. Endgame वाले Russo brothers वापस आए हैं. कहानी में Doom की वजह से multiverse टूटने लगता है, और Avengers, Fantastic Four और X-Men को एक साथ लड़ना पड़ता है. Chris Evans फिर से Steve Rogers बनकर लौटे हैं, Chris Hemsworth का Thor भी है, और Wolverine बनकर Hugh Jackman भी. Budget 400 से 500 million dollar, दुनिया की सबसे महंगी films में से एक. शुरुआती दिनों में ही 533 million dollar की कमाई. पर critics को film पसंद नहीं आई, Rotten Tomatoes पर सिर्फ 40 percent. फिर भी Downey की acting की सबने तारीफ की. अगला part, Avengers: Secret Wars, 17 December 2027 को आएगा. आपने Doomsday देखी? Doom बने Downey कैसे लगे, comment में बताओ!",
     "scenes": [
         {
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/01_ironman_to_doom.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/01_ironman_to_doom.png",
             "image": "wiki:Robert Downey Jr.",
             "label": "Avengers: Doomsday"
         },
         {
             "image": "wiki:Robert Downey Jr.",
-            "fact": "Doctor Doom",
-            "sub": "Robert Downey Jr.",
+            "fact": "Robert Downey Jr.",
+            "sub": "ab villain",
             "cue": "Robert Downey"
+        },
+        {
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/02_doom.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/02_doom.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Doctor Doom",
+            "sub": "Latveria ka tanashah",
+            "cue": "Doctor Doom"
         },
         {
             "image": "wiki:Kevin Feige",
@@ -31,31 +41,46 @@
             "cue": "Russo brothers"
         },
         {
-            "image": "wiki:Pedro Pascal",
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/06_multiverse.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/06_multiverse.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Multiverse toot raha hai",
+            "cue": "multiverse"
+        },
+        {
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/05_teams.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/05_teams.png",
+            "image": "wiki:Robert Downey Jr.",
             "fact": "Avengers + Fantastic Four + X-Men",
-            "sub": "Pedro Pascal - Mister Fantastic",
+            "sub": "ek saath",
             "cue": "Fantastic Four"
         },
         {
-            "image": "wiki:Chris Evans (actor)",
-            "fact": "Wapas aaye",
-            "sub": "Chris Evans - Steve Rogers",
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/03_cap_hammer.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/03_cap_hammer.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Chris Evans",
+            "sub": "Steve Rogers",
             "cue": "Chris Evans"
         },
         {
-            "image": "wiki:Chris Hemsworth",
-            "fact": "Thor bhi",
-            "sub": "Chris Hemsworth",
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/04_thor.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/04_thor.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Chris Hemsworth",
+            "sub": "Thor",
             "cue": "Chris Hemsworth"
         },
         {
             "image": "wiki:Hugh Jackman",
             "fact": "Wolverine",
             "sub": "Hugh Jackman",
-            "cue": "Hugh Jackman"
+            "cue": "Wolverine"
         },
         {
-            "image": "wiki:Pinewood Studios",
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/06_multiverse.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/06_multiverse.png",
+            "image": "wiki:Robert Downey Jr.",
             "fact": "Budget",
             "sub": "$400-500 million",
             "cue": "Budget"
@@ -64,22 +89,44 @@
             "image": "wiki:Intuit Dome",
             "fact": "Box office",
             "sub": "$533 million (shuruati din)",
-            "cue": "December 2026"
+            "cue": "शुरुआती"
         },
         {
-            "image": "wiki:Robert Downey Jr.",
+            "image": "wikifile:Robert Downey Jr. 2014 Comic-Con.jpg",
             "fact": "Rotten Tomatoes: 40%",
-            "sub": "Downey ki acting ki tareef",
+            "sub": "critics ko pasand nahi aayi",
             "cue": "critics"
+        },
+        {
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/02_doom.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/02_doom.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Downey ki acting",
+            "sub": "sabne tareef ki",
+            "cue": "फिर भी Downey"
         },
         {
             "image": "wiki:Avengers: Secret Wars",
             "fact": "Avengers: Secret Wars",
             "sub": "17 December 2027",
             "cue": "Secret Wars"
+        },
+        {
+            "video": "F:/AI AGENT/run_cine_avengers/ai_scenes/05_teams.hd.mp4",
+            "still": "F:/AI AGENT/run_cine_avengers/ai_scenes/05_teams.png",
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Popcorn khatam",
+            "sub": "par introductions nahi",
+            "cue": "इतने सारे heroes"
+        },
+        {
+            "image": "wiki:Robert Downey Jr.",
+            "fact": "Comment karo",
+            "sub": "Doom bane Downey kaise lage?",
+            "cue": "Doomsday देखी"
         }
     ],
-    "description": "Avengers: Doomsday ke 7 facts - Robert Downey Jr. Doctor Doom bane, Russo brothers, Avengers + Fantastic Four + X-Men, $400-500 million budget, $533 million box office (18 Dec 2026 tak), Rotten Tomatoes 40%, agla part Secret Wars 17 December 2027. Koi spoiler nahi. Source: Wikipedia (Box Office Mojo, Rotten Tomatoes), checked 20 Dec 2026.",
+    "description": "Avengers: Doomsday ke facts - Robert Downey Jr. Doctor Doom bane, Russo brothers, multiverse ki kahani, Avengers + Fantastic Four + X-Men, $400-500 million budget, $533 million box office (18 Dec 2026 tak), Rotten Tomatoes 40%, agla part Secret Wars 17 December 2027. Koi spoiler nahi. Hero scenes AI se banaye gaye fan-art hain (film ke clip nahi). Source: Wikipedia (Box Office Mojo, Rotten Tomatoes), checked 20 Dec 2026.",
     "hashtags": [
         "AvengersDoomsday",
         "DoctorDoom",
@@ -100,5 +147,9 @@
         "Avengers Secret Wars",
         "movie news Hindi"
     ],
-    "joke": "इतने सारे heroes हैं कि popcorn खत्म हो जाता है, पर introductions खत्म नहीं होते."
+    "joke": "इतने सारे heroes हैं कि popcorn खत्म हो जाता है, पर introductions खत्म नहीं होते.",
+    "music": true,
+    "ncs": "invincible",
+    "voice_speed": 1.15,
+    "fx": "action"
 }

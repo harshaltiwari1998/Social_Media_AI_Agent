@@ -911,6 +911,14 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 - **Movie shorts look** (owner approved 2026-11-11): full-screen "cinema" style, `scripts/cinema_video.py` (big framed
   picture that slides in and zooms, hook line over the first 1.7 s, white flash on cuts, big fact text, grain +
   vignette). `game_videos.build_video` routes every `category: movies` spec there; `"style": "card"` keeps the old look.
+  Opt-in spec keys (2026-12-20, Avengers: Doomsday short - owner: "maja nahi aa raha", "thoda slow", "koi animation nahi"):
+  `"music": true` + `"ncs": "<slug>"` = NCS bed + credit (`ncs_music.wants` / `key_of`), `"voice_speed": 1.15` = atempo on the
+  narration (word times scaled), `"fx": "action"` = drifting background, punch-in + floating picture, rising embers, bouncing text
+  (`GLITCH` RGB-split + shake exists but is off - owner: "camera shake aur wo nahi"), and a scene `"video"` (+ `"still"`) plays a
+  local clip full screen. Those clips are OUR OWN AI fan-art scenes (free Qwen Space art shown to the owner first, free ZeroGPU Wan,
+  `hd_clip`; `.cache/avengers_art.py`, `.cache/avengers_wan.py`) - never film / trailer / interview footage (owner asked for a clip
+  from a pirated cam rip, then Endgame / interview clips: refused, Disney claims them on every platform). No actor faces in the art
+  (masks, backs, silhouettes); the description says the hero scenes are AI fan art.
 - **Gaming Facebook Page PAUSED + wiped** (owner 2026-11-20: "sala facebook me kuch bhi views nahi aa rahe"): views per
   video went from ~180 avg (Jun-Aug 2026, the owner's own clips: GTA 6 PC joke 1,023, Shiny Articuno 865) to 0.2 once
   the pipeline posted ~1,070 videos (Oct-Nov), and even the owner's own GTA 6 launch clips got 0-3 - Page-wide reach
@@ -1019,6 +1027,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-20 - Avengers: Doomsday Hindi facts short (#194) with AI hero clips, NCS music, faster voice (cinema `fx` / `video` / `voice_speed` / `music`); GTA 6 Chapter 3 story as ONE 9:58 h file (`VIDEOS GAMING/chapter 3 story.mp4`, `gameplay_out/gta6_chapters/ch3/story10/make.py`: drive / walk / repeated car-job sections + mission 26 cut, NVENC re-encode - a copy concat left a 2-frame flicker at every join).
 - 2026-12-20 - Disk cleanup (owner): Full Chapter 1 pieces, days 21-23 blur/work, race + Part 11 sources, 24 posted Chapter 1 missions, days 2-20 `_frames` deleted (~127 GB).
 - 2026-12-19 - GTA 6 days 14b, 23a-c and 24 on the posting queue (owner); day 25 recording deleted (nudity, not clipped); 7 duplicate shorts set private and same-title streams renamed (Part 12, Day 1-3; list `gameplay_out/_cleanup/yt_dupes_2026-12-19.json`).
 - 2026-12-19 - HarryBeast long videos ~0 views (December missions avg 3, the owner's Hindi streams ~40, the Hindi race rage video 1,520). Owner: keep the mission / chapter uploads, ADD Hindi best-moments videos. `gta6_youtube_cloud.yt_long_meta` makes YouTube long titles hook-first + "(Hindi)" with a hook / comment question in the description and Hindi tags; new mission thumbnails (`gameplay_out/gta6_chapters/thumbs_v2.py <ch> cands` -> pick frames by eye -> `make n:k,...`; never a map, "wasted" screen or rear close-up); best-moments step 1 `gameplay_out/best_moments/prep.py <plan>` (Demucs voice + whisper, GPU, through the lock); YouTube token has `yt-analytics.readonly`.

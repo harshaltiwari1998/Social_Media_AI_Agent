@@ -19,6 +19,10 @@ UNDER_VOICE, ALONE = 0.045, 0.10  # music RMS under the narration / in the gaps
 
 
 def track_for(key: str) -> dict:
+    """A track slug picks that track (spec "ncs": "invincible"); any other key picks one by its hash."""
+    for t in TRACKS:
+        if t["slug"] == key:
+            return t
     return TRACKS[int(hashlib.md5(key.encode()).hexdigest(), 16) % len(TRACKS)]
 
 
@@ -28,8 +32,15 @@ def available(key: str) -> bool:
 
 def wants(spec: dict) -> bool:
     """Spec videos that carry an NCS bed: Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO
-    COPYRIGHT SONGS lagao"). `"music": false` in a spec turns it off."""
+    COPYRIGHT SONGS lagao") and any spec with `"music": true` (Hindi Avengers short, owner 2026-12-20: "piche background
+    music No copywrite songs lagao"). `"music": false` in a spec turns it off; `"ncs": "<slug>"` picks the track."""
+    if spec.get("music") is True:
+        return True
     return spec.get("music", True) is not False and str(spec.get("id", "")).startswith("yugioh")
+
+
+def key_of(spec: dict) -> str:
+    return spec.get("ncs") or spec["id"]
 
 
 def bed_file(narration: Path, out_wav: Path, duration: float, key: str) -> bool:

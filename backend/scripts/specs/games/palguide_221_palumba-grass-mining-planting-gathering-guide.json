@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-palumba-grass-mining-planting-gathering",
+  "slot": "palguide",
+  "order": 221,
+  "headline": "Palumba Guide",
+  "title": "Palumba Guide | Grass Pal That Mines and Farms | Palworld Guide",
+  "video_script": "Palumba is a Grass Pal that works harder than it looks in Palworld one point zero. It does Mining at level five, plus Planting and Gathering at level four, so one Palumba can cover ore and your farm. You can catch it in the wild across the Palpagos Islands from around level thirty two, no breeding needed. It also has high defense for a base worker. Would you put Palumba on mining duty? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Palumba",
+      "label": "Palumba Guide"
+    },
+    {
+      "image": "pal:Palumba",
+      "fact": "Mining Level 5",
+      "sub": "Planting 4 and Gathering 4 too"
+    },
+    {
+      "image": "steam:1623730:4",
+      "fact": "Wild on Palpagos",
+      "sub": "Catch it from around level 32"
+    },
+    {
+      "image": "pal:Palumba",
+      "fact": "Grass Pal, High Defense",
+      "sub": "Paldeck number 106"
+    }
+  ],
+  "description": "Palworld 1.0 Palumba guide: a Grass Pal with Mining level 5, Planting level 4 and Gathering level 4. It spawns in the wild across the Palpagos Islands from around level 32 and has high defense.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Palumba",
+    "Palumba guide",
+    "Palumba location",
+    "Palumba work suitability",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Grass Pal",
+    "Palworld mining Pal"
+  ]
+}

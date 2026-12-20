@@ -15687,5 +15687,9 @@
   "palworld-guide-neptilius-sentinel-great-sea-glacial-core-alpha": {
     "spec": "scripts/specs/games/palguide_220_neptilius-sentinel-great-sea-glacial-core-alpha.json",
     "video": "F:\\AI AGENT\\run_anipal_20261220\\videos\\short-db32b3f4.mp4"
+  },
+  "avengers-doomsday-facts": {
+    "spec": "scripts/specs/movies/movie_new_87_avengers-doomsday-facts.json",
+    "video": "F:\\AI AGENT\\run_cine_avengers\\videos\\short-e35a45a1.mp4"
   }
 }

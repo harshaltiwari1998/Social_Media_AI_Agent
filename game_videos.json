@@ -15821,5 +15821,111 @@
   "eetha-12-days-box-office": {
     "spec": "scripts/specs/movies/movie_review_61_eetha-12-days-box-office.json",
     "video": "F:\\AI AGENT\\run_cine_20261222\\videos\\short-6ab7b264.mp4"
+  },
+  "deal-epic-free-demonic-mahjong-20261221": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-demonic-mahjong-20261221.json",
+    "video": "F:\\AI AGENT\\run_deals_20261222\\videos\\short-3b5259cb.mp4",
+    "data": {
+      "id": "deal-epic-free-demonic-mahjong-20261221",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Demonic Mahjong is FREE on Epic Games | Claim Before Dec 22 | Free Game",
+      "video_script": "Demonic Mahjong is free to keep on the Epic Games Store until December 22, 9:30 PM India time. Demonic Mahjong Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+          "label": "Demonic Mahjong"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-j76ge.png",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 22"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Demonic Mahjong is free to keep on the Epic Games Store until December 22, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/demonic-mahjong-b2778d\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 22 2026, 05:08 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Demonic Mahjong",
+        "Demonic Mahjong free",
+        "Demonic Mahjong price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5563690-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5563690-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261222\\videos\\short-58ddaa44.mp4",
+    "data": {
+      "id": "deal-steam-deal-5563690-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Jelly Heads 40% OFF on Steam | Now Rs 191 | Steam Deal Dec 22",
+      "video_script": "Jelly Heads is on sale on Steam at 40 percent off, down from 319 rupees to just 191 rupees. The deal ends on January 4. A tiny island of jelly heads lives in the corner of your desktop, farming Jelly while you work or study. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5563690/d6e953b5de4239e7199f502d1d59ca614a946e62/header.jpg?t=1797896188",
+          "label": "Jelly Heads"
+        },
+        {
+          "image": "steam:5563690:0",
+          "fact": "-40%  Rs 191",
+          "sub": "was Rs 319"
+        },
+        {
+          "image": "steam:5563690:1",
+          "fact": "Casual + Indie + Simulation",
+          "sub": "Vinteset Studios"
+        },
+        {
+          "image": "steam:5563690:2",
+          "fact": "Ends Jan 4",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Jelly Heads is on sale on Steam at 40 percent off, down from 319 rupees to just 191 rupees. The deal ends on January 4.\nhttps://store.steampowered.com/app/5563690\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 22 2026, 05:08 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Jelly Heads",
+        "Jelly Heads sale",
+        "Jelly Heads price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

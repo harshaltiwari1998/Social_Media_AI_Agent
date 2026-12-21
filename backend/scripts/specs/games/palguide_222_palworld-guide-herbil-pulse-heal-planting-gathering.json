@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-herbil-pulse-heal-planting-gathering",
+  "slot": "palguide",
+  "order": 222,
+  "headline": "Herbil Guide",
+  "title": "Herbil Guide | Grass Pal That Heals You | Palworld Guide",
+  "video_script": "Herbil is an early Grass and Neutral Pal in Palworld one point zero, and its partner skill is a lifesaver. Herbil Pulse restores thirty to sixty percent of your max health when you are incapacitated, with a cooldown of about seven hundred seconds. It spawns in the wild from level one to fifty. At base it works Planting, Gathering and Transporting, all at level one. Would you keep Herbil in your party? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Herbil",
+      "label": "Herbil Guide"
+    },
+    {
+      "image": "pal:Herbil",
+      "fact": "Herbil Pulse",
+      "sub": "Heals 30 to 60% of max health when you go down"
+    },
+    {
+      "image": "steam:1623730:4",
+      "fact": "Wild at Level 1 to 50",
+      "sub": "Catch it on Palpagos"
+    },
+    {
+      "image": "pal:Herbil",
+      "fact": "Planting, Gathering, Transporting",
+      "sub": "All Level 1 work"
+    }
+  ],
+  "description": "Palworld 1.0 Herbil guide: a Grass and Neutral Pal whose Herbil Pulse partner skill restores 30 to 60 percent of your max health when you are incapacitated, with a cooldown of about 700 seconds. It spawns in the wild at levels 1 to 50 and works Planting, Gathering and Transporting at level 1.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Herbil",
+    "Herbil guide",
+    "Herbil partner skill",
+    "Herbil Pulse",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Grass Pal",
+    "Palworld healing Pal"
+  ]
+}

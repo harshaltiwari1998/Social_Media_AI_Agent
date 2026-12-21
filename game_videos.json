@@ -15817,5 +15817,9 @@
   "palworld-guide-palumba-grass-mining-planting-gathering": {
     "spec": "scripts/specs/games/palguide_221_palumba-grass-mining-planting-gathering-guide.json",
     "video": "F:\\AI AGENT\\run_anipal_20261221\\videos\\short-646d9c2e.mp4"
+  },
+  "eetha-12-days-box-office": {
+    "spec": "scripts/specs/movies/movie_review_61_eetha-12-days-box-office.json",
+    "video": "F:\\AI AGENT\\run_cine_20261222\\videos\\short-6ab7b264.mp4"
   }
 }

@@ -15691,5 +15691,13 @@
   "avengers-doomsday-facts": {
     "spec": "scripts/specs/movies/movie_new_87_avengers-doomsday-facts.json",
     "video": "F:\\AI AGENT\\run_cine_avengers\\videos\\short-e35a45a1.mp4"
+  },
+  "maatrubhumi-second-weekend": {
+    "spec": "scripts/specs/movies/movie_review_63_maatrubhumi-second-weekend.json",
+    "video": "F:\\AI AGENT\\run_cine_20261221\\videos\\short-af051bd2.mp4"
+  },
+  "ramayana-33-days-1075-crore": {
+    "spec": "scripts/specs/movies/movie_review_62_ramayana-33-days-1075-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261221\\videos\\short-2d89fe10.mp4"
   }
 }

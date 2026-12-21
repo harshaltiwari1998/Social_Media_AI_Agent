@@ -15699,5 +15699,111 @@
   "ramayana-33-days-1075-crore": {
     "spec": "scripts/specs/movies/movie_review_62_ramayana-33-days-1075-crore.json",
     "video": "F:\\AI AGENT\\run_cine_20261221\\videos\\short-2d89fe10.mp4"
+  },
+  "deal-steam-deal-5199430-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5199430-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261221\\videos\\short-ce6387b8.mp4",
+    "data": {
+      "id": "deal-steam-deal-5199430-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "PLOW 40% OFF on Steam | Now Rs 89 | Steam Deal Dec 21",
+      "video_script": "PLOW is on sale on Steam at 40 percent off, down from 149 rupees to just 89 rupees. The deal ends on January 3. Drive an armed snowplow through a possessed toy apocalypse. Shred enemy fire, crush corrupted Christmas toys, overheat outrageous weapons, and upgrade your machine across five escalating winter regions. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5199430/520283bf0021330fb6460e7b044d9ffa0558fe90/header.jpg?t=1797787741",
+          "label": "PLOW"
+        },
+        {
+          "image": "steam:5199430:0",
+          "fact": "-40%  Rs 89",
+          "sub": "was Rs 149"
+        },
+        {
+          "image": "steam:5199430:1",
+          "fact": "Action + Indie",
+          "sub": "Last Exit Diner"
+        },
+        {
+          "image": "steam:5199430:2",
+          "fact": "Ends Jan 3",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "PLOW is on sale on Steam at 40 percent off, down from 149 rupees to just 89 rupees. The deal ends on January 3.\nhttps://store.steampowered.com/app/5199430\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 21 2026, 06:24 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "PLOW",
+        "PLOW sale",
+        "PLOW price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-413150-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-413150-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261221\\videos\\short-233ff682.mp4",
+    "data": {
+      "id": "deal-steam-deal-413150-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Stardew Valley 40% OFF on Steam | Now Rs 287 | Steam Deal Dec 21",
+      "video_script": "Stardew Valley is on sale on Steam at 40 percent off, down from 479 rupees to just 287 rupees. You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+          "label": "Stardew Valley"
+        },
+        {
+          "image": "steam:413150:0",
+          "fact": "-40%  Rs 287",
+          "sub": "was Rs 479"
+        },
+        {
+          "image": "steam:413150:1",
+          "fact": "Indie + RPG + Simulation",
+          "sub": "ConcernedApe"
+        },
+        {
+          "image": "steam:413150:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Stardew Valley is on sale on Steam at 40 percent off, down from 479 rupees to just 287 rupees.\nhttps://store.steampowered.com/app/413150\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 21 2026, 06:24 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Stardew Valley",
+        "Stardew Valley sale",
+        "Stardew Valley price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

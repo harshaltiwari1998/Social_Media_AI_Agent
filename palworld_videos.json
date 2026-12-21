@@ -9325,5 +9325,48 @@
       "unique": false,
       "key": "Nyafia 5"
     }
+  },
+  "Tropicaw 5": {
+    "spec": "scripts/specs/palworld_tropicaw_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261221\\videos\\short-49d49dec.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Tropicaw",
+      "caption": "5 ways to breed Tropicaw in Palworld 1.0: Celesdir + Munchill, Helzephyr + Felbat, Eidrolon + Dazzi, Blazamut + Dumud, Splatterina + Rayhound.",
+      "video_script": "Here are five ways to breed Tropicaw in Palworld one point zero. Combo one: breed Celesdir with Munchill on your Breeding Farm, then add a cake. Combo two: pair Helzephyr and Felbat together, and you get the same egg. Combo three: Eidrolon plus Dazzi works too, so use whichever Pals you have. Combo four: Blazamut with Dumud is another easy option. Combo five: breed Splatterina with Rayhound on your Breeding Farm, then add a cake. Every egg hatches into Tropicaw. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Celesdir",
+        "Munchill"
+      ],
+      "combos": [
+        [
+          "Celesdir",
+          "Munchill"
+        ],
+        [
+          "Helzephyr",
+          "Felbat"
+        ],
+        [
+          "Eidrolon",
+          "Dazzi"
+        ],
+        [
+          "Blazamut",
+          "Dumud"
+        ],
+        [
+          "Splatterina",
+          "Rayhound"
+        ]
+      ],
+      "child": "Tropicaw",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Tropicaw 5"
+    }
   }
 }

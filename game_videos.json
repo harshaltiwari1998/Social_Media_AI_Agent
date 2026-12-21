@@ -15805,5 +15805,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-bonesky-best-build-biting-wind-ice-strikes": {
+    "spec": "scripts/specs/games/aniimo_321_aniimo-bonesky-best-build-biting-wind-ice-strikes.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261221\\videos\\short-d6b77a8b.mp4"
+  },
+  "aniimo-hypnyto-best-build-refracted-feather-array": {
+    "spec": "scripts/specs/games/aniimo_320_aniimo-hypnyto-best-build-refracted-feather-array.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261221\\videos\\short-42ba9ae8.mp4"
+  },
+  "palworld-guide-palumba-grass-mining-planting-gathering": {
+    "spec": "scripts/specs/games/palguide_221_palumba-grass-mining-planting-gathering-guide.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261221\\videos\\short-646d9c2e.mp4"
   }
 }

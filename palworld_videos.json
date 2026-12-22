@@ -9368,5 +9368,48 @@
       "unique": false,
       "key": "Tropicaw 5"
     }
+  },
+  "Snock 5": {
+    "spec": "scripts/specs/palworld_snock_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261222\\videos\\short-cc5e7713.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Snock",
+      "caption": "5 ways to breed Snock in Palworld 1.0: Frostplume + Flambelle, Sekhmet + Bristla, Ghangler + Direhowl, Moldron + Kelpsea, Palumba + Arsox.",
+      "video_script": "Here are five ways to breed Snock in Palworld one point zero. Combo one: breed Frostplume with Flambelle on your Breeding Farm, then add a cake. Combo two: pair Sekhmet and Bristla together, and you get the same egg. Combo three: Ghangler plus Direhowl works too, so use whichever Pals you have. Combo four: Moldron with Kelpsea is another easy option. Combo five: breed Palumba with Arsox on your Breeding Farm, then add a cake. Every egg hatches into Snock. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Frostplume",
+        "Flambelle"
+      ],
+      "combos": [
+        [
+          "Frostplume",
+          "Flambelle"
+        ],
+        [
+          "Sekhmet",
+          "Bristla"
+        ],
+        [
+          "Ghangler",
+          "Direhowl"
+        ],
+        [
+          "Moldron",
+          "Kelpsea"
+        ],
+        [
+          "Palumba",
+          "Arsox"
+        ]
+      ],
+      "child": "Snock",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Snock 5"
+    }
   }
 }

@@ -15927,5 +15927,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-royalby-queens-protection-regen-support": {
+    "spec": "scripts/specs/games/aniimo_315_aniimo-royalby-queens-protection-regen-support.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261222\\videos\\short-0b5c21ff.mp4"
+  },
+  "aniimo-how-to-get-royalby-puffby-level-62-honeybrew": {
+    "spec": "scripts/specs/games/aniimo_314_aniimo-how-to-get-royalby-puffby-level-62-honeybrew.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261222\\videos\\short-50c9f9ad.mp4"
+  },
+  "palworld-guide-munchill-icy-maw-cooling-food-weight": {
+    "spec": "scripts/specs/games/palguide_218_palworld-guide-munchill-icy-maw-cooling-food-weight.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261222\\videos\\short-b015f534.mp4"
   }
 }

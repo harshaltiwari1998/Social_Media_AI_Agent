@@ -67,7 +67,7 @@ def review_blocked(name: str, kind: str, k: int) -> bool:
     return False
 # owner 2026-11-27: "1 short every 2 hours and 1 long every 5 hours" (was 10 shorts + 1 mission every 4 h, 25-26 Nov)
 PER_4H = 1  # shorts per batch
-GAP_H = 2  # hours between two short batches (counted from the last short of the batch)
+GAP_H = 3  # hours between two short batches (counted from the last short of the batch); owner 2026-12-23: 3 h (was 2)
 LONG_GAP_H = 5  # hours between two GTA 6 long videos (Chapter 1 missions first)
 IG, FB = "instagram_gaming", "facebook_gaming"
 IG_MAX_LONG_S = 15 * 60 - 5  # Instagram Reel limit
@@ -515,8 +515,8 @@ def post_long() -> None:
 # best-100 first, then story order; missions first for longs). The laptop no longer posts GTA 6 to Instagram / Facebook.
 SHORT_LIKES = ("gameplay:gta6_%:short%",)
 LONG_LIKES = ("gameplay:gta6_%:long%", "gameplay:gta6_ch_:%")
-IG_SHORT_GAP_H, IG_LONG_GAP_H = 2, 5
-FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 2, None, 5
+IG_SHORT_GAP_H, IG_LONG_GAP_H = 3, 5  # owner 2026-12-23: 1 short every 3 h (was 2)
+FB_SHORT_GAP_H, FB_SHORTS_DAY, FB_LONG_GAP_H = 3, None, 5
 # Owner 2026-12-18 ("FACEBOOK me kuch bhi views nahi aa rahe"): 157 videos in 3 weeks got 109 views in all (Page status
 # clean, Recommendations active). Now: 2 Reels a day at fixed evening slots (IST), only the best clips (owner-picked
 # "front" + best-100 re-edits with their hook), a hook + question caption, Reels API, no long videos on Facebook.

@@ -472,11 +472,20 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   factory, the Cecilia mansion / webcam rooms, Yasmani's VAPE & SMOKE SHOP (cannabis poster + bongs, like day 24), the gym changing
   room (the OWL region blur MISSED a woman in a towel and Lucia in a sports bra - a long-video strip check at 3 s steps found it) and
   the tanning salon; map frames at short ends found on the strip check are taken out as `SOUND_CUTS` entries (the plan trims the
-  short around them). Renders whose numbering shifted were renamed, not re-rendered (old files in `gta6_day26/_old_smoke/`). Not posted.
+  short around them). Renders whose numbering shifted were renamed, not re-rendered (old files in `gta6_day26/_old_smoke/`).
   Loot short `gameplay_out/loot_shorts/loot-d26-blammer.json` (Gold Blammer, $15,000 from Yasmani, Vice City Gun & Pawn back room;
-  `day26_loot.json` = OCR hits) - built, waiting for the owner. Day 26 has no collectible-card short: Lucia only examined the card on
+  `day26_loot.json` = OCR hits). Day 26 has no collectible-card short: Lucia only examined the card on
   the Y Hotel shelf (no value shown). Part 4 (qVbMqPWdvwA, 20 Dec, 2:41) = `gta6_day27`, downloaded by `gameplay_out/_dl_part4_wait.sh`
   once YouTube leaves post_live processing (a download during post_live skips 403 fragments and gives a broken file).
+  GTA 6 day 27 = `gta6_day27` (Part 4, 2:41) = 166 shorts + 8 long. All 273 strict hits opened: no exposed nudity. Cut: the drug trip
+  in the container (1018-1476), drug popups, Lucia in a bikini top (8394-8522), Tyrone + the Kitty Litter lab (8700-8970). Region blur:
+  junkyard crouched rear shots, bodies, Lucia in the armour vest with NO shirt (6586-8394 - she puts it on at 6586; the first plan said
+  6682 and the long-6 strip check caught it) and in tight leopard shorts (8522-9662, like day 22). That wide body blur also blurs Abe /
+  Jason in the office scenes. Re-rendered clips' old files in `gta6_day27/_old_vest/`, `_old_vest2/`. Loot shorts from it:
+  `loot-d27-safe-code` (note in the Kolt stash house -> Brooks Boatworks safe 6823, +$6,632), `loot-d27-card-panic` (graveyard) and
+  `loot-d27-card-comic` (Millport trailer; the game's card name "Right Wing: America's Hero" - owner kept it). Owner 2026-12-23 ("haan
+  sab daal do queue me"): days 26 + 27 on the posting queue after day 24 (`LATER`), and the 4 loot shorts (safe code, Blammer, 2 cards)
+  at the front of `clips/gta6-youtube` (`.cache/gta6_front2.py`, ids `gameplay:gta6_loot:short04-07`; keeps every existing entry).
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1039,6 +1048,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-23 - GTA 6 day 27 (Part 4) clipped: 166 shorts + 8 long, strip-checked (vest / leopard-shorts stretches region-blurred); days 26 + 27 on the posting queue, 4 loot shorts (safe code 6823, Gold Blammer, 2 collectible cards) at its front.
 - 2026-12-21 - GTA 6 day 26 (Chapter 4 Part 3) clipped: 115 shorts + 7 long, strip-checked (smoke shop, changing room, tanning salon cut), not posted; Gold Blammer loot short built.
 - 2026-12-20 - Avengers: Doomsday Hindi facts short (#194) with AI hero clips, NCS music, faster voice (cinema `fx` / `video` / `voice_speed` / `music`); GTA 6 Chapter 3 story as ONE 9:58 h file (`VIDEOS GAMING/chapter 3 story.mp4`, `gameplay_out/gta6_chapters/ch3/story10/make.py`: drive / walk / repeated car-job sections + mission 26 cut, NVENC re-encode - a copy concat left a 2-frame flicker at every join).
 - 2026-12-20 - Disk cleanup (owner): Full Chapter 1 pieces, days 21-23 blur/work, race + Part 11 sources, 24 posted Chapter 1 missions, days 2-20 `_frames` deleted (~127 GB).

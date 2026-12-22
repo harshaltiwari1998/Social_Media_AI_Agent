@@ -486,6 +486,14 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `loot-d27-card-comic` (Millport trailer; the game's card name "Right Wing: America's Hero" - owner kept it). Owner 2026-12-23 ("haan
   sab daal do queue me"): days 26 + 27 on the posting queue after day 24 (`LATER`), and the 4 loot shorts (safe code, Blammer, 2 cards)
   at the front of `clips/gta6-youtube` (`.cache/gta6_front2.py`, ids `gameplay:gta6_loot:short04-07`; keeps every existing entry).
+  GTA 6 day 28 = `gta6_day28` (Chapter 4 Part 5 stream bdlQnH8veQ4, 2:27; owner 2026-12-23: "haan dono kar do / location and loot
+  wali videos bhi") = 143 shorts + 7 long (Saber Shipping, rooftop card + Saber Shipping Yard, night raid + lowrider to Port Gellhorn,
+  Y Hotel + Zenith gym, M7 compound, Megamundo party, hostage rescue + helicopter). All 362 strict hits opened: no exposed nudity. Cut:
+  bed scene (Lucia in a bra) + swimwear wardrobe + Jason in underwear (4655-4803), gym hip thrusts, the end pool with bikinis (8786+),
+  Tyrone's Kitty Litter talk + the synthetics-lab search, the packaging room, cocaine / weed popups and map tooltips. Lucia's outfits
+  (leopard shorts, then a backless halter + mini skirt) and the party dresses: the WHOLE recording gets the region blur. Loot shorts:
+  `loot-d28-safe-codes` (the office map board shows 1122 "Oficina" and 8046 "Botes": Saber Shipping safe +$9,957, Saber Shipping Yard
+  safe +$5,398) and `loot-d28-card-manatees` (Manniken Stills, Vice City Manatees 3/24, rooftop pool deck by the dome). Not posted.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1049,7 +1057,8 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
-- 2026-12-23 - GTA 6 shorts: 1 every 3 hours on YouTube + Instagram (was 2 h); Chapter 4 missions approved for the long queue; Part 5 stream (day 28) downloading + scanning.
+- 2026-12-23 - GTA 6 day 28 (Chapter 4 Part 5) planned: 143 shorts + 7 long + 2 loot shorts (safe codes 1122 + 8046, Vice City Manatees card), rendering, not posted.
+- 2026-12-23 - GTA 6 shorts: 1 every 3 hours on YouTube + Instagram (was 2 h); Chapter 4 missions approved for the long queue.
 - 2026-12-23 - GTA 6 Chapter 4 mission videos (33) + Full Story built (not approved); new v3 thumbnails with the owner's reaction photo set on all 76 GTA 6 long videos (`gameplay_out/gta6_thumbs_v3/make_thumbs.py`, `set_thumbs.py`, old ones in `backup/`); 62 posted GTA 6 clips (18.5 GB) + 33 run-folder videos deleted.
 - 2026-12-23 - GTA 6 day 27 (Part 4) clipped: 166 shorts + 8 long, strip-checked (vest / leopard-shorts stretches region-blurred); days 26 + 27 on the posting queue, 4 loot shorts (safe code 6823, Gold Blammer, 2 collectible cards) at its front.
 - 2026-12-21 - GTA 6 day 26 (Chapter 4 Part 3) clipped: 115 shorts + 7 long, strip-checked (smoke shop, changing room, tanning salon cut), not posted; Gold Blammer loot short built.

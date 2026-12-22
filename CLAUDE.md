@@ -600,7 +600,8 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   [--story]` joins each plan's rendered long videos (recordings of days 6-20 are gone) into one video per mission with a title
   card -> `ch<N>/mission_MM.mp4` + thumb + `missions.json`; `--story` concat-copies them into `story[_partK].mp4` (parts
   under 11.5 h) + `story.json`. Chapter 2 = days 7-10 (16 missions + 19.8 GB story), Chapter 3 = days 11-21b (43 missions +
-  story in 2 parts, 45 + 7 GB; day11 long 3 and day12 long 1 left out for content). Chapter 4 starts with day 22. The
+  story in 2 parts, 45 + 7 GB; day11 long 3 and day12 long 1 left out for content). Chapter 4 (built 2026-12-23, owner: "chapter 4 ke missions and full bana") = days 22-27: 33 missions + one 8.23 h / 29 GB story
+  (day22 long 3 street races and day27 long 4 supercar drive left out); NOT approved yet. The
   long-video queue (`gta6_youtube_cloud.py push-long`) takes a chapter's missions only once its `missions.json` has
   `"approved": true` (ids `gameplay:gta6_ch<N>:missionMM`). Chapter 2 + 3 approved by the owner 2026-12-17 ("haan"); the Full Story files are for the
   owner to copy to the phone (too big for the GitHub queue). Rendering: long videos with blur patches (day 21+) carry
@@ -1048,6 +1049,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-23 - GTA 6 Chapter 4 mission videos (33) + Full Story built (not approved); new v3 thumbnails with the owner's reaction photo set on all 76 GTA 6 long videos (`gameplay_out/gta6_thumbs_v3/make_thumbs.py`, `set_thumbs.py`, old ones in `backup/`); 62 posted GTA 6 clips (18.5 GB) + 33 run-folder videos deleted.
 - 2026-12-23 - GTA 6 day 27 (Part 4) clipped: 166 shorts + 8 long, strip-checked (vest / leopard-shorts stretches region-blurred); days 26 + 27 on the posting queue, 4 loot shorts (safe code 6823, Gold Blammer, 2 collectible cards) at its front.
 - 2026-12-21 - GTA 6 day 26 (Chapter 4 Part 3) clipped: 115 shorts + 7 long, strip-checked (smoke shop, changing room, tanning salon cut), not posted; Gold Blammer loot short built.
 - 2026-12-20 - Avengers: Doomsday Hindi facts short (#194) with AI hero clips, NCS music, faster voice (cinema `fx` / `video` / `voice_speed` / `music`); GTA 6 Chapter 3 story as ONE 9:58 h file (`VIDEOS GAMING/chapter 3 story.mp4`, `gameplay_out/gta6_chapters/ch3/story10/make.py`: drive / walk / repeated car-job sections + mission 26 cut, NVENC re-encode - a copy concat left a 2-frame flicker at every join).

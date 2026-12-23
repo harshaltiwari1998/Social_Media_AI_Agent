@@ -493,7 +493,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   Tyrone's Kitty Litter talk + the synthetics-lab search, the packaging room, cocaine / weed popups and map tooltips. Lucia's outfits
   (leopard shorts, then a backless halter + mini skirt) and the party dresses: NO blur at all (owner 2026-12-23: "Lucia ke body ke clothes ko blurr mat karo", then no body / blood blur either - the first plan had blurred the whole recording). Loot shorts:
   `loot-d28-safe-codes` (the office map board shows 1122 "Oficina" and 8046 "Botes": Saber Shipping safe +$9,957, Saber Shipping Yard
-  safe +$5,398) and `loot-d28-card-manatees` (Manniken Stills, Vice City Manatees 3/24, rooftop pool deck by the dome). Not posted.
+  safe +$5,398) and `loot-d28-card-manatees` (Manniken Stills, Vice City Manatees 3/24, rooftop pool deck by the dome). Owner 2026-12-23 ("haan"): day 28 on the posting queue after day 27 (`LATER`), the 2 loot shorts at the front (`.cache/gta6_front3.py`, ids `gameplay:gta6_loot:short08-09`).
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1057,7 +1057,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
-- 2026-12-23 - GTA 6 day 28 (Chapter 4 Part 5) planned: 143 shorts + 7 long + 2 loot shorts (safe codes 1122 + 8046, Vice City Manatees card), rendering, not posted.
+- 2026-12-23 - GTA 6 day 28 (Chapter 4 Part 5): 143 shorts + 7 long (no blur, owner) + 2 loot shorts (safe codes 1122 + 8046, Vice City Manatees card), checked and approved: on the posting queue, loot shorts at its front.
 - 2026-12-23 - GTA 6 shorts: 1 every 3 hours on YouTube + Instagram (was 2 h); Chapter 4 missions approved for the long queue.
 - 2026-12-23 - GTA 6 Chapter 4 mission videos (33) + Full Story built (not approved); new v3 thumbnails with the owner's reaction photo set on all 76 GTA 6 long videos (`gameplay_out/gta6_thumbs_v3/make_thumbs.py`, `set_thumbs.py`, old ones in `backup/`); 62 posted GTA 6 clips (18.5 GB) + 33 run-folder videos deleted.
 - 2026-12-23 - GTA 6 day 27 (Part 4) clipped: 166 shorts + 8 long, strip-checked (vest / leopard-shorts stretches region-blurred); days 26 + 27 on the posting queue, 4 loot shorts (safe code 6823, Gold Blammer, 2 collectible cards) at its front.

@@ -15939,5 +15939,25 @@
   "palworld-guide-munchill-icy-maw-cooling-food-weight": {
     "spec": "scripts/specs/games/palguide_218_palworld-guide-munchill-icy-maw-cooling-food-weight.json",
     "video": "F:\\AI AGENT\\run_anipal_20261222\\videos\\short-b015f534.mp4"
+  },
+  "mauja-hi-mauja-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_94_mauja-hi-mauja-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-d0097fcf.mp4"
+  },
+  "pocket-novel-14-january-2027": {
+    "spec": "scripts/specs/movies/movie_new_93_pocket-novel-14-january-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-7f3754b9.mp4"
+  },
+  "godzilla-x-kong-supernova-26-march-2027": {
+    "spec": "scripts/specs/movies/movie_new_92_godzilla-x-kong-supernova-26-march-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-3c1c3866.mp4"
+  },
+  "eetha-16-days-115-crore-net": {
+    "spec": "scripts/specs/movies/movie_review_75_eetha-16-days-115-crore-net.json",
+    "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-87dd341f.mp4"
+  },
+  "ramayana-39-days-1093-crore": {
+    "spec": "scripts/specs/movies/movie_review_74_ramayana-39-days-1093-crore.json",
+    "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-da574971.mp4"
   }
 }

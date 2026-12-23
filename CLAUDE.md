@@ -491,7 +491,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   Y Hotel + Zenith gym, M7 compound, Megamundo party, hostage rescue + helicopter). All 362 strict hits opened: no exposed nudity. Cut:
   bed scene (Lucia in a bra) + swimwear wardrobe + Jason in underwear (4655-4803), gym hip thrusts, the end pool with bikinis (8786+),
   Tyrone's Kitty Litter talk + the synthetics-lab search, the packaging room, cocaine / weed popups and map tooltips. Lucia's outfits
-  (leopard shorts, then a backless halter + mini skirt) and the party dresses: the WHOLE recording gets the region blur. Loot shorts:
+  (leopard shorts, then a backless halter + mini skirt) and the party dresses: NO blur at all (owner 2026-12-23: "Lucia ke body ke clothes ko blurr mat karo", then no body / blood blur either - the first plan had blurred the whole recording). Loot shorts:
   `loot-d28-safe-codes` (the office map board shows 1122 "Oficina" and 8046 "Botes": Saber Shipping safe +$9,957, Saber Shipping Yard
   safe +$5,398) and `loot-d28-card-manatees` (Manniken Stills, Vice City Manatees 3/24, rooftop pool deck by the dome). Not posted.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,

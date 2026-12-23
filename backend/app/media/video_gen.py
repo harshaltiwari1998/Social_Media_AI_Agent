@@ -129,7 +129,7 @@ def _to_owner_voice(audio_path: Path) -> None:
                        check=True, capture_output=True, timeout=900)
     tmp = audio_path.with_suffix(".owner" + audio_path.suffix)
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
-                    *(["-filter:a", f"atempo={sp}"] if abs(sp - 1) > 1e-3 else []), "-b:a", "192k", str(tmp)], check=True)
+                    "-b:a", "192k", str(tmp)], check=True)
     tmp.replace(audio_path)
     wav.unlink(missing_ok=True)
 

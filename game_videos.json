@@ -16012,5 +16012,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-scorchhowl-highland-form-evolution": {
+    "spec": "scripts/specs/games/aniimo_325_aniimo-scorchhowl-highland-form-evolution.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261223\\videos\\short-38a65315.mp4"
+  },
+  "aniimo-flameruff-highland-form-russet-highlands": {
+    "spec": "scripts/specs/games/aniimo_324_aniimo-flameruff-highland-form-russet-highlands.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261223\\videos\\short-c399c099.mp4"
+  },
+  "palworld-guide-herbil-pulse-heal-planting-gathering": {
+    "spec": "scripts/specs/games/palguide_222_palworld-guide-herbil-pulse-heal-planting-gathering.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261223\\videos\\short-7346cfec.mp4"
   }
 }

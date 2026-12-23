@@ -9411,5 +9411,48 @@
       "unique": false,
       "key": "Snock 5"
     }
+  },
+  "Knocklem 5": {
+    "spec": "scripts/specs/palworld_knocklem_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261223\\videos\\short-b3009d95.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Knocklem",
+      "caption": "5 ways to breed Knocklem in Palworld 1.0: Orserk + Blazamut, Ophydia + Eidrolon, Lyleen + Renjishi, Aegidron + Astegon, Bastigor + Anubis.",
+      "video_script": "Here are five ways to breed Knocklem in Palworld one point zero. Combo one: breed Orserk with Blazamut on your Breeding Farm, then add a cake. Combo two: pair Ophydia and Eidrolon together, and you get the same egg. Combo three: Lyleen plus Renjishi works too, so use whichever Pals you have. Combo four: Aegidron with Astegon is another easy option. Combo five: breed Bastigor with Anubis on your Breeding Farm, then add a cake. Every egg hatches into Knocklem. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Orserk",
+        "Blazamut"
+      ],
+      "combos": [
+        [
+          "Orserk",
+          "Blazamut"
+        ],
+        [
+          "Ophydia",
+          "Eidrolon"
+        ],
+        [
+          "Lyleen",
+          "Renjishi"
+        ],
+        [
+          "Aegidron",
+          "Astegon"
+        ],
+        [
+          "Bastigor",
+          "Anubis"
+        ]
+      ],
+      "child": "Knocklem",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Knocklem 5"
+    }
   }
 }

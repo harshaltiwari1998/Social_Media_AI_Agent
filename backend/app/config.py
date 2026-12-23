@@ -106,7 +106,10 @@ class Settings(BaseSettings):
     owner_voice_python: str = Field(default=r"F:\AI AGENT\tools\voice\venv\Scripts\python.exe", alias="OWNER_VOICE_PYTHON")
     owner_voice_ref: str = Field(default=r"F:\AI AGENT\voice\owner_ref18.wav", alias="OWNER_VOICE_REF")
     owner_voice_en: str = Field(default="en-IN-PrabhatNeural", alias="OWNER_VOICE_EN")
-    owner_voice_rate: str = Field(default="-8%", alias="OWNER_VOICE_RATE")  # owner: the first sample spoke too fast
+    # owner 2026-11-24: the first sample spoke too fast (-8%); owner 2026-12-23: "thoda speed badhao ... thoda hi" -> -2%
+    owner_voice_rate: str = Field(default="-2%", alias="OWNER_VOICE_RATE")
+    # Hindi owner voice (Chatterbox TTS has no rate): atempo after the model, word times scaled (owner 2026-12-23)
+    owner_voice_hi_speed: float = Field(default=1.07, alias="OWNER_VOICE_HI_SPEED")
     # Optional royalty-free background music (mp3/wav), looped and ducked under the narration.
     bgm_path: str | None = Field(default=None, alias="BGM_PATH")
 

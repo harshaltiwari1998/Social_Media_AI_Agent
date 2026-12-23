@@ -128,8 +128,8 @@ def _to_owner_voice(audio_path: Path) -> None:
         subprocess.run([settings.owner_voice_python, str(script), str(audio_path), str(wav), settings.owner_voice_ref],
                        check=True, capture_output=True, timeout=900)
     tmp = audio_path.with_suffix(".owner" + audio_path.suffix)
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "192k",
-                    str(tmp)], check=True)
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
+                    *(["-filter:a", f"atempo={sp}"] if abs(sp - 1) > 1e-3 else []), "-b:a", "192k", str(tmp)], check=True)
     tmp.replace(audio_path)
     wav.unlink(missing_ok=True)
 
@@ -151,6 +151,8 @@ def _owner_voice_hindi(text: str, audio_path: Path) -> list[_Word]:
         subprocess.run([settings.owner_voice_python, str(script), "--tts", "hi", str(txt), str(wav),
                         settings.owner_voice_ref], check=True, capture_output=True, timeout=1800)
     timing = json.loads(Path(str(wav) + ".json").read_text(encoding="utf-8"))
+    sp = max(0.5, float(settings.owner_voice_hi_speed or 1.0))  # owner 2026-12-23: "thoda speed badhao"
+    timing = [(s, a / sp, b / sp) for s, a, b in timing]
     words: list[_Word] = []
     for sentence, start, end in timing:
         tokens = sentence.split()
@@ -160,8 +162,8 @@ def _owner_voice_hindi(text: str, audio_path: Path) -> list[_Word]:
             words.append(_Word(tok, t, t + w * span * 0.92))
             t += w * span
     tmp = audio_path.with_suffix(".owner" + audio_path.suffix)
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "192k",
-                    str(tmp)], check=True)
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav),
+                    *(["-filter:a", f"atempo={sp}"] if abs(sp - 1) > 1e-3 else []), "-b:a", "192k", str(tmp)], check=True)
     tmp.replace(audio_path)
     for p in (txt, wav, Path(str(wav) + ".json")):
         p.unlink(missing_ok=True)

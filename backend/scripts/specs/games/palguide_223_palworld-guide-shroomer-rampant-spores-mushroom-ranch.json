@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-shroomer-rampant-spores-mushroom-ranch",
+  "slot": "palguide",
+  "order": 223,
+  "headline": "Shroomer Guide",
+  "title": "Shroomer Guide | Mushroom Mount For Your Ranch | Palworld Guide",
+  "video_script": "Shroomer is a Grass Pal in Palworld one point zero with a mushroom drop at your ranch. Its partner skill Rampant Spores lets you ride it. Put it on a ranch and it sometimes drops Mushroom or Cavern Mushroom. At base it works Planting, Gathering and Farming at level three, plus Handiwork and Lumbering at level two. Would you ranch Shroomer for mushrooms? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Shroomer",
+      "label": "Shroomer Guide"
+    },
+    {
+      "image": "pal:Shroomer",
+      "fact": "Rampant Spores",
+      "sub": "A rideable Grass Pal"
+    },
+    {
+      "image": "steam:1623730:4",
+      "fact": "Ranch Drops",
+      "sub": "Mushroom or Cavern Mushroom"
+    },
+    {
+      "image": "pal:Shroomer",
+      "fact": "Planting, Gathering, Farming",
+      "sub": "All Level 3 work"
+    }
+  ],
+  "description": "Palworld 1.0 Shroomer guide: a Grass Pal with the Rampant Spores partner skill. You can ride it, and on a ranch it sometimes drops Mushroom or Cavern Mushroom. It works Planting, Gathering and Farming at level 3 and Handiwork and Lumbering at level 2. Sources: paldb.cc and pindrop.gg, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Shroomer",
+    "Shroomer guide",
+    "Rampant Spores",
+    "Palworld mushroom",
+    "Palworld ranch",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Grass Pal"
+  ]
+}

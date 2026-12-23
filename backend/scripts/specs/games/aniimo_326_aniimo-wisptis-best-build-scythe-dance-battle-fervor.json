@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-wisptis-best-build-scythe-dance-battle-fervor",
+  "slot": "aniimo",
+  "order": 326,
+  "headline": "Wisptis Best Build",
+  "title": "Wisptis Best Build | Scythe Dance Damage Dealer | Aniimo Guide",
+  "video_script": "Wisptis is a Dark damage dealer in Aniimo with one hundred twelve base attack. Its trait Battle Fervor grants a damage boost for twenty seconds after each defeat, and it stacks up to two times. Scythe Dance spins four times for sixty power, and every hit adds four percent damage, up to thirty two percent. Keep it away from Wind, which hits it hardest. It is easy to catch at a forty four percent base chance, and a sleeping target doubles that. Would you run Wisptis on your team? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Wisptis Best Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "112 Attack",
+      "sub": "Dark damage dealer"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Battle Fervor",
+      "sub": "Damage boost for 20s after a defeat, 2 stacks"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Scythe Dance",
+      "sub": "4 hits, +4% damage each, up to 32%"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "44% Catch Rate",
+      "sub": "Sleeping targets double it"
+    }
+  ],
+  "description": "Aniimo guide to the Wisptis build. Wisptis is a Dark damage dealer with 112 base attack. Its Battle Fervor trait gives a damage boost for 20 seconds after a defeat (up to 2 stacks) and Scythe Dance hits four times for 60 power, adding 4% damage per hit up to 32%. Wind is its worst matchup. Base catch chance is 44%, doubled against a sleeping target. Sources: Dexerto Aniimo Dex and AllThingsHow, checked December 2026.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Wisptis",
+    "Wisptis build",
+    "Scythe Dance",
+    "Battle Fervor",
+    "Dark Aniimo",
+    "Pawprint Studio"
+  ]
+}

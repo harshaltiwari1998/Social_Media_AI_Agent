@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-shroomer-noct-roiling-spores-sanity",
+  "slot": "palguide",
+  "order": 224,
+  "headline": "Shroomer Noct Guide",
+  "title": "Shroomer Noct Guide | Keep Your Base Pals Sane | Palworld Guide",
+  "video_script": "Shroomer Noct is a Grass and Dark Pal in Palworld one point zero, and its spores protect your base. The partner skill Roiling Spores slows how fast the sanity of your base Pals drops. At skill level one that is ten percent, and at level five it reaches fifteen percent. You can also ride it. Would you keep Shroomer Noct at your base? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Shroomer Noct",
+      "label": "Shroomer Noct Guide"
+    },
+    {
+      "image": "pal:Shroomer Noct",
+      "fact": "Roiling Spores",
+      "sub": "Slows sanity loss at your base"
+    },
+    {
+      "image": "steam:1623730:4",
+      "fact": "10 to 15 Percent",
+      "sub": "Slower sanity drop, skill level 1 to 5"
+    },
+    {
+      "image": "pal:Shroomer Noct",
+      "fact": "Grass and Dark",
+      "sub": "You can ride it too"
+    }
+  ],
+  "description": "Palworld 1.0 Shroomer Noct guide: a Grass and Dark Pal whose Roiling Spores partner skill slows the sanity loss of Pals at your base by 10 to 15 percent depending on skill level. It can also be ridden. Sources: paldb.cc and pindrop.gg, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Shroomer Noct",
+    "Shroomer Noct guide",
+    "Roiling Spores",
+    "Palworld sanity",
+    "Palworld base tips",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Dark Pal"
+  ]
+}

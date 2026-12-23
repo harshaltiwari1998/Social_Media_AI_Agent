@@ -15959,5 +15959,58 @@
   "ramayana-39-days-1093-crore": {
     "spec": "scripts/specs/movies/movie_review_74_ramayana-39-days-1093-crore.json",
     "video": "F:\\AI AGENT\\run_cine_20261223\\videos\\short-da574971.mp4"
+  },
+  "deal-epic-free-dungeon-clawler-20261222": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-dungeon-clawler-20261222.json",
+    "video": "F:\\AI AGENT\\run_deals_20261223\\videos\\short-f6a06a1f.mp4",
+    "data": {
+      "id": "deal-epic-free-dungeon-clawler-20261222",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Dungeon Clawler is FREE on Epic Games | Claim Before Dec 23 | Free Game",
+      "video_script": "Dungeon Clawler is free to keep on the Epic Games Store until December 23, 9:30 PM India time. Dungeon Clawler Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+          "label": "Dungeon Clawler"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-15ivd.png",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 23"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Dungeon Clawler is free to keep on the Epic Games Store until December 23, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/dungeon-clawler-e9f16f\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 23 2026, 06:04 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Dungeon Clawler",
+        "Dungeon Clawler free",
+        "Dungeon Clawler price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

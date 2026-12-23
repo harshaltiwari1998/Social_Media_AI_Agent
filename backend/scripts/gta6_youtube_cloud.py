@@ -673,9 +673,12 @@ def social() -> None:
             print(f"{platform}: {day_cap} GTA 6 shorts today (IST) - done for the day", flush=True)
             return
         pool = shorts
-        if platform == FB:  # only the best clips: owner-picked "front" shorts + best-100 re-edits (hook known)
+        if platform == FB:  # the best clips first: owner-picked "front" shorts + best-100 re-edits (hook known)
             hooks = _fb_hooks()
-            pool = [q for q in shorts if q.get("front") or q.get("v2") or q["tid"] in hooks] or shorts
+            best = [q for q in shorts if q.get("front") or q.get("v2") or q["tid"] in hooks]
+            # owner 2026-12-23 ("2"): once those are all on Facebook, go on with the rest in queue (story) order -
+            # the best-only pool ran dry on 19 Dec and no GTA 6 Reel went up 20-22 Dec
+            pool = best + [q for q in shorts if q not in best]
         q = next((q for q in pool if _open_on(store, q["tid"], platform)), None)
         if q is None:
             print(f"::warning::{platform}: no GTA 6 short left on {BRANCH} - push more from the laptop", flush=True)

@@ -16590,5 +16590,17 @@
   "yugioh-dl-deck-rescue-ace": {
     "spec": "scripts/specs/games/yugioh_100_dl-deck-rescue-ace.json",
     "video": "F:\\AI AGENT\\run_ygo4e\\videos\\short-6a0dfa94.mp4"
+  },
+  "narnia-magicians-nephew-12-february-2027": {
+    "spec": "scripts/specs/movies/movie_new_88_narnia-magicians-nephew-12-february-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261225\\videos\\short-cde5d491.mp4"
+  },
+  "avengers-doomsday-365-million-us-opening": {
+    "spec": "scripts/specs/movies/movie_review_71_avengers-doomsday-365-million-us-opening.json",
+    "video": "F:\\AI AGENT\\run_cine_20261225\\videos\\short-afc58f57.mp4"
+  },
+  "avengers-doomsday-975-million-global-opening": {
+    "spec": "scripts/specs/movies/movie_review_70_avengers-doomsday-975-million-global-opening.json",
+    "video": "F:\\AI AGENT\\run_cine_20261225\\videos\\short-812607b8.mp4"
   }
 }

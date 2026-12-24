@@ -1063,6 +1063,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-24 - Steam Winter Sale: 8 deal shorts on the review page (#231-238, Instagram only; `DEALS_SEARCH_PAGES=4`); Yu-Gi-Oh Rescue-ACE rebuilt (`run_ygo4e`, in the drip); first Hindi best-moments video built (day 24, `gameplay_out/best_moments/gta6_day24/edit.py`, race-video style, not uploaded - waits for the owner).
 - 2026-12-24 - GTA 6 mission videos get first-person CAPS YouTube titles like the big GTA 6 channels (owner: yes) - `specs/gameplay/gta6_yt_caps_titles.json` (hand-written per mission id, names only from the mission title), read by `gta6_youtube_cloud.yt_long_meta`; missing ids fall back to the mission name in CAPS. Loot shorts 15-17 queued; Yu-Gi-Oh batch 4 fully frame-checked (`run_ygo4d` joins the drip; Rescue-ACE deck failed its owner-voice step and is rebuilt).
 - 2026-12-24 - 5 more GTA 6 loot / location shorts (bank, robberies, supercars, shotguns, mod shops) approved and at the front of the GTA 6 queue (short10-14).
 - 2026-12-23 - Gaming Facebook: after the front + best-100 Reels, the other GTA 6 shorts follow in queue order (the best-only pool had run dry - no GTA 6 Reel 20-22 Dec); Reels since 19 Dec still get 1-4 views each.

@@ -9454,5 +9454,48 @@
       "unique": false,
       "key": "Knocklem 5"
     }
+  },
+  "Flaracle 5": {
+    "spec": "scripts/specs/palworld_flaracle_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261224\\videos\\short-0a6a994b.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Flaracle",
+      "caption": "5 ways to breed Flaracle in Palworld 1.0: Aegidron + Moldron, Dupin + Knocklem, Solenne + Dualith, Eidrolon + Astegon, Bastigor + Gildane.",
+      "video_script": "Here are five ways to breed Flaracle in Palworld one point zero. Combo one: breed Aegidron with Moldron on your Breeding Farm, then add a cake. Combo two: pair Dupin and Knocklem together, and you get the same egg. Combo three: Solenne plus Dualith works too, so use whichever Pals you have. Combo four: Eidrolon with Astegon is another easy option. Combo five: breed Bastigor with Gildane on your Breeding Farm, then add a cake. Every egg hatches into Flaracle. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Aegidron",
+        "Moldron"
+      ],
+      "combos": [
+        [
+          "Aegidron",
+          "Moldron"
+        ],
+        [
+          "Dupin",
+          "Knocklem"
+        ],
+        [
+          "Solenne",
+          "Dualith"
+        ],
+        [
+          "Eidrolon",
+          "Astegon"
+        ],
+        [
+          "Bastigor",
+          "Gildane"
+        ]
+      ],
+      "child": "Flaracle",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Flaracle 5"
+    }
   }
 }

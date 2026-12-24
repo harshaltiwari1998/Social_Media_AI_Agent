@@ -16150,5 +16150,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-wisptis-best-build-scythe-dance-battle-fervor": {
+    "spec": "scripts/specs/games/aniimo_326_aniimo-wisptis-best-build-scythe-dance-battle-fervor.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261224\\videos\\short-61fa0a99.mp4"
+  },
+  "aniimo-zephyrus-landbridge-16-aniimo-locations": {
+    "spec": "scripts/specs/games/aniimo_323_aniimo-zephyrus-landbridge-16-aniimo-locations.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261224\\videos\\short-28aa3ce4.mp4"
+  },
+  "palworld-guide-shroomer-noct-roiling-spores-sanity": {
+    "spec": "scripts/specs/games/palguide_224_palworld-guide-shroomer-noct-roiling-spores-sanity.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261224\\videos\\short-da4dc33d.mp4"
   }
 }

@@ -16162,5 +16162,429 @@
   "palworld-guide-shroomer-noct-roiling-spores-sanity": {
     "spec": "scripts/specs/games/palguide_224_palworld-guide-shroomer-noct-roiling-spores-sanity.json",
     "video": "F:\\AI AGENT\\run_anipal_20261224\\videos\\short-da4dc33d.mp4"
+  },
+  "deal-steam-deal-281990-90": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-281990-90.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-deca1767.mp4",
+    "data": {
+      "id": "deal-steam-deal-281990-90",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Stellaris 90% OFF on Steam | Now Rs 313 | Steam Deal Dec 24",
+      "video_script": "Stellaris is on sale on Steam at 90 percent off, down from 3,139 rupees to just 313 rupees. Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1797529649",
+          "label": "Stellaris"
+        },
+        {
+          "image": "steam:281990:0",
+          "fact": "-90%  Rs 313",
+          "sub": "was Rs 3,139"
+        },
+        {
+          "image": "steam:281990:2",
+          "fact": "Simulation + Strategy",
+          "sub": "Paradox Development Studio"
+        },
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/281990/header.jpg?t=1797529649",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Stellaris is on sale on Steam at 90 percent off, down from 3,139 rupees to just 313 rupees.\nhttps://store.steampowered.com/app/281990\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Stellaris",
+        "Stellaris sale",
+        "Stellaris price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-990080-90": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-990080-90.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-9f3c01bd.mp4",
+    "data": {
+      "id": "deal-steam-deal-990080-90",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Hogwarts Legacy 90% OFF on Steam | Now Rs 399 | Steam Deal Dec 24",
+      "video_script": "Hogwarts Legacy is on sale on Steam at 90 percent off, down from 3,999 rupees to just 399 rupees. Hogwarts Legacy is an immersive, open-world action RPG. Now you can take control of the action and be at the center of your own adventure in the wizarding world. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+          "label": "Hogwarts Legacy"
+        },
+        {
+          "image": "steam:990080:0",
+          "fact": "-90%  Rs 399",
+          "sub": "was Rs 3,999"
+        },
+        {
+          "image": "steam:990080:1",
+          "fact": "Action + Adventure + RPG",
+          "sub": "Avalanche Software"
+        },
+        {
+          "image": "steam:990080:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Hogwarts Legacy is on sale on Steam at 90 percent off, down from 3,999 rupees to just 399 rupees.\nhttps://store.steampowered.com/app/990080\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Hogwarts Legacy",
+        "Hogwarts Legacy sale",
+        "Hogwarts Legacy price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-1172620-75": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1172620-75.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-c539d44d.mp4",
+    "data": {
+      "id": "deal-steam-deal-1172620-75",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Sea of Thieves: 2026 Edition 75% OFF on Steam | Now Rs 874 | Steam Deal Dec 24",
+      "video_script": "Sea of Thieves: 2026 Edition is on sale on Steam at 75 percent off, down from 3,499 rupees to just 874 rupees. Sea of Thieves is a smash-hit pirate adventure game, offering the quintessential pirate experience of plundering lost treasures, intense battles, vanquishing sea monsters and more. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+          "label": "Sea of Thieves: 2026 Edition"
+        },
+        {
+          "image": "steam:1172620:0",
+          "fact": "-75%  Rs 874",
+          "sub": "was Rs 3,499"
+        },
+        {
+          "image": "steam:1172620:1",
+          "fact": "Action + Adventure",
+          "sub": "Rare Ltd"
+        },
+        {
+          "image": "steam:1172620:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Sea of Thieves: 2026 Edition is on sale on Steam at 75 percent off, down from 3,499 rupees to just 874 rupees.\nhttps://store.steampowered.com/app/1172620\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Sea of Thieves: 2026 Edition",
+        "Sea of Thieves: 2026 Edition sale",
+        "Sea of Thieves: 2026 Edition price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-728880-75": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-728880-75.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-307c984b.mp4",
+    "data": {
+      "id": "deal-steam-deal-728880-75",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Overcooked! 2 75% OFF on Steam | Now Rs 142 | Steam Deal Dec 24",
+      "video_script": "Overcooked! 2 is on sale on Steam at 75 percent off, down from 569 rupees to just 142 rupees. Overcooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/9305414f49b2f7aee7f7198dc507d6b66383fdd6/header.jpg?t=1797850430",
+          "label": "Overcooked! 2"
+        },
+        {
+          "image": "steam:728880:0",
+          "fact": "-75%  Rs 142",
+          "sub": "was Rs 569"
+        },
+        {
+          "image": "steam:728880:1",
+          "fact": "Action + Casual + Indie",
+          "sub": "Ghost Town Games Ltd., Team17"
+        },
+        {
+          "image": "steam:728880:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Overcooked! 2 is on sale on Steam at 75 percent off, down from 569 rupees to just 142 rupees.\nhttps://store.steampowered.com/app/728880\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Overcooked! 2",
+        "Overcooked! 2 sale",
+        "Overcooked! 2 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-632360-67": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-632360-67.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-aef7fdd8.mp4",
+    "data": {
+      "id": "deal-steam-deal-632360-67",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Risk of Rain 2 67% OFF on Steam | Now Rs 237 | Steam Deal Dec 24",
+      "video_script": "Risk of Rain 2 is on sale on Steam at 67 percent off, down from 719 rupees to just 237 rupees. Escape a chaotic alien planet by fighting through hordes of frenzied monsters – with your friends, or on your own. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632360/header.jpg?t=1791475448",
+          "label": "Risk of Rain 2"
+        },
+        {
+          "image": "steam:632360:0",
+          "fact": "-67%  Rs 237",
+          "sub": "was Rs 719"
+        },
+        {
+          "image": "steam:632360:1",
+          "fact": "Action + Indie",
+          "sub": "Hopoo Games"
+        },
+        {
+          "image": "steam:632360:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Risk of Rain 2 is on sale on Steam at 67 percent off, down from 719 rupees to just 237 rupees.\nhttps://store.steampowered.com/app/632360\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Risk of Rain 2",
+        "Risk of Rain 2 sale",
+        "Risk of Rain 2 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-1466860-65": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1466860-65.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-db06cc63.mp4",
+    "data": {
+      "id": "deal-steam-deal-1466860-65",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Age of Empires IV: Anniversary Edition 65% OFF on Steam | Now Rs 454 | Steam Deal Dec 24",
+      "video_script": "Age of Empires IV: Anniversary Edition is on sale on Steam at 65 percent off, down from 1,299 rupees to just 454 rupees. Celebrating its first year of delighting millions of global players, the award-winning and best-selling strategy franchise continues with Age of Empires IV: Anniversary Edition, putting you at the center of even more epic historical battles. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466860/header.jpg?t=1794937680",
+          "label": "Age of Empires IV: Anniversary Edition"
+        },
+        {
+          "image": "steam:1466860:0",
+          "fact": "-65%  Rs 454",
+          "sub": "was Rs 1,299"
+        },
+        {
+          "image": "steam:1466860:1",
+          "fact": "Strategy",
+          "sub": "World's Edge, Relic Entertainment"
+        },
+        {
+          "image": "steam:1466860:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Age of Empires IV: Anniversary Edition is on sale on Steam at 65 percent off, down from 1,299 rupees to just 454 rupees.\nhttps://store.steampowered.com/app/1466860\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Age of Empires IV: Anniversary Edition",
+        "Age of Empires IV: Anniversary Edition sale",
+        "Age of Empires IV: Anniversary Edition price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-4356430-60": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-4356430-60.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-2ba3acbf.mp4",
+    "data": {
+      "id": "deal-steam-deal-4356430-60",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "NBA 2K27 60% OFF on Steam | Now Rs 1,599 | Steam Deal Dec 24",
+      "video_script": "NBA 2K27 is on sale on Steam at 60 percent off, down from 3,999 rupees to just 1,599 rupees. The hustle doesn’t stop and the run never ends in NBA 2K27. Chase greatness around the clock in MyCAREER, MyTEAM, and MyNBA, and make your hoop dreams a reality. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg?t=1796237638",
+          "label": "NBA 2K27"
+        },
+        {
+          "image": "steam:4356430:0",
+          "fact": "-60%  Rs 1,599",
+          "sub": "was Rs 3,999"
+        },
+        {
+          "image": "steam:4356430:1",
+          "fact": "Sports",
+          "sub": "Visual Concepts"
+        },
+        {
+          "image": "steam:4356430:2",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "NBA 2K27 is on sale on Steam at 60 percent off, down from 3,999 rupees to just 1,599 rupees.\nhttps://store.steampowered.com/app/4356430\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "NBA 2K27",
+        "NBA 2K27 sale",
+        "NBA 2K27 price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-1817070-60": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-1817070-60.json",
+    "video": "F:\\AI AGENT\\run_deals_winter1224\\videos\\short-7fb67779.mp4",
+    "data": {
+      "id": "deal-steam-deal-1817070-60",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Marvel’s Spider-Man Remastered 60% OFF on Steam | Now Rs 1,599 | Steam Deal Dec 24",
+      "video_script": "Marvel’s Spider-Man Remastered is on sale on Steam at 60 percent off, down from 3,999 rupees to just 1,599 rupees. In Marvel’s Spider-Man Remastered, the worlds of Peter Parker and Spider-Man collide in an original action-packed story. Play as an experienced Peter Parker, fighting big crime and iconic villains in Marvel’s New York. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+          "label": "Marvel’s Spider-Man Remastered"
+        },
+        {
+          "image": "steam:1817070:0",
+          "fact": "-60%  Rs 1,599",
+          "sub": "was Rs 3,999"
+        },
+        {
+          "image": "steam:1817070:2",
+          "fact": "Action + Adventure + Casual",
+          "sub": "Insomniac Games, Nixxes Software"
+        },
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+          "fact": "Grab it now",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Marvel’s Spider-Man Remastered is on sale on Steam at 60 percent off, down from 3,999 rupees to just 1,599 rupees.\nhttps://store.steampowered.com/app/1817070\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 09:41 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Marvel’s Spider-Man Remastered",
+        "Marvel’s Spider-Man Remastered sale",
+        "Marvel’s Spider-Man Remastered price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

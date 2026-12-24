@@ -16602,5 +16602,111 @@
   "avengers-doomsday-975-million-global-opening": {
     "spec": "scripts/specs/movies/movie_review_70_avengers-doomsday-975-million-global-opening.json",
     "video": "F:\\AI AGENT\\run_cine_20261225\\videos\\short-812607b8.mp4"
+  },
+  "deal-epic-free-sea-of-stars-sunset-edition-20261224": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-sea-of-stars-sunset-edition-20261224.json",
+    "video": "F:\\AI AGENT\\run_deals_20261225\\videos\\short-16165192.mp4",
+    "data": {
+      "id": "deal-epic-free-sea-of-stars-sunset-edition-20261224",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Sea of Stars: Sunset Edition is FREE on Epic Games | Claim Before Dec 25 | Free Game",
+      "video_script": "Sea of Stars: Sunset Edition is free to keep on the Epic Games Store until December 25, 9:30 PM India time. Sea of Stars: Sunset Edition Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+          "label": "Sea of Stars: Sunset Edition"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-1wgi1.jpg",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 25"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Sea of Stars: Sunset Edition is free to keep on the Epic Games Store until December 25, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 25 2026, 05:18 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Sea of Stars: Sunset Edition",
+        "Sea of Stars: Sunset Edition free",
+        "Sea of Stars: Sunset Edition price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5416430-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5416430-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20261225\\videos\\short-652b8d25.mp4",
+    "data": {
+      "id": "deal-steam-deal-5416430-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "The Hero's Legacy 40% OFF on Steam | Now Rs 263 | Steam Deal Dec 25",
+      "video_script": "The Hero's Legacy is on sale on Steam at 40 percent off, down from 439 rupees to just 263 rupees. The deal ends on January 6. A pixel ARPG that mixes the bullet-hell co-op of Realm of the Mad God with the loot and builds of Path of Exile and Diablo. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5416430/b44ab19b46c833ae0b23a587eda50abbe33cd647/header_alt_assets_0.jpg?t=1798146072",
+          "label": "The Hero's Legacy"
+        },
+        {
+          "image": "steam:5416430:0",
+          "fact": "-40%  Rs 263",
+          "sub": "was Rs 439"
+        },
+        {
+          "image": "steam:5416430:1",
+          "fact": "Action + Indie + RPG",
+          "sub": "CraftingBenchGames"
+        },
+        {
+          "image": "steam:5416430:2",
+          "fact": "Ends Jan 6",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "The Hero's Legacy is on sale on Steam at 40 percent off, down from 439 rupees to just 263 rupees. The deal ends on January 6.\nhttps://store.steampowered.com/app/5416430\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 25 2026, 05:18 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "The Hero's Legacy",
+        "The Hero's Legacy sale",
+        "The Hero's Legacy price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

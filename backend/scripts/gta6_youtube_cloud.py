@@ -432,12 +432,20 @@ def push_long(n: int, if_low: int) -> None:
 import re as _re
 
 
-def yt_long_meta(title: str, text: str, tags: list[str]) -> tuple[str, str, list[str]]:
+CAPS_TITLES = ROOT / "scripts" / "specs" / "gameplay" / "gta6_yt_caps_titles.json"
+
+
+def yt_long_meta(title: str, text: str, tags: list[str], tid: str | None = None) -> tuple[str, str, list[str]]:
     m = _re.match(r"^GTA 6 Chapter (\d+) Mission (\d+) - (.+)$", title)
     if m:
         ch, n, name = m.groups()
         name = name.replace(".", "")  # no "." in titles (owner rule)
-        new = f"{name} | GTA 6 Chapter {ch} Mission {n} (Hindi)"
+        # owner 2026-12-24 (yes): first-person CAPS story titles like the big GTA 6 channels
+        caps = {}
+        if CAPS_TITLES.exists():
+            caps = json.loads(CAPS_TITLES.read_text(encoding="utf-8"))
+        head_title = (caps.get(tid or "") or name.upper()).replace(".", "").replace("?", "")
+        new = f"{head_title} | GTA 6 Chapter {ch} Mission {n} (Hindi)"
         if len(new) > 100:
             new = f"{name} | GTA 6 Ch {ch} Mission {n} (Hindi)"
         extra = [f"GTA 6 Chapter {ch} Mission {n}", f"GTA 6 Chapter {ch} Hindi"]
@@ -497,7 +505,7 @@ def post_long() -> None:
         if q.get("thumb"):
             thumb = Path(tmp) / "thumb.jpg"
             thumb.write_bytes(httpx.get(f"{RAW_LONG}/{q['thumb']}", timeout=60, follow_redirects=True).content)
-        title, text, tags = yt_long_meta(q["title"], q["text"], q["tags"])
+        title, text, tags = yt_long_meta(q["title"], q["text"], q["tags"], q["tid"])
         res = _POSTERS["youtube"].post_long_video(str(video), title, text, tags, str(thumb) if thumb else None)
     if not res.success and ("uploadLimitExceeded" in str(res.error) or "quota" in str(res.error).lower()):
         print("YouTube upload limit / quota - the long video goes next run", flush=True)

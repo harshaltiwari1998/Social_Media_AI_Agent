@@ -16044,5 +16044,111 @@
   "avengers-doomsday-india-first-hollywood-100-crore-day": {
     "spec": "scripts/specs/movies/movie_review_72_avengers-doomsday-india-first-hollywood-100-crore-day.json",
     "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-3dc5a18d.mp4"
+  },
+  "deal-epic-free-fortune-seller-20261223": {
+    "spec": "scripts/specs/deals/short/deal-epic-free-fortune-seller-20261223.json",
+    "video": "F:\\AI AGENT\\run_deals_20261224\\videos\\short-158ff18a.mp4",
+    "data": {
+      "id": "deal-epic-free-fortune-seller-20261223",
+      "slot": "deals",
+      "badge": "FREE GAME",
+      "headline": "Free game alert",
+      "title": "Fortune Seller is FREE on Epic Games | Claim Before Dec 24 | Free Game",
+      "video_script": "Fortune Seller is free to keep on the Epic Games Store until December 24, 9:30 PM India time. Fortune Seller Claim it and it stays in your library forever. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+          "label": "Fortune Seller"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-jyflw.jpg",
+          "fact": "FREE on Epic",
+          "sub": "Claim before Dec 24"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+          "fact": "Epic Games Store",
+          "sub": "Free to keep"
+        },
+        {
+          "image": "url:https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+          "fact": "Claim it free",
+          "sub": "Follow for daily free games"
+        }
+      ],
+      "description": "Fortune Seller is free to keep on the Epic Games Store until December 24, 9:30 PM India time.\nhttps://store.epicgames.com/en-US/p/fortune-seller-218103\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 05:31 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Fortune Seller",
+        "Fortune Seller free",
+        "Fortune Seller price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5605790-41": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5605790-41.json",
+    "video": "F:\\AI AGENT\\run_deals_20261224\\videos\\short-d567d1f6.mp4",
+    "data": {
+      "id": "deal-steam-deal-5605790-41",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "I, TANK 41% OFF on Steam | Now Rs 94 | Steam Deal Dec 24",
+      "video_script": "I, TANK is on sale on Steam at 41 percent off, down from 158 rupees to just 94 rupees. The deal ends on December 30. The machines have taken over the world. Blast them all with WW2-era tanks and take back our cities, with heavy metal playing in the Background. A stylized survivors-like with interesting mechanics. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5605790/bfce20683fc90bd36388f015d8a2de2946302f57/header.jpg?t=1798049277",
+          "label": "I, TANK"
+        },
+        {
+          "image": "steam:5605790:0",
+          "fact": "-41%  Rs 94",
+          "sub": "was Rs 158"
+        },
+        {
+          "image": "steam:5605790:1",
+          "fact": "Action + Casual + Indie",
+          "sub": "Michael Andi"
+        },
+        {
+          "image": "steam:5605790:2",
+          "fact": "Ends Dec 30",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "I, TANK is on sale on Steam at 41 percent off, down from 158 rupees to just 94 rupees. The deal ends on December 30.\nhttps://store.steampowered.com/app/5605790\n\nChecked on the Epic Games Store and Steam India (INR) on Dec 24 2026, 05:31 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "I, TANK",
+        "I, TANK sale",
+        "I, TANK price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

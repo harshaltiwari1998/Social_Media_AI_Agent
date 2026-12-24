@@ -16586,5 +16586,9 @@
         "epic games free games this week"
       ]
     }
+  },
+  "yugioh-dl-deck-rescue-ace": {
+    "spec": "scripts/specs/games/yugioh_100_dl-deck-rescue-ace.json",
+    "video": "F:\\AI AGENT\\run_ygo4e\\videos\\short-6a0dfa94.mp4"
   }
 }

@@ -16024,5 +16024,25 @@
   "palworld-guide-herbil-pulse-heal-planting-gathering": {
     "spec": "scripts/specs/games/palguide_222_palworld-guide-herbil-pulse-heal-planting-gathering.json",
     "video": "F:\\AI AGENT\\run_anipal_20261223\\videos\\short-7346cfec.mp4"
+  },
+  "pixar-gatto-5-march-2027": {
+    "spec": "scripts/specs/movies/movie_new_91_pixar-gatto-5-march-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-d98606d8.mp4"
+  },
+  "sonic-the-hedgehog-4-19-march-2027": {
+    "spec": "scripts/specs/movies/movie_new_90_sonic-the-hedgehog-4-19-march-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-3283a5f6.mp4"
+  },
+  "khosla-ka-ghosla-2-5-march-2027": {
+    "spec": "scripts/specs/movies/movie_new_89_khosla-ka-ghosla-2-5-march-2027.json",
+    "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-63ccbeed.mp4"
+  },
+  "dune-part-three-181-million-opening": {
+    "spec": "scripts/specs/movies/movie_review_73_dune-part-three-181-million-opening.json",
+    "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-8c277ebc.mp4"
+  },
+  "avengers-doomsday-india-first-hollywood-100-crore-day": {
+    "spec": "scripts/specs/movies/movie_review_72_avengers-doomsday-india-first-hollywood-100-crore-day.json",
+    "video": "F:\\AI AGENT\\run_cine_20261224\\videos\\short-3dc5a18d.mp4"
   }
 }

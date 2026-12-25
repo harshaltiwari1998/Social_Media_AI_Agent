@@ -9497,5 +9497,48 @@
       "unique": false,
       "key": "Flaracle 5"
     }
+  },
+  "Astegon 5": {
+    "spec": "scripts/specs/palworld_astegon_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261225\\videos\\short-88b3af94.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Astegon",
+      "caption": "5 ways to breed Astegon in Palworld 1.0: Lyleen + Moldron, Celesdir + Blazamut, Orserk + Frostplume, Azurmane + Silvegis, Knocklem + Gildane.",
+      "video_script": "Here are five ways to breed Astegon in Palworld one point zero. Combo one: breed Lyleen with Moldron on your Breeding Farm, then add a cake. Combo two: pair Celesdir and Blazamut together, and you get the same egg. Combo three: Orserk plus Frostplume works too, so use whichever Pals you have. Combo four: Azurmane with Silvegis is another easy option. Combo five: breed Knocklem with Gildane on your Breeding Farm, then add a cake. Every egg hatches into Astegon. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Lyleen",
+        "Moldron"
+      ],
+      "combos": [
+        [
+          "Lyleen",
+          "Moldron"
+        ],
+        [
+          "Celesdir",
+          "Blazamut"
+        ],
+        [
+          "Orserk",
+          "Frostplume"
+        ],
+        [
+          "Azurmane",
+          "Silvegis"
+        ],
+        [
+          "Knocklem",
+          "Gildane"
+        ]
+      ],
+      "child": "Astegon",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Astegon 5"
+    }
   }
 }

@@ -16708,5 +16708,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-budclaw-regional-forms-mudflat-beach-bay": {
+    "spec": "scripts/specs/games/aniimo_322_aniimo-budclaw-regional-forms-mudflat-beach-bay.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261225\\videos\\short-77ef4fe4.mp4"
+  },
+  "aniimo-budsquire-thornblade-or-melloblum-evolution": {
+    "spec": "scripts/specs/games/aniimo_299_budsquire-thornblade-or-melloblum-evolution.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261225\\videos\\short-a7c67bbe.mp4"
+  },
+  "palworld-guide-shroomer-rampant-spores-mushroom-ranch": {
+    "spec": "scripts/specs/games/palguide_223_palworld-guide-shroomer-rampant-spores-mushroom-ranch.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261225\\videos\\short-dd92fd05.mp4"
   }
 }

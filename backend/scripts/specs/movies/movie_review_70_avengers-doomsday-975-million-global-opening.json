@@ -1,46 +1,46 @@
 {
-    "id": "avengers-doomsday-975-million-global-opening",
-    "category": "movies",
-    "slot": "movie_review",
-    "order": 70,
-    "expires": "2027-01-14",
-    "headline": "Doomsday - 975 million opening",
-    "title": "Avengers Doomsday Global Opening Weekend 975 Million Dollar | Movie Box Office Hindi",
-    "video_script": "Avengers: Doomsday ने पहले weekend में दुनिया भर में करीब 975 million dollar कमाए, जो इतिहास की दूसरी सबसे बड़ी opening है. सिर्फ Avengers: Endgame आगे है, जिसकी opening 1.224 billion dollar थी. Variety, Deadline और TheWrap यही estimates बता रहे हैं. आपने देखी? Comment करो!",
-    "scenes": [
-        {
-            "image": "wiki:Avengers: Doomsday",
-            "label": "Doomsday - global opening"
-        },
-        {
-            "image": "wiki:Avengers: Doomsday",
-            "fact": "Global opening",
-            "sub": "lagbhag 975 million dollar"
-        },
-        {
-            "image": "wiki:Avengers: Doomsday",
-            "fact": "Number 2 opening",
-            "sub": "Endgame ke baad"
-        },
-        {
-            "image": "wiki:Avengers: Doomsday",
-            "fact": "Estimates",
-            "sub": "studio figures, 20 Dec 2026"
-        }
-    ],
-    "description": "Avengers Doomsday ka global opening weekend lagbhag 975 million dollar (estimate), Endgame ke baad doosri sabse badi. Sources: Variety, Deadline, TheWrap.",
-    "hashtags": [
-        "AvengersDoomsday",
-        "BoxOffice",
-        "MovieNews"
-    ],
-    "tags": [
-        "Avengers Doomsday",
-        "box office",
-        "global opening",
-        "Marvel",
-        "Variety",
-        "movie review Hindi"
-    ],
-    "joke": "Marvel की opening इतनी बड़ी है कि calculator भी popcorn माँगने लगे."
+  "id": "avengers-doomsday-975-million-global-opening",
+  "category": "movies",
+  "slot": "movie_review",
+  "order": 70,
+  "expires": "2027-01-14",
+  "headline": "Doomsday - 975 million opening",
+  "title": "Avengers Doomsday Global Opening Weekend 975 Million Dollar | Movie Box Office Hindi",
+  "video_script": "अवेंजर्स: डूम्सडे ने पहले वीकेंड में दुनिया भर में करीब नौ सौ पचहत्तर मिलियन डॉलर कमाए, जो इतिहास की दूसरी सबसे बड़ी ओपनिंग है. सिर्फ़ अवेंजर्स: एंडगेम आगे है, जिसकी ओपनिंग एक दशमलव दो बिलियन डॉलर से ज़्यादा थी. वैरायटी, डेडलाइन और द रैप यही अनुमान बता रहे हैं. आपने देखी? कमेंट करो!",
+  "scenes": [
+    {
+      "image": "wiki:Avengers: Doomsday",
+      "label": "Doomsday - global opening"
+    },
+    {
+      "image": "wiki:Avengers: Doomsday",
+      "fact": "Global opening",
+      "sub": "lagbhag 975 million dollar"
+    },
+    {
+      "image": "wiki:Avengers: Doomsday",
+      "fact": "Number 2 opening",
+      "sub": "Endgame ke baad"
+    },
+    {
+      "image": "wiki:Avengers: Doomsday",
+      "fact": "Estimates",
+      "sub": "studio figures, 20 Dec 2026"
+    }
+  ],
+  "description": "Avengers Doomsday ka global opening weekend lagbhag 975 million dollar (estimate), Endgame ke baad doosri sabse badi. Sources: Variety, Deadline, TheWrap.",
+  "hashtags": [
+    "AvengersDoomsday",
+    "BoxOffice",
+    "MovieNews"
+  ],
+  "tags": [
+    "Avengers Doomsday",
+    "box office",
+    "global opening",
+    "Marvel",
+    "Variety",
+    "movie review Hindi"
+  ],
+  "joke": "मार्वल की ओपनिंग इतनी बड़ी है कि कैलकुलेटर भी पॉपकॉर्न माँगने लगे."
 }

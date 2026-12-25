@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-bellanoir-no-wild-spawn-huge-dark-egg-handiwork",
+  "slot": "palguide",
+  "order": 225,
+  "headline": "Bellanoir Guide",
+  "title": "Bellanoir Guide | No Wild Spawns So Hatch It | Palworld Guide",
+  "video_script": "Bellanoir is a Dark Pal in Palworld one point zero, and you will not find one in the wild. Its map shows no spawn points, so you get it by hatching a Huge Dark Egg. It is a strong base worker with Handiwork level five, Medicine Production level five and Transporting level four. In a fight it has one hundred fifty ranged attack. Would you hatch a Bellanoir? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Bellanoir",
+      "label": "Bellanoir Guide"
+    },
+    {
+      "image": "pal:Bellanoir",
+      "fact": "No Wild Spawns",
+      "sub": "Hatch a Huge Dark Egg instead"
+    },
+    {
+      "image": "steam:1623730:4",
+      "fact": "Handiwork 5",
+      "sub": "Medicine 5, Transporting 4"
+    },
+    {
+      "image": "pal:Bellanoir",
+      "fact": "150 Ranged Attack",
+      "sub": "Dark element"
+    }
+  ],
+  "description": "Palworld 1.0 Bellanoir guide: a Dark Pal with no recorded wild spawns, so it comes from a Huge Dark Egg. Work suitability is Handiwork level 5, Medicine Production level 5 and Transporting level 4, with 150 ranged attack. Sources: paldb.cc and pindrop.gg, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Bellanoir",
+    "Bellanoir guide",
+    "Huge Dark Egg",
+    "Palworld Handiwork",
+    "Palworld base tips",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Dark Pal"
+  ]
+}

@@ -16826,5 +16826,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-sheldon-best-build-hydro-roll-torrent-slam": {
+    "spec": "scripts/specs/games/aniimo_331_sheldon-best-build-hydro-roll-torrent-slam.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261226\\videos\\short-de767a93.mp4"
+  },
+  "aniimo-shelly-best-build-tidal-heart-hydro-roll": {
+    "spec": "scripts/specs/games/aniimo_330_shelly-best-build-tidal-heart-hydro-roll.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261226\\videos\\short-89f23ebb.mp4"
+  },
+  "palworld-guide-lyleen-noct-world-tree-medicine-production": {
+    "spec": "scripts/specs/games/palguide_226_palworld-guide-lyleen-noct-world-tree-medicine-production.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261226\\videos\\short-e4a0d04b.mp4"
   }
 }

@@ -9540,5 +9540,48 @@
       "unique": false,
       "key": "Astegon 5"
     }
+  },
+  "Lapure 5": {
+    "spec": "scripts/specs/palworld_lapure_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261226\\videos\\short-891000f3.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Lapure",
+      "caption": "5 ways to breed Lapure in Palworld 1.0: Moldron + Ghangler, Celesdir + Reptyro, Dualith + Pierdon, Lyleen + Prunelia, Astegon + Helzephyr.",
+      "video_script": "Here are five ways to breed Lapure in Palworld one point zero. Combo one: breed Moldron with Ghangler on your Breeding Farm, then add a cake. Combo two: pair Celesdir and Reptyro together, and you get the same egg. Combo three: Dualith plus Pierdon works too, so use whichever Pals you have. Combo four: Lyleen with Prunelia is another easy option. Combo five: breed Astegon with Helzephyr on your Breeding Farm, then add a cake. Every egg hatches into Lapure. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Moldron",
+        "Ghangler"
+      ],
+      "combos": [
+        [
+          "Moldron",
+          "Ghangler"
+        ],
+        [
+          "Celesdir",
+          "Reptyro"
+        ],
+        [
+          "Dualith",
+          "Pierdon"
+        ],
+        [
+          "Lyleen",
+          "Prunelia"
+        ],
+        [
+          "Astegon",
+          "Helzephyr"
+        ]
+      ],
+      "child": "Lapure",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Lapure 5"
+    }
   }
 }

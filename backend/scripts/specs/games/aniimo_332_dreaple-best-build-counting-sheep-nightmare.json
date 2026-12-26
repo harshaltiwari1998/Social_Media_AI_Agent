@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-dreaple-best-build-counting-sheep-nightmare",
+  "slot": "aniimo",
+  "order": 332,
+  "headline": "Dreaple Best Build",
+  "title": "Dreaple Best Build | Counting Sheep Nightmare Combo | Aniimo Guide",
+  "video_script": "Dreaple is a Dark support Aniimo, and its trait is Counting Sheep. Every ten seconds, its next skill applies a Drowsiness stack. At three stacks the target falls into Nightmare. Nightmare lowers Dark resistance and stops the enemy from moving or casting for a moment, until it takes damage. Use Nimbi Attack and Hypnotic Cloud Shot to stack Drowsiness, then finish with the Dream Blast ultimate, which boosts your team's Dark damage. Would you run Dreaple in your Dark team? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Dreaple Best Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Counting Sheep",
+      "sub": "Every 10s, next skill adds Drowsiness"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "3 Drowsiness",
+      "sub": "Target enters Nightmare"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Nimbi Attack",
+      "sub": "Hypnotic Cloud Shot stacks it too"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "Dream Blast",
+      "sub": "Ultimate boosts team Dark damage"
+    }
+  ],
+  "description": "Aniimo guide to the Dreaple build. Its trait Counting Sheep makes the next skill apply Drowsiness every 10 seconds, and at 3 stacks the target enters Nightmare, which lowers Dark resistance and briefly stops movement and casting until it takes damage. Skills: Nimbi Attack, Hypnotic Cloud Shot, Nightmare Devourer and the Dream Blast ultimate. Sources: Dexerto Aniimo Dex and PikaMMO Aniidex, checked December 2026. Exact numbers differ between sources, so check the in-game skill text.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Dreaple",
+    "Dreaple build",
+    "Counting Sheep",
+    "Nightmare",
+    "Dark Aniimo",
+    "Pawprint Studio"
+  ]
+}

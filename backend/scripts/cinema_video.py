@@ -219,14 +219,24 @@ def scene_starts(cues: list[str | None], words, duration: float) -> list[float]:
         start = max(0.0, words[owner[at]].start - 0.12)  # cut just before the word
         if start > max(anchors.values()) + 0.6:
             anchors[k] = start
-    if len(anchors) == 1:
-        return [duration * k / n for k in range(n)]
     starts = [0.0] * n
     keys = sorted(anchors) + [n]
     ends = {**anchors, n: duration}
     for a, b in zip(keys, keys[1:]):
         for k in range(a, b):
             starts[k] = ends[a] + (ends[b] - ends[a]) * (k - a) / (b - a)
+    # scenes without a found cue cut at the nearest sentence start instead of mid-sentence (owner 2026-12-26 on
+    # #239 / #241: "Text and aavaz concurrent nahi lag rahe he to sab ke liye fix karo")
+    sent = [0.0] + [max(0.0, words[i + 1].start - 0.12) for i, w in enumerate(words[:-1])
+                    if w.text.rstrip()[-1:] in ".!?।|"]
+    for k in range(1, n):
+        if k in anchors or not sent:
+            continue
+        lo = starts[k - 1] + 0.6
+        hi = min([starts[j] for j in range(k + 1, n) if j in anchors] + [duration]) - 0.6
+        best = min((t for t in sent if lo <= t <= hi), key=lambda t: abs(t - starts[k]), default=None)
+        if best is not None and abs(best - starts[k]) <= 3.0:
+            starts[k] = best
     return starts
 
 

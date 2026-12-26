@@ -1,9 +1,11 @@
 """Hindi lame-joke shorts for the AI Trend Poster Instagram + Facebook Page (owner 2026-12-25: "Instagram and Facebook AI
 channel me aap ye Hindi Lame jokes ke shorts bana sakte ho kya without my voice"; 5 a day after review).
 
-One joke a short (~12-16 s): badge, the setup on a white card (spoken), a short "thinking" beat with ticks, the
-punchline on a yellow card with a synthesised rimshot and falling laugh emojis, then a share CTA. Voice = edge-tts
-hi-IN-MadhurNeural (NOT the owner's voice). Jokes: backend/scripts/specs/hindi_jokes.json (our own / old public
+One joke a short (~12-18 s), told as a chat (owner 2026-12-26: "Mariz bola doctor saheb aur doctor bole kab se?"):
+each line pops in as a bubble with the speaker's name (left / right by speaker) and is spoken in that speaker's own
+edge-tts voice (the name is not spoken), a short "thinking" beat, then the punchline bubble in yellow with a
+synthesised rimshot and falling laugh emojis, then a share CTA. Voices = edge-tts hi-IN Madhur / Swara with pitch
+changes per role (NOT the owner's voice). Jokes: backend/scripts/specs/hindi_jokes.json (our own / old public
 chutkule, clean). NCS music bed, loudness to -14 LUFS.
 
     hindi_jokes.py build <joke id> [...]      -> F:/AI AGENT/run_jokes/<id>/short.mp4 + meta.json"""
@@ -38,18 +40,39 @@ VOICE, RATE = "hi-IN-MadhurNeural", "+4%"
 CTA = "हँसी आई तो उस दोस्त को भेजो जो ऐसे ही जोक्स मारता है!"
 
 
-def tts(text: str, path: Path) -> np.ndarray:
+# role -> (voice, pitch, rate); a second speaker that lands on the same voice as the first is shifted (_voices)
+FEMALE = {"टीचर", "मम्मी", "डॉक्टर"}
+KID = {"पप्पू", "सोनू"}
+DEEP = {"पापा", "दुकानदार", "भिखारी", "वेटर", "इंटरव्यू वाला", "मेहमान"}
+
+
+def _voices(speakers: list[str]) -> dict:
+    out, used = {}, set()
+    for sp in speakers:
+        if sp in out:
+            continue
+        v = (("hi-IN-SwaraNeural", "+0Hz", "+4%") if sp in FEMALE else ("hi-IN-MadhurNeural", "+10Hz", "+8%") if sp in KID
+             else ("hi-IN-MadhurNeural", "-10Hz", "+0%") if sp in DEEP else ("hi-IN-MadhurNeural", "+0Hz", "+4%"))
+        if v in used:
+            v = (v[0], "+10Hz" if v[1] == "+0Hz" else "+0Hz", v[2])
+        used.add(v); out[sp] = v
+    return out
+
+
+def tts(text: str, path: Path, voice=(VOICE, "+0Hz", RATE)) -> np.ndarray:
     import edge_tts
     if not path.exists():
         for k in range(8):
             try:
-                asyncio.run(edge_tts.Communicate(text, VOICE, rate=RATE).save(str(path)))
+                pitch = voice[1] if k < 3 else "+0Hz"     # edge-tts sometimes refuses a pitch shift for a while
+                asyncio.run(edge_tts.Communicate(text, voice[0], rate=voice[2], pitch=pitch).save(str(path)))
                 break
             except Exception as exc:  # noqa: BLE001 - "No audio was received" comes in bursts
+                path.unlink(missing_ok=True)   # a failed save can leave a half-written file
                 if k == 7:
                     raise
                 print("tts retry", exc, flush=True)
-                time.sleep(8 * (k + 1))
+                time.sleep(4 * (k + 1))
     raw = subprocess.run([FF, "-v", "error", "-i", str(path), "-ar", str(SR), "-ac", "1", "-f", "s16le", "-"],
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.int16).astype(np.float32) / 32768
@@ -138,6 +161,34 @@ def ease_back(p: float) -> float:
 
 
 # ---------------------------------------------------------------- build
+SIDE_COL = [((255, 255, 255, 255), (40, 120, 255)), ((210, 240, 255, 255), (230, 60, 120))]   # bubble bg, name colour
+
+
+def bubble(name: str, text: str, side: int, size: int, punch=False) -> Image.Image:
+    f = tr.get_font("bold", size)
+    lines = tr.wrap(f, text, 820)
+    block = tr.render_block(f, lines, (25, 25, 30), line_spacing=1.12)
+    nf = tr.get_font("bold", int(size * 0.62))
+    tag = tr.render_runs(nf, [(name, (255, 255, 255))])
+    bg = (255, 214, 0, 255) if punch else SIDE_COL[side][0]
+    w = max(block.width, tag.width) + 80
+    h = block.height + 70
+    c = Image.new("RGBA", (w + 30, h + tag.height + 30), (0, 0, 0, 0))
+    y0 = tag.height + 4
+    sh = Image.new("RGBA", c.size, (0, 0, 0, 0))
+    ImageDraw.Draw(sh).rounded_rectangle((15, y0 + 8, w + 15, y0 + h + 8), 38, fill=(0, 0, 0, 110))
+    c.alpha_composite(sh.filter(ImageFilter.GaussianBlur(9)))
+    d = ImageDraw.Draw(c)
+    d.rounded_rectangle((15, y0, w + 15, y0 + h), 38, fill=bg)
+    # name pill on top, on the bubble's own side
+    pw = tag.width + 34
+    px = 30 if side == 0 else w + 15 - pw - 15
+    d.rounded_rectangle((px, 0, px + pw, tag.height + 14), 18, fill=SIDE_COL[side][1] + (255,))
+    c.alpha_composite(tag, (px + 17, 5))
+    c.alpha_composite(block, (15 + (w - block.width) // 2, y0 + 36))
+    return c
+
+
 def build(jid: str, number: int) -> Path:
     data = json.loads(JOKES.read_text(encoding="utf-8"))["jokes"]
     j = next(x for x in data if x["id"] == jid)
@@ -145,33 +196,56 @@ def build(jid: str, number: int) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     rng = random.Random(jid)
     hue = rng.random()
-    aq, aa, ac = tts(j["q"], work / "q.mp3"), tts(j["a"], work / "a.mp3"), tts(CTA, work / "cta.mp3")
-    t_q = 0.7
-    t_think = t_q + len(aq) / SR + 0.15
-    t_a = t_think + 1.3
-    t_cta = t_a + len(aa) / SR + 1.4
+    lines = j["lines"]
+    order = []
+    for sp, _ in lines:
+        if sp not in order:
+            order.append(sp)
+    voices = _voices(order)
+    side = {sp: i % 2 for i, sp in enumerate(order)}
+    audio = [tts(txt, work / f"l{k}.mp3", voices[sp]) for k, (sp, txt) in enumerate(lines)]
+    ac = tts(CTA, work / "cta.mp3")
+    # timeline: every line pops in, is spoken, then the next; a thinking beat before the punchline
+    t, times = 0.7, []
+    for k, a_ in enumerate(audio):
+        if k == len(audio) - 1:
+            t_think = t
+            t += 1.2
+        times.append(t)
+        t += len(a_) / SR + 0.35
+    t_hit = times[-1] + len(audio[-1]) / SR + 0.05
+    t_cta = t_hit + 1.4
     total = t_cta + len(ac) / SR + 0.8
     # audio
     n = int((total + 1) * SR)
     mix = np.zeros((n, 2), np.float32)
-    for t0, a in ((t_q, aq), (t_a + 0.1, aa), (t_cta, ac)):
-        i = int(t0 * SR); mix[i:i + len(a)] += a[:, None]
-    sfx = [(0.1, pop()), (t_q - 0.1, pop()), (t_a - 0.05, pop()), (t_a + 0.1 + len(aa) / SR + 0.05, rimshot())]
-    for k in range(3):
-        sfx.append((t_think + 0.1 + k * 0.4, tick()))
-    for t0, s in sfx:
-        i = int(t0 * SR); mix[i:i + len(s)] += s[:n - i, None].astype(np.float32)
+    blocks = []
+    for t0, a_ in zip(times, audio):
+        i = int((t0 + 0.12) * SR); mix[i:i + len(a_)] += a_[:, None]; blocks.append((t0 + 0.12, len(a_) / SR))
+    i = int(t_cta * SR); mix[i:i + len(ac)] += ac[:, None]; blocks.append((t_cta, len(ac) / SR))
+    sfx = [(0.1, pop()), (t_hit, rimshot())] + [(t0 - 0.05, pop()) for t0 in times]
+    sfx += [(t_think + 0.15 + k * 0.4, tick()) for k in range(3)]
+    for t0, s_ in sfx:
+        i = int(t0 * SR); mix[i:i + len(s_)] += s_[:n - i, None].astype(np.float32)
     from scripts import ncs_music
-    mix, _ = ncs_music.add_bed(mix, SR, [(t_q, len(aq) / SR), (t_a + 0.1, len(aa) / SR), (t_cta, len(ac) / SR)],
-                               rng.choice(["shine", "link", "symbolism", "blank"]))
+    mix, _ = ncs_music.add_bed(mix, SR, blocks, rng.choice(["shine", "link", "symbolism", "blank"]))
     mix = mix[:int(total * SR)]
     wav = work / "mix.wav"
     with wave.open(str(wav), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(mix, -1, 1) * 32767).astype("<i2").tobytes())
-    # pictures
-    qc = card(j["q"], (25, 25, 30), (255, 255, 255, 255))
-    acd = card(j["a"], (25, 25, 30), (255, 214, 0, 255), size=92)
+    # bubbles: shrink the text until the whole chat fits between the badge and the CTA
+    top, bottom = 330, H - 470
+    for size in (100, 92, 84, 76, 68, 60, 52):
+        bubs = [bubble(sp, txt, side[sp], size, punch=(k == len(lines) - 1)) for k, (sp, txt) in enumerate(lines)]
+        hsum = sum(b_.height for b_ in bubs) + 26 * (len(bubs) - 1)
+        if hsum <= bottom - top:
+            break
+    y = top + max(0, (bottom - top - hsum) // 2)
+    pos = []
+    for (sp, _), b_ in zip(lines, bubs):
+        x = 40 if side[sp] == 0 else W - 40 - b_.width
+        pos.append((x, y)); y += b_.height + 26
     ctac = card(CTA, (255, 255, 255), (220, 30, 90, 255), width=900, size=60)
     badge_f = ImageFont.truetype(IMPACT, 84)
     falls = [(rng.uniform(60, W - 60), rng.uniform(-0.6, 0.0), rng.uniform(90, 150), rng.uniform(-1, 1))
@@ -185,9 +259,8 @@ def build(jid: str, number: int) -> Path:
         t = fi / FPS
         fr = background(hue, t)
         d = ImageDraw.Draw(fr)
-        # badge
-        s = ease_back(t / 0.45)
-        if s > 0.02:
+        s_ = ease_back(t / 0.45)
+        if s_ > 0.02:
             txt = f"LAME JOKE #{number}"
             bw = int(d.textlength(txt, font=badge_f)) + 190
             b = Image.new("RGBA", (bw, 150), (0, 0, 0, 0))
@@ -195,46 +268,39 @@ def build(jid: str, number: int) -> Path:
             bd.rounded_rectangle((0, 15, bw, 135), 60, fill=(20, 20, 30, 230))
             bd.text((150, 75), txt, font=badge_f, fill=(255, 214, 0), anchor="lm")
             b.alpha_composite(emoji("😂", 100), (30, 25))
-            b = b.resize((max(1, int(bw * s)), max(1, int(150 * s))))
+            b = b.resize((max(1, int(bw * s_)), max(1, int(150 * s_))))
             fr.alpha_composite(b, ((W - b.width) // 2, 150 + (150 - b.height) // 2))
-        think_h = 300
-        y_q = max(330, (330 + H - 460 - (qc.height + 40 + max(acd.height, think_h))) // 2)
-        if t >= t_q - 0.15:
-            s = ease_back((t - t_q + 0.15) / 0.4)
-            c = qc.resize((max(1, int(qc.width * s)), max(1, int(qc.height * s))))
-            fr.alpha_composite(c, ((W - c.width) // 2, y_q + (qc.height - c.height) // 2))
-        y_a = y_q + qc.height + 40
-        if t_think <= t < t_a:                                  # thinking face wobbles
-            e = emoji("🤔", 280)
-            e = e.rotate(12 * math.sin((t - t_think) * 9), resample=Image.BICUBIC)
-            fr.alpha_composite(e, ((W - e.width) // 2, y_a + 20))
-        if t >= t_a - 0.05:
-            s = ease_back((t - t_a + 0.05) / 0.4)
-            c = acd.resize((max(1, int(acd.width * s)), max(1, int(acd.height * s))))
-            fr.alpha_composite(c, ((W - c.width) // 2, y_a + (acd.height - c.height) // 2))
-        t_hit = t_a + 0.1 + len(aa) / SR
-        if t >= t_hit:                                           # laugh emojis rain after the punchline
+        for k, (t0, b_, (x, y)) in enumerate(zip(times, bubs, pos)):
+            if t >= t0 - 0.1:
+                s_ = ease_back((t - t0 + 0.1) / 0.35)
+                c = b_.resize((max(1, int(b_.width * s_)), max(1, int(b_.height * s_))))
+                ax = x if lines[k][0] not in side or side[lines[k][0]] == 0 else x + b_.width - c.width
+                fr.alpha_composite(c, (ax, y + (b_.height - c.height) // 2))
+            elif k == len(times) - 1 and t >= t_think:          # thinking face where the punchline will land
+                e = emoji("🤔", 240).rotate(12 * math.sin((t - t_think) * 9), resample=Image.BICUBIC)
+                fr.alpha_composite(e, ((W - e.width) // 2, y + max(0, (b_.height - e.height) // 2)))
+        if t >= t_hit:
             for x0, delay, sz, sway in falls:
                 tt = t - t_hit - delay
                 if tt < 0:
                     continue
-                y = -150 + tt * 700
-                if y > H:
+                yy = -150 + tt * 700
+                if yy > H:
                     continue
-                e = emoji("😂", int(sz))
-                fr.alpha_composite(e, (int(x0 + 40 * math.sin(tt * 3 + sway)), int(y)))
+                fr.alpha_composite(emoji("😂", int(sz)), (int(x0 + 40 * math.sin(tt * 3 + sway)), int(yy)))
         if t >= t_cta - 0.1:
-            s = ease_back((t - t_cta + 0.1) / 0.4)
-            c = ctac.resize((max(1, int(ctac.width * s)), max(1, int(ctac.height * s))))
-            fr.alpha_composite(c, ((W - c.width) // 2, H - 420 + (ctac.height - c.height) // 2))
+            s_ = ease_back((t - t_cta + 0.1) / 0.4)
+            c = ctac.resize((max(1, int(ctac.width * s_)), max(1, int(ctac.height * s_))))
+            fr.alpha_composite(c, ((W - c.width) // 2, H - 400 + (ctac.height - c.height) // 2))
         p.stdin.write(fr.convert("RGB").tobytes())
     p.stdin.close(); p.wait()
     out = work / "short.mp4"
     subprocess.run([sys.executable, r"F:/AI AGENT/gameplay_out/best_moments/_tools/loud.py", str(tmp), str(out), "-14"],
                    check=True)
     tmp.unlink(missing_ok=True)
+    chat = "\n".join(f"{sp}: {txt}" for sp, txt in lines)
     meta = {"title": f"{j['title']} 😂 | Hindi Lame Joke #{number} | Funny Jokes Shorts",
-            "description": (f"{j['q']}\n{j['a']}\n\nहँसी आई तो शेयर करो और रोज़ नए लेम जोक्स के लिए फ़ॉलो करो! 😂\n\n"
+            "description": (f"{chat}\n\nहँसी आई तो शेयर करो और रोज़ नए लेम जोक्स के लिए फ़ॉलो करो! 😂\n\n"
                             "#HindiJokes #LameJokes #Chutkule #FunnyShorts #Comedy #Shorts"),
             "tags": ["hindi jokes", "lame jokes", "chutkule", "funny jokes", "hindi comedy", "pj jokes", "shorts"]}
     (work / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")

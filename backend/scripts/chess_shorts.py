@@ -42,7 +42,7 @@ IMPACT = "C:/Windows/Fonts/impact.ttf"
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 W, H, FPS, SR = 1080, 1920, 30, 44100
 BX, BY, SQ = 60, 470, 120                     # board top-left and square size (960 px board)
-LIGHT, DARK = (234, 236, 240), (112, 128, 154)
+LIGHT, DARK = (238, 214, 176), (166, 113, 74)     # maple / walnut (owner 2026-12-26: pieces + board 'kuch mast')
 HL = (246, 215, 92)
 GREEN, GOLD = (80, 200, 120), (255, 196, 0)
 VALUE = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 0}
@@ -209,19 +209,46 @@ def font(path: str, size: int) -> ImageFont.FreeTypeFont:
 _PIECES: dict = {}
 
 
+def _grad(size, top, bottom) -> Image.Image:
+    h = size[1]
+    col = np.linspace(0, 1, h)[:, None, None]
+    arr = (np.array(top)[None, None, :] * (1 - col) + np.array(bottom)[None, None, :] * col)
+    return Image.fromarray(np.repeat(arr, size[0], axis=1).astype(np.uint8), "RGB")
+
+
 def piece_img(sym: str) -> Image.Image:
+    """Glossy 3D-look pieces: the solid glyph's outline filled with an ivory or ebony gradient, a gold rim, a bevel
+    lit from the top left, a soft gloss spot and a drop shadow (owner 2026-12-26: "pieces ko thoda badlo kuch mast")."""
     if sym not in _PIECES:
         glyph = {"k": "♚", "q": "♛", "r": "♜", "b": "♝", "n": "♞", "p": "♟"}[sym.lower()]
-        im = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 0))
-        d = ImageDraw.Draw(im)
         white = sym.isupper()
-        d.text((SQ / 2, SQ / 2 + 4), glyph, font=font(GLYPH, 98), anchor="mm",
-               fill=(250, 250, 246) if white else (38, 40, 48), stroke_width=4,
-               stroke_fill=(28, 28, 30) if white else (236, 236, 236))
-        sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        sh.putalpha(im.getchannel("A").filter(ImageFilter.GaussianBlur(4)).point(lambda a: a * 0.45))
-        out = Image.new("RGBA", im.size, (0, 0, 0, 0))
-        out.alpha_composite(sh, (3, 5)); out.alpha_composite(im)
+        m = Image.new("L", (SQ, SQ), 0)
+        ImageDraw.Draw(m).text((SQ / 2, SQ / 2 + 5), glyph, font=font(GLYPH, 104), anchor="mm", fill=255,
+                               stroke_width=2, stroke_fill=255)
+        body = _grad(m.size, (255, 251, 238) if white else (92, 92, 108), (206, 186, 150) if white else (14, 14, 20))
+        rim_m = m.filter(ImageFilter.MaxFilter(7))
+        rim = _grad(m.size, (255, 226, 120), (176, 122, 30))
+        out = Image.new("RGBA", m.size, (0, 0, 0, 0))
+        sh = Image.new("RGBA", m.size, (0, 0, 0, 255))
+        sh.putalpha(rim_m.filter(ImageFilter.GaussianBlur(5)).point(lambda a: int(a * 0.55)))
+        out.alpha_composite(sh, (4, 7))
+        out.paste(rim, (0, 0), rim_m)
+        out.paste(body, (0, 0), m)
+        # bevel: lit edge top-left, dark edge bottom-right, inside the body only
+        bl = np.asarray(m.filter(ImageFilter.GaussianBlur(3)), np.float32)
+        lit = np.clip(bl - np.roll(np.roll(bl, 3, 0), 3, 1), 0, 255)
+        dark = np.clip(bl - np.roll(np.roll(bl, -3, 0), -3, 1), 0, 255)
+        inside = np.asarray(m, np.float32) / 255
+        hl = Image.new("RGBA", m.size, (255, 255, 255, 255))
+        hl.putalpha(Image.fromarray((lit * inside * (0.75 if white else 0.55)).astype(np.uint8)))
+        dk = Image.new("RGBA", m.size, (60, 40, 10, 255) if white else (0, 0, 0, 255))
+        dk.putalpha(Image.fromarray((dark * inside * 0.5).astype(np.uint8)))
+        out.alpha_composite(hl); out.alpha_composite(dk)
+        gl = Image.new("L", m.size, 0)
+        ImageDraw.Draw(gl).ellipse((SQ * 0.22, SQ * 0.12, SQ * 0.55, SQ * 0.42), fill=110 if white else 80)
+        gl = Image.fromarray((np.asarray(gl.filter(ImageFilter.GaussianBlur(8)), np.float32) * inside).astype(np.uint8))
+        g = Image.new("RGBA", m.size, (255, 255, 255, 255)); g.putalpha(gl)
+        out.alpha_composite(g)
         _PIECES[sym] = out
     return _PIECES[sym]
 
@@ -244,6 +271,14 @@ def board_base(flip: bool) -> Image.Image:
             x, y = sq_xy(sq, flip)
             light = (chess.square_file(sq) + chess.square_rank(sq)) % 2 == 1
             d.rectangle((x, y, x + SQ, y + SQ), fill=LIGHT if light else DARK)
+            rng = np.random.default_rng(sq)
+            yy, xx = np.mgrid[0:SQ, 0:SQ]
+            ph, fr = rng.uniform(0, 6.3), rng.uniform(0.16, 0.26)
+            grain = (np.sin(yy * fr + 0.9 * np.sin(xx * 0.02 + ph) + ph) * 0.5 + 0.5) * rng.uniform(0.6, 1.0, (SQ, 1)) * 0.8 + 0.2 * (np.sin(yy * fr * 0.31 + ph) * 0.5 + 0.5)
+            tone = Image.new("RGBA", (SQ, SQ), (90, 50, 20, 255) if light else (60, 30, 10, 255))
+            tone.putalpha(Image.fromarray((grain ** 2 * (26 if light else 34)).astype(np.uint8)))
+            im.alpha_composite(tone, (x, y))
+            d = ImageDraw.Draw(im)
             if (y // SQ) == 7:
                 d.text((x + SQ - 6, y + SQ - 4), chess.FILE_NAMES[chess.square_file(sq)], font=font(BOLD, 22),
                        anchor="rd", fill=DARK if light else LIGHT)

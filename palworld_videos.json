@@ -9583,5 +9583,48 @@
       "unique": false,
       "key": "Lapure 5"
     }
+  },
+  "Braloha 5": {
+    "spec": "scripts/specs/palworld_braloha_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261227\\videos\\short-c8840f36.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Braloha",
+      "caption": "5 ways to breed Braloha in Palworld 1.0: Gildra + Ghangler, Majex + Ragnahawk, Dualith + Digtoise, Bulldosu + Frostplume, Lapure + Nyafia.",
+      "video_script": "Here are five ways to breed Braloha in Palworld one point zero. Combo one: breed Gildra with Ghangler on your Breeding Farm, then add a cake. Combo two: pair Majex and Ragnahawk together, and you get the same egg. Combo three: Dualith plus Digtoise works too, so use whichever Pals you have. Combo four: Bulldosu with Frostplume is another easy option. Combo five: breed Lapure with Nyafia on your Breeding Farm, then add a cake. Every egg hatches into Braloha. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Gildra",
+        "Ghangler"
+      ],
+      "combos": [
+        [
+          "Gildra",
+          "Ghangler"
+        ],
+        [
+          "Majex",
+          "Ragnahawk"
+        ],
+        [
+          "Dualith",
+          "Digtoise"
+        ],
+        [
+          "Bulldosu",
+          "Frostplume"
+        ],
+        [
+          "Lapure",
+          "Nyafia"
+        ]
+      ],
+      "child": "Braloha",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Braloha 5"
+    }
   }
 }

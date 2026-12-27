@@ -16944,5 +16944,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-infergon-best-build-power-of-fire-flaming-claws": {
+    "spec": "scripts/specs/games/aniimo_333_infergon-best-build-power-of-fire-flaming-claws.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261227\\videos\\short-0ccf69dd.mp4"
+  },
+  "aniimo-dreaple-best-build-counting-sheep-nightmare": {
+    "spec": "scripts/specs/games/aniimo_332_dreaple-best-build-counting-sheep-nightmare.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261227\\videos\\short-2026f02c.mp4"
+  },
+  "palworld-guide-mammorest-cryst-ice-crusher-lumbering-cooling": {
+    "spec": "scripts/specs/games/palguide_227_palworld-guide-mammorest-cryst-ice-crusher-lumbering-cooling.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261227\\videos\\short-4c82a947.mp4"
   }
 }

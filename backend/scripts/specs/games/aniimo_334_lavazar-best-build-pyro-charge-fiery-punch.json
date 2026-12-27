@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-lavazar-best-build-pyro-charge-fiery-punch",
+  "slot": "aniimo",
+  "order": 334,
+  "headline": "Lavazar Best Build",
+  "title": "Lavazar Best Build | Pyro Charge Fiery Punch Combo | Aniimo Guide",
+  "video_script": "Lavazar is the middle form of the Pebbling line in Aniimo, a Fire Aniimo with the Break role. Its trait Pyro Charge periodically applies Fire Debuff to nearby targets once it has spent enough EP. So open with Lava Breath, which sprays flames and stacks Fire Debuff. Then hit Fiery Punch. It dashes through the target, removes every Fire Debuff stack, and each stack adds extra damage equal to five percent Might. Stack first, punch second. Which Pebbling form are you going for? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Lavazar Best Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Fire Break",
+      "sub": "Middle form of the Pebbling line"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Pyro Charge",
+      "sub": "Applies Fire Debuff to nearby targets"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Lava Breath",
+      "sub": "Stack Fire Debuff first"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "Fiery Punch",
+      "sub": "Each stack adds 5% Might damage"
+    }
+  ],
+  "description": "Aniimo guide to the Lavazar build. Lavazar is a Fire Aniimo with the Break role in the Pebbling line. Its trait Pyro Charge applies Fire Debuff to nearby targets after it has spent enough EP. Use Lava Breath to stack Fire Debuff, then Fiery Punch, which removes all stacks and deals extra damage equal to 5 percent Might per stack. Sources: PikaMMO Aniidex (from the official Aniimo index), MetaBot skill pages and the Aniimo community wiki, checked December 2026. The exact EP threshold and pulse timing differ between sources, so check the in-game text.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Lavazar",
+    "Lavazar build",
+    "Pyro Charge",
+    "Fiery Punch",
+    "Lava Breath",
+    "Pebbling evolution"
+  ]
+}

@@ -210,11 +210,15 @@ POKE_YT_PER_DAY = 1
 # open there and goes up on a later 6-hourly run (first approved = first posted). The rashifal is not counted.
 MOVIE = ("custom:movie-",)
 ANIPAL = ("custom:game-aniimo", "custom:game-palworld", "custom:palworld-breeding-")
+CHESS = ("custom:chess-",)
+HJOKE = ("custom:hjoke-",)
 DAILY_CAPS = [
     (POKE, ("youtube", "instagram_gaming", "facebook_gaming"), POKE_YT_PER_DAY),  # HarryBeast Gaming
     (MOVIE, ("youtube_movies",), 5),  # CineAI YouTube
     (MOVIE, ("instagram", "facebook"), 5),  # AI Trend Poster Instagram + Facebook
-    (ANIPAL, ("instagram_gaming",), 4),  # owner 2026-12-10: Aniimo + Palworld back, 4 made a day (.cache/cineai_daily.py)
+    (ANIPAL, ("instagram_gaming",), 4),
+    (CHESS, ("youtube", "instagram_gaming"), 3),  # owner 2026-12-25: chess 3 a day (.cache/chess_jokes_daily.py)
+    (HJOKE, ("instagram", "facebook"), 5),  # Hindi lame jokes 5 a day on AI Trend Poster  # owner 2026-12-10: Aniimo + Palworld back, 4 made a day (.cache/cineai_daily.py)
 ]
 
 

@@ -71,7 +71,8 @@ FB_MAIN_PAUSED = True
 # 2026-12-06 owner: "Facebook ... AI Trends wala usme mujhe only Rashifal and faladesh ke videos hi upload hona chahiye, ye
 # movies and other chize nahi" - the Page becomes a rashifal-only Page (movie / museum shorts get skip:fb-paused there;
 # CineAI YouTube and the Instagram account are not changed by this)
-FB_MAIN_ALLOWED = ("custom:rashifal-",)
+# 2026-12-27 owner approved the Hindi lame-joke shorts for the AI Trend Poster Instagram + Facebook (5 a day after review)
+FB_MAIN_ALLOWED = ("custom:rashifal-", "custom:hjoke-")
 
 
 def fb_main_allowed(trend_id: str) -> bool:
@@ -126,7 +127,8 @@ def fb_gaming_allowed(trend_id: str) -> bool:
 # owner 2026-12-08: "abhi se mere youtube harrybeast gaming channel pe GTA 6 pe hi focus karo koi aur video nahi jana
 # chahiye" - the HarryBeast Gaming YouTube channel ("youtube") takes only GTA 6 from now on; everything else gets this
 # skip marker there (other platforms unchanged). CineAI ("youtube_movies") is not touched.
-YT_GAMING_ONLY = ("gameplay:gta6_",)
+# 2026-12-25 owner: chess shorts may go there too (3 a day after review, approved 2026-12-27)
+YT_GAMING_ONLY = ("gameplay:gta6_", "custom:chess-")
 YT_GTA6_SKIP = "skip:yt-gta6-only"
 
 

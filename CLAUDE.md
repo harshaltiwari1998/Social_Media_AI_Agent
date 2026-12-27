@@ -500,6 +500,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   2026-12-24 ("haan queue me daal do") and at the front as `gameplay:gta6_loot:short10-14` (`.cache/gta6_front4.py`). The older day 21b / 22
   samples (police car trunk, $900 Otis Adams card, Little Cuba Hind) followed the same day as `short15-17` (`.cache/gta6_front5.py`). edge-tts fails in
   bursts: `build_loot.py` retries a beat 8x with a backoff.
+  A shot can carry `"blur": [[x0, y0, x1, y1], ...]` (source pixels, e.g. a fence's narcotics row). Day 29 (Chapter 4 Part 6
+  stream HKYYY6KnC7I, owner live 2026-12-26): `loot-d29-loot-glitch` (refill the same stash) approved and at the queue front as
+  `short18` (`.cache/gta6_front6.py`); `loot-d29-relationship` remade after the owner's note (go back into the back room and come
+  out again -> a +heart pops up; heart times in its spec note). 2026-12-28 (owner: "aaise loot, marked bills aur bohot saare video
+  banao"): 7 more how-to shorts from days 24-29 (sell cars, free gift vehicles, biggest banks, stash cars, fences, Scooter Bros,
+  don't lose loot), shown on the review page. Gaps avoided in them: Lucia bent over a bike (day29 7056+), narcotics text.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -843,6 +849,8 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   platform; everything else (Pokemon, Yu-Gi-Oh, deals, other games) gets `skip:yt-gta6-only` there and still goes to Instagram /
   Facebook as before. Called in `daily_job.Poster.post` / `post_long`, `gameplay_clips.upload` and `review_cloud.post`; the
   Yu-Gi-Oh drip is Instagram-only, the private Pokemon shorts stay private. CineAI (`youtube_movies`) is not affected.
+  Exception since 2026-12-27: chess shorts (`custom:chess-`, owner approved the samples for "YouTube + Instagram") -
+  `store.YT_GAMING_ONLY` holds both prefixes.
 - **NOTHING IS POSTED WITHOUT THE OWNER'S APPROVAL** (owner 2026-11-16; exceptions since 2026-12-06: Yu-Gi-Oh, which Claude checks itself, and the rashifal, NudeNet-checked). The YouTube channel was TERMINATED over an
   adult game in a deal video (appealed back), then got a community-guideline strike (no YouTube uploads for a week from
   ~2026-11-16) - over: the first upload after it (Deino evolution, `ZTwLTNT76YU`) went through on 2026-11-23 (last one before it: 15 Nov 17:52 IST) for the "GRAND TIDDY ADVENTURES" deal short of 14 Nov: its Steam screenshot showed sexual content. It was
@@ -1063,6 +1071,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-28 - Chess (3 a day, HarryBeast YouTube + Instagram) and Hindi jokes (5 a day, AI Trend Poster Instagram + Facebook) daily: laptop task **Chess + Jokes Daily (review)** 06:30 -> `.cache/chess_jokes_daily.py` (run folder `run_chessjokes_<date>`, used ids `run_chess/used.json`, then `review_cloud.py push`; `--samples` posted the 6 approved samples); caps in `review_cloud.DAILY_CAPS`. Follow reel / Subscribe short v4 posted (`.cache/follow_promo_post.py`; Facebook by the one-shot task 28 Dec 13:15). Best moments day 27 v5 uploaded (`skgYcBT4eBA`, old `GEGFU-V7DYg` private). GTA 6 loot glitch short at the queue front (short18); 8 new / remade loot how-to shorts on the review page (`build_loot` shot `blur`).
 - 2026-12-26 - Review fixes: cinema shorts snap scenes without a found cue to the nearest sentence start (`cinema_video.scene_starts`, owner: "text and aavaz concurrent nahi ... sab ke liye fix karo"); Hindi jokes are dialogues now (`specs/hindi_jokes.json` `lines` = [speaker, text], chat bubbles, one edge-tts voice per speaker, the name is not spoken; 29 new clean jokes, j018 dropped); chess pieces glossy ivory / ebony with a gold rim on a maple / walnut board (owner: "pieces ko ... kuch mast"); Follow / Subscribe samples use a day-27 comedy clip + facecam PIP.
 - 2026-12-26 - Chess shorts (`scripts/chess_shorts.py`: own puzzles from Stockfish 19 self-play in `F:/AI AGENT/run_chess/puzzles.json`, brilliant = sacrifice, Lichess CC0 openings, owner's English voice, NCS) and Hindi lame-joke shorts (`scripts/hindi_jokes.py`, `specs/hindi_jokes.json`, edge-tts MadhurNeural - NOT the owner's voice) on the review page as samples; owner picked chess 3 a day (HarryBeast YouTube + Instagram - needs a chess exception in `store.youtube_gaming_allowed`) and jokes 5 a day (AI Trend Poster Instagram + Facebook - needs the prefix in `store.FB_MAIN_ALLOWED`), daily runs only after the samples are approved.
 - 2026-12-26 - Daily FOLLOW KARO image (owner approved the card): laptop task **GTA 6 Follow Post Daily** 12:00 -> `gameplay_out/follow_posts/follow_daily.cmd` -> `follow_daily.py post` (gaming Instagram + gaming Facebook, 10:00-19:00 IST, next card of `daily/queue.json` - 56 cards from best-moments moments, checked on `daily/sheet.jpg`; log `backend/logs/follow_daily.log`). Follow reel / Subscribe short lines rewritten in Devanagari (Roman Hindi through Chatterbox sounded "chinese ya nepali"). Best-moments transitions can use a synthesized duck quack (`TRANSITION = "duck"` in a day's edit.py; day 27 v3). #239 / #241 rebuilt with NCS music; best26 v2 uploaded (`HjNTP0Hk8Fc`, old `gLpSWcP3PCk` private).

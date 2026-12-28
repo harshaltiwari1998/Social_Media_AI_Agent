@@ -1078,6 +1078,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-28 - Posted videos deleted after a check on YouTube + Instagram (owner: "jo ja chuke he har jagah usko delete kar dena"): 30 GTA 6 clips, 12 run-folder videos, loot shorts 4-15 and 29 Chapter 2-4 mission videos (~34 GB); day3b short 68 (private) kept. Evolutions stay on hold (owner).
 - 2026-12-28 - Backfill of the approved Aniimo / Palworld videos skipped on YouTube 8-27 Dec (36), 1 Aniimo + 1 Palworld per 4 h; deals and evolutions left out.
 - 2026-12-28 - 1 video every 4 hours for Yu-Gi-Oh (laptop task every 4 h, `--count 1`), Aniimo and Palworld (`review_cloud.GAP_CAPS`: max 1 per platform in 4 h, replaces the 4-a-day Aniimo/Palworld cap; the gta6-youtube chain starts `review-post.yml` every hour). The 05:00 task now builds 6 Aniimo + 2 Palworld guides + 4 breeding a day for review (writer routine already tops up to 24 / 14 / 14 unposted). GTA 6 pace unchanged.
 - 2026-12-28 - 8 loot how-to shorts (days 24-29) approved by the owner and at the GTA 6 queue front as short19-26 (`.cache/gta6_front7.py`).

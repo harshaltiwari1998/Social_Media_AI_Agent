@@ -17106,5 +17106,9 @@
   "microsoft-solitaire-1990": {
     "spec": "scripts/specs/games/classic_103_microsoft-solitaire-1990.json",
     "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-d32fa4a0.mp4"
+  },
+  "king-opening-4925-crore-net": {
+    "spec": "scripts/specs/movies/movie_review_76_king-opening-4925-crore-net.json",
+    "video": "F:\\AI AGENT\\run_cine_20261229\\videos\\short-0a4b61e9.mp4"
   }
 }

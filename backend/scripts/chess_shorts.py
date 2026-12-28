@@ -4,7 +4,7 @@ Instagram, 3 a day after review).
 
 Everything is our own: the puzzles come from Stockfish self-play (no one else's games), the analysis is Stockfish 19
 (GPL engine, run locally), opening names + moves from the lichess-org/chess-openings list (CC0), the board and pieces
-are drawn here (DejaVu Sans glyphs, free font licence), narration in the owner's voice (edge-tts + Chatterbox VC through
+are drawn here (flat cburnett pieces since 2026-12-28, CC BY-SA 3.0, credited; DejaVu glyph fallback), narration in the owner's voice (edge-tts + Chatterbox VC through
 video_gen), sounds synthesised, NCS music bed.
 
     chess_shorts.py find [--games 20]          self-play -> new puzzles in RUN/puzzles.json

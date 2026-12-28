@@ -17074,5 +17074,37 @@
   "palworld-guide-bulldosu-yokozukas-presence-sumo-mount-mining": {
     "spec": "scripts/specs/games/palguide_228_palworld-guide-bulldosu-yokozukas-presence-sumo-mount-mining.json",
     "video": "F:\\AI AGENT\\run_anipal_20261228\\videos\\short-f3564a83.mp4"
+  },
+  "trine-6-together-in-time-march-4": {
+    "spec": "scripts/specs/games/new_85_trine-6-together-in-time-march-4.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-bfd84186.mp4"
+  },
+  "wo-long-2-wings-of-ember-march-4": {
+    "spec": "scripts/specs/games/new_84_wo-long-2-wings-of-ember-march-4.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-94743469.mp4"
+  },
+  "hyrule-warriors-age-of-calamity-switch-2-february-25": {
+    "spec": "scripts/specs/games/new_83_hyrule-warriors-age-of-calamity-switch-2-february-25.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-570c57e0.mp4"
+  },
+  "warhammer-40k-dark-heresy-january-28": {
+    "spec": "scripts/specs/games/new_81_warhammer-40k-dark-heresy-january-28.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-31b6db63.mp4"
+  },
+  "metroid-ravenous-january-28": {
+    "spec": "scripts/specs/games/new_80_metroid-ravenous-january-28.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-e3e55007.mp4"
+  },
+  "zuma-2003": {
+    "spec": "scripts/specs/games/classic_107_zuma-2003.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-623d2aa2.mp4"
+  },
+  "minesweeper-windows-1992": {
+    "spec": "scripts/specs/games/classic_104_minesweeper-windows-1992.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-0a8f3b11.mp4"
+  },
+  "microsoft-solitaire-1990": {
+    "spec": "scripts/specs/games/classic_103_microsoft-solitaire-1990.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261228\\videos\\short-d32fa4a0.mp4"
   }
 }

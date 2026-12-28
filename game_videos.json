@@ -17062,5 +17062,17 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-geodeback-best-build-tunnel-earth-spikes-stone-shell": {
+    "spec": "scripts/specs/games/aniimo_335_geodeback-best-build-tunnel-earth-spikes-stone-shell.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261228\\videos\\short-cdd1bdaa.mp4"
+  },
+  "aniimo-lavazar-best-build-pyro-charge-fiery-punch": {
+    "spec": "scripts/specs/games/aniimo_334_lavazar-best-build-pyro-charge-fiery-punch.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261228\\videos\\short-2a2bb608.mp4"
+  },
+  "palworld-guide-bulldosu-yokozukas-presence-sumo-mount-mining": {
+    "spec": "scripts/specs/games/palguide_228_palworld-guide-bulldosu-yokozukas-presence-sumo-mount-mining.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261228\\videos\\short-f3564a83.mp4"
   }
 }

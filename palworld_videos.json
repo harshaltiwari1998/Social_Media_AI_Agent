@@ -9626,5 +9626,48 @@
       "unique": false,
       "key": "Braloha 5"
     }
+  },
+  "Gildane 5": {
+    "spec": "scripts/specs/palworld_gildane_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261228\\videos\\short-44997a99.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Gildane",
+      "caption": "5 ways to breed Gildane in Palworld 1.0: Whalaska + Moldron, Jormuntide + Ghangler, Blazamut + Reptyro, Azurmane + Ragnahawk, Eidrolon + Gildra.",
+      "video_script": "Here are five ways to breed Gildane in Palworld one point zero. Combo one: breed Whalaska with Moldron on your Breeding Farm, then add a cake. Combo two: pair Jormuntide and Ghangler together, and you get the same egg. Combo three: Blazamut plus Reptyro works too, so use whichever Pals you have. Combo four: Azurmane with Ragnahawk is another easy option. Combo five: breed Eidrolon with Gildra on your Breeding Farm, then add a cake. Every egg hatches into Gildane. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Whalaska",
+        "Moldron"
+      ],
+      "combos": [
+        [
+          "Whalaska",
+          "Moldron"
+        ],
+        [
+          "Jormuntide",
+          "Ghangler"
+        ],
+        [
+          "Blazamut",
+          "Reptyro"
+        ],
+        [
+          "Azurmane",
+          "Ragnahawk"
+        ],
+        [
+          "Eidrolon",
+          "Gildra"
+        ]
+      ],
+      "child": "Gildane",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Gildane 5"
+    }
   }
 }

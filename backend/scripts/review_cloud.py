@@ -216,7 +216,6 @@ DAILY_CAPS = [
     (POKE, ("youtube", "instagram_gaming", "facebook_gaming"), POKE_YT_PER_DAY),  # HarryBeast Gaming
     (MOVIE, ("youtube_movies",), 5),  # CineAI YouTube
     (MOVIE, ("instagram", "facebook"), 5),  # AI Trend Poster Instagram + Facebook
-    (ANIPAL, ("instagram_gaming",), 4),
     (CHESS, ("youtube", "instagram_gaming"), 3),  # owner 2026-12-25: chess 3 a day (.cache/chess_jokes_daily.py)
     (HJOKE, ("instagram", "facebook"), 5),  # Hindi lame jokes 5 a day on AI Trend Poster  # owner 2026-12-10: Aniimo + Palworld back, 4 made a day (.cache/cineai_daily.py)
 ]
@@ -237,6 +236,27 @@ def _posted_today(store, platform: str, prefixes: tuple[str, ...]) -> int:
     return n
 
 
+# owner 2026-12-28: "jaise yugioh he usme har 4 ghante 1 video dalo waise same for palworld and aniimo" - at most ONE
+# Aniimo and ONE Palworld (guide or breeding) video per platform in any 4 hours (was 4 Aniimo + Palworld a day)
+GAP_CAPS = [
+    (("custom:game-aniimo",), ("youtube", "instagram_gaming"), 4),
+    (("custom:game-palworld", "custom:palworld-breeding-"), ("youtube", "instagram_gaming"), 4),
+]
+
+
+def _posted_within(store, platform: str, prefixes: tuple[str, ...], hours: float) -> int:
+    """Real posts of these trend-id prefixes on this platform in the last `hours` hours."""
+    from datetime import datetime, timedelta, timezone
+    start = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
+    c = store._get_conn()
+    n = c.execute("select count(*) from posted_trends where platform = ? and posted_at >= ? and dry_run=0 and post_id "
+                  "is not null and post_id != '' and post_id not like 'skip:%' and post_id not like 'hold:%' and ("
+                  + " or ".join("trend_id like ?" for _ in prefixes) + ")",
+                  (platform, start, *[p + "%" for p in prefixes])).fetchone()[0]
+    c.close()
+    return n
+
+
 def _yt_poke_today(store) -> int:
     """Pokemon shorts already on the gaming YouTube channel today, IST."""
     return _posted_today(store, "youtube", POKE)
@@ -253,7 +273,8 @@ def _capped(store, tid: str, platform: str) -> bool:
     if _fb_closed(platform):
         return True
     return any(tid.startswith(pre) and platform in plats and _posted_today(store, platform, pre) >= cap
-               for pre, plats, cap in DAILY_CAPS)
+               for pre, plats, cap in DAILY_CAPS) or any(
+        tid.startswith(pre) and platform in plats and _posted_within(store, platform, pre, h) >= 1 for pre, plats, h in GAP_CAPS)
 
 
 PRIVATE_POKE = REPO / "review" / "yt_poke_private.json"  # [[trend_id, video_id], ...] set private, released 1 a day
@@ -264,7 +285,8 @@ def release_private(store) -> None:
     published video); each run makes the next one public when no Pokemon short is on the channel yet today."""
     if not PRIVATE_POKE.exists() or _yt_poke_today(store) >= POKE_YT_PER_DAY:
         return
-    if not any(t.startswith(store.YT_GAMING_ONLY) for t, _ in json.loads(PRIVATE_POKE.read_text(encoding="utf-8"))):
+    if store.YT_GTA6_ONLY_ON and not any(t.startswith(store.YT_GAMING_ONLY)
+                                         for t, _ in json.loads(PRIVATE_POKE.read_text(encoding="utf-8"))):
         return  # owner 2026-12-08: the gaming channel takes only GTA 6 - the private Pokemon shorts stay private
     from app.social.youtube import YouTubePoster
     from googleapiclient.discovery import build

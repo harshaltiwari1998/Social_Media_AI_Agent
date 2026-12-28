@@ -126,6 +126,11 @@ jobs:
                   gh workflow run daily-rashifal.yml --ref "${{ github.ref_name }}" && rashifal_started=$SECONDS || true
                 fi
               fi
+              # owner 2026-12-28: Yu-Gi-Oh / Aniimo / Palworld 1 video every 4 hours - review-post.yml posts the approved
+              # ones within review_cloud.GAP_CAPS, so start it every hour (its own cron runs hours late)
+              if [ -z "$review_started" ] || [ $((SECONDS - review_started)) -gt 3600 ]; then
+                gh workflow run review-post.yml --ref "${{ github.ref_name }}" && review_started=$SECONDS || true
+              fi
             else
               echo "::warning::gaming-state missing - not posting without the posted-videos record"
             fi

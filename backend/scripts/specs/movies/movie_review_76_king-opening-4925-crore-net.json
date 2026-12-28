@@ -1,0 +1,20 @@
+{
+    "id": "king-opening-4925-crore-net",
+    "category": "movies",
+    "slot": "movie_review",
+    "order": 76,
+    "expires": "2027-01-20",
+    "headline": "King - 49 crore opening",
+    "title": "King Box Office Day 1 49 Crore India Net | Movie Box Office Hindi",
+    "video_script": "Shah Rukh Khan की King ने 24 December को पहले दिन India में करीब 49 करोड़ रुपये net कमाए. Sacnilk के मुताबिक worldwide gross 99 करोड़ रुपये के आसपास रहा, यानी 100 करोड़ से बस थोड़ा पीछे. Overseas से करीब 40 करोड़ रुपये आए. आंकड़े early estimates हैं. आपने देखी? Comment करो!",
+    "scenes": [
+        {"image": "wiki:King (2026 film)", "label": "King - box office"},
+        {"image": "wiki:King (2026 film)", "fact": "Day 1 India net", "sub": "lagbhag 49 crore"},
+        {"image": "wiki:Shah Rukh Khan", "fact": "Worldwide gross", "sub": "lagbhag 99 crore"},
+        {"image": "wiki:Shah Rukh Khan", "fact": "Early estimates", "sub": "Sacnilk, Business Today"}
+    ],
+    "description": "King day 1 India net lagbhag 49 crore, worldwide gross lagbhag 99 crore (Sacnilk, Business Today, Gulf News). Early estimates, 25 Dec 2026.",
+    "hashtags": ["King", "ShahRukhKhan", "BoxOffice"],
+    "tags": ["King", "Shah Rukh Khan", "box office", "India net", "Sacnilk", "opening day", "movie review Hindi"],
+    "joke": "SRK की opening के आंकड़े देखकर calculator भी बोला, एक सेकंड, मुझे बैठने दो."
+}

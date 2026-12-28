@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-sekhmet-desert-empress-anubis-handiwork",
+  "slot": "palguide",
+  "order": 229,
+  "headline": "Sekhmet Guide",
+  "title": "Sekhmet Guide | Desert Empress Boosts Anubis At Your Base | Palworld Guide",
+  "video_script": "Sekhmet is a Ground type Pal, number one forty in the Paldeck. Its partner skill, Desert Empress, boosts the work speed of Anubis while Sekhmet is at your base, and it gets more efficient when it works at a workbench or workshop. The bonuses do not stack. As a worker it has Handiwork level six, Mining level three and Transporting level two. Look for wild ones in the desert, around the Twilight Dunes. Signature moves include Somersault Scratch and Rolling Scratch. Will you pair Sekhmet with Anubis? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Sekhmet",
+      "label": "Sekhmet Guide"
+    },
+    {
+      "image": "pal:Sekhmet",
+      "fact": "Desert Empress",
+      "sub": "Boosts Anubis work speed at your base"
+    },
+    {
+      "image": "pal:Anubis",
+      "fact": "Handiwork 6",
+      "sub": "Mining 3, Transporting 2"
+    },
+    {
+      "image": "steam:1623730:6",
+      "fact": "Desert region",
+      "sub": "Twilight Dunes, Paldeck 140"
+    }
+  ],
+  "description": "Palworld 1.0 Sekhmet guide: the Ground type Pal, Paldeck number 140. Partner skill Desert Empress boosts Anubis's work speed while Sekhmet is at your base, with extra efficiency when it works at a Workbench, Workshop or similar facility; bonuses do not stack. Work suitability: Handiwork level 6, Mining level 3, Transporting level 2. Wild ones live in the desert around the Twilight Dunes. Skills include Somersault Scratch and Rolling Scratch. Sources: pindrop.gg and palworld.wiki.gg, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Sekhmet",
+    "Sekhmet guide",
+    "Sekhmet location",
+    "Sekhmet partner skill",
+    "Palworld Anubis",
+    "Palworld handiwork",
+    "Palworld 1.0",
+    "Palworld guide"
+  ]
+}

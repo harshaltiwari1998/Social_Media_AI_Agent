@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-besauce-best-build-power-surge-charged-geyser",
+  "slot": "aniimo",
+  "order": 336,
+  "headline": "Besauce Best Build",
+  "title": "Besauce Best Build | Power Surge Charged Geyser Dance Frenzy | Aniimo Guide",
+  "video_script": "Besauce is a Lightning Aniimo built to keep your team's energy up. Its trait, Power Surge, restores EP whenever it casts a skill that costs less than twenty EP, so spam its cheap skills like Disruptive Current. Charged Geyser costs no EP, restores energy right away and keeps restoring it over time, so cast it whenever the team runs dry. Its ultimate, Electric Dance Frenzy, hits hard and lowers enemy Lightning resistance. Raise Regen first. Would you run Besauce as your support? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Besauce Best Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Lightning Regen",
+      "sub": "Energy support Aniimo"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Power Surge",
+      "sub": "Skills under 20 EP restore EP"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Charged Geyser",
+      "sub": "Restores energy, then keeps restoring it"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "Electric Dance Frenzy",
+      "sub": "Ultimate that lowers Lightning resistance"
+    }
+  ],
+  "description": "Aniimo guide to the Besauce build. Besauce is a Lightning Aniimo in the Regen (energy) role. Its trait Power Surge restores EP when it casts a skill costing less than 20 EP. Charged Geyser costs no EP and restores energy immediately and over time. Electric Dance Frenzy is its Lightning ultimate and lowers the target's Lightning resistance. Prioritise Regen. Sources: Dexerto Aniimodex and MetaBot, checked December 2026.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Besauce",
+    "Besauce build",
+    "Power Surge",
+    "Charged Geyser",
+    "Electric Dance Frenzy",
+    "Regen Aniimo"
+  ]
+}

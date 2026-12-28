@@ -68,7 +68,7 @@ def review_blocked(name: str, kind: str, k: int) -> bool:
 # owner 2026-11-27: "1 short every 2 hours and 1 long every 5 hours" (was 10 shorts + 1 mission every 4 h, 25-26 Nov)
 PER_4H = 1  # shorts per batch
 GAP_H = 3  # hours between two short batches (counted from the last short of the batch); owner 2026-12-23: 3 h (was 2)
-LONG_GAP_H = 5  # hours between two GTA 6 long videos (Chapter 1 missions first)
+LONG_GAP_H = 8  # hours between two GTA 6 long videos on YouTube; owner 2026-12-28: 3 a day (was 5 h; missions ~3 views)
 IG, FB = "instagram_gaming", "facebook_gaming"
 IG_MAX_LONG_S = 15 * 60 - 5  # Instagram Reel limit
 

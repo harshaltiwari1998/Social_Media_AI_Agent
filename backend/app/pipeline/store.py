@@ -132,9 +132,14 @@ YT_GAMING_ONLY = ("gameplay:gta6_", "custom:chess-")
 YT_GTA6_SKIP = "skip:yt-gta6-only"
 
 
+# owner 2026-12-28: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the pahile" - the GTA-6-only
+# rule of 2026-12-08 is off: every gaming upload goes to HarryBeast Gaming YouTube again (True = rule back on)
+YT_GTA6_ONLY_ON = False
+
+
 def youtube_gaming_allowed(trend_id: str) -> bool:
-    """True for GTA 6 uploads; anything else is skipped on the gaming YouTube channel (marker recorded, never retried)."""
-    if trend_id.startswith(YT_GAMING_ONLY):
+    """True for every upload while YT_GTA6_ONLY_ON is False; with it on, only GTA 6 (+ chess) - the rest gets a skip marker."""
+    if not YT_GTA6_ONLY_ON or trend_id.startswith(YT_GAMING_ONLY):
         return True
     record_post(trend_id, "youtube", YT_GTA6_SKIP, False)
     return False

@@ -844,6 +844,10 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 
 ## Decisions and owner rules (do not break)
 
+- **GTA-6-only rule OFF since 2026-12-28** (owner: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the
+  pahile"): `store.YT_GTA6_ONLY_ON = False` - every gaming upload (Pokemon fusions, Yu-Gi-Oh drip 2 a day, Aniimo / Palworld,
+  deals, chess) goes to HarryBeast Gaming YouTube again, still after review and within `review_cloud.DAILY_CAPS`; `fusion_ep.py`
+  queues fusions for YouTube too. Videos that got `skip:yt-gta6-only` 8-27 Dec stay off YouTube. Old rule below:
 - **HarryBeast Gaming YouTube = GTA 6 only** (owner 2026-12-08: "abhi se mere youtube harrybeast gaming channel pe GTA 6 pe hi
   focus karo koi aur video nahi jana chahiye"): `store.youtube_gaming_allowed` lets only `gameplay:gta6_*` onto the `youtube`
   platform; everything else (Pokemon, Yu-Gi-Oh, deals, other games) gets `skip:yt-gta6-only` there and still goes to Instagram /
@@ -1071,6 +1075,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-28 - HarryBeast Gaming YouTube takes every gaming video again (owner): `store.YT_GTA6_ONLY_ON = False`, Yu-Gi-Oh daily drip posts YouTube too, Ep fusions queued for YouTube.
 - 2026-12-28 - Chess (3 a day, HarryBeast YouTube + Instagram) and Hindi jokes (5 a day, AI Trend Poster Instagram + Facebook) daily: laptop task **Chess + Jokes Daily (review)** 06:30 -> `.cache/chess_jokes_daily.py` (run folder `run_chessjokes_<date>`, used ids `run_chess/used.json`, then `review_cloud.py push`; `--samples` posted the 6 approved samples); caps in `review_cloud.DAILY_CAPS`. Follow reel / Subscribe short v4 posted (`.cache/follow_promo_post.py`; Facebook by the one-shot task 28 Dec 13:15). Best moments day 27 v5 uploaded (`skgYcBT4eBA`, old `GEGFU-V7DYg` private). GTA 6 loot glitch short at the queue front (short18); 8 new / remade loot how-to shorts on the review page (`build_loot` shot `blur`).
 - 2026-12-26 - Review fixes: cinema shorts snap scenes without a found cue to the nearest sentence start (`cinema_video.scene_starts`, owner: "text and aavaz concurrent nahi ... sab ke liye fix karo"); Hindi jokes are dialogues now (`specs/hindi_jokes.json` `lines` = [speaker, text], chat bubbles, one edge-tts voice per speaker, the name is not spoken; 29 new clean jokes, j018 dropped); chess pieces glossy ivory / ebony with a gold rim on a maple / walnut board (owner: "pieces ko ... kuch mast"); Follow / Subscribe samples use a day-27 comedy clip + facecam PIP.
 - 2026-12-26 - Chess shorts (`scripts/chess_shorts.py`: own puzzles from Stockfish 19 self-play in `F:/AI AGENT/run_chess/puzzles.json`, brilliant = sacrifice, Lichess CC0 openings, owner's English voice, NCS) and Hindi lame-joke shorts (`scripts/hindi_jokes.py`, `specs/hindi_jokes.json`, edge-tts MadhurNeural - NOT the owner's voice) on the review page as samples; owner picked chess 3 a day (HarryBeast YouTube + Instagram - needs a chess exception in `store.youtube_gaming_allowed`) and jokes 5 a day (AI Trend Poster Instagram + Facebook - needs the prefix in `store.FB_MAIN_ALLOWED`), daily runs only after the samples are approved.

@@ -847,7 +847,10 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 - **GTA-6-only rule OFF since 2026-12-28** (owner: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the
   pahile"): `store.YT_GTA6_ONLY_ON = False` - every gaming upload (Pokemon fusions, Yu-Gi-Oh drip 2 a day, Aniimo / Palworld,
   deals, chess) goes to HarryBeast Gaming YouTube again, still after review and within `review_cloud.DAILY_CAPS`; `fusion_ep.py`
-  queues fusions for YouTube too. Videos that got `skip:yt-gta6-only` 8-27 Dec stay off YouTube. Old rule below:
+  queues fusions for YouTube too. Backfill (owner the same day: "purane 82 videos bhi YouTube pe daal do"): approved Aniimo /
+  Palworld videos with `skip:yt-gta6-only` (36) go up through `review_cloud.py post` (`YT_BACKFILL`, `store.clear_yt_gta6_skip`,
+  paced by `GAP_CAPS`; merge_state lets a real post replace that skip). The 28 deal shorts (offers expired) and 18 evolutions
+  (on hold) stay off. Old rule below:
 - **HarryBeast Gaming YouTube = GTA 6 only** (owner 2026-12-08: "abhi se mere youtube harrybeast gaming channel pe GTA 6 pe hi
   focus karo koi aur video nahi jana chahiye"): `store.youtube_gaming_allowed` lets only `gameplay:gta6_*` onto the `youtube`
   platform; everything else (Pokemon, Yu-Gi-Oh, deals, other games) gets `skip:yt-gta6-only` there and still goes to Instagram /
@@ -1075,6 +1078,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-28 - Backfill of the approved Aniimo / Palworld videos skipped on YouTube 8-27 Dec (36), 1 Aniimo + 1 Palworld per 4 h; deals and evolutions left out.
 - 2026-12-28 - 1 video every 4 hours for Yu-Gi-Oh (laptop task every 4 h, `--count 1`), Aniimo and Palworld (`review_cloud.GAP_CAPS`: max 1 per platform in 4 h, replaces the 4-a-day Aniimo/Palworld cap; the gta6-youtube chain starts `review-post.yml` every hour). The 05:00 task now builds 6 Aniimo + 2 Palworld guides + 4 breeding a day for review (writer routine already tops up to 24 / 14 / 14 unposted). GTA 6 pace unchanged.
 - 2026-12-28 - 8 loot how-to shorts (days 24-29) approved by the owner and at the GTA 6 queue front as short19-26 (`.cache/gta6_front7.py`).
 - 2026-12-28 - HarryBeast Gaming YouTube takes every gaming video again (owner): `store.YT_GTA6_ONLY_ON = False`, Yu-Gi-Oh daily drip posts YouTube too, Ep fusions queued for YouTube.

@@ -244,6 +244,9 @@ GAP_CAPS = [
 ]
 
 
+YT_BACKFILL = ("custom:game-aniimo", "custom:game-palworld", "custom:palworld-breeding-")
+
+
 def _posted_within(store, platform: str, prefixes: tuple[str, ...], hours: float) -> int:
     """Real posts of these trend-id prefixes on this platform in the last `hours` hours."""
     from datetime import datetime, timedelta, timezone
@@ -346,6 +349,13 @@ def post() -> None:
             continue
         targets = (dj.longv.default_platforms(q["spec"]) if q["kind"] == "long" else poster.targets(cat, q.get("platforms")))
         dj.store.clear_hold(tid)  # hold:review markers (strike-time YouTube holds too) - the owner said yes now
+        # owner 2026-12-28: "purane 82 videos bhi YouTube pe daal do ... jaise dalna chahiye waise" - approved Aniimo /
+        # Palworld videos skipped on YouTube by the GTA-6-only rule go up there now, paced by GAP_CAPS (deals: offers
+        # expired; evolutions: on hold)
+        if (not dj.store.YT_GTA6_ONLY_ON and "youtube" in targets and tid.startswith(YT_BACKFILL)
+                and dj.store.yt_gta6_skipped(tid) and not _capped(dj.store, tid, "youtube")):
+            dj.store.clear_yt_gta6_skip(tid)
+            print(f"#{q['n']} {tid}: old GTA-6-only skip cleared - YouTube now", flush=True)
         open_ = [t for t in targets if not dj.store.already_posted(tid, t)]
         open_ = [t for t in open_ if t != "youtube" or dj.store.youtube_gaming_allowed(tid)]  # GTA 6 only (2026-12-08)
         full = [t for t in open_ if _capped(dj.store, tid, t)]

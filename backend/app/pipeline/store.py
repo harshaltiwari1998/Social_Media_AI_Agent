@@ -145,6 +145,27 @@ def youtube_gaming_allowed(trend_id: str) -> bool:
     return False
 
 
+def yt_gta6_skipped(trend_id: str) -> bool:
+    """True when the gaming YouTube upload of this id was skipped by the GTA-6-only rule (8-27 Dec 2026)."""
+    conn = _get_conn()
+    try:
+        return conn.execute("SELECT 1 FROM posted_trends WHERE trend_id = ? AND platform = 'youtube' AND post_id = ?",
+                            (trend_id, YT_GTA6_SKIP)).fetchone() is not None
+    finally:
+        conn.close()
+
+
+def clear_yt_gta6_skip(trend_id: str) -> None:
+    """Owner 2026-12-28 ("purane 82 videos bhi YouTube pe daal do"): drop the skip so the approved video can go up now."""
+    conn = _get_conn()
+    try:
+        conn.execute("DELETE FROM posted_trends WHERE trend_id = ? AND platform = 'youtube' AND post_id = ?",
+                     (trend_id, YT_GTA6_SKIP))
+        conn.commit()
+    finally:
+        conn.close()
+
+
 HOLD = "hold:review"  # built, waiting for the owner's approval (owner rule 2026-11-16) - counts as "posted" for retries
 
 

@@ -9357,5 +9357,37 @@
   ],
   "preview": "previews/287.mp4",
   "added": "2026-12-28 22:45"
+ },
+ {
+  "n": 288,
+  "trend_id": "custom:chess-opening-sicilian-defense",
+  "kind": "short",
+  "text": "How to Play the Sicilian Defense | Chess Opening in 30 Seconds\n\nSicilian Defense (B20): 1. e4 c5\nBlack fights for the centre from the side and gets a sharp, unbalanced game.\nEngine check: Stockfish 19, depth 22, +0.4.\n\nSave it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #chessopenings #shorts",
+  "tags": [
+   "chess",
+   "chess openings",
+   "Sicilian Defense",
+   "how to play Sicilian Defense",
+   "chess for beginners",
+   "chess tips",
+   "stockfish",
+   "chess shorts",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "source": "run_chessjokes_2026-12-28",
+  "files": [
+   "videos/288.mp4"
+  ],
+  "light": [
+   "videos/288.light.mp4"
+  ],
+  "preview": "previews/288.mp4",
+  "added": "2026-12-28 23:02"
  }
 ]

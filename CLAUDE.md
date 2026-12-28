@@ -1078,6 +1078,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-28 - Chess shorts look like the chess.com reel the owner sent ("aaise chess ke pieces use karo"): flat cream / green board, yellow last-move squares, flat cburnett pieces (Colin M.L. Burnett, CC BY-SA 3.0, credited in the description; PNGs from Wikimedia Commons in `F:/AI AGENT/tools/chess_pieces/cburnett`, `chess_shorts.FLAT`); the glossy ivory / ebony set stays as the fallback.
 - 2026-12-28 - YouTube Analytics API enabled by the owner (project ai-trend-poster); audit: views fell from 35k to 9k a week while YouTube was GTA-6-only, 49% of views come from search (Aniimo / Palworld / new-game news / Steam sale terms), mission longs ~10% retention. GTA 6 long videos on YouTube now 3 a day (`LONG_GAP_H` 8); the 05:00 task builds 1 new-game + 1 classic short a day for review; sample batch `run_newgames_20261228` (5 + 3).
 - 2026-12-28 - Posted videos deleted after a check on YouTube + Instagram (owner: "jo ja chuke he har jagah usko delete kar dena"): 30 GTA 6 clips, 12 run-folder videos, loot shorts 4-15 and 29 Chapter 2-4 mission videos (~34 GB); day3b short 68 (private) kept. Evolutions stay on hold (owner).
 - 2026-12-28 - Backfill of the approved Aniimo / Palworld videos skipped on YouTube 8-27 Dec (36), 1 Aniimo + 1 Palworld per 4 h; deals and evolutions left out.

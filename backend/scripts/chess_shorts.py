@@ -42,8 +42,14 @@ IMPACT = "C:/Windows/Fonts/impact.ttf"
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 W, H, FPS, SR = 1080, 1920, 30, 44100
 BX, BY, SQ = 60, 470, 120                     # board top-left and square size (960 px board)
-LIGHT, DARK = (238, 214, 176), (166, 113, 74)     # maple / walnut (owner 2026-12-26: pieces + board 'kuch mast')
-HL = (246, 215, 92)
+# owner 2026-12-28 (a chess.com-style reel: "aaise chess ke pieces use karo"): flat green / cream board and flat cburnett
+# pieces (Colin M.L. Burnett, CC BY-SA 3.0 - credited in the description), PNGs from Wikimedia Commons in PIECES_DIR.
+# The glossy ivory / ebony pieces on maple / walnut of 2026-12-26 stay as the fallback when the PNGs are missing.
+PIECES_DIR = Path(r"F:/AI AGENT/tools/chess_pieces/cburnett")
+FLAT = (PIECES_DIR / "kl.png").exists()
+LIGHT, DARK = ((235, 236, 208), (119, 149, 86)) if FLAT else ((238, 214, 176), (166, 113, 74))
+HL = (246, 246, 105) if FLAT else (246, 215, 92)
+PIECE_CREDIT = "Chess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons)." if FLAT else ""
 GREEN, GOLD = (80, 200, 120), (255, 196, 0)
 VALUE = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 0}
 NAMES = {chess.PAWN: "pawn", chess.KNIGHT: "knight", chess.BISHOP: "bishop", chess.ROOK: "rook", chess.QUEEN: "queen",
@@ -217,6 +223,29 @@ def _grad(size, top, bottom) -> Image.Image:
 
 
 def piece_img(sym: str) -> Image.Image:
+    if FLAT:
+        if sym not in _PIECES:
+            white = sym.isupper()
+            im = Image.open(PIECES_DIR / f"{sym.lower()}{'l' if white else 'd'}.png").convert("RGBA")
+            n = int(SQ * 0.94)
+            im = im.resize((n, n), Image.LANCZOS)
+            if not white:   # chess.com-like charcoal instead of pure black; the white inner lines stay
+                a = np.asarray(im).copy()
+                dark = (a[..., :3].max(axis=2) < 70) & (a[..., 3] > 0)
+                a[dark, 0], a[dark, 1], a[dark, 2] = 86, 83, 82
+                im = Image.fromarray(a, "RGBA")
+            out = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 0))
+            sh = Image.new("RGBA", im.size, (0, 0, 0, 255))
+            sh.putalpha(im.getchannel("A").filter(ImageFilter.GaussianBlur(3)).point(lambda v: int(v * 0.25)))
+            off = (SQ - n) // 2
+            out.alpha_composite(sh, (off + 2, off + 4))
+            out.alpha_composite(im, (off, off))
+            _PIECES[sym] = out
+        return _PIECES[sym]
+    return _piece_glossy(sym)
+
+
+def _piece_glossy(sym: str) -> Image.Image:
     """Glossy 3D-look pieces: the solid glyph's outline filled with an ivory or ebony gradient, a gold rim, a bevel
     lit from the top left, a soft gloss spot and a drop shadow (owner 2026-12-26: "pieces ko thoda badlo kuch mast")."""
     if sym not in _PIECES:
@@ -277,7 +306,8 @@ def board_base(flip: bool) -> Image.Image:
             grain = (np.sin(yy * fr + 0.9 * np.sin(xx * 0.02 + ph) + ph) * 0.5 + 0.5) * rng.uniform(0.6, 1.0, (SQ, 1)) * 0.8 + 0.2 * (np.sin(yy * fr * 0.31 + ph) * 0.5 + 0.5)
             tone = Image.new("RGBA", (SQ, SQ), (90, 50, 20, 255) if light else (60, 30, 10, 255))
             tone.putalpha(Image.fromarray((grain ** 2 * (26 if light else 34)).astype(np.uint8)))
-            im.alpha_composite(tone, (x, y))
+            if not FLAT:
+                im.alpha_composite(tone, (x, y))
             d = ImageDraw.Draw(im)
             if (y // SQ) == 7:
                 d.text((x + SQ - 6, y + SQ - 4), chess.FILE_NAMES[chess.square_file(sq)], font=font(BOLD, 22),
@@ -306,7 +336,7 @@ def draw_board(b: chess.Board, flip: bool, last=None, moving=None, arrows=(), ba
     if last:
         for sq in (last.from_square, last.to_square):
             x, y = sq_xy(sq, flip)
-            d.rectangle((x, y, x + SQ, y + SQ), fill=HL + (120,))
+            d.rectangle((x, y, x + SQ, y + SQ), fill=HL + (150 if FLAT else 120,))
     if check is not None:
         x, y = sq_xy(check, flip)
         glow = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 0))
@@ -675,7 +705,8 @@ def build_puzzle(pid: str, brilliant=False) -> Path:
     meta = {"title": t_name,
             "description": (f"{side} to play. Pause and find the move before the answer.\n\nSolution: {sol}\n"
                             f"Position from our own engine games, checked with Stockfish 19.\n\n"
-                            "New chess puzzle every day - follow HarryBeast Gaming.\n\n#chess #chesspuzzle #shorts"),
+                            "New chess puzzle every day - follow HarryBeast Gaming.\n" + (PIECE_CREDIT + "\n" if PIECE_CREDIT else "")
+                            + "\n#chess #chesspuzzle #shorts"),
             "tags": ["chess", "chess puzzle", "chess puzzles", "find the best move", "brilliant move", "chess tactics",
                      "stockfish", "chess shorts", "mate in 2", "chess tricks", "HarryBeast Gaming"]}
     (work / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
@@ -744,8 +775,8 @@ def build_opening(name: str) -> Path:
     c.render(out, title_fn, "fearless")
     meta = {"title": f"How to Play the {full} | Chess Opening in 30 Seconds",
             "description": (f"{full} ({eco}): {pgn}\n{idea}\nEngine check: Stockfish 19, depth 22, {ev:+.1f}.\n\n"
-                            "Save it and try it in your next game. Follow HarryBeast Gaming for a chess short every day."
-                            "\n\n#chess #chessopenings #shorts"),
+                            "Save it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\n"
+                            + (PIECE_CREDIT + "\n" if PIECE_CREDIT else "") + "\n#chess #chessopenings #shorts"),
             "tags": ["chess", "chess openings", full, f"how to play {key}", "chess for beginners", "chess tips",
                      "stockfish", "chess shorts", "HarryBeast Gaming"]}
     (work / "meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")

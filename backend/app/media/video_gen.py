@@ -280,9 +280,10 @@ def _build_header(headline: str, badge: str = "TRENDING") -> "Image.Image":  # n
     ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.width - 1, pill.height - 1], radius=pill.height // 2, fill=_ACCENT)
     pill.alpha_composite(pill_text, (20, 3))
 
-    font = get_font("bold", 66)
-    lines = wrap(font, headline, max_width=980, max_lines=3)
-    title = render_block(font, lines, stroke=5, shadow=10) if lines else None
+    # 2026-12-29 (owner, vidIQ: thumbnails "bakwas"): bigger headline - 66 px was hard to read on a phone thumbnail
+    font = get_font("bold", 80)
+    lines = wrap(font, headline, max_width=1000, max_lines=3)
+    title = render_block(font, lines, stroke=6, shadow=10) if lines else None
 
     height = pill.height + 24 + (title.height if title else 0)
     header = Image.new("RGBA", (_CANVAS_SIZE[0], height), (0, 0, 0, 0))

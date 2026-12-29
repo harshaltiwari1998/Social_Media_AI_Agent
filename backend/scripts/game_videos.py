@@ -21,6 +21,7 @@ import time
 from pathlib import Path
 
 import httpx
+import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
@@ -156,8 +157,32 @@ def _label(text: str, size: int, color=_WHITE, max_width: int = _SAFE_W, max_lin
     return render_block(font, lines, color=color, stroke=6, shadow=8)
 
 
-def image_card(img: Image.Image, label: str | None, rect: list | None = None) -> Image.Image:
+def _bottom_shade(canvas: Image.Image, start: int, strength: float = 0.85) -> None:
+    """Dark gradient over the lower part of a card so text on the picture stays readable."""
+    h = _CARD - start
+    a = (np.linspace(0, 1, h) ** 1.4 * 255 * strength).astype(np.uint8)
+    band = Image.new("RGBA", (_CARD, h), (0, 0, 0, 255))
+    band.putalpha(Image.fromarray(np.repeat(a[:, None], _CARD, axis=1)))
+    canvas.alpha_composite(band, (0, start))
+
+
+def image_card(img: Image.Image, label: str | None, rect: list | None = None, cover: bool = False,
+               headline: str = "") -> Image.Image:
     canvas = _backdrop(img)
+    if label and headline and label.strip().lower() == headline.strip().lower():
+        label = None  # the same words are already in the header above the card
+    if cover:
+        # owner 2026-12-29 (vidIQ: thumbnails "bakwas"): a screenshot fills the whole card - it used to sit small in the
+        # middle of a dark card; the label goes on a dark band over the picture, inside the Ken Burns safe area
+        pic = ImageOps.fit(img.convert("RGB"), (_CARD, _CARD), Image.LANCZOS, centering=(0.5, 0.45))
+        canvas.paste(pic, (0, 0))
+        if rect is not None:
+            rect[:] = [0, 0, _CARD, _CARD]
+        if label:
+            lbl = _label(label, 76, _YELLOW)
+            _bottom_shade(canvas, 520, 0.95)
+            canvas.alpha_composite(lbl, ((_CARD - lbl.width) // 2, _CARD - 150 - lbl.height))
+        return canvas.convert("RGB")
     if not label:
         pic = _fit(img, 1000, 900)
         canvas.paste(pic, ((_CARD - pic.width) // 2, (_CARD - pic.height) // 2))
@@ -166,8 +191,8 @@ def image_card(img: Image.Image, label: str | None, rect: list | None = None) ->
         return canvas.convert("RGB")
     # Label goes under the picture, both inside the area the Ken Burns crop never reaches.
     lbl = _label(label, 64, _YELLOW)
-    pic = _fit(img, 1000, _CARD - 300 - lbl.height - 30)
-    top = 150 + (_CARD - 300 - (pic.height + 30 + lbl.height)) // 2
+    pic = _fit(img, 1040, _CARD - 220 - lbl.height - 30)
+    top = 110 + (_CARD - 220 - (pic.height + 30 + lbl.height)) // 2
     canvas.paste(pic, ((_CARD - pic.width) // 2, top))
     if rect is not None:
         rect[:] = [(_CARD - pic.width) // 2, top, pic.width, pic.height]
@@ -175,16 +200,19 @@ def image_card(img: Image.Image, label: str | None, rect: list | None = None) ->
     return canvas.convert("RGB")
 
 
-def fact_card(img: Image.Image, fact: str, sub: str | None, rect: list | None = None) -> Image.Image:
+def fact_card(img: Image.Image, fact: str, sub: str | None, rect: list | None = None, cover: bool = False) -> Image.Image:
     canvas = _backdrop(img, 0.3)
     # Big picture on top (most of the card), short text underneath - small thumbnails looked empty on phones.
-    thumb = _fit(img, 980, 560)
-    top = 120
+    # cover (screenshots, 2026-12-29): the picture fills the card's full width
+    thumb = ImageOps.fit(img.convert("RGB"), (_CARD, 580), Image.LANCZOS) if cover else _fit(img, 1000, 560)
+    top = 40 if cover else 100
     canvas.paste(thumb, ((_CARD - thumb.width) // 2, top))
     if rect is not None:  # where the picture sits, so gameplay footage can play there instead
         rect[:] = [(_CARD - thumb.width) // 2, top, thumb.width, thumb.height]
     big = _label(fact, 84, _YELLOW, max_lines=2)
-    y = top + thumb.height + 36
+    if big.height > 130:  # two lines - a little smaller so the sub line still fits under it
+        big = _label(fact, 74, _YELLOW, max_lines=2)
+    y = top + thumb.height + 30
     canvas.alpha_composite(big, ((_CARD - big.width) // 2, y))
     if sub:
         small = _label(sub, 50, _WHITE, max_lines=2)
@@ -396,8 +424,9 @@ def build_video(spec_path: Path) -> dict:
             card = _combo_scene(scene["combo"], scene.get("step"), i)
         else:
             img = fetch_image(scene["image"])
-            card = (fact_card(img, scene["fact"], scene.get("sub"), rect) if "fact" in scene
-                    else image_card(img, scene.get("label"), rect))
+            cover = not scene["image"].startswith(("pal:", "poke:"))  # creature art stays whole
+            card = (fact_card(img, scene["fact"], scene.get("sub"), rect, cover) if "fact" in scene
+                    else image_card(img, scene.get("label"), rect, cover, spec.get("headline", "")))
         path = out_dir / f"{i}.png"
         card.save(path)
         entry: str | dict = str(path.resolve())

@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-melloblum-support-build-rose-mark-healing-rose",
+  "slot": "aniimo",
+  "order": 341,
+  "headline": "Melloblum Support Build",
+  "title": "Melloblum Support Build | Rose Mark Healing Rose Grass Support | Aniimo Guide",
+  "video_script": "Melloblum is a Grass support that heals and buffs through critical hits. Its trait, Phantom Opening, gives a Rose Mark stack whenever a party member lands a basic attack, up to ten stacks, and every stack lowers its EP cost. Healing Rose marks a target, and after it takes three critical hits the rose blooms and heals nearby allies. Rose Garden boosts Grass crit damage, and Sparkling Rose cleanses negative effects from the whole team. Find Melloblum in Rosetower Woods at levels forty three to fifty, or evolve a Budsquire. Pair it with a crit heavy Grass team. Would you run Melloblum? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Melloblum Support Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Grass Support",
+      "sub": "Evolves from Budsquire"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Phantom Opening",
+      "sub": "Rose Mark stacks cut EP cost, up to 10"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Healing Rose",
+      "sub": "Heals allies after 3 critical hits"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "Rose Garden",
+      "sub": "Team Grass crit damage up"
+    }
+  ],
+  "description": "Aniimo guide to the Melloblum build. Melloblum is a Grass Support that evolves from Budsquire and spawns in Rosetower Woods at levels 43 to 50. Trait Phantom Opening: each party basic attack gives a Rose Mark stack, up to 10, and each stack lowers its EP cost. Skills: Healing Rose (heals nearby allies after the target takes 3 critical hits), Rose Garden (Grass crit damage up), Sparkling Rose (removes negative effects from the team) and Thorny Blessing. Weak to Dark, Fire and Wind. Sources: Dexerto Aniimodex, MetaBot and allthings.how, checked December 2026.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Melloblum",
+    "Melloblum build",
+    "Healing Rose",
+    "Aniimo support",
+    "Grass Aniimo",
+    "Aniimo healer"
+  ]
+}

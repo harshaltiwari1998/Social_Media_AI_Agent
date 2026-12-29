@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-eklue-support-build-judgment-storm-target-weakness",
+  "slot": "aniimo",
+  "order": 342,
+  "headline": "Eklue Support Build",
+  "title": "Eklue Support Build | Judgment Storm Target Weakness Wind Support | Aniimo Guide",
+  "video_script": "Eklue is a Wind support that turns debuffs into team damage. Its trait, Judgment Storm, boosts Wind damage for the whole team every time Eklue applies a debuff. Use Detect Weakness to put a Weakness Mark on a target, then Arc Strike to stun marked enemies. Target Weakness marks everything in view and lowers Wind resistance, and it costs no EP. Tactical Kick slows enemies too. Eklue has high attack, one hundred twenty, but low magic defense. Catch it in the Forest of Falling Stars, or evolve an Eko. Lightning and Light beat it. Would you run Eklue? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:18",
+      "label": "Eklue Support Build"
+    },
+    {
+      "image": "steam:4126040:20",
+      "fact": "Wind Support",
+      "sub": "ATK 120, evolves from Eko"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Judgment Storm",
+      "sub": "Each debuff boosts team Wind damage"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Target Weakness",
+      "sub": "Marks all targets, costs no EP"
+    },
+    {
+      "image": "steam:4126040:7",
+      "fact": "Arc Strike",
+      "sub": "Stuns marked enemies"
+    }
+  ],
+  "description": "Aniimo guide to the Eklue build. Eklue is a Wind Support with ATK 120 that evolves from Eko and spawns in the Forest of Falling Stars. Trait Judgment Storm: when it applies a debuff, Wind damage for the whole team goes up. Skills: Detect Weakness, Arc Strike (stuns Weakness Marked enemies), Tactical Kick (slows) and Target Weakness (marks all targets and lowers Wind resistance, 0 EP). Weak to Lightning and Light. Sources: Dexerto Aniimodex, MetaBot and allthings.how, checked December 2026.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Eklue",
+    "Eklue build",
+    "Judgment Storm",
+    "Wind Aniimo",
+    "Aniimo support",
+    "Target Weakness"
+  ]
+}

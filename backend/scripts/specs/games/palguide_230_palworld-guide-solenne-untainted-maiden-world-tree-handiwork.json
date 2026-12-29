@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-solenne-untainted-maiden-world-tree-handiwork",
+  "slot": "palguide",
+  "order": 230,
+  "headline": "Solenne Guide",
+  "title": "Solenne Guide | Untainted Maiden World Tree Handiwork Eight | Palworld Guide",
+  "video_script": "Solenne is a Dark and Neutral Pal, and it lives only inside the World Tree, the Palworld one point zero area. You will not find it anywhere else on Palpagos, though you can also breed it. At your base it has Handiwork level eight, plus Gathering level four and Transporting level two, which makes it a top crafting Pal. Its partner skill, Untainted Maiden, raises your attack by thirty percent or more when every Pal in your party is a different species. It does not stack. Will you bring Solenne to your base? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Solenne",
+      "label": "Solenne Guide"
+    },
+    {
+      "image": "pal:Solenne",
+      "fact": "Handiwork 8",
+      "sub": "Gathering 4, Transporting 2"
+    },
+    {
+      "image": "pal:Solenne",
+      "fact": "Untainted Maiden",
+      "sub": "Attack up if all party Pals differ"
+    },
+    {
+      "image": "steam:1623730:6",
+      "fact": "World Tree only",
+      "sub": "No wild spawns on Palpagos"
+    }
+  ],
+  "description": "Palworld 1.0 Solenne guide: a Dark and Neutral Pal that spawns only inside the World Tree (it can also be bred). Work suitability: Handiwork level 8, Gathering level 4, Transporting level 2. Partner skill Untainted Maiden raises the player's attack by 30 percent or more while every Pal in the party is a different species; it does not stack. Sources: pindrop.gg and Mobalytics, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Solenne",
+    "Solenne guide",
+    "Solenne location",
+    "Solenne partner skill",
+    "Palworld handiwork",
+    "Palworld World Tree",
+    "Palworld 1.0",
+    "Palworld guide"
+  ]
+}

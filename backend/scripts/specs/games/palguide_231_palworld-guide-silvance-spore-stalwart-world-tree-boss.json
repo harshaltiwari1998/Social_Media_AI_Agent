@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-silvance-spore-stalwart-world-tree-boss",
+  "slot": "palguide",
+  "order": 231,
+  "headline": "Silvance Guide",
+  "title": "Silvance Guide | Spore Stalwart World Tree Boss Medicine Pal | Palworld Guide",
+  "video_script": "Silvance is a Grass Pal and the boss of Shinespore Root inside the World Tree, at level seventy eight. It has no normal wild spawn, so you have to fight it. Bring a Fire team, because Fire is its counter element. Its partner skill, Spore Stalwart, makes you and your party immune to the World Tree's explosive spores, and adds extra explosion damage against enemies covered in ivy. As a worker it has Medicine level eight. The bonus does not stack. Will you take on the Silvance boss? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Silvance",
+      "label": "Silvance Guide"
+    },
+    {
+      "image": "pal:Silvance",
+      "fact": "Spore Stalwart",
+      "sub": "Immune to explosive spores, ivy explosion bonus"
+    },
+    {
+      "image": "pal:Silvance",
+      "fact": "Medicine 8",
+      "sub": "Grass type Pal"
+    },
+    {
+      "image": "steam:1623730:6",
+      "fact": "Shinespore Root",
+      "sub": "World Tree boss, level 78, bring Fire"
+    }
+  ],
+  "description": "Palworld 1.0 Silvance guide: a Grass Pal fought as the level 78 boss of Shinespore Root in the World Tree (no normal wild spawn). Bring a Fire team. Partner skill Spore Stalwart gives immunity to the World Tree's explosive spores and extra explosion damage against Ivy-Covered enemies (does not stack). Work suitability: Medicine level 8. Sources: pindrop.gg and Mobalytics, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Palworld Silvance",
+    "Silvance guide",
+    "Silvance boss",
+    "Shinespore Root",
+    "Palworld World Tree",
+    "Palworld medicine",
+    "Palworld 1.0",
+    "Palworld guide"
+  ]
+}

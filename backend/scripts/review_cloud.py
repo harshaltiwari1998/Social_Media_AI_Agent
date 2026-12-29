@@ -244,6 +244,29 @@ GAP_CAPS = [
 ]
 
 
+# owner 2026-12-29: "Ek saath 5 kyu Dale youtube me" - the 7 approved new-game / classic shorts (#280-287) had no cap
+# and went up within 30 min. Every other "custom:game-" short (not Aniimo / Palworld / Yu-Gi-Oh) now: max 1 per platform
+# in any 4 hours, like the others.
+OTHER_GAME, OTHER_NOT = "custom:game-", ("custom:game-aniimo", "custom:game-palworld", "custom:game-yugioh")
+OTHER_GAP_H, OTHER_PLATS = 4, ("youtube", "instagram_gaming")
+
+
+def _other_game(tid: str) -> bool:
+    return tid.startswith(OTHER_GAME) and not tid.startswith(OTHER_NOT)
+
+
+def _other_within(store, platform: str, hours: float) -> int:
+    from datetime import datetime, timedelta, timezone
+    start = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
+    c = store._get_conn()
+    n = c.execute("select count(*) from posted_trends where platform = ? and posted_at >= ? and dry_run=0 and post_id "
+                  "is not null and post_id != '' and post_id not like 'skip:%' and post_id not like 'hold:%' and trend_id "
+                  "like ? and " + " and ".join("trend_id not like ?" for _ in OTHER_NOT),
+                  (platform, start, OTHER_GAME + "%", *[p + "%" for p in OTHER_NOT])).fetchone()[0]
+    c.close()
+    return n
+
+
 YT_BACKFILL = ("custom:game-aniimo", "custom:game-palworld", "custom:palworld-breeding-")
 
 
@@ -277,7 +300,8 @@ def _capped(store, tid: str, platform: str) -> bool:
         return True
     return any(tid.startswith(pre) and platform in plats and _posted_today(store, platform, pre) >= cap
                for pre, plats, cap in DAILY_CAPS) or any(
-        tid.startswith(pre) and platform in plats and _posted_within(store, platform, pre, h) >= 1 for pre, plats, h in GAP_CAPS)
+        tid.startswith(pre) and platform in plats and _posted_within(store, platform, pre, h) >= 1 for pre, plats, h in GAP_CAPS) or (
+        _other_game(tid) and platform in OTHER_PLATS and _other_within(store, platform, OTHER_GAP_H) >= 1)
 
 
 PRIVATE_POKE = REPO / "review" / "yt_poke_private.json"  # [[trend_id, video_id], ...] set private, released 1 a day

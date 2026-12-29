@@ -758,8 +758,10 @@ def build_opening(name: str) -> Path:
     finally:
         e.quit()
     ev = info["score"].white().score(mate_score=100000) / 100
-    c = Clip(work, chess.Board(), False)
-    c.say("hook", f"Want to win more games with {'white' if b.turn == chess.BLACK else 'black'}? Learn the {full} in thirty seconds.")
+    black_side = b.turn == chess.WHITE        # the line ends on Black's move = an opening FOR Black
+    # owner 2026-12-29 (Sicilian sample): a Black opening is shown from Black's side, board flipped
+    c = Clip(work, chess.Board(), black_side)
+    c.say("hook", f"Want to win more games with {'black' if black_side else 'white'}? Learn the {full} in thirty seconds.")
     words = ", ".join(say_move(s).lower() for s in sans)
     c.say("moves", f"The moves: {words}.", moves=moves, at=1.4)
     c.arrows.append((c.t, c.t + 4.5, [(moves[-1], GREEN)]))

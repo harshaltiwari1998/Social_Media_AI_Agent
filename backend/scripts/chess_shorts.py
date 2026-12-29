@@ -479,11 +479,13 @@ class Clip:
         self.board = board.copy()
         self.speech = []
 
-    def say(self, key: str, text: str, moves=(), at=0.15, gap=0.35, step=None):
+    def say(self, key: str, text: str, moves=(), at=0.15, gap=0.35, step=None, tight=False):
         p = self.work / f"vo_{key}.mp3"
         words = voice(text, p)
         a = decode(p)
         dur = len(a) / SR
+        if tight and words:  # the voice file ends in ~1 s of silence - the next line starts after the last word
+            dur = min(dur, words[-1].end + 0.12)
         self.beats.append((self.t, self.t + dur, words, text, a))
         self.speech.append((self.t, dur))
         step = step or max(0.8, dur / max(1, len(moves) + 0.5))
@@ -729,6 +731,24 @@ IDEAS = {  # our own short explanations of well-known opening ideas
 }
 
 
+SETUPS = {  # textbook main lines, played until that side's pieces are out and the king is castled (Stockfish depth 14
+    # checked every move: no position past +-1.1). The French / KID c8 bishop and the Ruy c1 bishop stay home - that is
+    # the real theory.
+    "Italian Game": "e4 e5 Nf3 Nc6 Bc4 Bc5 c3 Nf6 d3 d6 O-O O-O Bg5 h6 Bh4 a6 Nbd2 Ba7",
+    "Ruy Lopez": "e4 e5 Nf3 Nc6 Bb5 a6 Ba4 Nf6 O-O Be7 d3 b5 Bb3 d6 c3 O-O Nbd2 Na5 Bc2 c5",
+    "Sicilian Defense": "e4 c5 Nf3 d6 d4 cxd4 Nxd4 Nf6 Nc3 a6 Be2 e5 Nb3 Be7 O-O O-O Be3 Be6 Qd2 Nbd7",
+    "French Defense": "e4 e6 d4 d5 Nc3 Nf6 e5 Nfd7 f4 c5 Nf3 Nc6 Be3 cxd4 Nxd4 Bc5 Qd2 O-O O-O-O a6",
+    "Caro-Kann Defense": "e4 c6 d4 d5 Nc3 dxe4 Nxe4 Bf5 Ng3 Bg6 Nf3 Nd7 Bd3 e6 O-O Ngf6 Re1 Be7 c4 O-O",
+    "Queen's Gambit": "d4 d5 c4 e6 Nc3 Nf6 Bg5 Be7 e3 O-O Nf3 Nbd7 Rc1 c6 Bd3 dxc4 Bxc4 Nd5 Bxe7 Qxe7 O-O",
+    "Scandinavian Defense": "e4 d5 exd5 Qxd5 Nc3 Qa5 d4 Nf6 Nf3 Bf5 Bc4 e6 Bd2 c6 Qe2 Bb4 O-O-O Nbd7 Kb1 O-O",
+    "Scotch Game": "e4 e5 Nf3 Nc6 d4 exd4 Nxd4 Bc5 Be3 Qf6 c3 Nge7 Bc4 O-O O-O Bb6 Nd2 d6",
+    "Vienna Game": "e4 e5 Nc3 Nf6 Bc4 Nc6 d3 Bb4 Nf3 d6 O-O Bxc3 bxc3 O-O Bg5 h6 Bh4",
+    "King's Gambit": "e4 e5 f4 Bc5 Nf3 d6 c3 Nf6 d4 exd4 cxd4 Bb4+ Bd2 Bxd2+ Nbxd2 O-O Bd3 Nc6 O-O",
+    "London System": "d4 Nf6 Nf3 g6 Bf4 Bg7 e3 O-O h3 d6 Be2 c5 c3 Nc6 O-O b6 Nbd2",
+    "King's Indian Defense": "d4 Nf6 c4 g6 Nc3 Bg7 e4 d6 Nf3 O-O Be2 e5 O-O Nc6 d5 Ne7 Ne1 Nd7 Nd3 f5",
+}
+
+
 def find_opening(name: str) -> tuple[str, str, str]:
     rows = [r for r in opening_lines() if r[1] == name]
     if not rows:
@@ -738,11 +758,59 @@ def find_opening(name: str) -> tuple[str, str, str]:
     return min(rows, key=lambda r: len(r[2]))
 
 
+def short_say(san: str) -> str:
+    """spoken move, short: "e4", "c takes d4", "knight f3", "castles" (the full line has to fit in 30 s)"""
+    s = san.rstrip("+#")
+    if s.startswith("O-O-O"):
+        return "castles long"
+    if s.startswith("O-O"):
+        return "castles"
+    pc = {"N": "knight", "B": "bishop", "R": "rook", "Q": "queen", "K": "king"}.get(s[0])
+    body = s[1:] if pc else s
+    if "x" in body:
+        a, sq = body.split("x")
+        return f"{pc + ' ' if pc else a + ' '}takes {sq[:2]}"
+    return f"{pc} {body[-2:]}" if pc else body[:2]
+
+
+def developed(b: chess.Board, color: bool) -> bool:
+    """both knights and both bishops off their home squares and the king castled"""
+    home = [chess.B1, chess.G1, chess.C1, chess.F1] if color else [chess.B8, chess.G8, chess.C8, chess.F8]
+    if any((pc := b.piece_at(sq)) and pc.color == color and pc.piece_type in (chess.KNIGHT, chess.BISHOP) for sq in home):
+        return False
+    k = b.king(color)
+    return k in ((chess.G1, chess.C1, chess.B1, chess.H1) if color else (chess.G8, chess.C8, chess.B8, chess.H8))
+
+
+def _dev_move(b: chess.Board, mv: chess.Move) -> bool:
+    pc = b.piece_at(mv.from_square)
+    if b.is_castling(mv):
+        return True
+    back = 0 if b.turn == chess.WHITE else 7
+    return pc.piece_type in (chess.KNIGHT, chess.BISHOP) and chess.square_rank(mv.from_square) == back
+
+
+def full_setup(e, b: chess.Board, side: bool, max_plies=22) -> list[chess.Move]:
+    """continue the named line with Stockfish until `side` has every minor piece out and has castled; among the top
+    3 moves within 35 cp of the best, a developing move is preferred (so the line looks like a textbook setup)"""
+    out = []
+    b = b.copy()
+    while len(b.move_stack) < max_plies and not developed(b, side):
+        infos = e.analyse(b, chess.engine.Limit(depth=16), multipv=3)
+        best = cp(infos[0]["score"], b.turn)
+        cands = [i["pv"][0] for i in infos if "pv" in i and best - cp(i["score"], b.turn) <= 35]
+        mv = next((m for m in cands if _dev_move(b, m)), cands[0])
+        out.append(mv); b.push(mv)
+    return out
+
+
 def build_opening(name: str) -> Path:
+    """owner 2026-12-29 (Sicilian sample): "only 30 sec isme batao pura kaise opening karni he sab develop karna he
+    itna sa bas" - the whole setup, played move by move until every piece of that side is out and the king castled,
+    read out in pairs; no eval / joke lines."""
     eco, full, pgn = find_opening(name)
     key = name.split(":")[0]
-    idea = IDEAS.get(key)
-    if not idea:
+    if key not in IDEAS:
         raise SystemExit(f"write an IDEAS line for {key!r} first")
     slug = "".join(ch if ch.isalnum() else "-" for ch in full.lower()).strip("-")
     work = RUN / f"opening_{slug}"
@@ -750,33 +818,50 @@ def build_opening(name: str) -> Path:
     sans = pgn_moves(pgn)
     b = chess.Board()
     moves = []
-    for s in sans:
-        mv = b.parse_san(s); moves.append(mv); b.push(mv)
+    for s_ in sans:
+        mv = b.parse_san(s_); moves.append(mv); b.push(mv)
+    black_side = b.turn == chess.WHITE        # the line ends on Black's move = an opening FOR Black
+    side = chess.BLACK if black_side else chess.WHITE
     e = engine()
     try:
+        if key in SETUPS:  # curated main line (must start with the named line)
+            cur = pgn_moves(SETUPS[key])
+            if cur[:len(sans)] == sans:
+                for s_ in cur[len(sans):]:
+                    mv = b.parse_san(s_); moves.append(mv); b.push(mv)
+        if len(moves) == len(sans):
+            moves += full_setup(e, b, side)
+        b = chess.Board()
+        for mv in moves:
+            b.push(mv)
         info = e.analyse(b, chess.engine.Limit(depth=22))
     finally:
         e.quit()
     ev = info["score"].white().score(mate_score=100000) / 100
-    black_side = b.turn == chess.WHITE        # the line ends on Black's move = an opening FOR Black
+    b = chess.Board()
+    sans = []
+    for mv in moves:
+        sans.append(b.san(mv)); b.push(mv)
     # owner 2026-12-29 (Sicilian sample): a Black opening is shown from Black's side, board flipped
     c = Clip(work, chess.Board(), black_side)
-    c.say("hook", f"Want to win more games with {'black' if black_side else 'white'}? Learn the {full} in thirty seconds.")
-    words = ", ".join(say_move(s).lower() for s in sans)
-    c.say("moves", f"The moves: {words}.", moves=moves, at=1.4)
-    c.arrows.append((c.t, c.t + 4.5, [(moves[-1], GREEN)]))
-    c.say("idea", idea)
-    lean = "even" if abs(ev) < 0.3 else ("a small edge for White" if ev > 0 else "a small edge for Black")
-    c.say("eval", f"Stockfish calls it {lean}, {'plus' if ev >= 0 else 'minus'} {abs(ev):.1f}.")
-    c.say("joke", random.Random(full).choice(JOKES))
-    c.say("cta", "Save this and try it in your next game.", gap=0.8)
+    c.say("hook", f"The full {full} setup in thirty seconds.", gap=0.15, tight=True)
+    for k in range(0, len(moves), 2):
+        pair = moves[k:k + 2]
+        words = ", ".join(short_say(x) for x in sans[k:k + 2])
+        c.say(f"m{k // 2:02d}", words[0].upper() + words[1:] + ".", moves=pair, at=0.05, gap=0.08, tight=True)
+    c.arrows.append((c.t, c.t + 3.5, [(moves[-1], GREEN)]))
+    done = developed(b, side)
+    c.say("cta", ("Every piece is out and the king is safe. " if done else "That's the full setup. ")
+          + "Save this and play it.", gap=0.6)
 
     def title_fn(d, t):
-        header(d, t, f"CHESS OPENING  {eco}", full.upper())
+        header(d, t, f"CHESS OPENING  {eco}", full.upper(), "FULL SETUP")
     out = work / "short.mp4"
     c.render(out, title_fn, "fearless")
-    meta = {"title": f"How to Play the {full} | Chess Opening in 30 Seconds",
-            "description": (f"{full} ({eco}): {pgn}\n{idea}\nEngine check: Stockfish 19, depth 22, {ev:+.1f}.\n\n"
+    line = " ".join((f"{i // 2 + 1}. " if i % 2 == 0 else "") + x for i, x in enumerate(sans))
+    meta = {"title": f"How to Play the {full} | Full Setup in 30 Seconds",
+            "description": (f"{full} ({eco}), the full setup move by move until every piece is out and the king is "
+                            f"castled: {line}\n{IDEAS[key]}\nEngine check: Stockfish 19, depth 22, {ev:+.1f}.\n\n"
                             "Save it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\n"
                             + (PIECE_CREDIT + "\n" if PIECE_CREDIT else "") + "\n#chess #chessopenings #shorts"),
             "tags": ["chess", "chess openings", full, f"how to play {key}", "chess for beginners", "chess tips",

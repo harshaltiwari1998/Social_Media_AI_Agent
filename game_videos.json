@@ -17248,5 +17248,13 @@
   "palworld-guide-bellanoir-no-wild-spawn-huge-dark-egg-handiwork": {
     "spec": "scripts/specs/games/palguide_225_palworld-guide-bellanoir-no-wild-spawn-huge-dark-egg-handiwork.json",
     "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-070ccbbc.mp4"
+  },
+  "romancing-saga-3-february-4": {
+    "spec": "scripts/specs/games/new_82_romancing-saga-3-february-4.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261229\\videos\\short-d7e859a7.mp4"
+  },
+  "cut-the-rope-2010": {
+    "spec": "scripts/specs/games/classic_106_cut-the-rope-2010.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261229\\videos\\short-23a4d980.mp4"
   }
 }

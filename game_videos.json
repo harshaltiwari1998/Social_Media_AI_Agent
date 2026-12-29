@@ -17216,5 +17216,37 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-irisal-best-build-disco-aniimo-dancing-petals": {
+    "spec": "scripts/specs/games/aniimo_337_irisal-best-build-disco-aniimo-dancing-petals.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-7bae2283.mp4"
+  },
+  "aniimo-besauce-best-build-power-surge-charged-geyser": {
+    "spec": "scripts/specs/games/aniimo_336_besauce-best-build-power-surge-charged-geyser.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-d8b1e08a.mp4"
+  },
+  "aniimo-emberpup-best-build-scorching-flames-fire-kick": {
+    "spec": "scripts/specs/games/aniimo_329_emberpup-best-build-scorching-flames-fire-kick.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-1037d1e4.mp4"
+  },
+  "aniimo-fenrier-best-build-ice-strikes-biting-wind": {
+    "spec": "scripts/specs/games/aniimo_328_fenrier-best-build-ice-strikes-biting-wind.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-7f76c3b0.mp4"
+  },
+  "aniimo-susuta-best-build-appeal-water-cannon": {
+    "spec": "scripts/specs/games/aniimo_327_susuta-best-build-appeal-water-cannon.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-c5ea4e0c.mp4"
+  },
+  "aniimo-grizbo-best-build-critical-hit-ferocious-fang": {
+    "spec": "scripts/specs/games/aniimo_295_aniimo-grizbo-best-build-critical-hit-ferocious-fang.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-4fcd0d23.mp4"
+  },
+  "palworld-guide-sekhmet-desert-empress-anubis-handiwork": {
+    "spec": "scripts/specs/games/palguide_229_palworld-guide-sekhmet-desert-empress-anubis-handiwork.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-91c9587d.mp4"
+  },
+  "palworld-guide-bellanoir-no-wild-spawn-huge-dark-egg-handiwork": {
+    "spec": "scripts/specs/games/palguide_225_palworld-guide-bellanoir-no-wild-spawn-huge-dark-egg-handiwork.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-070ccbbc.mp4"
   }
 }

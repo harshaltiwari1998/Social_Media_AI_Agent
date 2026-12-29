@@ -9669,5 +9669,177 @@
       "unique": false,
       "key": "Gildane 5"
     }
+  },
+  "Venusa 5": {
+    "spec": "scripts/specs/palworld_venusa_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-08695724.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Venusa",
+      "caption": "5 ways to breed Venusa in Palworld 1.0: Reptyro + Ghangler, Bulldosu + Moldron, Azurmane + Shroomer, Flaracle + Digtoise, Lapure + Helzephyr.",
+      "video_script": "Here are five ways to breed Venusa in Palworld one point zero. Combo one: breed Reptyro with Ghangler on your Breeding Farm, then add a cake. Combo two: pair Bulldosu and Moldron together, and you get the same egg. Combo three: Azurmane plus Shroomer works too, so use whichever Pals you have. Combo four: Flaracle with Digtoise is another easy option. Combo five: breed Lapure with Helzephyr on your Breeding Farm, then add a cake. Every egg hatches into Venusa. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Reptyro",
+        "Ghangler"
+      ],
+      "combos": [
+        [
+          "Reptyro",
+          "Ghangler"
+        ],
+        [
+          "Bulldosu",
+          "Moldron"
+        ],
+        [
+          "Azurmane",
+          "Shroomer"
+        ],
+        [
+          "Flaracle",
+          "Digtoise"
+        ],
+        [
+          "Lapure",
+          "Helzephyr"
+        ]
+      ],
+      "child": "Venusa",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Venusa 5"
+    }
+  },
+  "Majex 5": {
+    "spec": "scripts/specs/palworld_majex_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-55e15f2e.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Majex",
+      "caption": "5 ways to breed Majex in Palworld 1.0: Splatterina + Nyafia, Gildra + Frostplume, Omascul + Ghangler, Eidrolon + Tarantriss, Dualith + Shroomer.",
+      "video_script": "Here are five ways to breed Majex in Palworld one point zero. Combo one: breed Splatterina with Nyafia on your Breeding Farm, then add a cake. Combo two: pair Gildra and Frostplume together, and you get the same egg. Combo three: Omascul plus Ghangler works too, so use whichever Pals you have. Combo four: Eidrolon with Tarantriss is another easy option. Combo five: breed Dualith with Shroomer on your Breeding Farm, then add a cake. Every egg hatches into Majex. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Splatterina",
+        "Nyafia"
+      ],
+      "combos": [
+        [
+          "Splatterina",
+          "Nyafia"
+        ],
+        [
+          "Gildra",
+          "Frostplume"
+        ],
+        [
+          "Omascul",
+          "Ghangler"
+        ],
+        [
+          "Eidrolon",
+          "Tarantriss"
+        ],
+        [
+          "Dualith",
+          "Shroomer"
+        ]
+      ],
+      "child": "Majex",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Majex 5"
+    }
+  },
+  "Loomen 5": {
+    "spec": "scripts/specs/palworld_loomen_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-6240a857.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Loomen",
+      "caption": "5 ways to breed Loomen in Palworld 1.0: Splatterina + Majex, Braloha + Moldron, Lyleen + Digtoise, Roujay + Nyafia, Bastigor + Tarantriss.",
+      "video_script": "Here are five ways to breed Loomen in Palworld one point zero. Combo one: breed Splatterina with Majex on your Breeding Farm, then add a cake. Combo two: pair Braloha and Moldron together, and you get the same egg. Combo three: Lyleen plus Digtoise works too, so use whichever Pals you have. Combo four: Roujay with Nyafia is another easy option. Combo five: breed Bastigor with Tarantriss on your Breeding Farm, then add a cake. Every egg hatches into Loomen. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Splatterina",
+        "Majex"
+      ],
+      "combos": [
+        [
+          "Splatterina",
+          "Majex"
+        ],
+        [
+          "Braloha",
+          "Moldron"
+        ],
+        [
+          "Lyleen",
+          "Digtoise"
+        ],
+        [
+          "Roujay",
+          "Nyafia"
+        ],
+        [
+          "Bastigor",
+          "Tarantriss"
+        ]
+      ],
+      "child": "Loomen",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Loomen 5"
+    }
+  },
+  "Lapiron 5": {
+    "spec": "scripts/specs/palworld_lapiron_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261229\\videos\\short-558dc851.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Lapiron",
+      "caption": "5 ways to breed Lapiron in Palworld 1.0: Nyafia + Loupmoon, Ghangler + Muffly, Moldron + Caprity, Celesdir + Fuddler, Prunelia + Foxcicle.",
+      "video_script": "Here are five ways to breed Lapiron in Palworld one point zero. Combo one: breed Nyafia with Loupmoon on your Breeding Farm, then add a cake. Combo two: pair Ghangler and Muffly together, and you get the same egg. Combo three: Moldron plus Caprity works too, so use whichever Pals you have. Combo four: Celesdir with Fuddler is another easy option. Combo five: breed Prunelia with Foxcicle on your Breeding Farm, then add a cake. Every egg hatches into Lapiron. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Nyafia",
+        "Loupmoon"
+      ],
+      "combos": [
+        [
+          "Nyafia",
+          "Loupmoon"
+        ],
+        [
+          "Ghangler",
+          "Muffly"
+        ],
+        [
+          "Moldron",
+          "Caprity"
+        ],
+        [
+          "Celesdir",
+          "Fuddler"
+        ],
+        [
+          "Prunelia",
+          "Foxcicle"
+        ]
+      ],
+      "child": "Lapiron",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Lapiron 5"
+    }
   }
 }

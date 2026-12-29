@@ -461,7 +461,9 @@ def build_video(spec_path: Path) -> dict:
         settings.gaming_tts_voice if category_of(spec) == "gaming" else _DEFAULT_VOICE
     )
     script = humor.insert(spec["video_script"], humor.for_spec(spec))  # one on-topic joke before the CTA
-    video = generate_video(paths, spec["title"], script, headline=spec["headline"], badge=badge_for(spec))
+    from scripts import ncs_music
+    video = generate_video(paths, spec["title"], script, headline=spec["headline"], badge=badge_for(spec),
+                           music_key=ncs_music.key_of(spec) if ncs_music.wants(spec) else None)
     return {"spec": spec_path.name, "images": paths, "video": video}
 
 

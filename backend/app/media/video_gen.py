@@ -409,6 +409,7 @@ def generate_video(
     narration_script: str,
     headline: str | None = None,
     badge: str = "TRENDING",
+    music_key: str | None = None,
 ) -> dict[str, Any]:
     """Assemble scene images + AI narration into an edited vertical short.
 
@@ -452,7 +453,16 @@ def generate_video(
             duration,
         )
 
-        video = VideoClip(renderer, duration=duration).set_audio(_build_audio(audio_path, duration))
+        audio = _build_audio(audio_path, duration)
+        if music_key:  # NCS bed under the narration (new / classic game shorts, owner 2026-12-29)
+            try:
+                from scripts import ncs_music
+                bed = output_dir / f"narration-{work_id}.music.wav"
+                if ncs_music.bed_file(audio_path, bed, duration, music_key):
+                    audio = AudioFileClip(str(bed)).set_duration(duration)
+            except Exception:  # noqa: BLE001 - never fail a short over its music
+                logger.warning("NCS bed failed; narration only", exc_info=True)
+        video = VideoClip(renderer, duration=duration).set_audio(audio)
         output_path = output_dir / f"short-{work_id}.mp4"
         video.write_videofile(
             str(output_path),

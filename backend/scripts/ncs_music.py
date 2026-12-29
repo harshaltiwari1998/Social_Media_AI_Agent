@@ -33,10 +33,12 @@ def available(key: str) -> bool:
 def wants(spec: dict) -> bool:
     """Spec videos that carry an NCS bed: Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO
     COPYRIGHT SONGS lagao") and any spec with `"music": true` (Hindi Avengers short, owner 2026-12-20: "piche background
-    music No copywrite songs lagao"). `"music": false` in a spec turns it off; `"ncs": "<slug>"` picks the track."""
+    music No copywrite songs lagao"). `"music": false` in a spec turns it off; `"ncs": "<slug>"` picks the track.
+    New / classic game shorts too (owner 2026-12-29: "haan NCS sab new game shorts me lagao", after the Wo Long 2 remux)."""
     if spec.get("music") is True:
         return True
-    return spec.get("music", True) is not False and str(spec.get("id", "")).startswith("yugioh")
+    return spec.get("music", True) is not False and (str(spec.get("id", "")).startswith("yugioh")
+                                                      or spec.get("slot") in ("new", "classic"))
 
 
 def key_of(spec: dict) -> str:

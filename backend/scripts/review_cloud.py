@@ -258,11 +258,12 @@ def _other_game(tid: str) -> bool:
 def _other_within(store, platform: str, hours: float) -> int:
     from datetime import datetime, timedelta, timezone
     start = (datetime.now(timezone.utc) - timedelta(hours=hours)).isoformat()
+    plats = (platform, "youtube_release") if platform == "youtube" else (platform,)
     c = store._get_conn()
-    n = c.execute("select count(*) from posted_trends where platform = ? and posted_at >= ? and dry_run=0 and post_id "
-                  "is not null and post_id != '' and post_id not like 'skip:%' and post_id not like 'hold:%' and trend_id "
-                  "like ? and " + " and ".join("trend_id not like ?" for _ in OTHER_NOT),
-                  (platform, start, OTHER_GAME + "%", *[p + "%" for p in OTHER_NOT])).fetchone()[0]
+    n = c.execute("select count(*) from posted_trends where platform in (" + ",".join("?" for _ in plats) + ") and "
+                  "posted_at >= ? and dry_run=0 and post_id is not null and post_id != '' and post_id not like 'skip:%' and "
+                  "post_id not like 'hold:%' and trend_id like ? and " + " and ".join("trend_id not like ?" for _ in OTHER_NOT),
+                  (*plats, start, OTHER_GAME + "%", *[p + "%" for p in OTHER_NOT])).fetchone()[0]
     c.close()
     return n
 
@@ -331,6 +332,30 @@ def release_private(store) -> None:
         return
 
 
+PRIVATE_GAME = REPO / "review" / "yt_game_private.json"  # [[trend_id, video_id], ...] released 1 per 4 h
+
+
+def release_private_games(store) -> None:
+    """owner 2026-12-29 ("Haan"): 6 of the 7 new-game / classic shorts that went up together that morning were set
+    private; each run makes the next one public when no other-game short went up on YouTube in the last 4 hours."""
+    if not PRIVATE_GAME.exists() or _other_within(store, "youtube", OTHER_GAP_H) >= 1:
+        return
+    from app.social.youtube import YouTubePoster
+    from googleapiclient.discovery import build
+    yt = build("youtube", "v3", credentials=YouTubePoster("youtube")._get_credentials())
+    for tid, vid in json.loads(PRIVATE_GAME.read_text(encoding="utf-8")):
+        items = yt.videos().list(part="status", id=vid).execute().get("items", [])
+        if not items or items[0]["status"]["privacyStatus"] != "private":
+            continue
+        st = items[0]["status"]
+        yt.videos().update(part="status", body={"id": vid, "status": {
+            "privacyStatus": "public", "selfDeclaredMadeForKids": st.get("madeForKids", False),
+            "embeddable": st.get("embeddable", True)}}).execute()
+        store.record_post(tid, "youtube_release", vid, False)
+        print(f"{tid}: made public on YouTube ({vid})", flush=True)
+        return
+
+
 def post() -> None:
     import httpx
 
@@ -352,6 +377,7 @@ def post() -> None:
     poster = dj.Poster()
     try:
         release_private(dj.store)
+        release_private_games(dj.store)
     except Exception as exc:  # noqa: BLE001 - never block the approved posts
         print("::warning::private Pokemon release failed:", str(exc)[:200], flush=True)
     games_file = Path(os.environ.get("MEDIA_OUTPUT_DIR", "media_output")) / "game_videos.json"

@@ -8901,7 +8901,7 @@
   "n": 272,
   "trend_id": "custom:chess-opening-ruy-lopez",
   "kind": "short",
-  "text": "How to Play the Ruy Lopez | Chess Opening in 30 Seconds\n\nRuy Lopez (C60): 1. e4 e5 2. Nf3 Nc6 3. Bb5\nThe bishop pins pressure on the knight that defends e5.\nEngine check: Stockfish 19, depth 22, +0.2.\n\nSave it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\n\n#chess #chessopenings #shorts",
+  "text": "How to Play the Ruy Lopez | Full Setup in 30 Seconds\n\nRuy Lopez (C60), the full setup move by move until every piece is out and the king is castled: 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. d3 b5 7. Bb3 d6 8. c3 O-O 9. Nbd2 Na5 10. Bc2 c5\nThe bishop pins pressure on the knight that defends e5.\nEngine check: Stockfish 19, depth 22, +0.1.\n\nSave it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #chessopenings #shorts",
   "tags": [
    "chess",
    "chess openings",
@@ -8927,7 +8927,8 @@
    "videos/272.light.mp4"
   ],
   "preview": "previews/272.mp4",
-  "added": "2026-12-28 06:45"
+  "added": "2026-12-28 06:45",
+  "replaced": "2026-12-29 21:10"
  },
  {
   "n": 273,

@@ -17362,5 +17362,37 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-bouldus-best-build-rock-piles-boulder-blast": {
+    "spec": "scripts/specs/games/aniimo_343_bouldus-best-build-rock-piles-boulder-blast.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-1f687623.mp4"
+  },
+  "aniimo-eklue-support-build-judgment-storm-target-weakness": {
+    "spec": "scripts/specs/games/aniimo_342_eklue-support-build-judgment-storm-target-weakness.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-0e14c770.mp4"
+  },
+  "aniimo-melloblum-support-build-rose-mark-healing-rose": {
+    "spec": "scripts/specs/games/aniimo_341_melloblum-support-build-rose-mark-healing-rose.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-b94bd472.mp4"
+  },
+  "aniimo-pomawk-best-build-tuning-sonic-boom": {
+    "spec": "scripts/specs/games/aniimo_340_pomawk-best-build-tuning-sonic-boom.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-fd7d77a2.mp4"
+  },
+  "aniimo-thornblade-best-build-sword-dance-elegant-waltz": {
+    "spec": "scripts/specs/games/aniimo_339_thornblade-best-build-sword-dance-elegant-waltz.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-033d0c10.mp4"
+  },
+  "aniimo-inferlupa-best-build-full-energy-wolfpack-onslaught": {
+    "spec": "scripts/specs/games/aniimo_338_inferlupa-best-build-full-energy-wolfpack-onslaught.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-f1796835.mp4"
+  },
+  "palworld-guide-silvance-spore-stalwart-world-tree-boss": {
+    "spec": "scripts/specs/games/palguide_231_palworld-guide-silvance-spore-stalwart-world-tree-boss.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-f65722a4.mp4"
+  },
+  "palworld-guide-solenne-untainted-maiden-world-tree-handiwork": {
+    "spec": "scripts/specs/games/palguide_230_palworld-guide-solenne-untainted-maiden-world-tree-handiwork.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-c6a84a35.mp4"
   }
 }

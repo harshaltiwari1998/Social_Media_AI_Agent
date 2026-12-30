@@ -9841,5 +9841,177 @@
       "unique": false,
       "key": "Lapiron 5"
     }
+  },
+  "Carnibora 5": {
+    "spec": "scripts/specs/palworld_carnibora_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-4a34fbe3.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Carnibora",
+      "caption": "5 ways to breed Carnibora in Palworld 1.0: Ghangler + Amione, Moldron + Jelliette, Whalaska + Bristla, Nyafia + Sweepa, Dualith + Cremis.",
+      "video_script": "Here are five ways to breed Carnibora in Palworld one point zero. Combo one: breed Ghangler with Amione on your Breeding Farm, then add a cake. Combo two: pair Moldron and Jelliette together, and you get the same egg. Combo three: Whalaska plus Bristla works too, so use whichever Pals you have. Combo four: Nyafia with Sweepa is another easy option. Combo five: breed Dualith with Cremis on your Breeding Farm, then add a cake. Every egg hatches into Carnibora. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Ghangler",
+        "Amione"
+      ],
+      "combos": [
+        [
+          "Ghangler",
+          "Amione"
+        ],
+        [
+          "Moldron",
+          "Jelliette"
+        ],
+        [
+          "Whalaska",
+          "Bristla"
+        ],
+        [
+          "Nyafia",
+          "Sweepa"
+        ],
+        [
+          "Dualith",
+          "Cremis"
+        ]
+      ],
+      "child": "Carnibora",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Carnibora 5"
+    }
+  },
+  "Ragnahawk 5": {
+    "spec": "scripts/specs/palworld_ragnahawk_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-9b4224c1.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Ragnahawk",
+      "caption": "5 ways to breed Ragnahawk in Palworld 1.0: Frostplume + Palumba, Majex + Relaxaurus, Whalaska + Prunelia, Nitemary + Sekhmet, Cryolinx + Reptyro.",
+      "video_script": "Here are five ways to breed Ragnahawk in Palworld one point zero. Combo one: breed Frostplume with Palumba on your Breeding Farm, then add a cake. Combo two: pair Majex and Relaxaurus together, and you get the same egg. Combo three: Whalaska plus Prunelia works too, so use whichever Pals you have. Combo four: Nitemary with Sekhmet is another easy option. Combo five: breed Cryolinx with Reptyro on your Breeding Farm, then add a cake. Every egg hatches into Ragnahawk. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Frostplume",
+        "Palumba"
+      ],
+      "combos": [
+        [
+          "Frostplume",
+          "Palumba"
+        ],
+        [
+          "Majex",
+          "Relaxaurus"
+        ],
+        [
+          "Whalaska",
+          "Prunelia"
+        ],
+        [
+          "Nitemary",
+          "Sekhmet"
+        ],
+        [
+          "Cryolinx",
+          "Reptyro"
+        ]
+      ],
+      "child": "Ragnahawk",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Ragnahawk 5"
+    }
+  },
+  "Cryolinx 5": {
+    "spec": "scripts/specs/palworld_cryolinx_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-937dfc9e.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Cryolinx",
+      "caption": "5 ways to breed Cryolinx in Palworld 1.0: Nyafia + Wumpo, Suzaku + Ghangler, Dualith + Felbat, Grizzbolt + Reptyro, Sekhmet + Quivern.",
+      "video_script": "Here are five ways to breed Cryolinx in Palworld one point zero. Combo one: breed Nyafia with Wumpo on your Breeding Farm, then add a cake. Combo two: pair Suzaku and Ghangler together, and you get the same egg. Combo three: Dualith plus Felbat works too, so use whichever Pals you have. Combo four: Grizzbolt with Reptyro is another easy option. Combo five: breed Sekhmet with Quivern on your Breeding Farm, then add a cake. Every egg hatches into Cryolinx. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Nyafia",
+        "Wumpo"
+      ],
+      "combos": [
+        [
+          "Nyafia",
+          "Wumpo"
+        ],
+        [
+          "Suzaku",
+          "Ghangler"
+        ],
+        [
+          "Dualith",
+          "Felbat"
+        ],
+        [
+          "Grizzbolt",
+          "Reptyro"
+        ],
+        [
+          "Sekhmet",
+          "Quivern"
+        ]
+      ],
+      "child": "Cryolinx",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Cryolinx 5"
+    }
+  },
+  "Prunelia 5": {
+    "spec": "scripts/specs/palworld_prunelia_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-203d4d30.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Prunelia",
+      "caption": "5 ways to breed Prunelia in Palworld 1.0: Ragnahawk + Tarantriss, Frostplume + Rayhound, Helzephyr + Vanwyrm, Grizzbolt + Smokie, Mimog + Cryolinx.",
+      "video_script": "Here are five ways to breed Prunelia in Palworld one point zero. Combo one: breed Ragnahawk with Tarantriss on your Breeding Farm, then add a cake. Combo two: pair Frostplume and Rayhound together, and you get the same egg. Combo three: Helzephyr plus Vanwyrm works too, so use whichever Pals you have. Combo four: Grizzbolt with Smokie is another easy option. Combo five: breed Mimog with Cryolinx on your Breeding Farm, then add a cake. Every egg hatches into Prunelia. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Ragnahawk",
+        "Tarantriss"
+      ],
+      "combos": [
+        [
+          "Ragnahawk",
+          "Tarantriss"
+        ],
+        [
+          "Frostplume",
+          "Rayhound"
+        ],
+        [
+          "Helzephyr",
+          "Vanwyrm"
+        ],
+        [
+          "Grizzbolt",
+          "Smokie"
+        ],
+        [
+          "Mimog",
+          "Cryolinx"
+        ]
+      ],
+      "child": "Prunelia",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Prunelia 5"
+    }
   }
 }

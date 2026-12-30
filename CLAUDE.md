@@ -512,7 +512,7 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   All 131 strict hits + 30 sheets opened: no nudity. Cut (no blur): Kitty Litter talk, the peacock shot, Jason knocking down a woman
   at Leaf Links (4958-4998), KD's club / pool bikinis / Royce's cabana (5950-6240), the Rocky Chavez synthetics lab (6395-6995),
   bodies dumped in the water, menus (CLIP menu >= 0.5 + OCR), slur / sexual lines as `SOUND_CUTS`. Short titles are in
-  `gta6_day30/titles.txt`, written from 4-frame sheets per short (`check/psheets/`), not from the story outline. Not posted.
+  `gta6_day30/titles.txt`, written from 4-frame sheets per short (`check/psheets/`), not from the story outline. Owner 2026-12-30 ("yes"): on the posting queue after day 28 (`LATER`; short 143 held - guard shot, too little left to trim). Day 29 has no plan (only loot shorts).
   Car-location shorts (owner 2026-12-30: "cars ke location ka bhi videos banao bohot"): `loot-cars-top-value`, `-not-worth`,
   `-trackers`, `loot-d29-dolos-exotic` from the car cards `car_scan.py` reads (`dayNN_cars.json`), on the review page.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
@@ -1092,6 +1092,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-30 - GTA 6 day 30 on the posting queue after day 28 (owner); CineAI stays on (owner: no pause).
 - 2026-12-30 - Chess openings ~1 min (owner: "Chess ke 1 min ka videos banao 30 sec nahi"): every move spoken on its own with one reason read from the position (`chess_shorts.why`: castling = king safety, recapture, what the piece now attacks - only f2/f7/h2/h7 and centre pawns, centre pawn, develops), then the opening's IDEAS line + CTA; title "Every Move Explained". Caro-Kann sample 67 s on the review page; Ruy Lopez / Sicilian / French went up in the 30 s format.
 - 2026-12-30 - HarryBeast Gaming YouTube back to GTA 6 + chess only (owner: "baki pause"): `store.YT_GTA6_ONLY_ON = True`, Yu-Gi-Oh drip Instagram-only, private new-game releases stopped.
 - 2026-12-30 - GTA 6 day 30 (Chapter 4 Part 7) planned: 179 shorts + 7 long, no nudity, cuts listed in its make_plan.py; rendering, not posted. Car-location shorts (top value, not worth it, trackers, Dolos exotic) and battle #315 Charizard vs Blastoise on the review page.

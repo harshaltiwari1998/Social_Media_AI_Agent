@@ -506,6 +506,15 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   out again -> a +heart pops up; heart times in its spec note). 2026-12-28 (owner: "aaise loot, marked bills aur bohot saare video
   banao"): 7 more how-to shorts from days 24-29 (sell cars, free gift vehicles, biggest banks, stash cars, fences, Scooter Bros,
   don't lose loot), shown on the review page. Gaps avoided in them: Lucia bent over a bike (day29 7056+), narcotics text.
+  GTA 6 day 30 = `gta6_day30` (Chapter 4 Part 7 stream gXtoum0rzjg, 2:59; owner 2026-12-30: "maine live stream kiya he to aapna
+  kaam karo") = 179 shorts + 7 long (Randy's Wish List: '64 Coquette, Benefactor Dubsta, Buckingham Jubilee, '64 Mamba GT from
+  Leaf Links; Dre'Quan + the Crowex dealer; the airport baggage job with Omar; Chatfield Storage chop yard; the Purple Drank Emerus).
+  All 131 strict hits + 30 sheets opened: no nudity. Cut (no blur): Kitty Litter talk, the peacock shot, Jason knocking down a woman
+  at Leaf Links (4958-4998), KD's club / pool bikinis / Royce's cabana (5950-6240), the Rocky Chavez synthetics lab (6395-6995),
+  bodies dumped in the water, menus (CLIP menu >= 0.5 + OCR), slur / sexual lines as `SOUND_CUTS`. Short titles are in
+  `gta6_day30/titles.txt`, written from 4-frame sheets per short (`check/psheets/`), not from the story outline. Not posted.
+  Car-location shorts (owner 2026-12-30: "cars ke location ka bhi videos banao bohot"): `loot-cars-top-value`, `-not-worth`,
+  `-trackers`, `loot-d29-dolos-exotic` from the car cards `car_scan.py` reads (`dayNN_cars.json`), on the review page.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -844,7 +853,12 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 
 ## Decisions and owner rules (do not break)
 
-- **GTA-6-only rule OFF since 2026-12-28** (owner: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the
+- **GTA-6-only rule ON again since 2026-12-30** (owner: "Abhi sab GTA 6 aur Chess hi Jane do youtube pe baki pause"):
+  `store.YT_GTA6_ONLY_ON = True` - HarryBeast Gaming YouTube takes only GTA 6 + chess (`store.YT_GAMING_ONLY`); everything else
+  gets `skip:yt-gta6-only` there (Instagram / Facebook unchanged), the Yu-Gi-Oh drip (`.cache/ygo_daily.py`) is Instagram-only,
+  the YouTube backfill stops and the private new-game shorts (`review/yt_game_private.json`) stay private. To resume: set it
+  False (skipped videos can be backfilled with `store.clear_yt_gta6_skip`, like on 2026-12-28).
+- **GTA-6-only rule was OFF 2026-12-28 - 2026-12-30** (owner: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the
   pahile"): `store.YT_GTA6_ONLY_ON = False` - every gaming upload (Pokemon fusions, Yu-Gi-Oh drip 2 a day, Aniimo / Palworld,
   deals, chess) goes to HarryBeast Gaming YouTube again, still after review and within `review_cloud.DAILY_CAPS`; `fusion_ep.py`
   queues fusions for YouTube too. Backfill (owner the same day: "purane 82 videos bhi YouTube pe daal do"): approved Aniimo /
@@ -1078,6 +1092,8 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2026-12-30 - HarryBeast Gaming YouTube back to GTA 6 + chess only (owner: "baki pause"): `store.YT_GTA6_ONLY_ON = True`, Yu-Gi-Oh drip Instagram-only, private new-game releases stopped.
+- 2026-12-30 - GTA 6 day 30 (Chapter 4 Part 7) planned: 179 shorts + 7 long, no nudity, cuts listed in its make_plan.py; rendering, not posted. Car-location shorts (top value, not worth it, trackers, Dolos exotic) and battle #315 Charizard vs Blastoise on the review page.
 - 2026-12-29 - Battle shorts v4, one continuous fight (owner on v3 #289: "bich bich me scene change ho raha he ye nahi hona chahiye ... aura sphere ... aage jate hue"): `.cache/battle_fight.py art|video <id>` - one Qwen arena painting + 3D-render cut-outs of each pose / forme (free Qwen Space, official art as reference, body plan checked on `fight/sheet.jpg`; `looks_left.json` says which drawn poses face left), animated locally in `.cache/battle_fight_anim.py` (charge-ups, projectiles with trails that travel across, shield, knock-back, dash after-images, forme / Mega swap in a white flash, beam clash, camera pans / push-ins, no cuts). Lucario vs Deoxys rebuilt and swapped as #289. Chess openings are now the FULL setup in ~30 s (`chess_shorts.SETUPS` = textbook main lines checked with Stockfish, played until that side's minor pieces are out and the king castled, moves read in pairs, no eval / joke; owner on #288); #272 Ruy Lopez and #307 French rebuilt the same way.
 - 2026-12-29 - New / classic game shorts carry an NCS bed + credit (owner: "haan NCS sab new game shorts me lagao"): `ncs_music.wants` covers slots `new` / `classic`, `video_gen.generate_video(music_key=...)` mixes it (laptop only - CI has no mp3s).
 - 2026-12-29 - Thumbnails (owner checked them in vidIQ: "kuch kuch bakwas"): the 15 GTA 6 long videos posted since 23 Dec get v3 thumbnails (`gameplay_out/gta6_thumbs_v3/make_thumbs.py` HOOKS, `compose()`), and every new GTA 6 long video gets one by itself - `gameplay_out/gta6_thumbs_v3/auto.py` (end of `.cache/gta6_hourly.cmd`: long videos posted in the last 4 days without a v3 thumbnail, hook from `hooks.json` or the mission name, 12 frames from the local file or YouTube's stills, title-card and NudeNet frames skipped, done list `set_done.txt`, sheet `auto_sheet.jpg`). Card-style shorts (Aniimo / Palworld / new / classic): screenshots fill the whole card (creature art stays whole), headline 66 -> 80 px, the label is dropped when it repeats the headline. The 6 new-game shorts that went up together on 29 Dec were set private and come back 1 per 4 h (`review_cloud.release_private_games`, `review/yt_game_private.json`).

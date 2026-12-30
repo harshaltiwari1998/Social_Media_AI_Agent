@@ -340,6 +340,8 @@ def release_private_games(store) -> None:
     private; each run makes the next one public when no other-game short went up on YouTube in the last 4 hours."""
     if not PRIVATE_GAME.exists() or _other_within(store, "youtube", OTHER_GAP_H) >= 1:
         return
+    if store.YT_GTA6_ONLY_ON:
+        return  # owner 2026-12-30: YouTube = GTA 6 + chess only - the private new-game shorts stay private
     from app.social.youtube import YouTubePoster
     from googleapiclient.discovery import build
     yt = build("youtube", "v3", credentials=YouTubePoster("youtube")._get_credentials())

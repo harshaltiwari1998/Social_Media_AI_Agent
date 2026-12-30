@@ -17394,5 +17394,13 @@
   "palworld-guide-solenne-untainted-maiden-world-tree-handiwork": {
     "spec": "scripts/specs/games/palguide_230_palworld-guide-solenne-untainted-maiden-world-tree-handiwork.json",
     "video": "F:\\AI AGENT\\run_anipal_20261230\\videos\\short-c6a84a35.mp4"
+  },
+  "titan-quest-2-january-19": {
+    "spec": "scripts/specs/games/new_79_titan-quest-2-january-19.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261230\\videos\\short-28d0a91b.mp4"
+  },
+  "ludo-king-2016": {
+    "spec": "scripts/specs/games/classic_105_ludo-king-2016.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261230\\videos\\short-e67bd707.mp4"
   }
 }

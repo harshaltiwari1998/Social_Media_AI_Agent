@@ -52,6 +52,8 @@ HL = (246, 246, 105) if FLAT else (246, 215, 92)
 PIECE_CREDIT = "Chess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons)." if FLAT else ""
 GREEN, GOLD = (80, 200, 120), (255, 196, 0)
 VALUE = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 0}
+VAL = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 99}
+HOME_MINORS = {chess.B1, chess.G1, chess.C1, chess.F1, chess.B8, chess.G8, chess.C8, chess.F8}
 NAMES = {chess.PAWN: "pawn", chess.KNIGHT: "knight", chess.BISHOP: "bishop", chess.ROOK: "rook", chess.QUEEN: "queen",
          chess.KING: "king"}
 JOKES = ["My rating goes up every time I watch somebody else play.",
@@ -773,6 +775,71 @@ def short_say(san: str) -> str:
     return f"{pc} {body[-2:]}" if pc else body[:2]
 
 
+VAL = {chess.PAWN: 1, chess.KNIGHT: 3, chess.BISHOP: 3, chess.ROOK: 5, chess.QUEEN: 9, chess.KING: 99}
+HOME_MINORS = {chess.B1, chess.G1, chess.C1, chess.F1, chess.B8, chess.G8, chess.C8, chess.F8}
+NAMES = {chess.PAWN: "pawn", chess.KNIGHT: "knight", chess.BISHOP: "bishop", chess.ROOK: "rook", chess.QUEEN: "queen"}
+
+
+def why(b: chess.Board, mv: chess.Move, prev) -> str:
+    """one short spoken reason for an opening move, from the position itself (python-chess) - never a made-up plan:
+    castling = king safety, a recapture, what the moved piece now attacks, a centre pawn, or a developing move"""
+    pc = b.piece_at(mv.from_square)
+    if b.is_castling(mv):
+        return "king to safety" if chess.square_file(mv.to_square) > 4 else "king goes queenside"
+    after = b.copy(); after.push(mv)
+    if after.is_check():
+        hit = "with check"
+    else:
+        # pawns only where it means something: the f2 / f7 / h2 / h7 weak spots and the four centre squares
+        key_pawns = {chess.F2, chess.F7, chess.H2, chess.H7, chess.D4, chess.D5, chess.E4, chess.E5}
+        tgt = [(after.piece_at(q).piece_type, q) for q in after.attacks(mv.to_square)
+               if after.piece_at(q) and after.piece_at(q).color != pc.color and after.piece_at(q).piece_type != chess.KING
+               and (after.piece_at(q).piece_type != chess.PAWN or q in key_pawns) and q not in HOME_MINORS]
+        tgt.sort(key=lambda x: -x[0])
+        hit = ""
+        if tgt:
+            t, q = tgt[0]
+            hit = (f"hits the {NAMES[t]} on {chess.square_name(q)}" if t != chess.PAWN
+                   else f"aims at {chess.square_name(q)}")
+    if b.is_capture(mv):
+        took = b.piece_at(mv.to_square)
+        if prev is not None and prev.to_square == mv.to_square and b.move_stack and b.copy().pop() is not None \
+                and len(b.move_stack) >= 1 and _was_capture(b):
+            return "taking back"
+        if pc.piece_type == chess.PAWN:
+            return "a trade in the centre"
+        if took and took.piece_type == pc.piece_type:
+            return f"trades the {NAMES[pc.piece_type]}s"
+        return f"takes the {NAMES[took.piece_type]}" if took else "takes"
+    if pc.piece_type == chess.PAWN:
+        if hit and not hit.startswith("aims"):
+            return hit.replace("hits", "kicks")
+        f = chess.square_file(mv.to_square)
+        return ("fights for the centre" if 2 <= f <= 5 else "space on the queenside" if f < 2
+                else "space on the kingside")
+    if pc.piece_type in (chess.KNIGHT, chess.BISHOP) and mv.from_square in HOME_MINORS:
+        return "develops" + (("" if not hit else " " + hit if hit.startswith("with") else " and " + hit))
+    if pc.piece_type == chess.QUEEN:
+        return "queen joins in" + (("" if not hit else " " + hit if hit.startswith("with") else " and " + hit))
+    if pc.piece_type == chess.ROOK:
+        return "rook joins in"
+    if pc.piece_type == chess.KING:
+        return "king tucks in"
+    att = [b.piece_at(q).piece_type for q in b.attackers(not pc.color, mv.from_square)]
+    if chess.PAWN in att:
+        return "escapes the pawn" + (("" if not hit else " " + hit if hit.startswith("with") else " and " + hit))
+    if any(VAL[a] <= VAL[pc.piece_type] for a in att):
+        return "steps away" + (("" if not hit else " " + hit if hit.startswith("with") else " and " + hit))
+    return hit or "reroutes"
+
+
+def _was_capture(b: chess.Board) -> bool:
+    """was the last move played on b a capture"""
+    x = b.copy()
+    last = x.pop()
+    return x.is_capture(last)
+
+
 def developed(b: chess.Board, color: bool) -> bool:
     """both knights and both bishops off their home squares and the king castled"""
     home = [chess.B1, chess.G1, chess.C1, chess.F1] if color else [chess.B8, chess.G8, chess.C8, chess.F8]
@@ -844,13 +911,16 @@ def build_opening(name: str) -> Path:
         sans.append(b.san(mv)); b.push(mv)
     # owner 2026-12-29 (Sicilian sample): a Black opening is shown from Black's side, board flipped
     c = Clip(work, chess.Board(), black_side)
-    c.say("hook", f"The full {full} setup in thirty seconds.", gap=0.15, tight=True)
-    for k in range(0, len(moves), 2):
-        pair = moves[k:k + 2]
-        words = ", ".join(short_say(x) for x in sans[k:k + 2])
-        c.say(f"m{k // 2:02d}", words[0].upper() + words[1:] + ".", moves=pair, at=0.05, gap=0.08, tight=True)
+    # owner 2026-12-30: "Chess ke 1 min ka videos banao 30 sec nahi" - every move on its own with one reason (~60 s)
+    c.say("hook", f"The {full}, every move explained.", gap=0.2, tight=True)
+    bb = chess.Board()
+    for k, mv in enumerate(moves):
+        words = short_say(sans[k]) + ", " + why(bb, mv, moves[k - 1] if k else None) + "."
+        c.say(f"w{k:02d}", words[0].upper() + words[1:], moves=[mv], at=0.05, gap=0.12, tight=True)
+        bb.push(mv)
     c.arrows.append((c.t, c.t + 3.5, [(moves[-1], GREEN)]))
     done = developed(b, side)
+    c.say("idea", IDEAS[key], gap=0.25, tight=True)
     c.say("cta", ("Every piece is out and the king is safe. " if done else "That's the full setup. ")
           + "Save this and play it.", gap=0.6)
 
@@ -859,8 +929,8 @@ def build_opening(name: str) -> Path:
     out = work / "short.mp4"
     c.render(out, title_fn, "fearless")
     line = " ".join((f"{i // 2 + 1}. " if i % 2 == 0 else "") + x for i, x in enumerate(sans))
-    meta = {"title": f"How to Play the {full} | Full Setup in 30 Seconds",
-            "description": (f"{full} ({eco}), the full setup move by move until every piece is out and the king is "
+    meta = {"title": f"How to Play the {full} | Every Move Explained",
+            "description": (f"{full} ({eco}), every move explained until every piece is out and the king is "
                             f"castled: {line}\n{IDEAS[key]}\nEngine check: Stockfish 19, depth 22, {ev:+.1f}.\n\n"
                             "Save it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\n"
                             + (PIECE_CREDIT + "\n" if PIECE_CREDIT else "") + "\n#chess #chessopenings #shorts"),

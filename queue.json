@@ -11983,5 +11983,213 @@
   ],
   "preview": "previews/363.mp4",
   "added": "2026-12-31 12:18"
+ },
+ {
+  "n": 364,
+  "kind": "short",
+  "text": "I Ignored My Attacked Queen and Won in 8 Moves | Chess\n\nMy own 10 minute game on chess.com (rated 777). 1.e4 e5 2.Bc4 Nc6 3.d3 Bc5 4.Nf3 d6 5.Ng5 Nh6 6.Qh5 Bg4 7.Bxf7+ Nxf7 8.Qxf7#\nBlack's only save after 7.Bxf7+ was 7...Kd7 (Stockfish 19: Black better, about -1.7). 7...Nxf7 allows mate in one.\nWould you have found Kd7?\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #shorts",
+  "tags": [
+   "chess",
+   "chess shorts",
+   "checkmate",
+   "chess trap",
+   "fried liver",
+   "f7 attack",
+   "italian game",
+   "chess blunder",
+   "win in 8 moves",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "trend_id": "custom:chess-mygame-20261231",
+  "source": "run_pagechess_20261231",
+  "files": [
+   "videos/364.mp4"
+  ],
+  "light": [
+   "videos/364.light.mp4"
+  ],
+  "preview": "previews/364.mp4",
+  "added": "2026-12-31 20:19"
+ },
+ {
+  "n": 365,
+  "kind": "short",
+  "text": "Alien Gambit for White | 3 Traps Against the Caro-Kann | Chess Opening\n\nThe Alien Gambit (B15, Caro-Kann Defense): 1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Ng5 h6 6.Nxf7 Kxf7 7.Bc4+ e6 8.Qe2\nTraps after 8.Qe2: 8...Nfd7?? 9.Qxe6#; 8...Nbd7?? 9.Qxe6+ Kg6 10.Bd3+ Kh5 11.Qh3#; 8...Bc5?? 9.dxc5.\nHonest check: after 8...c5 Stockfish 19 gives Black about -3.0, so it is a surprise weapon for fast games, not a refutation.\nOpening name and moves: lichess-org/chess-openings (CC0).\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #shorts",
+  "tags": [
+   "chess",
+   "alien gambit",
+   "caro-kann",
+   "chess traps",
+   "chess openings",
+   "gambit for white",
+   "chess shorts",
+   "checkmate trap",
+   "blitz chess",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "trend_id": "custom:chess-alien-gambit",
+  "source": "run_pagechess_20261231",
+  "files": [
+   "videos/365.mp4"
+  ],
+  "light": [
+   "videos/365.light.mp4"
+  ],
+  "preview": "previews/365.mp4",
+  "added": "2026-12-31 20:19"
+ },
+ {
+  "n": 366,
+  "kind": "long",
+  "spec": {
+   "id": "chess-mygame-20261231",
+   "title": "I Won in 8 Moves - One Natural Move Lost the Game | My Chess Game Explained",
+   "description": "My own 10 minute rapid game on chess.com, rated 777, explained move by move with Stockfish 19.\n1.e4 e5 2.Bc4 Nc6 3.d3 Bc5 4.Nf3 d6 5.Ng5 Nh6 6.Qh5 Bg4 7.Bxf7+ Nxf7 8.Qxf7#\nThe critical moment: 6...Bg4 hit my queen; the safe 7.Qh4 was better, I gambled with 7.Bxf7+. Black's only good reply was 7...Kd7 (about -1.7 for Black); 7...Nxf7 allowed 8.Qxf7 mate.\n\nGame played by me (HarryBeast20) on chess.com, redrawn on our own board. Analysis: Stockfish 19, depth 20.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).",
+   "tags": [
+    "chess",
+    "my chess game",
+    "chess game analysis",
+    "checkmate in 8 moves",
+    "italian game",
+    "f7 attack",
+    "chess blunder",
+    "chess for beginners",
+    "game review",
+    "stockfish",
+    "HarryBeast Gaming"
+   ],
+   "category": "gaming",
+   "platforms": [
+    "youtube"
+   ],
+   "hashtags": [
+    "chess",
+    "chessgame"
+   ]
+  },
+  "entry": {
+   "spec": "chess:chess-mygame-20261231",
+   "kind": "long",
+   "video": null,
+   "chapters": "0:00 Intro\n0:13 The game, move by move\n1:06 The critical moment\n1:22 Black's three replies\n1:47 The mistake\n2:14 The lesson",
+   "thumbnail": "videos/366.thumb.jpg"
+  },
+  "category": "gaming",
+  "safety": [],
+  "trend_id": "custom:long-chess-mygame-20261231",
+  "source": "run_pagechess_20261231",
+  "files": [
+   "videos/366.mp4"
+  ],
+  "light": [],
+  "preview": "previews/366.mp4",
+  "added": "2026-12-31 20:20"
+ },
+ {
+  "n": 367,
+  "kind": "long",
+  "spec": {
+   "id": "chess-3-openings",
+   "title": "3 Chess Openings for Beginners | Every Move Explained (White and Black)",
+   "description": "Three chess openings for beginners, every move explained until the pieces are out and the king is safe:\nthe Italian Game for White, the Caro-Kann Defense against 1.e4 and the Queen's Gambit Declined against 1.d4.\n\nItalian Game (C50), for White: 1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d3 d6 6. O-O O-O 7. Bg5 h6 8. Bh4 a6 9. Nbd2 Ba7\nThe bishop on c4 aims straight at f7, the weakest square near Black's king. Stockfish 19, depth 22: +0.1.\n\nCaro-Kann Defense (B10), for Black against e4: 1. e4 c6 2. d4 d5 3. Nc3 dxe4 4. Nxe4 Bf5 5. Ng3 Bg6 6. Nf3 Nd7 7. Bd3 e6 8. O-O Ngf6 9. Re1 Be7 10. c4 O-O\nA rock solid defence, and Black's light bishop can still come out. Stockfish 19, depth 22: +0.1.\n\nQueen's Gambit Declined (D30), for Black against d4: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O\nBlack keeps a strong pawn on d5, develops calmly and castles; the light bishop comes out later. Stockfish 19, depth 22: +0.2.\n\nOpening names and first moves: lichess-org/chess-openings (CC0). Lines checked with Stockfish 19.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\nFollow HarryBeast Gaming for chess every day.",
+   "tags": [
+    "chess",
+    "chess openings",
+    "chess openings for beginners",
+    "italian game",
+    "caro-kann defense",
+    "queen's gambit declined",
+    "how to play chess",
+    "chess for beginners",
+    "best chess openings",
+    "chess tips",
+    "stockfish",
+    "HarryBeast Gaming"
+   ],
+   "category": "gaming",
+   "platforms": [
+    "youtube"
+   ],
+   "hashtags": [
+    "chess",
+    "chessopenings",
+    "chessforbeginners"
+   ]
+  },
+  "entry": {
+   "spec": "chess:chess-3-openings",
+   "kind": "long",
+   "video": null,
+   "chapters": "0:00 Intro\n0:11 Italian Game (for White)\n1:11 Caro-Kann Defense (for Black against e4)\n2:13 Queen's Gambit Declined (for Black against d4)\n3:21 Which one to play",
+   "thumbnail": "videos/367.thumb.jpg"
+  },
+  "category": "gaming",
+  "safety": [],
+  "trend_id": "custom:long-chess-3-openings",
+  "source": "run_pagechess_20261231",
+  "files": [
+   "videos/367.mp4"
+  ],
+  "light": [],
+  "preview": "previews/367.mp4",
+  "added": "2026-12-31 20:20"
+ },
+ {
+  "n": 368,
+  "kind": "long",
+  "spec": {
+   "id": "chess-10-puzzles",
+   "title": "10 Chess Puzzles From Easy to Hard | How Many Can You Solve",
+   "description": "10 chess puzzles from easy to hard. Pause, find the move, then check the answer.\n\nPuzzle 1: Black to play - Qxe4 cxb7 Qxb7 Re1 Qa7+\nPuzzle 2: Black to play - Bxe4 Rxe4 Rxe4 Qxe4 Qxe4\nPuzzle 3: Black to play - Rad6 Rd4 Rxd4 Qe3 Rd1+\nPuzzle 4: Black to play - Nxf4 c3 Qc6 g3 Qg2+\nPuzzle 5: White to play - Rxa7 h6 Qxb5 Rcf6 Rae7\nPuzzle 6: White to play - Qxf7+ Kh8 Rf3 Nh7 Rh3\nPuzzle 7: White to play - Qxd7+ Rgxd7 g3 Rf8 Nc3\nPuzzle 8: White to play - Rxf6 Qe7 Rf7 Qd8 Nxd6\nPuzzle 9: White to play - Bxf7+ Kxe7 Re1+ Ne5 Nxe5\nPuzzle 10: Black to play - Qxg2+ Kc3 b5 Kd3 Qb2 e4 Rf3#\n\nPositions from our own Stockfish self-play games, checked with Stockfish 19.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).",
+   "tags": [
+    "chess",
+    "chess puzzles",
+    "chess tactics",
+    "find the best move",
+    "chess puzzle challenge",
+    "brilliant move",
+    "chess for beginners",
+    "stockfish",
+    "HarryBeast Gaming"
+   ],
+   "category": "gaming",
+   "platforms": [
+    "youtube"
+   ],
+   "hashtags": [
+    "chess",
+    "chesspuzzles",
+    "chesstactics"
+   ]
+  },
+  "entry": {
+   "spec": "chess:chess-10-puzzles",
+   "kind": "long",
+   "video": null,
+   "chapters": "0:00 Intro\n0:12 Puzzle 1 - Only one move wins\n0:42 Puzzle 2 - Only one move wins\n1:13 Puzzle 3 - Only one move wins\n1:42 Puzzle 4 - Only one move wins\n2:12 Puzzle 5 - Only one move wins\n2:48 Puzzle 6 - Find the fork\n3:19 Puzzle 7 - Find the fork\n3:51 Puzzle 8 - Find the brilliant move\n4:22 Puzzle 9 - Find the brilliant move\n4:56 Puzzle 10 - Only one move wins\n5:29 Your score",
+   "thumbnail": "videos/368.thumb.jpg"
+  },
+  "category": "gaming",
+  "safety": [],
+  "trend_id": "custom:long-chess-10-puzzles",
+  "source": "run_pagechess_20261231",
+  "files": [
+   "videos/368.mp4"
+  ],
+  "light": [],
+  "preview": "previews/368.mp4",
+  "added": "2026-12-31 20:20"
  }
 ]

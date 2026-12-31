@@ -10013,5 +10013,177 @@
       "unique": false,
       "key": "Prunelia 5"
     }
+  },
+  "Dynamoff 5": {
+    "spec": "scripts/specs/palworld_dynamoff_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-a61729d4.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Dynamoff",
+      "caption": "5 ways to breed Dynamoff in Palworld 1.0: Nyafia + Digtoise, Rayhound + Ghangler, Mimog + Reptyro, Dualith + Dumud, Sekhmet + Reindrix.",
+      "video_script": "Here are five ways to breed Dynamoff in Palworld one point zero. Combo one: breed Nyafia with Digtoise on your Breeding Farm, then add a cake. Combo two: pair Rayhound and Ghangler together, and you get the same egg. Combo three: Mimog plus Reptyro works too, so use whichever Pals you have. Combo four: Dualith with Dumud is another easy option. Combo five: breed Sekhmet with Reindrix on your Breeding Farm, then add a cake. Every egg hatches into Dynamoff. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Nyafia",
+        "Digtoise"
+      ],
+      "combos": [
+        [
+          "Nyafia",
+          "Digtoise"
+        ],
+        [
+          "Rayhound",
+          "Ghangler"
+        ],
+        [
+          "Mimog",
+          "Reptyro"
+        ],
+        [
+          "Dualith",
+          "Dumud"
+        ],
+        [
+          "Sekhmet",
+          "Reindrix"
+        ]
+      ],
+      "child": "Dynamoff",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Dynamoff 5"
+    }
+  },
+  "Leafan 5": {
+    "spec": "scripts/specs/palworld_leafan_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-13bd408d.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Leafan",
+      "caption": "5 ways to breed Leafan in Palworld 1.0: Frostplume + Fenglope, Nyafia + Felbat, Azurmane + Dazzi, Relaxaurus + Tarantriss, Smokie + Reptyro.",
+      "video_script": "Here are five ways to breed Leafan in Palworld one point zero. Combo one: breed Frostplume with Fenglope on your Breeding Farm, then add a cake. Combo two: pair Nyafia and Felbat together, and you get the same egg. Combo three: Azurmane plus Dazzi works too, so use whichever Pals you have. Combo four: Relaxaurus with Tarantriss is another easy option. Combo five: breed Smokie with Reptyro on your Breeding Farm, then add a cake. Every egg hatches into Leafan. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Frostplume",
+        "Fenglope"
+      ],
+      "combos": [
+        [
+          "Frostplume",
+          "Fenglope"
+        ],
+        [
+          "Nyafia",
+          "Felbat"
+        ],
+        [
+          "Azurmane",
+          "Dazzi"
+        ],
+        [
+          "Relaxaurus",
+          "Tarantriss"
+        ],
+        [
+          "Smokie",
+          "Reptyro"
+        ]
+      ],
+      "child": "Leafan",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Leafan 5"
+    }
+  },
+  "Bakemi 5": {
+    "spec": "scripts/specs/palworld_bakemi_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-1eed3a98.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Bakemi",
+      "caption": "5 ways to breed Bakemi in Palworld 1.0: Azurmane + Flopie, Moldron + Chillet, Majex + Penking, Flaracle + Bristla, Mimog + Mammorest.",
+      "video_script": "Here are five ways to breed Bakemi in Palworld one point zero. Combo one: breed Azurmane with Flopie on your Breeding Farm, then add a cake. Combo two: pair Moldron and Chillet together, and you get the same egg. Combo three: Majex plus Penking works too, so use whichever Pals you have. Combo four: Flaracle with Bristla is another easy option. Combo five: breed Mimog with Mammorest on your Breeding Farm, then add a cake. Every egg hatches into Bakemi. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Azurmane",
+        "Flopie"
+      ],
+      "combos": [
+        [
+          "Azurmane",
+          "Flopie"
+        ],
+        [
+          "Moldron",
+          "Chillet"
+        ],
+        [
+          "Majex",
+          "Penking"
+        ],
+        [
+          "Flaracle",
+          "Bristla"
+        ],
+        [
+          "Mimog",
+          "Mammorest"
+        ]
+      ],
+      "child": "Bakemi",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Bakemi 5"
+    }
+  },
+  "Nitemary 5": {
+    "spec": "scripts/specs/palworld_nitemary_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-2c2b5631.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Nitemary",
+      "caption": "5 ways to breed Nitemary in Palworld 1.0: Nyafia + Quivern, Gildane + Tarantriss, Lapure + Vanwyrm, Ragnahawk + Leafan, Cryolinx + Skutlass.",
+      "video_script": "Here are five ways to breed Nitemary in Palworld one point zero. Combo one: breed Nyafia with Quivern on your Breeding Farm, then add a cake. Combo two: pair Gildane and Tarantriss together, and you get the same egg. Combo three: Lapure plus Vanwyrm works too, so use whichever Pals you have. Combo four: Ragnahawk with Leafan is another easy option. Combo five: breed Cryolinx with Skutlass on your Breeding Farm, then add a cake. Every egg hatches into Nitemary. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Nyafia",
+        "Quivern"
+      ],
+      "combos": [
+        [
+          "Nyafia",
+          "Quivern"
+        ],
+        [
+          "Gildane",
+          "Tarantriss"
+        ],
+        [
+          "Lapure",
+          "Vanwyrm"
+        ],
+        [
+          "Ragnahawk",
+          "Leafan"
+        ],
+        [
+          "Cryolinx",
+          "Skutlass"
+        ]
+      ],
+      "child": "Nitemary",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Nitemary 5"
+    }
   }
 }

@@ -17508,5 +17508,37 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-flameruff-best-build-fire-kick-scorching-flames": {
+    "spec": "scripts/specs/games/aniimo_349_aniimo-flameruff-best-build-fire-kick-scorching-flames.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-9e327e93.mp4"
+  },
+  "aniimo-baleetle-best-build-stone-ball-overloaded-engine": {
+    "spec": "scripts/specs/games/aniimo_348_aniimo-baleetle-best-build-stone-ball-overloaded-engine.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-35db023d.mp4"
+  },
+  "aniimo-bulbly-support-build-swift-retreat-arc-surge": {
+    "spec": "scripts/specs/games/aniimo_345_aniimo-bulbly-support-build-swift-retreat-arc-surge.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-571168a9.mp4"
+  },
+  "aniimo-prawnch-best-build-spring-fist-knuckle-burst": {
+    "spec": "scripts/specs/games/aniimo_344_aniimo-prawnch-best-build-spring-fist-knuckle-burst.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-66eee343.mp4"
+  },
+  "aniimo-veilfloat-best-build-swift-retreat": {
+    "spec": "scripts/specs/games/aniimo_294_aniimo-veilfloat-best-build-swift-retreat.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-e62e2c37.mp4"
+  },
+  "aniimo-tuckin-best-build-draw-nourishment": {
+    "spec": "scripts/specs/games/aniimo_293_aniimo-tuckin-best-build-draw-nourishment.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-a374ef39.mp4"
+  },
+  "palworld-guide-souffline-fuzzy-fairy-planting": {
+    "spec": "scripts/specs/games/palguide_233_souffline-fuzzy-fairy-planting.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-e1eeb8c5.mp4"
+  },
+  "palworld-guide-smokie-dig-chromite-gathering": {
+    "spec": "scripts/specs/games/palguide_232_smokie-dig-chromite-gathering.json",
+    "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-d7917a6d.mp4"
   }
 }

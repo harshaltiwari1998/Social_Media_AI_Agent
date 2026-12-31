@@ -1,0 +1,45 @@
+{
+  "id": "ananta-january-15-2027",
+  "slot": "new",
+  "order": 87,
+  "expires": "2027-01-15",
+  "headline": "Ananta launches January 15",
+  "title": "Ananta | Launches January 15 | Gaming News",
+  "video_script": "Ananta, the free to play open world action RPG from Naked Rain and NetEase Games, launches on January fifteenth, twenty twenty seven. It is set in a big modern city and comes to PC, PlayStation 5, iOS and Android. Fans can play on their phone or console. Will you try it on day one? Comment below!",
+  "scenes": [
+    {
+      "image": "wiki:Ananta (video game)",
+      "label": "Ananta"
+    },
+    {
+      "image": "wiki:Ananta (video game)",
+      "fact": "Jan 15, 2027",
+      "sub": "Launch date"
+    },
+    {
+      "image": "wiki:Ananta (video game)",
+      "fact": "Free to play",
+      "sub": "Open world action RPG"
+    },
+    {
+      "image": "wiki:Ananta (video game)",
+      "fact": "PC, PS5, iOS, Android",
+      "sub": "Platforms"
+    }
+  ],
+  "description": "Ananta launches January 15, 2027 on PC, PS5, iOS and Android. Sources: Gematsu, RPG Site, VGChartz.",
+  "hashtags": [
+    "Ananta",
+    "NetEase",
+    "Gaming"
+  ],
+  "tags": [
+    "Ananta",
+    "NetEase",
+    "Naked Rain",
+    "open world RPG",
+    "free to play",
+    "January 2027"
+  ],
+  "joke": "A free game with a whole city to explore, and I still get lost."
+}

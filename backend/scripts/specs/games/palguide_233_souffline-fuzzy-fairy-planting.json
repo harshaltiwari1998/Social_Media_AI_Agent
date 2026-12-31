@@ -1,0 +1,44 @@
+{
+  "id": "palworld-guide-souffline-fuzzy-fairy-planting",
+  "slot": "palguide",
+  "order": 233,
+  "headline": "Souffline capture helper",
+  "title": "Souffline | Fuzzy Fairy Capture Boost And Planting | Palworld Guide",
+  "video_script": "Want an easier time catching Pals in Palworld one point zero? Souffline is a Grass Pal with Planting level two and Transporting level two. Its partner skill, Fuzzy Fairy, increases the capture rate of Pals afflicted with Ivy Covered while Souffline is in your party, and it does not stack. It also keeps your crops and chests moving at base. Will you use Souffline? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:1623730:15",
+      "label": "Souffline"
+    },
+    {
+      "image": "pal:Souffline",
+      "fact": "Partner skill",
+      "sub": "Souffline capture helper"
+    },
+    {
+      "image": "steam:1623730:16",
+      "label": "Work suitability"
+    },
+    {
+      "image": "pal:Souffline",
+      "fact": "Palworld 1.0",
+      "sub": "Check it in your Paldeck"
+    }
+  ],
+  "description": "Souffline in Palworld 1.0 is a Grass Pal with Planting level two and Transporting level two. Its partner skill, Fuzzy Fairy, raises the capture rate of Pals afflicted with Ivy Covered while in your party (does not stack). Sources: Paldb and Pindrop, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Souffline",
+    "Souffline partner skill",
+    "Palworld planting",
+    "Palworld Pal guide",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Palworld Grass Pal",
+    "Palworld capture"
+  ]
+}

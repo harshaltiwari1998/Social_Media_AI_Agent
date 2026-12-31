@@ -1,0 +1,45 @@
+{
+  "id": "aniimo-bulbly-support-build-swift-retreat-arc-surge",
+  "slot": "aniimo",
+  "order": 345,
+  "headline": "Bulbly Support Build",
+  "title": "Bulbly Support Build | Swift Retreat Arc Surge Lightning Support | Aniimo Guide",
+  "video_script": "Bulbly is a Lightning support Aniimo shaped like a tiny jellyfish. Swift Retreat leaves a jellyfish clone behind that shocks nearby targets and slows them, while Lightning Discharge fires a beam you can hold down. Its trait, Arc Surge, gives teammates a Lightning damage boost whenever they receive its skill buff. Bulbly evolves into Veilfloat at level forty two, then into Luminelle at level fifty two after you defeat the Alpha Luminelle and bring a Roar Stone. Would you raise Bulbly? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:2",
+      "label": "Bulbly Support Build"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Swift Retreat",
+      "sub": "Jellyfish clone shocks and slows"
+    },
+    {
+      "image": "steam:4126040:9",
+      "fact": "Arc Surge",
+      "sub": "Buffed teammates gain Lightning boost"
+    },
+    {
+      "image": "steam:4126040:11",
+      "fact": "Evolution line",
+      "sub": "Level 42 Veilfloat, level 52 Luminelle"
+    }
+  ],
+  "description": "Aniimo guide to the Bulbly support build. Bulbly is a Lightning Aniimo. Swift Retreat leaves a jellyfish clone that releases a Lightning Discharge and slows targets; its trait Arc Surge gives teammates who receive its skill buff a Lightning boost. Bulbly evolves into Veilfloat at level 42, then Luminelle at level 52 after defeating the Alpha Luminelle and obtaining a Roar Stone. Sources: Dexerto Aniimodex and AllThings, checked December 2026.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Bulbly",
+    "Bulbly build",
+    "Swift Retreat",
+    "Arc Surge",
+    "Lightning Aniimo",
+    "Luminelle"
+  ]
+}

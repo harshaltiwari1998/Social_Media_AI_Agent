@@ -1,0 +1,44 @@
+{
+  "id": "palworld-guide-smokie-dig-chromite-gathering",
+  "slot": "palguide",
+  "order": 232,
+  "headline": "Smokie Chromite digger",
+  "title": "Smokie | Chromite Hunter With Gathering | Palworld Guide",
+  "video_script": "Need more Chromite in Palworld one point zero? Meet Smokie, a Dark Pal with Gathering level two. Its partner skill, Dig Smokie Dig, uses its sharp sense of smell to detect nearby Chromite, and while you fight together your Chromite acquisition goes up by one hundred to two hundred percent depending on skill rank. Bring Smokie on your mining trips. Will you add Smokie to your team? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:1623730:15",
+      "label": "Smokie"
+    },
+    {
+      "image": "pal:Smokie",
+      "fact": "Partner skill",
+      "sub": "Smokie Chromite digger"
+    },
+    {
+      "image": "steam:1623730:16",
+      "label": "Work suitability"
+    },
+    {
+      "image": "pal:Smokie",
+      "fact": "Palworld 1.0",
+      "sub": "Check it in your Paldeck"
+    }
+  ],
+  "description": "Smokie in Palworld 1.0 is a Dark Pal with Gathering level two. Its partner skill, Dig Smokie Dig, detects nearby Chromite and boosts Chromite acquisition by 100 to 200 percent while fighting together. Sources: Paldb and Pindrop, checked December 2026.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Smokie",
+    "Smokie partner skill",
+    "Palworld Chromite",
+    "Palworld Pal guide",
+    "Palworld 1.0",
+    "Palworld guide",
+    "Palworld Dark Pal",
+    "Palworld gathering"
+  ]
+}

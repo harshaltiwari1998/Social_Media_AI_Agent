@@ -128,7 +128,8 @@ def fb_gaming_allowed(trend_id: str) -> bool:
 # chahiye" - the HarryBeast Gaming YouTube channel ("youtube") takes only GTA 6 from now on; everything else gets this
 # skip marker there (other platforms unchanged). CineAI ("youtube_movies") is not touched.
 # 2026-12-25 owner: chess shorts may go there too (3 a day after review, approved 2026-12-27)
-YT_GAMING_ONLY = ("gameplay:gta6_", "custom:chess-")
+# 2026-12-31 owner approved chess LONG videos too (scripts/chess_long.py, chess_mygame.py): ids custom:long-chess-...
+YT_GAMING_ONLY = ("gameplay:gta6_", "custom:chess-", "custom:long-chess-")
 YT_GTA6_SKIP = "skip:yt-gta6-only"
 
 

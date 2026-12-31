@@ -17540,5 +17540,13 @@
   "palworld-guide-smokie-dig-chromite-gathering": {
     "spec": "scripts/specs/games/palguide_232_smokie-dig-chromite-gathering.json",
     "video": "F:\\AI AGENT\\run_anipal_20261231\\videos\\short-d7917a6d.mp4"
+  },
+  "atelier-karia-february-25-2027": {
+    "spec": "scripts/specs/games/new_88_atelier-karia-february-25-2027.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261231\\videos\\short-2fc22863.mp4"
+  },
+  "clash-royale-2016": {
+    "spec": "scripts/specs/games/classic_97_clash-royale-2016.json",
+    "video": "F:\\AI AGENT\\run_newgames_20261231\\videos\\short-4470caf4.mp4"
   }
 }

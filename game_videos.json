@@ -17629,5 +17629,9 @@
   "palworld-guide-prixter-lux-alpha-sandstone-gate": {
     "spec": "scripts/specs/games/palguide_204_prixter-lux-alpha-sandstone-gate.json",
     "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-9b100f89.mp4"
+  },
+  "hitman-codename-47-2000": {
+    "spec": "scripts/specs/games/classic_96_hitman-codename-47-2000.json",
+    "video": "F:\\AI AGENT\\run_newgames_20270101\\videos\\short-b0cc25df.mp4"
   }
 }

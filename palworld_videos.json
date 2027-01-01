@@ -10185,5 +10185,134 @@
       "unique": false,
       "key": "Nitemary 5"
     }
+  },
+  "Skutlass 5": {
+    "spec": "scripts/specs/palworld_skutlass_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-fc72c8dd.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Skutlass",
+      "caption": "5 ways to breed Skutlass in Palworld 1.0: Ghangler + Fenglope, Sekhmet + Foxcicle, Moldron + Dinossom, Pierdon + Tarantriss, Whalaska + Munchill.",
+      "video_script": "Here are five ways to breed Skutlass in Palworld one point zero. Combo one: breed Ghangler with Fenglope on your Breeding Farm, then add a cake. Combo two: pair Sekhmet and Foxcicle together, and you get the same egg. Combo three: Moldron plus Dinossom works too, so use whichever Pals you have. Combo four: Pierdon with Tarantriss is another easy option. Combo five: breed Whalaska with Munchill on your Breeding Farm, then add a cake. Every egg hatches into Skutlass. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Ghangler",
+        "Fenglope"
+      ],
+      "combos": [
+        [
+          "Ghangler",
+          "Fenglope"
+        ],
+        [
+          "Sekhmet",
+          "Foxcicle"
+        ],
+        [
+          "Moldron",
+          "Dinossom"
+        ],
+        [
+          "Pierdon",
+          "Tarantriss"
+        ],
+        [
+          "Whalaska",
+          "Munchill"
+        ]
+      ],
+      "child": "Skutlass",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Skutlass 5"
+    }
+  },
+  "Dogen 5": {
+    "spec": "scripts/specs/palworld_dogen_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-9cd8c295.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Dogen",
+      "caption": "5 ways to breed Dogen in Palworld 1.0: Dupin + Dazzi, Ghangler + Katress, Dualith + Turtacle, Knocklem + Flopie, Bulldosu + Tarantriss.",
+      "video_script": "Here are five ways to breed Dogen in Palworld one point zero. Combo one: breed Dupin with Dazzi on your Breeding Farm, then add a cake. Combo two: pair Ghangler and Katress together, and you get the same egg. Combo three: Dualith plus Turtacle works too, so use whichever Pals you have. Combo four: Knocklem with Flopie is another easy option. Combo five: breed Bulldosu with Tarantriss on your Breeding Farm, then add a cake. Every egg hatches into Dogen. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Dupin",
+        "Dazzi"
+      ],
+      "combos": [
+        [
+          "Dupin",
+          "Dazzi"
+        ],
+        [
+          "Ghangler",
+          "Katress"
+        ],
+        [
+          "Dualith",
+          "Turtacle"
+        ],
+        [
+          "Knocklem",
+          "Flopie"
+        ],
+        [
+          "Bulldosu",
+          "Tarantriss"
+        ]
+      ],
+      "child": "Dogen",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Dogen 5"
+    }
+  },
+  "Croajiro 5": {
+    "spec": "scripts/specs/palworld_croajiro_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-cf9b3a33.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Croajiro",
+      "caption": "5 ways to breed Croajiro in Palworld 1.0: Turtacle + Fuddler, Dazzi + Mozzarina, Dumud + Daedream, Arsox + Rushoar, Munchill + Teafant.",
+      "video_script": "Here are five ways to breed Croajiro in Palworld one point zero. Combo one: breed Turtacle with Fuddler on your Breeding Farm, then add a cake. Combo two: pair Dazzi and Mozzarina together, and you get the same egg. Combo three: Dumud plus Daedream works too, so use whichever Pals you have. Combo four: Arsox with Rushoar is another easy option. Combo five: breed Munchill with Teafant on your Breeding Farm, then add a cake. Every egg hatches into Croajiro. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Turtacle",
+        "Fuddler"
+      ],
+      "combos": [
+        [
+          "Turtacle",
+          "Fuddler"
+        ],
+        [
+          "Dazzi",
+          "Mozzarina"
+        ],
+        [
+          "Dumud",
+          "Daedream"
+        ],
+        [
+          "Arsox",
+          "Rushoar"
+        ],
+        [
+          "Munchill",
+          "Teafant"
+        ]
+      ],
+      "child": "Croajiro",
+      "color": [
+        255,
+        120,
+        40
+      ],
+      "unique": false,
+      "key": "Croajiro 5"
+    }
   }
 }

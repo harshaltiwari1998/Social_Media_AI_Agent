@@ -17605,5 +17605,29 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-helmwhelp-best-build-counter-strike-overcharged-claw": {
+    "spec": "scripts/specs/games/aniimo_347_aniimo-helmwhelp-best-build-counter-strike-overcharged-claw.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-3f9667ce.mp4"
+  },
+  "aniimo-popota-best-build-water-cannon-water-dash-appeal": {
+    "spec": "scripts/specs/games/aniimo_346_aniimo-popota-best-build-water-cannon-water-dash-appeal.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-d727adf9.mp4"
+  },
+  "aniimo-crescent-bay-new-journey-quests": {
+    "spec": "scripts/specs/games/aniimo_292_aniimo-crescent-bay-new-journey-quests.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-316a9d90.mp4"
+  },
+  "aniimo-rest-module-max-stamina": {
+    "spec": "scripts/specs/games/aniimo_287_aniimo-rest-module-max-stamina.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-e5a42924.mp4"
+  },
+  "palworld-guide-dualith-noct-alpha-glacial-memento": {
+    "spec": "scripts/specs/games/palguide_205_dualith-noct-alpha-glacial-memento.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-a1f295de.mp4"
+  },
+  "palworld-guide-prixter-lux-alpha-sandstone-gate": {
+    "spec": "scripts/specs/games/palguide_204_prixter-lux-alpha-sandstone-gate.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270101\\videos\\short-9b100f89.mp4"
   }
 }

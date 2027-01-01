@@ -35,6 +35,12 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   picked from the build folder name, and `pokemon_daily.post_text` / `fusion_post_text` / `stone_forms.post_text` add NCS's
   credit block ("Music: ... [NCS Release] / Music provided by NoCopyrightSounds / Free Download/Stream: ncs.io/...").
   `"music": false` in a storyboard turns it off.
+  **Every short carries an NCS bed since 2027-01-01** (owner: "Jo bhi shorts banaoge usme aapko NCS songs laana he aur music ko thoda
+  kam karna bas sab shorts me"; 22 review videos without music were declined): `ncs_music.wants` is True for every spec short
+  (Aniimo, Palworld guides, movie shorts, deals, news; `"music": false` opts out), Palworld breeding shorts too
+  (`palworld_breeding_videos._music_key`, credit in the post text), and the bed is ~3 dB lower (`UNDER_VOICE` 0.032, `ALONE` 0.07).
+  Finished shorts without music: `.cache/ncs_remux.py "<run>" <trend ids>` (old file `.nomusic.mp4`, credit added to the
+  review entry), then `.cache/review_replace.py`. GTA 6 gameplay shorts keep the game audio.
   edge-tts now and then answers "No audio was received" - `video_gen.generate_video` retries narration 4x, `lucario_stone_video._tts` (evolution / fusion / stone shorts) 5x since 2026-12-04 (Scorbunny + Sobble failed on it twice).
 - **Images**: Wikipedia/Commons (`wiki:`, `wikifile:` - asked for at 1920 px; a download that times out is retried with the 960 px
   copy: one original that never finished downloading failed every movie long-video run 28 Oct - 11 Nov 2026), Steam screenshots (`steam:<appid>:<n>`), Palworld
@@ -1098,6 +1104,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2027-01-01 - NCS music under every short, ~3 dB quieter (owner); 22 declined review shorts (#350-361, #373, #375-383) remuxed with NCS and swapped in place; GTA 6 long videos unblocked (360 NudeNet frames of 96 held videos checked, all false alarms, ids in `run_gta6/hourly_cleared.json`; day 7 short 24 stays held).
 - 2027-01-01 - HarryBeast Gaming YouTube takes every gaming video again (owner): `store.YT_GTA6_ONLY_ON = False`, evolution hold lifted, approved evolutions backfilled to YouTube. F: was full (7 GB free): expired the repo's reflogs + `git prune` (95 GB of old pushed-video objects from rebuilt orphan branches - run `git reflog expire --expire=now --all && git prune --expire=1.hour.ago` when `.git` grows again).
 - 2026-12-30 - GTA 6 day 30 on the posting queue after day 28 (owner); CineAI stays on (owner: no pause).
 - 2026-12-30 - Chess openings ~1 min (owner: "Chess ke 1 min ka videos banao 30 sec nahi"): every move spoken on its own with one reason read from the position (`chess_shorts.why`: castling = king safety, recapture, what the piece now attacks - only f2/f7/h2/h7 and centre pawns, centre pawn, develops), then the opening's IDEAS line + CTA; title "Every Move Explained". Caro-Kann sample 67 s on the review page; Ruy Lopez / Sicilian / French went up in the 30 s format.

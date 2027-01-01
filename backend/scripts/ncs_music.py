@@ -15,7 +15,8 @@ import numpy as np
 
 TRACKS = json.loads((Path(__file__).resolve().parent.parent / "assets" / "ncs_tracks.json").read_text(encoding="utf-8"))
 NCS_DIR = Path(os.environ.get("NCS_DIR", r"F:/AI AGENT/music_ncs"))
-UNDER_VOICE, ALONE = 0.045, 0.10  # music RMS under the narration / in the gaps
+# owner 2027-01-01: "music ko thoda kam karna" - ~3 dB lower than before (0.045 / 0.10)
+UNDER_VOICE, ALONE = 0.032, 0.07  # music RMS under the narration / in the gaps
 
 
 def track_for(key: str) -> dict:
@@ -34,11 +35,10 @@ def wants(spec: dict) -> bool:
     """Spec videos that carry an NCS bed: Yu-Gi-Oh (owner 2026-12-18: "yugioh ke videos me abhi se background music NO
     COPYRIGHT SONGS lagao") and any spec with `"music": true` (Hindi Avengers short, owner 2026-12-20: "piche background
     music No copywrite songs lagao"). `"music": false` in a spec turns it off; `"ncs": "<slug>"` picks the track.
-    New / classic game shorts too (owner 2026-12-29: "haan NCS sab new game shorts me lagao", after the Wo Long 2 remux)."""
-    if spec.get("music") is True:
-        return True
-    return spec.get("music", True) is not False and (str(spec.get("id", "")).startswith("yugioh")
-                                                      or spec.get("slot") in ("new", "classic"))
+    New / classic game shorts too (owner 2026-12-29: "haan NCS sab new game shorts me lagao", after the Wo Long 2 remux).
+    Since 2027-01-01 EVERY short built from a spec (owner: "Jo bhi shorts banaoge usme aapko NCS songs laana he aur music ko
+    thoda kam karna bas sab shorts me") - Aniimo, Palworld guides + breeding, movie shorts, deals, news; `"music": false` opts out."""
+    return spec.get("music", True) is not False
 
 
 def key_of(spec: dict) -> str:

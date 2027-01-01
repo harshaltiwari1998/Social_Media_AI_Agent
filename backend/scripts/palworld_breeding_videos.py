@@ -170,7 +170,9 @@ def build_video(spec_path: Path) -> dict:
     script = humor.insert(spec["video_script"], joke)
     if script != spec["video_script"]:
         paths = paths[:-1] + [paths[-1], paths[-1]]
-    video = generate_video(paths, spec["caption"], script, headline=spec.get("headline"), badge="BREEDING GUIDE")
+    from scripts import ncs_music  # NCS bed under every short (owner 2027-01-01)
+    video = generate_video(paths, spec["caption"], script, headline=spec.get("headline"), badge="BREEDING GUIDE",
+                           music_key=_music_key(spec) if ncs_music.wants(spec) else None)
     return {"spec": spec_path.name, "images": paths, "video": video}
 
 
@@ -321,7 +323,22 @@ def post_id_for(spec: dict) -> str:
     return "custom:palworld-breeding-" + spec.get("key", spec["child"]).lower().replace(" ", "-")
 
 
+def _music_key(spec: dict) -> str:
+    return spec.get("ncs") or f"breeding-{spec.get('key') or spec['child']}"
+
+
 def post_text_and_tags(spec: dict) -> tuple[str, list[str]]:
+    """Post text with the NCS credit before the hashtags when the short carries an NCS bed (owner 2027-01-01)."""
+    from scripts import ncs_music
+    text, tags = _post_text_and_tags(spec)
+    key = _music_key(spec)
+    if ncs_music.wants(spec) and ncs_music.available(key):
+        head, sep, last = text.rpartition("\n\n")
+        text = f"{head}\n\n{ncs_music.credit(key)}{sep}{last}" if sep else f"{text}\n\n{ncs_music.credit(key)}"
+    return text, tags
+
+
+def _post_text_and_tags(spec: dict) -> tuple[str, list[str]]:
     """Title on the first line (YouTube's title - no "." or "?", it's cut there), description, hashtags."""
     (a, b), child = spec["parents"], spec["child"]
     element = _VARIANTS.get(child.rpartition(" ")[2], ("", None))[0]

@@ -136,7 +136,8 @@ YT_GTA6_SKIP = "skip:yt-gta6-only"
 # owner 2026-12-28: "Abhi Youtube me shorts only GTA 6 the na usme abhi sab dalo jo dal rahe the pahile" - the GTA-6-only
 # rule of 2026-12-08 is off: every gaming upload goes to HarryBeast Gaming YouTube again (True = rule back on)
 # owner 2026-12-30: "Abhi sab GTA 6 aur Chess hi Jane do youtube pe baki pause" - rule back on (GTA 6 + chess only)
-YT_GTA6_ONLY_ON = True
+# owner 2027-01-01: "abhi sab chalu kar do uploading youtube me" - rule off again, every gaming upload goes to YouTube
+YT_GTA6_ONLY_ON = False
 
 
 def youtube_gaming_allowed(trend_id: str) -> bool:

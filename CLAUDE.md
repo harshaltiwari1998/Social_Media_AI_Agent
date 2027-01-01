@@ -853,7 +853,10 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
 
 ## Decisions and owner rules (do not break)
 
-- **GTA-6-only rule ON again since 2026-12-30** (owner: "Abhi sab GTA 6 aur Chess hi Jane do youtube pe baki pause"):
+- **GTA-6-only rule OFF again since 2027-01-01** (owner: "abhi sab chalu kar do uploading youtube me"): `store.YT_GTA6_ONLY_ON = False` -
+  every gaming upload goes to HarryBeast Gaming YouTube again (after review, `review_cloud.DAILY_CAPS` / `GAP_CAPS`), the Yu-Gi-Oh drip posts
+  YouTube too, the private new-game shorts come back 1 per 4 h, and the approved Aniimo / Palworld videos skipped 30 Dec - 1 Jan are backfilled (`YT_BACKFILL`).
+- **GTA-6-only rule was ON 2026-12-30 - 2027-01-01** (owner: "Abhi sab GTA 6 aur Chess hi Jane do youtube pe baki pause"):
   `store.YT_GTA6_ONLY_ON = True` - HarryBeast Gaming YouTube takes only GTA 6 + chess (`store.YT_GAMING_ONLY`); everything else
   gets `skip:yt-gta6-only` there (Instagram / Facebook unchanged), the Yu-Gi-Oh drip (`.cache/ygo_daily.py`) is Instagram-only,
   the YouTube backfill stops and the private new-game shorts (`review/yt_game_private.json`) stay private. To resume: set it
@@ -1092,6 +1095,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2027-01-01 - HarryBeast Gaming YouTube takes every gaming video again (owner): `store.YT_GTA6_ONLY_ON = False`. F: was full (7 GB free): expired the repo's reflogs + `git prune` (95 GB of old pushed-video objects from rebuilt orphan branches - run `git reflog expire --expire=now --all && git prune --expire=1.hour.ago` when `.git` grows again).
 - 2026-12-30 - GTA 6 day 30 on the posting queue after day 28 (owner); CineAI stays on (owner: no pause).
 - 2026-12-30 - Chess openings ~1 min (owner: "Chess ke 1 min ka videos banao 30 sec nahi"): every move spoken on its own with one reason read from the position (`chess_shorts.why`: castling = king safety, recapture, what the piece now attacks - only f2/f7/h2/h7 and centre pawns, centre pawn, develops), then the opening's IDEAS line + CTA; title "Every Move Explained". Caro-Kann sample 67 s on the review page; Ruy Lopez / Sicilian / French went up in the 30 s format.
 - 2026-12-30 - HarryBeast Gaming YouTube back to GTA 6 + chess only (owner: "baki pause"): `store.YT_GTA6_ONLY_ON = True`, Yu-Gi-Oh drip Instagram-only, private new-game releases stopped.

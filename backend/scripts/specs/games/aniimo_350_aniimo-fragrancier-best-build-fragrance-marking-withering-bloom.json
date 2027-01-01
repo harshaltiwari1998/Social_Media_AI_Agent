@@ -1,0 +1,50 @@
+{
+  "id": "aniimo-fragrancier-best-build-fragrance-marking-withering-bloom",
+  "headline": "Fragrancier build",
+  "title": "Fragrancier Build | Dark Support With A Damage Mark | Aniimo Guide",
+  "video_script": "Fragrancier is a Dark support, and its build is simple. Run Fragrance Marking and Withering Bloom. Fragrance Marking tags enemies with Secret Fragrance, and while the mark lasts, Dark basic attacks deal fifty percent extra damage to them. Withering Bloom heals the whole team, and the healing doubles when only one enemy is in range. Give it a Spirited Feather and stack Regen. Do you run Fragrancier? Comment below!",
+  "scenes": [
+    {
+      "image": "steam:4126040:2",
+      "label": "Fragrancier Build"
+    },
+    {
+      "image": "steam:4126040:3",
+      "fact": "Dark support",
+      "sub": "Regen first"
+    },
+    {
+      "image": "steam:4126040:4",
+      "fact": "Fragrance Marking",
+      "sub": "Dark basics deal fifty percent extra"
+    },
+    {
+      "image": "steam:4126040:5",
+      "fact": "Withering Bloom",
+      "sub": "Heals the whole team"
+    },
+    {
+      "image": "steam:4126040:6",
+      "fact": "Spirited Feather",
+      "sub": "Best held item"
+    }
+  ],
+  "description": "Aniimo Fragrancier is a Dark support. Fragrance Marking leaves a Secret Fragrance mark that boosts Dark basic attacks against the target by 50 percent, and Withering Bloom heals the team. Exact healing numbers differ between guides, so check the in-game skill text.",
+  "hashtags": [
+    "Aniimo",
+    "AniimoGuide",
+    "Gaming"
+  ],
+  "tags": [
+    "Aniimo",
+    "Aniimo guide",
+    "Aniimo tips",
+    "Fragrancier",
+    "Aniimo Fragrancier",
+    "Aniimo builds",
+    "Aniimo support",
+    "Aniimo Dark"
+  ],
+  "slot": "aniimo",
+  "order": 350
+}

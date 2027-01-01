@@ -12191,5 +12191,135 @@
   "light": [],
   "preview": "previews/368.mp4",
   "added": "2026-12-31 20:20"
+ },
+ {
+  "n": 369,
+  "trend_id": "custom:chess-opening-queen-s-gambit",
+  "kind": "short",
+  "text": "How to Play the Queen's Gambit | Every Move Explained\n\nQueen's Gambit (D06), every move explained until every piece is out and the king is castled: 1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Rc1 c6 8. Bd3 dxc4 9. Bxc4 Nd5 10. Bxe7 Qxe7 11. O-O\nWhite offers the c-pawn to pull Black's d-pawn away from the centre.\nEngine check: Stockfish 19, depth 22, +0.3.\n\nSave it and try it in your next game. Follow HarryBeast Gaming for a chess short every day.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #chessopenings #shorts",
+  "tags": [
+   "chess",
+   "chess openings",
+   "Queen's Gambit",
+   "how to play Queen's Gambit",
+   "chess for beginners",
+   "chess tips",
+   "stockfish",
+   "chess shorts",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "source": "run_chessjokes_2027-01-01",
+  "files": [
+   "videos/369.mp4"
+  ],
+  "light": [
+   "videos/369.light.mp4"
+  ],
+  "preview": "previews/369.mp4",
+  "added": "2027-01-01 20:39"
+ },
+ {
+  "n": 370,
+  "trend_id": "custom:chess-puzzle-p072",
+  "kind": "short",
+  "text": "Mate in 4 | Chess Puzzle #72 | Find the Best Move\n\nBlack to play. Pause and find the move before the answer.\n\nSolution: Qxg2+ Kc3 b5 Kd3 Qb2 e4 Rf3#\nPosition from our own engine games, checked with Stockfish 19.\n\nNew chess puzzle every day - follow HarryBeast Gaming.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #chesspuzzle #shorts",
+  "tags": [
+   "chess",
+   "chess puzzle",
+   "chess puzzles",
+   "find the best move",
+   "brilliant move",
+   "chess tactics",
+   "stockfish",
+   "chess shorts",
+   "mate in 2",
+   "chess tricks",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "source": "run_chessjokes_2027-01-01",
+  "files": [
+   "videos/370.mp4"
+  ],
+  "light": [
+   "videos/370.light.mp4"
+  ],
+  "preview": "previews/370.mp4",
+  "added": "2027-01-01 20:39"
+ },
+ {
+  "n": 371,
+  "trend_id": "custom:chess-puzzle-p076",
+  "kind": "short",
+  "text": "Mate in 5 | Chess Puzzle #76 | Find the Best Move\n\nBlack to play. Pause and find the move before the answer.\n\nSolution: Nh4+ Kg1 Rdd1 Bf4 Rxf1+ Kh2 exf4\nPosition from our own engine games, checked with Stockfish 19.\n\nNew chess puzzle every day - follow HarryBeast Gaming.\nChess pieces: Colin M.L. Burnett, CC BY-SA 3.0 (Wikimedia Commons).\n\n#chess #chesspuzzle #shorts",
+  "tags": [
+   "chess",
+   "chess puzzle",
+   "chess puzzles",
+   "find the best move",
+   "brilliant move",
+   "chess tactics",
+   "stockfish",
+   "chess shorts",
+   "mate in 2",
+   "chess tricks",
+   "HarryBeast Gaming"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "youtube",
+   "instagram_gaming"
+  ],
+  "safety": [],
+  "source": "run_chessjokes_2027-01-01",
+  "files": [
+   "videos/371.mp4"
+  ],
+  "light": [
+   "videos/371.light.mp4"
+  ],
+  "preview": "previews/371.mp4",
+  "added": "2027-01-01 20:39"
+ },
+ {
+  "n": 372,
+  "trend_id": "custom:hjoke-j056",
+  "kind": "short",
+  "text": "Gym Wala Chicken 😂 | Hindi Lame Joke #27 | Funny Jokes Shorts\n\nग्राहक: वेटर, ये चिकन बहुत सख़्त है।\nवेटर: सर, ये रोज़ जिम जाता था।\n\nहँसी आई तो शेयर करो और रोज़ नए लेम जोक्स के लिए फ़ॉलो करो! 😂\n\n#HindiJokes #LameJokes #Chutkule #FunnyShorts #Comedy #Shorts",
+  "tags": [
+   "hindi jokes",
+   "lame jokes",
+   "chutkule",
+   "funny jokes",
+   "hindi comedy",
+   "pj jokes",
+   "shorts"
+  ],
+  "category": "gaming",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "safety": [],
+  "source": "run_chessjokes_2027-01-01",
+  "files": [
+   "videos/372.mp4"
+  ],
+  "light": [
+   "videos/372.light.mp4"
+  ],
+  "preview": "previews/372.mp4",
+  "added": "2027-01-01 20:39"
  }
 ]

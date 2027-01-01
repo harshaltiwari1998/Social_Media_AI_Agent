@@ -268,7 +268,10 @@ def _other_within(store, platform: str, hours: float) -> int:
     return n
 
 
-YT_BACKFILL = ("custom:game-aniimo", "custom:game-palworld", "custom:palworld-breeding-")
+# owner 2027-01-01: "abhi se sab jane do channel pe palworld, aniimo, games news and videos, pokemon and all" - approved
+# evolutions (hold lifted) and the new-game short skipped 30 Dec go up too, paced by DAILY_CAPS / GAP_CAPS / OTHER_GAME
+YT_BACKFILL = ("custom:game-aniimo", "custom:game-palworld", "custom:palworld-breeding-", "custom:motion-poke-",
+               "custom:game-wo-long-2-wings-of-ember-march-4")
 
 
 def _posted_within(store, platform: str, prefixes: tuple[str, ...], hours: float) -> int:

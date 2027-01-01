@@ -17552,5 +17552,58 @@
   "king-four-day-326-crore-worldwide": {
     "spec": "scripts/specs/movies/movie_review_77_king-four-day-326-crore-worldwide.json",
     "video": "F:\\AI AGENT\\run_cine_20270101\\videos\\short-79de79a7.mp4"
+  },
+  "deal-steam-deal-5827780-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5827780-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20270101\\videos\\short-3dd87c77.mp4",
+    "data": {
+      "id": "deal-steam-deal-5827780-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Egguevo Over The Breakfast Tower 40% OFF on Steam | Now Rs 467 | Steam Deal Jan 1",
+      "video_script": "Egguevo Over The Breakfast Tower is on sale on Steam at 40 percent off, down from 779 rupees to just 467 rupees. The deal ends on January 15. You are an egg. Climb 24 breakfast towers with precision physics throws. Butter holds nothing, the shell cracks, and an unemployed narrator comments on your misfortunes. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5827780/f8949e7b7e37f29767ab6ab095ec2707f5401899/header.jpg?t=1798812188",
+          "label": "Egguevo Over The Breakfast Tower"
+        },
+        {
+          "image": "steam:5827780:0",
+          "fact": "-40%  Rs 467",
+          "sub": "was Rs 779"
+        },
+        {
+          "image": "steam:5827780:1",
+          "fact": "Action + Adventure + Casual",
+          "sub": "VAZOTIR INTERACTIVE ENTERTAINMENT"
+        },
+        {
+          "image": "steam:5827780:2",
+          "fact": "Ends Jan 15",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Egguevo Over The Breakfast Tower is on sale on Steam at 40 percent off, down from 779 rupees to just 467 rupees. The deal ends on January 15.\nhttps://store.steampowered.com/app/5827780\n\nChecked on the Epic Games Store and Steam India (INR) on Jan 1 2027, 20:51 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Egguevo Over The Breakfast Tower",
+        "Egguevo Over The Breakfast Tower sale",
+        "Egguevo Over The Breakfast Tower price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

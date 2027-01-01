@@ -17633,5 +17633,111 @@
   "hitman-codename-47-2000": {
     "spec": "scripts/specs/games/classic_96_hitman-codename-47-2000.json",
     "video": "F:\\AI AGENT\\run_newgames_20270101\\videos\\short-b0cc25df.mp4"
+  },
+  "deal-steam-deal-5584590-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5584590-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20270102\\videos\\short-63dda536.mp4",
+    "data": {
+      "id": "deal-steam-deal-5584590-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Ueru 40% OFF on Steam | Now Rs 341 | Steam Deal Jan 2",
+      "video_script": "Ueru is on sale on Steam at 40 percent off, down from 569 rupees to just 341 rupees. The deal ends on January 15. The mornings in your new Japanese home are so peaceful that it’s easy to dismiss the nights as all in your mind. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5584590/badfb3aa026c56379d0236f580b3061a279d0462/header.jpg?t=1798842010",
+          "label": "Ueru"
+        },
+        {
+          "image": "steam:5584590:0",
+          "fact": "-40%  Rs 341",
+          "sub": "was Rs 569"
+        },
+        {
+          "image": "steam:5584590:1",
+          "fact": "Adventure + Indie",
+          "sub": "Moondeer Games"
+        },
+        {
+          "image": "steam:5584590:2",
+          "fact": "Ends Jan 15",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Ueru is on sale on Steam at 40 percent off, down from 569 rupees to just 341 rupees. The deal ends on January 15.\nhttps://store.steampowered.com/app/5584590\n\nChecked on the Epic Games Store and Steam India (INR) on Jan 2 2027, 05:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Ueru",
+        "Ueru sale",
+        "Ueru price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
+  },
+  "deal-steam-deal-5576280-40": {
+    "spec": "scripts/specs/deals/short/deal-steam-deal-5576280-40.json",
+    "video": "F:\\AI AGENT\\run_deals_20270102\\videos\\short-01a7af07.mp4",
+    "data": {
+      "id": "deal-steam-deal-5576280-40",
+      "slot": "deals",
+      "badge": "STEAM DEAL",
+      "headline": "Steam deal",
+      "title": "Blobbardment 40% OFF on Steam | Now Rs 305 | Steam Deal Jan 2",
+      "video_script": "Blobbardment is on sale on Steam at 40 percent off, down from 509 rupees to just 305 rupees. The deal ends on January 8. Blobbardment is a turn-based artillery party game where every fighter is a blob of jelly. Follow for free games and deals every day!",
+      "scenes": [
+        {
+          "image": "url:https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5576280/b665073f369f4e599c3c9773a79238b4f1ffded2/header.jpg?t=1798835883",
+          "label": "Blobbardment"
+        },
+        {
+          "image": "steam:5576280:0",
+          "fact": "-40%  Rs 305",
+          "sub": "was Rs 509"
+        },
+        {
+          "image": "steam:5576280:1",
+          "fact": "Action + Casual + Indie",
+          "sub": "Melincean Vladimir"
+        },
+        {
+          "image": "steam:5576280:2",
+          "fact": "Ends Jan 8",
+          "sub": "Follow for daily game deals"
+        }
+      ],
+      "description": "Blobbardment is on sale on Steam at 40 percent off, down from 509 rupees to just 305 rupees. The deal ends on January 8.\nhttps://store.steampowered.com/app/5576280\n\nChecked on the Epic Games Store and Steam India (INR) on Jan 2 2027, 05:00 IST. Prices and dates change - check the store before you buy.",
+      "hashtags": [
+        "FreeGames",
+        "EpicGames",
+        "SteamSale",
+        "GameDeals"
+      ],
+      "tags": [
+        "Blobbardment",
+        "Blobbardment sale",
+        "Blobbardment price",
+        "free games",
+        "epic games free game",
+        "steam sale",
+        "steam deals",
+        "game deals today",
+        "free pc games",
+        "steam sale india",
+        "epic games free games this week"
+      ]
+    }
   }
 }

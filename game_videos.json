@@ -17548,5 +17548,9 @@
   "clash-royale-2016": {
     "spec": "scripts/specs/games/classic_97_clash-royale-2016.json",
     "video": "F:\\AI AGENT\\run_newgames_20261231\\videos\\short-4470caf4.mp4"
+  },
+  "king-four-day-326-crore-worldwide": {
+    "spec": "scripts/specs/movies/movie_review_77_king-four-day-326-crore-worldwide.json",
+    "video": "F:\\AI AGENT\\run_cine_20270101\\videos\\short-79de79a7.mp4"
   }
 }

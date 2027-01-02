@@ -17739,5 +17739,37 @@
         "epic games free games this week"
       ]
     }
+  },
+  "aniimo-held-items-ferocious-fang-spirited-feather-gargantuan-horn": {
+    "spec": "scripts/specs/games/aniimo_352_aniimo-held-items-ferocious-fang-spirited-feather-gargantuan-horn.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-73133974.mp4"
+  },
+  "aniimo-leafy-best-build-vitality-blooms-cyclone-of-leaves": {
+    "spec": "scripts/specs/games/aniimo_351_aniimo-leafy-best-build-vitality-blooms-cyclone-of-leaves.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-94ae87d2.mp4"
+  },
+  "aniimo-fragrancier-best-build-fragrance-marking-withering-bloom": {
+    "spec": "scripts/specs/games/aniimo_350_aniimo-fragrancier-best-build-fragrance-marking-withering-bloom.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-6d1d7c32.mp4"
+  },
+  "aniimo-affinity-rename-heal-boost": {
+    "spec": "scripts/specs/games/aniimo_289_aniimo-affinity-rename-heal-boost.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-3158be96.mp4"
+  },
+  "aniimo-homeland-unlock-order-farmland-mine-well": {
+    "spec": "scripts/specs/games/aniimo_288_aniimo-homeland-unlock-order-farmland-mine-well.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-3f783b62.mp4"
+  },
+  "aniimo-earth-team-grizbo-minespine": {
+    "spec": "scripts/specs/games/aniimo_286_aniimo-earth-team-grizbo-minespine.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-412ab4c4.mp4"
+  },
+  "palworld-guide-tropicaw-planting-five-gathering-five-flower-dance": {
+    "spec": "scripts/specs/games/palguide_235_tropicaw-planting-five-gathering-five-flower-dance.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-6505d036.mp4"
+  },
+  "palworld-guide-wistella-handiwork-six-medicine-six-dark-defense": {
+    "spec": "scripts/specs/games/palguide_234_wistella-handiwork-six-medicine-six-dark-defense.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-6961b7fe.mp4"
   }
 }

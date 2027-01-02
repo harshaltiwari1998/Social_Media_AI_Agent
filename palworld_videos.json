@@ -10314,5 +10314,177 @@
       "unique": false,
       "key": "Croajiro 5"
     }
+  },
+  "Prixter 5": {
+    "spec": "scripts/specs/palworld_prixter_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-d5eb0d13.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Prixter",
+      "caption": "5 ways to breed Prixter in Palworld 1.0: Digtoise + Incineram, Celesdir + Finsider, Ghangler + Gorirat, Sekhmet + Sweepa, Knocklem + Cattiva.",
+      "video_script": "Here are five ways to breed Prixter in Palworld one point zero. Combo one: breed Digtoise with Incineram on your Breeding Farm, then add a cake. Combo two: pair Celesdir and Finsider together, and you get the same egg. Combo three: Ghangler plus Gorirat works too, so use whichever Pals you have. Combo four: Sekhmet with Sweepa is another easy option. Combo five: breed Knocklem with Cattiva on your Breeding Farm, then add a cake. Every egg hatches into Prixter. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Digtoise",
+        "Incineram"
+      ],
+      "combos": [
+        [
+          "Digtoise",
+          "Incineram"
+        ],
+        [
+          "Celesdir",
+          "Finsider"
+        ],
+        [
+          "Ghangler",
+          "Gorirat"
+        ],
+        [
+          "Sekhmet",
+          "Sweepa"
+        ],
+        [
+          "Knocklem",
+          "Cattiva"
+        ]
+      ],
+      "child": "Prixter",
+      "color": [
+        90,
+        170,
+        255
+      ],
+      "unique": false,
+      "key": "Prixter 5"
+    }
+  },
+  "Herbil 5": {
+    "spec": "scripts/specs/palworld_herbil_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-fee58626.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Herbil",
+      "caption": "5 ways to breed Herbil in Palworld 1.0: Dazzi + Ribbuny, Bristla + Galeclaw, Flopie + Caprity, Arsox + Gumoss, Muffly + Fuddler.",
+      "video_script": "Here are five ways to breed Herbil in Palworld one point zero. Combo one: breed Dazzi with Ribbuny on your Breeding Farm, then add a cake. Combo two: pair Bristla and Galeclaw together, and you get the same egg. Combo three: Flopie plus Caprity works too, so use whichever Pals you have. Combo four: Arsox with Gumoss is another easy option. Combo five: breed Muffly with Fuddler on your Breeding Farm, then add a cake. Every egg hatches into Herbil. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Dazzi",
+        "Ribbuny"
+      ],
+      "combos": [
+        [
+          "Dazzi",
+          "Ribbuny"
+        ],
+        [
+          "Bristla",
+          "Galeclaw"
+        ],
+        [
+          "Flopie",
+          "Caprity"
+        ],
+        [
+          "Arsox",
+          "Gumoss"
+        ],
+        [
+          "Muffly",
+          "Fuddler"
+        ]
+      ],
+      "child": "Herbil",
+      "color": [
+        150,
+        80,
+        230
+      ],
+      "unique": false,
+      "key": "Herbil 5"
+    }
+  },
+  "Jellroy 5": {
+    "spec": "scripts/specs/palworld_jellroy_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-35bbd581.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Jellroy",
+      "caption": "5 ways to breed Jellroy in Palworld 1.0: Finsider + Tocotoco, Dazzi + Hangyu, Flopie + Amione, Dumud + Cremis, Turtacle + Killamari.",
+      "video_script": "Here are five ways to breed Jellroy in Palworld one point zero. Combo one: breed Finsider with Tocotoco on your Breeding Farm, then add a cake. Combo two: pair Dazzi and Hangyu together, and you get the same egg. Combo three: Flopie plus Amione works too, so use whichever Pals you have. Combo four: Dumud with Cremis is another easy option. Combo five: breed Turtacle with Killamari on your Breeding Farm, then add a cake. Every egg hatches into Jellroy. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Finsider",
+        "Tocotoco"
+      ],
+      "combos": [
+        [
+          "Finsider",
+          "Tocotoco"
+        ],
+        [
+          "Dazzi",
+          "Hangyu"
+        ],
+        [
+          "Flopie",
+          "Amione"
+        ],
+        [
+          "Dumud",
+          "Cremis"
+        ],
+        [
+          "Turtacle",
+          "Killamari"
+        ]
+      ],
+      "child": "Jellroy",
+      "color": [
+        60,
+        190,
+        120
+      ],
+      "unique": false,
+      "key": "Jellroy 5"
+    }
+  },
+  "Gloopie 5": {
+    "spec": "scripts/specs/palworld_gloopie_5.json",
+    "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-ff5f56da.mp4",
+    "data": {
+      "headline": "5 Ways to Breed Gloopie",
+      "caption": "5 ways to breed Gloopie in Palworld 1.0: Dazzi + Flopie, Dumud + Killamari, Puffolt + Flambelle, Bristla + Cawgnito, Loupmoon + Gumoss.",
+      "video_script": "Here are five ways to breed Gloopie in Palworld one point zero. Combo one: breed Dazzi with Flopie on your Breeding Farm, then add a cake. Combo two: pair Dumud and Killamari together, and you get the same egg. Combo three: Puffolt plus Flambelle works too, so use whichever Pals you have. Combo four: Bristla with Cawgnito is another easy option. Combo five: breed Loupmoon with Gumoss on your Breeding Farm, then add a cake. Every egg hatches into Gloopie. Which Pal should I cover next? Comment below!",
+      "parents": [
+        "Dazzi",
+        "Flopie"
+      ],
+      "combos": [
+        [
+          "Dazzi",
+          "Flopie"
+        ],
+        [
+          "Dumud",
+          "Killamari"
+        ],
+        [
+          "Puffolt",
+          "Flambelle"
+        ],
+        [
+          "Bristla",
+          "Cawgnito"
+        ],
+        [
+          "Loupmoon",
+          "Gumoss"
+        ]
+      ],
+      "child": "Gloopie",
+      "color": [
+        240,
+        190,
+        40
+      ],
+      "unique": false,
+      "key": "Gloopie 5"
+    }
   }
 }

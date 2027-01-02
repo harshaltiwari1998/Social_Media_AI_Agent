@@ -17771,5 +17771,13 @@
   "palworld-guide-wistella-handiwork-six-medicine-six-dark-defense": {
     "spec": "scripts/specs/games/palguide_234_wistella-handiwork-six-medicine-six-dark-defense.json",
     "video": "F:\\AI AGENT\\run_anipal_20270102\\videos\\short-6961b7fe.mp4"
+  },
+  "ananta-january-15-2027": {
+    "spec": "scripts/specs/games/new_87_ananta-january-15-2027.json",
+    "video": "F:\\AI AGENT\\run_newgames_20270102\\videos\\short-0dd126a3.mp4"
+  },
+  "far-cry-3-vaas-2012": {
+    "spec": "scripts/specs/games/classic_95_far-cry-3-vaas-2012.json",
+    "video": "F:\\AI AGENT\\run_newgames_20270102\\videos\\short-42dba828.mp4"
   }
 }

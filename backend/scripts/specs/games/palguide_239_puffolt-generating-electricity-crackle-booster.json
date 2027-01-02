@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-puffolt-generating-electricity-crackle-booster",
+  "headline": "Puffolt power",
+  "title": "Puffolt | Boost Every Generator Worker | Palworld Guide",
+  "video_script": "Small Pal, big power boost. Puffolt is an Electric Pal with Generating Electricity level two and Transporting level one. Its partner skill, Crackle Booster, raises the Generating Electricity level of every other Pal at your base by one while it is there. The effect does not stack, so one Puffolt is enough. Will you put Puffolt at your generators? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Puffolt",
+      "label": "Puffolt"
+    },
+    {
+      "image": "steam:1623730:26",
+      "fact": "Electricity two",
+      "sub": "Transporting one"
+    },
+    {
+      "image": "pal:Puffolt",
+      "fact": "Crackle Booster",
+      "sub": "Plus one electricity level for base Pals"
+    },
+    {
+      "image": "steam:1623730:27",
+      "fact": "Does not stack",
+      "sub": "One Puffolt is enough"
+    }
+  ],
+  "description": "Puffolt in Palworld 1.0 is an Electric Pal with Generating Electricity 2 and Transporting 1. Its partner skill Crackle Booster adds +1 Generating Electricity level to all other base Pals; the effect does not stack.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Puffolt",
+    "Puffolt partner skill",
+    "Palworld electricity",
+    "Palworld Electric Pal",
+    "Palworld guide",
+    "Palworld 1.0",
+    "Palworld base tips",
+    "Palworld Pal guide"
+  ],
+  "slot": "palguide",
+  "order": 239
+}

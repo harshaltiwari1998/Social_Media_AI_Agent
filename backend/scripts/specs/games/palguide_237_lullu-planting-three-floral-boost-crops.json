@@ -1,0 +1,45 @@
+{
+  "id": "palworld-guide-lullu-planting-three-floral-boost-crops",
+  "headline": "Lullu farm boost",
+  "title": "Lullu | Crops Grow Faster With Floral Boost | Palworld Guide",
+  "video_script": "Want faster harvests in Palworld? Lullu is a Grass Pal with Planting level three, Handiwork level three, Medicine Production level three and Gathering level two. Its partner skill, Floral Boost, increases crop growth rate at your base by fifty to seventy percent, depending on its rank. Put it on the farm and let the crops race. Will you add Lullu to your farm? Comment below!",
+  "scenes": [
+    {
+      "image": "pal:Lullu",
+      "label": "Lullu"
+    },
+    {
+      "image": "steam:1623730:22",
+      "fact": "Planting three",
+      "sub": "Grass Pal"
+    },
+    {
+      "image": "pal:Lullu",
+      "fact": "Floral Boost",
+      "sub": "Crops grow faster at your base"
+    },
+    {
+      "image": "steam:1623730:23",
+      "fact": "Fifty to seventy percent",
+      "sub": "Growth rate boost"
+    }
+  ],
+  "description": "Lullu in Palworld 1.0 is a Grass Pal with Planting 3, Handiwork 3, Medicine Production 3 and Gathering 2. Its partner skill Floral Boost raises crop growth rate at the base by 50 to 70 percent.",
+  "hashtags": [
+    "Palworld",
+    "PalworldTips",
+    "PalworldGuide"
+  ],
+  "tags": [
+    "Palworld Lullu",
+    "Lullu partner skill",
+    "Palworld farming",
+    "Palworld Grass Pal",
+    "Palworld guide",
+    "Palworld 1.0",
+    "Palworld base tips",
+    "Palworld Pal guide"
+  ],
+  "slot": "palguide",
+  "order": 237
+}

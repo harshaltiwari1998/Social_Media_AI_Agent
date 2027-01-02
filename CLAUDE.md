@@ -521,6 +521,20 @@ streams) and uploads them on a schedule, mostly without the laptop being on.
   `gta6_day30/titles.txt`, written from 4-frame sheets per short (`check/psheets/`), not from the story outline. Owner 2026-12-30 ("yes"): on the posting queue after day 28 (`LATER`; short 143 held - guard shot, too little left to trim). Day 29 has no plan (only loot shorts).
   Car-location shorts (owner 2026-12-30: "cars ke location ka bhi videos banao bohot"): `loot-cars-top-value`, `-not-worth`,
   `-trackers`, `loot-d29-dolos-exotic` from the car cards `car_scan.py` reads (`dayNN_cars.json`), on the review page.
+  GTA 6 day 31 = `gta6_day31` (Chapter 4 Part 8 stream yaG6J6OXJVI, 1:51; owner 2027-01-02). YouTube AGE-RESTRICTED the stream
+  (harmful & dangerous - drugs), so yt-dlp gets "Sign in to confirm your age" (cookies from the browser were refused): the owner
+  puts a YouTube Studio download (720p30) in `VIDEOS GAMING`, renamed with `[<id>]` so the scan globs find it. Renders upscale it;
+  `loot_shorts/build_loot.py` scales every source to 1920x1080 first, so `cx` / `ring` stay in 1080p pixels. 78 shorts + 5 long
+  (Truffade Thrax from the Dalton Island Club, Lucia + Nate, Andres de Leon's security job, the helicopter rooftop battle, the
+  Pay 'n' Spray). All 204 strict hits opened: no exposed nudity, BUT NudeNet missed an NPC woman at the Y Hotel front in a
+  skin-tight nude-coloured outfit that looks naked (57:29-57:57, 3449-3477) - found on the long-3 strip check, cut, long 3 + shorts
+  47-48 re-rendered (old files `_old_ytwoman/`). Look for skin-toned outfits on every strip, NudeNet does not flag them. Cut: beach swimwear, gym sports bras, the ice-cream close shots,
+  2530-3300 (Lucia bent over, the "#loadoff" phone photo, the whole "Coochie Camper" adult-film shoot, Jason in underwear, the bed),
+  Tyrone's place, The Vault nightclub 4080-5545 (molly / coke / drug dealer / dancers / the "hoes" song), the pause menu at the end, Y Hotel tourists in swimwear (3348-3358). Lucia's backless red sequined halter mini dress (shorts
+  32-46, long 2) looks topless from behind at thumbnail size: an `ask` for the owner.
+  Loot short `loot-d31-dalton-valet` (Thrax $21,250 / register $100,000 and 4 more cars in the club's valet lot, Carbonizzare sale
+  +$8,950 at Pay 'n' Spray - Waxman Island, which then closes for a while) on the review page. Owner 2027-01-02 ("haan"): day 31
+  on the posting queue after day 30 (`LATER`), the red-dress shorts 32-46 + long 2 included.
   **Days 8-21 approved for posting** (owner 2026-12-15: "review ke liye aapne saare videos dekhe kya ki nudity to nahi he,
   agar nahi he to sahi he phir jane do"): `gta6_youtube_cloud.LATER` puts their shorts and long videos on the GTA 6 queue
   AFTER the older plans (same pace on YouTube / Instagram / Facebook); everything under `hold` or `ask` in
@@ -1104,6 +1118,7 @@ manual heavy job (render, OCR scan) should go through the wrapper too.
   Free Wan output is 480p (upscaled) and cannot morph one form into the next - the morph is the drawn evolve clip.
 
 ## Change log
+- 2027-01-02 - GTA 6 day 31 (Chapter 4 Part 8, age-restricted stream, owner's 720p Studio download) planned: 78 shorts + 5 long, a nude-looking NPC outfit NudeNet missed cut, drug nightclub + adult-film mission cut; on the posting queue after day 30 (owner). Loot short builder takes sub-1080p sources.
 - 2027-01-01 - NCS music under every short, ~3 dB quieter (owner); 22 declined review shorts (#350-361, #373, #375-383) remuxed with NCS and swapped in place; GTA 6 long videos unblocked (360 NudeNet frames of 96 held videos checked, all false alarms, ids in `run_gta6/hourly_cleared.json`; day 7 short 24 stays held).
 - 2027-01-01 - HarryBeast Gaming YouTube takes every gaming video again (owner): `store.YT_GTA6_ONLY_ON = False`, evolution hold lifted, approved evolutions backfilled to YouTube. F: was full (7 GB free): expired the repo's reflogs + `git prune` (95 GB of old pushed-video objects from rebuilt orphan branches - run `git reflog expire --expire=now --all && git prune --expire=1.hour.ago` when `.git` grows again).
 - 2026-12-30 - GTA 6 day 30 on the posting queue after day 28 (owner); CineAI stays on (owner: no pause).

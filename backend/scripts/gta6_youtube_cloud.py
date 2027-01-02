@@ -45,7 +45,7 @@ STORY_FIRST = [("gta6_launch", range(1, 42)), ("gta6_day2", range(1, 21))]
 LATER = ["gta6_day8", "gta6_day8b", "gta6_day9", "gta6_day10", "gta6_day11", "gta6_day12", "gta6_day13", "gta6_day14", "gta6_day14b",
          "gta6_day15", "gta6_day16", "gta6_day17", "gta6_day18", "gta6_day19", "gta6_day20", "gta6_day21a",
          "gta6_day21b", "gta6_day22", "gta6_day23a", "gta6_day23b", "gta6_day23c", "gta6_day24", "gta6_day26", "gta6_day27", "gta6_day28",
-         "gta6_day30"]  # owner 2026-12-30: day 30 after day 28 (day 29 = loot shorts only, no plan)
+         "gta6_day30", "gta6_day31"]  # owner 2026-12-30: day 30 after day 28 (day 29 = loot shorts only, no plan); 2027-01-02: day 31 after day 30
 
 
 def later_shorts() -> list[tuple[str, range]]:
